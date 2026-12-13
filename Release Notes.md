@@ -11,6 +11,7 @@ The edition went up with the text as it stood after the second source pass. Thes
 - Universal coverage (UCT Act), by the author's decisions: anyone eligible may join the Federal Healthcare Fund from its start date; a worker who keeps a job plan pays no share of the healthcare contribution until their age band opens, and an employer whose worker moves early pays the Fund part of the premium it saves; households up to 150% of the poverty line get the worker's share back; vision, hearing, and routine and medically necessary dental care are covered; and if general revenue would carry too much of the Fund's cost, a surtax on large corporations' profits above a routine return steps up as the bands open. A Congressional Budget Office determination now only opens the guaranteed vote, and the end-state review also assesses home- and community-based long-term care. Universal coverage is planned for Phase III, and the agenda now says it can start sooner if Phases I and II deliver early, once the required cost estimate is done. Details are under Bills.
 - Four new card series: the policy areas, the money in full, the agenda in motion, and the bills explained simply (New cards, below).
 - Five sources added (1276–1280), the check date moved to December 13, 2026, and the README, white paper and Build Your Own follow the changes. The white paper PDF is rebuilt from its Markdown text.
+- The American Renewal Initiative (ARI) is back as the agenda's public brand, as in the first December release: the RDNC writes and maintains the agenda, and the ARI publishes it for public adoption. The repository moved with it, to github.com/RDNCforAmerica/American-Renewal-Initiative-ARI (the old address forwards). The checker's acceptance test drops its two findings about the ARI name and catches all 37 that remain.
 
 ## Sources
 
@@ -24,7 +25,7 @@ The edition went up with the text as it stood after the second source pass. Thes
 
 ## Corrections in the text
 
-The guide's change record lists all 485 changes to the text. Some of the larger corrections:
+The guide's change record lists all 490 changes to the text. Some of the larger corrections:
 
 - Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032, which puts the likely range at $1.1–1.8 trillion. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
@@ -79,7 +80,6 @@ The guide's change record lists all 485 changes to the text. Some of the larger 
 - The front matter and the Source Reference Guide carry the same check date, December 13, 2026. The Supreme Court heard the assault-weapon cases on December 2, 2026; the decision is pending.
 - The Source Reference Guide now says the audit was done by the project with AI assistance and has not yet been repeated independently.
 - The scorecard's medical-debt checkpoint now matches Bill 3A, which bars all medical debt from credit reports, not only new debt.
-- The agenda no longer names the American Renewal Initiative. The RDNC remains author and publisher.
 - Part XII now says how the edition is checked, and the white paper covers the same ground in more depth. The white paper also shows how a policy from abroad is translated into U.S. law, with the healthcare bill as the example.
 
 ## New cards
@@ -88,7 +88,7 @@ The guide's change record lists all 485 changes to the text. Some of the larger 
 
 ## Checking tools (in the Build Kit)
 
-- A consistency checker (`lint/ara_lint.py`) checks every public file against one table of facts (counts, bill titles, phase years, fiscal figures, the edition name, the score bands, the Social Security share, the open-value count and the check date) and the law citations against the official U.S. Code, and fails the build on any contradiction. It also checks every score in Part III against the formulas and the scoring record. It catches all 39 findings from the GPT reviews that show in the first release's files.
+- A consistency checker (`lint/ara_lint.py`) checks every public file against one table of facts (counts, bill titles, phase years, fiscal figures, the edition name, the score bands, the Social Security share, the open-value count and the check date) and the law citations against the official U.S. Code, and fails the build on any contradiction. It also checks every score in Part III against the formulas and the scoring record. It catches all 37 findings from the GPT reviews that show in the first release's files.
 - The checker is itself tested (`lint/selftest.py`): it plants ten known errors, one at a time, in copies of the files (a wrong bill number, a stale edition name, a wrong dollar figure, a mismatched percentage, wrong counts, an out-of-step date) and confirms each is caught. All ten are. The card renderer now fails if text runs into a card's footer.
 - The bill citation report (`citation-check/CITATION_CHECK.md`) and the scripts that check citations against the official U.S. Code.
 - The revision record: every fix script, so each change can be traced and rerun.
