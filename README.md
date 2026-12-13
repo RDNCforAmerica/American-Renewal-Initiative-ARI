@@ -6,7 +6,7 @@
 
 *Fix the Foundations · Same Rules for Everyone · Build What Lasts*
 
-**December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 669 sources cited · 279 pages
+**December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 674 sources cited · 282 pages
 
 > The playbook behind Project 2025 came from a think tank that spent $142 million in 2024 and drew on hundreds of contributors. This plan was built by one private citizen with consumer AI, no staff and no funding, and it ships with the tools to check it.
 
@@ -17,7 +17,7 @@
 - **Model executive texts** for the 23 proposals a president can start by executive action, plus three companion texts.
 - **A thirty-year build sequence** with a Day-1 cabinet briefing and dependency gates, led by a twelve-priority Core Agenda with evidence of support across party lines.
 - **A fiscal ledger and the model behind it:** about $1.5 trillion over ten years for the scored first two phases, 20,000 simulated outcomes, stress tests, and the model itself attached inside the PDF.
-- **669 cited sources,** each one opened and checked against the sentence that cites it.
+- **674 cited sources,** each one opened and checked against the sentence that cites it.
 
 **No permission, fee, or membership required.** Run on all of it, the Core, one pillar, or a single proposal. Attribution is appreciated but not required. The work is dedicated to the public domain under [CC0 1.0](LICENSE).
 
@@ -25,11 +25,11 @@
 
 Policy documents usually ask for trust. This one ships the machinery to check it: the practices software teams use to keep large codebases honest, applied to a governing plan.
 
-- **Every legal citation, checked against the law itself.** A program reads the official U.S. Code as the House's Office of the Law Revision Counsel publishes it, all 59,787 sections, after confirming the file against an independent checksum record. Every reference to federal law in the bills must point to a section that exists, is in force and contains the subsection named. The bills cite 170 distinct sections of the Code; every one is found. Public laws are matched to the Code's source credits, and regulations to the current Code of Federal Regulations.
-- **One set of facts, enforced on every page.** The plan's facts (its counts, bill titles and years, phase dates, fiscal results and page count) live in one table generated from the documents that own them. Before release, a checker runs twelve kinds of tests across all 19 published files: numbers that drift, wording retired by a decision, references to sections that don't exist, procedures used outside their legal scope, prose that no longer matches the model that produced it, and scores that do not follow their formulas.
+- **Every legal citation, checked against the law itself.** A program reads the official U.S. Code as the House's Office of the Law Revision Counsel publishes it, all 59,787 sections, after confirming the file against an independent checksum record. Every reference to federal law in the bills must point to a section that exists, is in force and contains the subsection named. The bills cite 172 distinct sections of the Code; every one is found. Public laws are matched to the Code's source credits, and regulations to the current Code of Federal Regulations.
+- **One set of facts, enforced on every page.** The plan's facts (its counts, bill titles and years, phase dates, fiscal results and page count) live in one table generated from the documents that own them. Before release, a checker runs twelve kinds of tests across all 51 published files: numbers that drift, wording retired by a decision, references to sections that don't exist, procedures used outside their legal scope, prose that no longer matches the model that produced it, and scores that do not follow their formulas.
 - **A checker that is itself tested.** Ten known errors are planted in copies of the files, and the checker has to catch all ten. Its acceptance test is the 39 problems that GPT's reviews found in the first release, and it catches every one.
-- **Every claim traced to its source.** Of the 669 cited sources, 617 were verified as cited and 52 corrected. A claim table maps 423 lines to what they rest on: 414 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
-- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 438 changes to the text in this edition, each with what the text said before, what it says now, and why.
+- **Every claim traced to its source.** Of the 674 cited sources, 622 were verified as cited and 52 corrected. A claim table maps 424 lines to what they rest on: 415 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
+- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 485 changes to the text in this edition, each with what the text said before, what it says now, and why.
 - **Numbers that rebuild themselves.** The fiscal section is generated by the model, not typed; one command rebuilds every figure. Stress tests push revenue 20 percent short, costs 20 percent high, interest 1.5 points higher, and everything wrong at once, and even the harshest case stays below the cost of the 2025 tax law.
 - **Every bill tested against the Constitution and Congress's rules.** Each bill sets out its constitutional basis and where the legal risk sits, budget bills show what survives the Senate's Byrd rule, prepared fallbacks cover the riskiest provisions, and every bill that changes federal taxes is numbered to start in the House, as the Origination Clause requires.
 - **Attacked before release.** Six adversarial reviews by a second AI model (GPT), each prompted to find faults, and a critical read by a separate Claude session working only from the public repository, with every finding sorted into a fix, an author decision, a note for counsel, or a disclosure, plus an internal red team that ranked every weakness by the damage it could do.
@@ -46,6 +46,7 @@ Each proposal's case strength weighs whether the policy has worked in comparable
 |---|---|
 | Two minutes | [One-Page Summary](The%20American%20Renewal%20Agenda%20-%20One-Page%20Summary.pdf) |
 | Five minutes | [At a Glance](The%20American%20Renewal%20Agenda%20-%20At%20a%20Glance.pdf) (eight infographics) |
+| Five minutes more | [The Bills, Simply](The%20American%20Renewal%20Agenda%20-%20The%20Bills%20Simply.pdf): the flagship bills in plain English; [The Agenda in Motion](The%20American%20Renewal%20Agenda%20-%20The%20Agenda%20in%20Motion.pdf): the order they move in |
 | Ten minutes | [Candidate Brief](The%20American%20Renewal%20Agenda%20-%20Candidate%20Brief.pdf) |
 | Half an hour | [The white paper](Project%20ARA%20White%20Paper.pdf): what Project ARA is, how it was built, how it checks itself, and what it shows |
 | Where it sits politically | [Where it sits](ARA-where-it-sits.pdf): the ARA beside six political factions, track by track |
@@ -70,25 +71,29 @@ Everything is in this repository. Open any file below to read or download it, or
 | `The American Renewal Agenda - One-Page Summary.pdf` | The whole agenda on one page. |
 | `The American Renewal Agenda - Candidate Brief.pdf` | Four pages for candidates and staff: the ask, the twelve priorities, the fiscal case, and answers to hard questions. |
 | `The American Renewal Agenda - At a Glance.pdf` | Eight one-page infographics: the big picture, the pillars, the commitments, the first-term priorities, healthcare, the build sequence, the money, and how to check the work. |
+| `The American Renewal Agenda - Policy Areas.pdf` | Fourteen cards, one per policy area: every proposal with its vehicle, phase and two scores. |
+| `The American Renewal Agenda - The Money in Full.pdf` | Three cards on the fiscal case: what it costs and what pays for it, year by year and how sure, and who pays. |
+| `The American Renewal Agenda - The Agenda in Motion.pdf` | Four cards on the order the bills move in: the road from here, what can move before 2029, the gates and what changes the pace, and the Phase I targets. |
+| `The American Renewal Agenda - The Bills Simply.pdf` | Eleven cards: what the bills mean for a household, then the flagship bills in plain English. |
 | `ARA-at-a-glance-01.png` to `-08.png` | The same eight infographics as images sized for social feeds (1080 × 1350). Free to post. |
-| `The American Renewal Agenda - Social Cards.zip` | The eight images in one download. |
+| `The American Renewal Agenda - Social Cards.zip` | All 40 card images, one folder per series. Free to post. |
 
 **Context**
 
 | File | What it is |
 |---|---|
-| `Project ARA White Paper.pdf` / `.md` | Twelve pages on the project itself: why it was built, how one citizen working with AI produced it, how the work is checked, and what it shows about who can write a governing plan. |
+| `Project ARA White Paper.pdf` / `.md` | Eleven pages on the project itself: why it was built, how one citizen working with AI produced it, how the work is checked, and what it shows about who can write a governing plan. |
 | `ARA-where-it-sits.pdf` / `.png` | One page placing the ARA on the political landscape: six policy tracks, six factions, and where each one agrees or splits. |
 
 **Checking it and building on it**
 
 | File | What it is |
 |---|---|
-| `The American Renewal Agenda - Source Reference Guide.md` | The 669 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
+| `The American Renewal Agenda - Source Reference Guide.md` | The 674 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
 | `The American Renewal Agenda - Scoring Sheet.md` | Every score in the agenda: the five measures for each scored proposal, with the reason and sources for each, and the two scores and bands they make. |
 | `The American Renewal Agenda - Fiscal Model.zip` | The program, inputs, workbook, and results behind Part VI. |
 | `The American Renewal Agenda - Build Kit.zip` | The scripts that build and check the document: the consistency checker and its self-test, the check of every bill citation against the U.S. Code, the source audit tools, the scoring record, and the revision record. |
-| `US Code Extract.zip` | The parts of the official U.S. Code (release point 119-149) that the law check reads: an index of all 59,787 sections and their headings, the full text of the 170 sections the bills cite, and the scripts that built them from the House's official file. |
+| `US Code Extract.zip` | The parts of the official U.S. Code (release point 119-149) that the law check reads: an index of all 59,787 sections and their headings, the full text of 170 of the 172 sections the bills cite (26 U.S.C. 250 and 1563, cited since the extract was built, are found in its index), and the scripts that built them from the House's official file. |
 | `BUILD_YOUR_OWN.md` | How to use this repository to build your own platform, step by step, written for people and for the AI helping them. |
 | `Release Notes.md` | What changed in this edition and why. |
 | `LICENSE` | CC0 1.0 Universal: the project's own work is dedicated to the public domain. |
@@ -113,8 +118,8 @@ Everything is in this repository. Open any file below to read or download it, or
 
 ## The money, briefly
 
-- **Ten-year cost:** the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits over FY2030–2039, interest included; the likely range is $1.1 to $1.8 trillion, and the total would be about $2.0 trillion without the Medicare payment offsets. The yearly effect is still rising at the end of the window, about $246 billion in 2039, and the agenda does not yet say how that growth stops. The few proposals not yet scored, and universal coverage in Phase III, are outside the total; universal coverage has its own contribution and no cost estimate yet for this design. For comparison, CBO puts the 2025 tax law at $4.1 trillion over FY2025–2034, or about $5.0 trillion moved into the same window; even with every line at its worst at once, the agenda's scored proposals come to about $3.5 trillion.
-- **Taxes:** no income-tax rate rises for anyone earning under $400,000. Payroll contributions do, in three places: a paid-leave premium of under 1% of wages in Phase II; the Social Security tax on earnings above $250,000, which reaches people earning between $250,000 and $400,000; and, if universal coverage starts in Phase III, a healthcare contribution on all wages, like Medicare's hospital insurance tax, paid by everyone and in place of premiums for people in the Fund. Its rate is the largest value left for Congress to set.
+- **Ten-year cost:** the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits over FY2030–2039, interest included; the likely range is $1.1 to $1.8 trillion, and the total would be about $2.0 trillion without the Medicare payment offsets. The yearly effect is still rising at the end of the window, about $246 billion in 2039, and the agenda does not yet say how that growth stops. The few proposals not yet scored, and universal coverage, planned for Phase III, are outside the total; universal coverage has its own contribution and no cost estimate yet for this design. For comparison, CBO puts the 2025 tax law at $4.1 trillion over FY2025–2034, or about $5.0 trillion moved into the same window; even with every line at its worst at once, the agenda's scored proposals come to about $3.5 trillion.
+- **Taxes:** no income-tax rate rises for anyone earning under $400,000. Payroll contributions do, in three places: a paid-leave premium of under 1% of wages in Phase II; the Social Security tax on earnings above $250,000, which reaches people earning between $250,000 and $400,000; and, if universal coverage starts in Phase III, a healthcare contribution on all wages, like Medicare's hospital insurance tax, in place of premiums for people in the Fund; households up to 150% of the poverty line get the worker's share back, and a worker who keeps a job plan pays no share until their age band opens. Its rate is the largest value left for Congress to set.
 - **Social Security:** the payroll tax applies to earnings above $250,000. That closes about 57% of the long-range gap and protects every current benefit.
 
 To check it yourself:

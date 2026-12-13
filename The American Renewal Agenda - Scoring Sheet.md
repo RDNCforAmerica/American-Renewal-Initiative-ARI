@@ -289,7 +289,7 @@ Phase II · Build · **Vehicle:** Executive (DEA/HHS rulemaking) → Bill 14 SCP
 ### P19 · Universal Government-Funded Healthcare
 
 **Case strength 7.5 · Solid** · **Agenda fit 9 · Strong**  
-Phase I → III · Long horizon · **Vehicle:** Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage by age band)
+Phase I → III · Long horizon · **Vehicle:** Bill 1 COLT Act, Title IV — bridge → Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) — Phase II stage → Bill 9 UCT Act (universal coverage, open from its start date)
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|

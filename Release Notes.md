@@ -4,19 +4,27 @@ This edition replaces the first December release, which it corrects, checks and 
 
 As with every edition, the research, checking and drafting were done with AI assistance under the author's direction. Part XII of the agenda describes how.
 
+## Since this edition was first posted
+
+The edition went up with the text as it stood after the second source pass. These changes followed, and the sections below now include them:
+
+- Universal coverage (UCT Act), by the author's decisions: anyone eligible may join the Federal Healthcare Fund from its start date; a worker who keeps a job plan pays no share of the healthcare contribution until their age band opens, and an employer whose worker moves early pays the Fund part of the premium it saves; households up to 150% of the poverty line get the worker's share back; vision, hearing, and routine and medically necessary dental care are covered; and if general revenue would carry too much of the Fund's cost, a surtax on large corporations' profits above a routine return steps up as the bands open. A Congressional Budget Office determination now only opens the guaranteed vote, and the end-state review also assesses home- and community-based long-term care. Universal coverage is planned for Phase III, and the agenda now says it can start sooner if Phases I and II deliver early, once the required cost estimate is done. Details are under Bills.
+- Four new card series: the policy areas, the money in full, the agenda in motion, and the bills explained simply (New cards, below).
+- Five sources added (1276–1280), the check date moved to December 13, 2026, and the README, white paper and Build Your Own follow the changes. The white paper PDF is rebuilt from its Markdown text.
+
 ## Sources
 
-- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **669 sources the text cites**: 617 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
+- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **674 sources the text cites**: 622 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
 - Sources that support no claim are retired from the public guide; their numbers are never reused, and their audit records stay in the Build Kit.
 - A final source-quality pass replaced 28 entries that cited a law-firm summary, a news copy, an encyclopedia or an advocacy page with the court decision, statute, official record or neutral study itself: for example the Supreme Court opinions in *Trump v. Slaughter*, *Louisiana v. Callais* and *Free Speech Coalition v. Paxton*, GAO decision B-338788, the House and Senate roll calls, and CBO's budget review. Ten citations were dropped: nine repeated what another cited source already shows, and one supported a clause that was cut.
 - The Core Agenda table, the most-read page, now rests on the IRS report to Congress and a YouGov survey instead of polls sponsored by party-aligned or advocacy groups; counts that come from an advocacy or research group are attributed to it.
-- 308 sources were added (968–1275), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
+- 313 sources were added (968–1280), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
 - Catch-all entries such as "CRS Reports — Various" were replaced with the specific document or dropped.
-- A new claim table shows what each paragraph rests on. Of 423 lines, 414 are supported by checked sources and 9 are the agenda's own analysis.
+- A new claim table shows what each paragraph rests on. Of 424 lines, 415 are supported by checked sources and 9 are the agenda's own analysis.
 
 ## Corrections in the text
 
-The guide's change record lists all 438 changes to the text. Some of the larger corrections:
+The guide's change record lists all 485 changes to the text. Some of the larger corrections:
 
 - Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032, which puts the likely range at $1.1–1.8 trillion. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
@@ -25,7 +33,7 @@ The guide's change record lists all 438 changes to the text. Some of the larger 
 - The FCC's newspaper/broadcast cross-ownership rule ran from 1975 to 2017. U.S.–Vietnam normalization came in 1995.
 - Comparisons the sources don't support were cut back: Finland's school results, "superior" immigrant outcomes in Canada and Australia, U.S. and European airport delays (the record is mixed), and how many countries subsidize childcare.
 - Universal healthcare (P19): the Commonwealth Fund ranks the U.S. last overall and on access, equity and health outcomes, not on efficiency (9th of 10). The bankruptcy and Medicaid-mortality findings now cite the studies themselves: two-thirds of bankruptcy filers surveyed cited medical bills or illness-related work loss, and the Medicaid study's authors are Sommers, Baicker and Epstein. An unsourced premium figure is replaced by CMS's count of private health insurance spending.
-- Taxes: the answer to "Will it raise taxes on working people?" now names every new payroll contribution: the paid-leave premium, the Social Security tax on earnings above $250,000 (which reaches some people earning under $400,000) and, if universal coverage starts in Phase III, the healthcare contribution on all wages, which replaces premiums for people in the Fund. The first release said workers would see one new contribution. No income-tax rate rises below $400,000.
+- Taxes: the answer to "Will it raise taxes on working people?" now names every new payroll contribution: the paid-leave premium, the Social Security tax on earnings above $250,000 (which reaches some people earning under $400,000) and, if universal coverage starts in Phase III, the healthcare contribution on all wages, which replaces premiums for people in the Fund and returns the worker's share to households up to 150% of the poverty line. The first release said workers would see one new contribution. No income-tax rate rises below $400,000.
 - P104 (NEPA exclusion for infill housing): its status line now says that the 2026 ROAD to Housing Act, the 2023 NEPA amendments and a 2025 Supreme Court decision already achieve much of what it proposes.
 
 ## Scores
@@ -44,9 +52,10 @@ The guide's change record lists all 438 changes to the text. Some of the larger 
 ## Bills
 
 - Every citation to federal law in the bills was checked against the official U.S. Code (release point 119-149), and every regulation against the eCFR. Fixed: the COLT Act's citation for the Rural Health Transformation Program (Social Security Act section 2105(h)); Bill 3A's Ethics in Government Act references, which now live in title 5; a wrong debarment citation in Bill 3A; Bill 12's citation of *Peterson* (161 F.4th 331) and its statements about the National Firearms Act after *Silencer Shop Foundation v. ATF* (2026).
-- UCT Act, redesigned after the reviews. Everyone eligible without other coverage is covered from the start date Congress sets, and people with other coverage may switch by age band. The Public Option becomes the Fund's plan, and providers that take Medicare must take Fund patients. The Act now sets which program pays first (employer plans, TRICARE and the VA before the Fund; the Fund before Medicaid, CHIP and IHS, with States paying part of what they no longer spend), because current law would otherwise make the Fund pay first everywhere. It is financed by a contribution on all wages, paid whether or not a person keeps another plan, as Medicare's hospital tax is, plus general revenue; AIPE returns, the billionaire tax and the defense reallocation build a reserve and never carry the guarantee, and a financing warning on Medicare's model brings a vote if general revenue passes a set share of outlays. No premiums; cost-sharing is capped by household income. Because the contribution is a tax, the bill now starts in the House.
+- UCT Act, redesigned after the reviews and by the author's decisions. Everyone eligible without other coverage is covered from the start date Congress sets, and anyone with other coverage may join from that date. Age bands, children and young adults first, pace the move from job-based plans: until a worker's band opens, the worker pays no share of the healthcare contribution while keeping a job plan, so no one pays twice, and an employer whose worker moves to the Fund early pays it part of the premium it saves, as does one that drops or cuts coverage. The Public Option becomes the Fund's plan, and providers that take Medicare must take Fund patients. Coverage includes vision and hearing care (a yearly eye exam, glasses or contacts every two years, hearing aids every five years) and routine and medically necessary dental care; care for appearance alone stays excluded, as for all care. No premiums; cost-sharing is capped by household income. The Act now sets which program pays first (employer plans, TRICARE and the VA before the Fund; the Fund before Medicaid, CHIP and IHS, with States paying part of what they no longer spend), because current law would otherwise make the Fund pay first everywhere. Universal coverage is planned for Phase III, and the agenda now says it can start sooner if Phases I and II deliver early, once the required cost estimate is done.
+- UCT Act financing: a contribution on all wages, paid whether or not a person keeps another plan, as Medicare's hospital tax is and as Australia's Medicare levy is, with the worker's share returned to households up to 150% of the poverty line by a credit that tapers off above it, plus general revenue. If general revenue would carry more than the warning share of the Fund's costs, a surtax on large corporations' profits rises 1.5 points as each age band opens, up to 7.5 points, and stops once the Fund is covered; it reaches only taxable income above $10 million and above a routine return of 5% of U.S. payroll and 5% of the cost of U.S. tangible property placed in service in the last ten years, the carve-out the OECD's global minimum tax uses. AIPE returns, the billionaire tax and the defense reallocation build a reserve and never carry the guarantee, and a financing warning on Medicare's model brings a vote if general revenue passes a set share of outlays. Because the contribution is a tax, the bill now starts in the House. Sources 1276–1280 were added for these lines.
 - UCT Act, other fixes: the Phase III heading now matches the rest of the agenda (Years 15–30). Universal coverage begins on a date Congress sets in the Act (the first release said "a date fixed in law"). Readiness reports cannot postpone it on their own, but each tests five minimum operating conditions (systems, providers, staffing, first-year financing, payer coordination), and a report that finds one unmet, or no report at all, brings a fast-track vote in both Houses on a later date (Secs. 401(c)–(d)). Sec. 302's readiness certification comes from the Secretary of Defense on the Chairman's advice, and any shift of military funds goes through appropriations Acts.
-- UCT Act, further safeguards: if an annual report is missing, the Congressional Budget Office makes the financing-warning determination, so withholding a report can neither block a warning nor manufacture one; readiness reports carry a 30-year projection that assumes no response to a warning; networks are measured by appointment waits (15 business days for routine primary care, 10 for outpatient mental health and substance use care), checked by independent surveys; and the State contribution now states its legal basis and lets a State dispute its bill.
+- UCT Act, further safeguards: if an annual report is missing, a determination by the Congressional Budget Office opens the guaranteed vote, so withholding a report cannot block one (as an office of Congress, CBO cannot oblige the President to propose legislation); readiness reports carry a 30-year projection that assumes no response to a warning; networks are measured by appointment waits (15 business days for routine primary care, 10 for outpatient mental health and substance use care), checked by independent surveys; and the State contribution now states its legal basis and lets a State dispute its bill. The end-state review also assesses adding home- and community-based long-term care.
 - FSW Act: the employer training credit counts only workers covered by the Federal Healthcare Fund, so it takes its first claims when that Fund begins coverage, not in 2032 as its timeline said.
 - POHE Act: the expansion vote uses its own fast-track procedure, because the Congressional Review Act covers agency rules only.
 - Six more bills now start in the House, as bills for raising revenue must: BWDS, FSW, POHE (its premium tax credit changes), AIPE, SCPS (its cannabis excise tax) and ACFM Part B (its surcharge on fines and settlements, which the House is likely to count as revenue). Each bill's notes for counsel say why, and those for HCI, ACFM Part A and the NFSA say why they may start in either House.
@@ -54,7 +63,7 @@ The guide's change record lists all 438 changes to the text. Some of the larger 
 
 ## Fiscal
 
-- The central estimate is unchanged: about $1.5 trillion over FY2030–2039, interest included (likely range $1.1–1.8 trillion). Every mention now says it covers the scored proposals of the first two phases; the few not yet scored, and universal coverage (Phase III), are outside the total.
+- The central estimate is unchanged: about $1.5 trillion over FY2030–2039, interest included (likely range $1.1–1.8 trillion). Every mention now says it covers the scored proposals of the first two phases; the few not yet scored, and universal coverage (planned for Phase III), are outside the total.
 - The simulation's ranges and correlations are the agenda's own judgments, and the text now says so; its percentiles are labeled simulated outcomes, and the billionaire tax's 50% legal-risk weight is called a modeling convention, not a forecast.
 - Part VI's Durability Contrast with Project 2025 now states what exists on each side instead of High and Low ratings the agenda gave itself.
 - CBO's $4.1 trillion for the 2025 tax law covers FY2025–2034. Moved into the agenda's window (FY2030–2039), it comes to about $5.0 trillion.
@@ -67,11 +76,15 @@ The guide's change record lists all 438 changes to the text. Some of the larger 
 ## Disclosure
 
 - A new Part VII section, "Open Drafting Before Introduction," lists what is still to be drafted: the UCT Act's operating agreements with Medicare, Medicaid, TRICARE, the VA and IHS, its contribution, provider and cost-sharing rates, the legal basis of its State contribution, and tests of its provider network; constitutional research for first-contract arbitration; and the reconciliation fallbacks. It says what the healthcare cost estimate must show, including 30-year projections and who pays during the switch, and it says plainly that some open values are policy choices for the sponsors and Congress, not drafting details.
-- The front matter and the Source Reference Guide carry the same check date, December 8, 2026. The Supreme Court heard the assault-weapon cases on December 2, 2026; the decision is pending.
+- The front matter and the Source Reference Guide carry the same check date, December 13, 2026. The Supreme Court heard the assault-weapon cases on December 2, 2026; the decision is pending.
 - The Source Reference Guide now says the audit was done by the project with AI assistance and has not yet been repeated independently.
 - The scorecard's medical-debt checkpoint now matches Bill 3A, which bars all medical debt from credit reports, not only new debt.
 - The agenda no longer names the American Renewal Initiative. The RDNC remains author and publisher.
 - Part XII now says how the edition is checked, and the white paper covers the same ground in more depth. The white paper also shows how a policy from abroad is translated into U.S. law, with the healthcare bill as the example.
+
+## New cards
+
+- Four card series join the eight At a Glance cards: one card per policy area (14), the money in full (3), the agenda in motion (4: the order the bills move in, what can move before 2029, the gates, and the Phase I targets), and the bills, simply (11: what the bills mean for a household, then the flagship bills in plain English). Each card restates the agenda, and the script that builds a series stops if a phrase it relies on leaves the text. The consistency checker reads every card.
 
 ## Checking tools (in the Build Kit)
 
@@ -82,15 +95,16 @@ The guide's change record lists all 438 changes to the text. Some of the larger 
 
 ## Files
 
-- `The American Renewal Agenda.pdf` and `.md`: the full agenda (279 pages)
+- `The American Renewal Agenda.pdf` and `.md`: the full agenda (282 pages)
 - `The American Renewal Agenda - Bills and Legal Review.md`: Parts VII and IX on their own (the legal review, and every draft bill with its notes for counsel), for readers and AI tools that cannot take the full document at once
-- `The American Renewal Agenda - Source Reference Guide.md`: the 669 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda - Source Reference Guide.md`: the 674 cited sources, their audit status, the claim table and the change record
 - `The American Renewal Agenda - Scoring Sheet.md`: every score, with the reason and sources for each
 - `The American Renewal Agenda - One-Page Summary.pdf` and `- Candidate Brief.pdf`
-- `The American Renewal Agenda - At a Glance.pdf`, the eight card images, `- Social Cards.zip` and `ARA-where-it-sits`
+- `The American Renewal Agenda - At a Glance.pdf`, its eight card images, and `ARA-where-it-sits`
+- The four new card series: `- Policy Areas.pdf`, `- The Money in Full.pdf`, `- The Agenda in Motion.pdf` and `- The Bills Simply.pdf`; `- Social Cards.zip` holds all 40 card images
 - `Project ARA White Paper` (PDF and Markdown)
 - `The American Renewal Agenda - Build Kit.zip` and `- Fiscal Model.zip`
 
 ## What has not changed
 
-This is not an official CBO or JCT score, and the legal analysis is planning work, not counsel's opinion. No lawyer has reviewed the bills. 340 amounts, rates, thresholds and dates are left marked [TBD]; some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO and JCT. Corrections backed by evidence are welcome and will be made.
+This is not an official CBO or JCT score, and the legal analysis is planning work, not counsel's opinion. No lawyer has reviewed the bills. 339 amounts, rates, thresholds and dates are left marked [TBD]; some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO and JCT. Corrections backed by evidence are welcome and will be made.
