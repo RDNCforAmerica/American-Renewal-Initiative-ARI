@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The American Renewal Agenda · Project ARA</title>
+<meta name="description" content="A complete governing plan for the United States: 112 proposals, 16 draft bills, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked. Free for anyone to use.">
+<link rel="canonical" href="https://rdncforamerica.github.io/American-Renewal-Initiative-ARI/">
+<link rel="icon" href="site/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The American Renewal Agenda">
+<meta property="og:description" content="A complete governing plan for the United States: 112 proposals, 16 draft bills, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked. Free for anyone to use.">
+<meta property="og:url" content="https://rdncforamerica.github.io/American-Renewal-Initiative-ARI/">
+<meta property="og:image" content="https://rdncforamerica.github.io/American-Renewal-Initiative-ARI/site/share.png">
+<meta property="og:image:alt" content="The American Renewal Agenda: a column with a sprout above and roots below. If the people grow, the country grows.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16181B">
+<style>
+:root{--char:#16181B;--cream:#F2EEE5;--stone:#D1CEC7;--navy:#1B3A5C;--gold:#C17F24;--gold-ink:#94611A;--ink:#26323E;--muted:#55616D;
+--rule:#D5DAE1;--wash:#F2F4F7;--serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.62 var(--serif)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--gold-ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--char);padding:.5rem 1rem;font:600 15px var(--sans)}
+.skip:focus{left:1rem;top:1rem;z-index:9}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.measure{max-width:40rem}
+h2{font:700 1.75rem/1.2 var(--serif);color:var(--navy);margin:0 0 .5rem;letter-spacing:-.005em;text-wrap:balance}
+h3{font:700 1.1rem/1.3 var(--serif);color:var(--navy);margin:0 0 .3rem}
+section{padding:3.25rem 0;border-top:1px solid var(--rule)}
+.sec-lede{color:var(--muted);margin:0 0 1.75rem;max-width:40rem}
+/* masthead: the banner's lockup, live */
+.mast{background:var(--char);color:var(--cream)}
+.mast__in{max-width:68rem;margin:0 auto;padding:2.25rem 1.25rem 2.5rem;display:grid;justify-items:center;text-align:center;gap:.75rem}
+.mast__logo{width:9.5rem}
+.mast h1{margin:0;font-weight:400;line-height:1}
+.mast__name{display:block;font:400 clamp(1.9rem,7.4vw,3.5rem)/1.05 var(--serif);text-transform:uppercase;letter-spacing:.14em}
+.mast__sub{display:flex;align-items:center;gap:.9rem;margin-top:.7rem;font:400 clamp(.85rem,2.6vw,1.15rem)/1 var(--serif);
+  text-transform:uppercase;letter-spacing:.5em;color:var(--stone)}
+.mast__sub::before,.mast__sub::after{content:"";flex:1;height:1px;background:rgba(242,238,229,.45)}
+.mast__tag{margin:.4rem 0 0;font-style:italic;color:var(--stone);font-size:1.05rem}
+@media (min-width:52rem){
+  .mast__in{grid-template-columns:auto 1px 1fr;justify-items:start;text-align:left;column-gap:2.5rem;align-items:center;padding:3rem 1.25rem}
+  .mast__in::before{content:"";grid-column:2;grid-row:1/4;align-self:stretch;width:1px;background:rgba(242,238,229,.35)}
+  .mast__logo{grid-column:1;grid-row:1/4;width:11rem}
+  .mast h1,.mast__tag{grid-column:3}
+  .mast__sub{max-width:30rem}}
+/* introduction */
+.intro{border-top:0;padding-top:2.25rem}
+.byline{font:italic 1rem/1.5 var(--serif);color:var(--muted);margin:0 0 1rem}
+.lede{font-size:clamp(1.2rem,3.4vw,1.45rem);line-height:1.5;color:var(--ink);margin:0 0 1.75rem;text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:0 0 1.5rem}
+.btn{display:inline-block;padding:.8rem 1.25rem;border-radius:3px;font:600 1rem/1.2 var(--sans);text-decoration:none}
+.btn small{font-weight:400;opacity:.85}
+.btn--main{background:var(--gold);color:var(--char)}
+.btn--main:hover{background:#D3923A;color:var(--char)}
+.btn--plain{border:1.5px solid var(--navy);color:var(--navy)}
+.btn--plain:hover{background:var(--navy);color:#fff}
+.alt{font:1rem var(--sans);color:var(--muted)}
+.pillars{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem 1.4rem;font:italic 1.05rem var(--serif);color:var(--navy)}
+.pillars li{padding-left:.7rem;border-left:2px solid var(--gold)}
+/* start here: the time ladder */
+.ladder{list-style:none;margin:0;padding:0;position:relative}
+.ladder::before{content:"";position:absolute;left:.4rem;top:.6rem;bottom:.6rem;width:2px;background:var(--gold)}
+.ladder li{position:relative;padding:0 0 1.5rem 2rem}
+.ladder li::before{content:"";position:absolute;left:0;top:.42rem;width:.8rem;height:.8rem;border-radius:50%;background:#fff;border:2px solid var(--gold)}
+.ladder li:last-child{padding-bottom:0}
+.ladder li:last-child::before{background:var(--gold)}
+.ladder__time{display:block;font:600 .95rem/1.6 var(--sans);color:var(--gold-ink)}
+.ladder__body p{margin:0 0 .35rem}
+.ladder__body a{font-weight:700;font-size:1.12rem}
+.ladder__note{display:block;color:var(--muted)}
+@media (min-width:44rem){
+  .ladder li{display:grid;grid-template-columns:9rem 1fr;gap:1.25rem;padding-left:2.25rem}
+  .ladder__time{text-align:left}}
+.ways{list-style:none;padding:0;margin:2.25rem 0 0;display:grid;gap:1rem 2rem}
+@media (min-width:44rem){.ways{grid-template-columns:1fr 1fr}}
+.ways li{border-top:1px solid var(--rule);padding-top:.75rem}
+.ways b{display:block;font:600 .95rem/1.5 var(--sans);color:var(--ink)}
+/* the Core */
+.core{list-style:none;margin:0;padding:0;display:grid;gap:0 3rem}
+@media (min-width:48rem){.core{grid-template-columns:1fr 1fr}}
+.core li{border-top:1px solid var(--rule);padding:1.1rem 0 1.25rem}
+.core p{margin:0 0 .5rem}
+.mark{color:var(--gold);font-size:.85em;margin-right:.15rem}
+details summary{cursor:pointer;font:600 .92rem/1.6 var(--sans);color:var(--navy)}
+details[open] summary{margin-bottom:.35rem}
+details p{color:var(--muted);font-size:.95rem}
+.src{color:var(--muted);font-size:.85em;white-space:nowrap}
+.note{color:var(--muted);font-size:.95rem;margin:1.25rem 0 0;max-width:40rem}
+/* at a glance */
+.strip{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.25rem 1.25rem 1rem;margin:0 -1.25rem}
+@media (min-width:48rem){.strip{margin:0;padding:.25rem 0 1rem}}
+.strip a{flex:0 0 min(70vw,15rem);scroll-snap-align:start}
+.strip img{border:1px solid var(--rule)}
+/* the money */
+.facts{margin:1.1rem 0 0;max-width:44rem}
+.facts dt{font:600 .95rem/1.4 var(--sans);color:var(--gold-ink);margin-top:1.2rem}
+.facts dt:first-of-type{margin-top:0}
+.facts dd{margin:.2rem 0 0}
+/* built to be checked */
+.band{background:var(--wash);border-top:0}
+.proofs{margin:0 0 1.5rem;padding-left:1.1rem;max-width:44rem}
+.proofs li{margin:0 0 .7rem}
+.proofs li::marker{color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font:1rem var(--sans);margin:0;padding:0;list-style:none}
+.fine{margin-top:1.75rem;max-width:44rem}
+.fine ul{color:var(--muted);font-size:.95rem;padding-left:1.1rem}
+/* footer */
+.foot{background:var(--char);color:var(--stone);padding:2.5rem 0 3rem;font-size:.95rem}
+.foot__in{display:grid;gap:1.25rem;justify-items:start}
+.foot img{width:4.5rem}
+.foot__line{font:italic 1.2rem/1.4 var(--serif);color:var(--cream);margin:0}
+.foot p{margin:0}
+.foot a{color:var(--cream)}
+.foot a:hover{color:var(--gold)}
+.foot .links{font-size:.95rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the reading guide</a>
+<header class="mast">
+  <div class="mast__in">
+    <img class="mast__logo" src="site/logo.png" width="480" height="480" alt="">
+    <h1><span class="mast__name">American Renewal</span><span class="mast__sub">Agenda</span></h1>
+    <p class="mast__tag">If the people grow, the country grows.</p>
+  </div>
+</header>
+<main>
+<section class="intro"><div class="wrap">
+  <p class="byline">December 2026 edition. Authored by the Reform Democrats of the New Commonwealth; published for public adoption by the American Renewal Initiative.</p>
+  <p class="lede measure">A complete governing plan for the United States: 112 proposals in 14 policy areas, 16 draft bills and 6 standalone measures, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked against its sentence. Every legal citation checked against the official U.S. Code. Free for anyone to use.</p>
+  <div class="acts">
+    <a class="btn btn--main" href="The%20American%20Renewal%20Agenda.pdf">Read the agenda <small>(PDF, 282 pages)</small></a>
+    <a class="btn btn--plain" href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/releases/latest/download/The.American.Renewal.Agenda.-.Release.Files.zip">Download every file <small>(zip)</small></a>
+    <span class="alt">or start with the <a href="The%20American%20Renewal%20Agenda%20-%20One-Page%20Summary.pdf">one-page summary</a></span>
+  </div>
+  <ul class="pillars" aria-label="The three pillars"><li>Fix the Foundations</li><li>Same Rules for Everyone</li><li>Build What Lasts</li></ul>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <h2>Start here</h2>
+  <p class="sec-lede">Pick the time you have. Each step goes deeper.</p>
+  <ol class="ladder">
+<li><span class="ladder__time">2 minutes</span><div class="ladder__body"><p><a href="The%20American%20Renewal%20Agenda%20-%20One-Page%20Summary.pdf">One-Page Summary</a> <span class="ladder__note">The whole agenda on one page.</span></p></div></li>
+<li><span class="ladder__time">5 minutes</span><div class="ladder__body"><p><a href="The%20American%20Renewal%20Agenda%20-%20At%20a%20Glance.pdf">At a Glance</a> <span class="ladder__note">Eight infographics, from the big picture to how the work is checked.</span></p></div></li>
+<li><span class="ladder__time">5 minutes more</span><div class="ladder__body"><p><a href="The%20American%20Renewal%20Agenda%20-%20The%20Bills%20Simply.pdf">The Bills, Simply</a> <span class="ladder__note">The flagship bills in plain English.</span></p><p><a href="The%20American%20Renewal%20Agenda%20-%20The%20Agenda%20in%20Motion.pdf">The Agenda in Motion</a> <span class="ladder__note">The order they move in, and what sets the pace.</span></p></div></li>
+<li><span class="ladder__time">10 minutes</span><div class="ladder__body"><p><a href="The%20American%20Renewal%20Agenda%20-%20Candidate%20Brief.pdf">Candidate Brief</a> <span class="ladder__note">Four pages for candidates and staff: the ask, the twelve priorities, the fiscal case, and answers to hard questions.</span></p></div></li>
+<li><span class="ladder__time">30 minutes</span><div class="ladder__body"><p><a href="Project%20ARA%20White%20Paper.pdf">The white paper</a> <span class="ladder__note">What Project ARA is, how it was built, how it checks itself, and what it shows.</span></p></div></li>
+<li><span class="ladder__time">An afternoon</span><div class="ladder__body"><p><a href="The%20American%20Renewal%20Agenda.pdf">The full document</a> <span class="ladder__note">Parts I–III first, starting with the Core Agenda. 282 pages in all.</span></p></div></li>
+  </ol>
+  <ul class="ways">
+    <li><b>Where it sits politically</b><a href="ARA-where-it-sits.pdf">Where it sits</a>: the ARA beside six political factions, track by track.</li>
+    <li><b>A reason to doubt it</b>Part VI (the money) and Part VII (the law) of the full document, the <a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md">Source Reference Guide</a> and the <a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Scoring%20Sheet.md">Scoring Sheet</a>.</li>
+    <li><b>More cards</b><a href="The%20American%20Renewal%20Agenda%20-%20Policy%20Areas.pdf">Policy Areas</a>, fourteen cards with every proposal, and <a href="The%20American%20Renewal%20Agenda%20-%20The%20Money%20in%20Full.pdf">The Money in Full</a>.</li>
+    <li><b>Plans to build your own</b><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/BUILD_YOUR_OWN.md">Build Your Own</a>: how to use this work to build a platform for your own office and place.</li>
+  </ul>
+</div></section>
+
+<section id="core"><div class="wrap">
+  <h2>The first-term Core Agenda</h2>
+  <p class="sec-lede">Twelve priorities, each with support across party lines or a bipartisan record, and drafted text ready for the first Congress of a term.</p>
+  <ul class="core">
+<li><h3><span class="mark" aria-hidden="true">◆</span> Clean up Congress</h3><p>Ends trading on nonpublic information and sets one standard for officials — the trust every other reform depends on.</p><details><summary>Why it can pass</summary><p>76% say members should not trade individual stocks, including 80% of Democrats and 77% of Republicans <span class="src">(Source 913)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Free, simple tax filing</h3><p>Puts free direct filing and pre-filled returns into law, so no administration can switch them off.</p><details><summary>Why it can pass</summary><p>72% of taxpayers surveyed by the IRS said they would be interested in a free IRS online filing tool <span class="src">(Source 915)</span>; use of Direct File roughly doubled in 2025 before it was suspended <span class="src">(Source 600)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Health costs now</h3><p>Restores the premium credits that lapsed at the end of 2025, makes rural health funding permanent, and ends surprise ambulance bills — with the credits paid for by ending Medicare Advantage overbilling.</p><details><summary>Why it can pass</summary><p>78% backed extending the credits, including 59% of Republicans <span class="src">(Source 914)</span>; the rural program already reaches all 50 states <span class="src">(Source 450)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Childcare families can afford</h3><p>Caps childcare costs at 7% of income for households up to about three times the poverty line, and funds new slots.</p><details><summary>Why it can pass</summary><p>The 2025 reconciliation law expanded the dependent-care and employer childcare credits — shared ground on the goal <span class="src">(Source 1018)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Fair prices, fair credit</h3><p>All-in prices with no hidden fees, the 36% rate cap that already protects servicemembers, and medical debt off credit reports.</p><details><summary>Why it can pass</summary><p>Capping credit card interest is popular across parties: 73% of adults backed a 10% cap, far tighter than the 36% cap here, in a January 2026 YouGov survey, including 82% of Republicans and 66% of Democrats <span class="src">(Source 916)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Social Security, protected</h3><p>Applies the payroll tax to earnings above $250,000 before the late-2032 shortfall, closing 57% of the long-range gap while protecting every current benefit <span class="src">(Source 636)</span>.</p><details><summary>Why it can pass</summary><p>Lifting the cap on top earners was the most preferred solvency option in a national survey <span class="src">(Source 917)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> A floor that keeps pace</h3><p>Indexes the wage floor and benefit thresholds, and delivers recession relief by formula instead of negotiation.</p><details><summary>Why it can pass</summary><p>19 States and D.C. index their minimum wage to inflation, by the Economic Policy Institute&#x27;s count <span class="src">(Source 1017)</span>, and 2024 ballot measures raising it passed in Missouri and Alaska <span class="src">(Source 919)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Homes people can afford</h3><p>More homes legal to build, faster permits, and limits on large investors buying existing homes.</p><details><summary>Why it can pass</summary><p>Congress enacted the bipartisan ROAD to Housing Act on the same incentive model <span class="src">(Source 831)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> A fair shot at a first contract</h3><p>Workers who vote to organize can reach a first contract through mediation and arbitration.</p><details><summary>Why it can pass</summary><p>Passed the House 230–193 in June 2026 with 20 Republican votes; the Senate companion is led by a Republican <span class="src">(Sources 947, 1184)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Build it here</h3><p>Firm clean power, transmission, and domestic chips and batteries, paid by milestone with recapture.</p><details><summary>Why it can pass</summary><p>Nuclear, geothermal, and storage credits kept support in the 2025 reconciliation law <span class="src">(Source 824)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Checks on every President</h3><p>National emergencies expire unless Congress approves them, impoundment law is enforced, and Insurrection Act triggers are defined.</p><details><summary>Why it can pass</summary><p>These rules bind every administration equally; GAO found the Impoundment Control Act does not permit the 2026 pocket rescission <span class="src">(Source 948)</span>.</p></details></li>
+<li><h3><span class="mark" aria-hidden="true">◆</span> Second chances</h3><p>Automatic sealing of old records and wider earned-time credits, so people who served their sentence can work.</p><details><summary>Why it can pass</summary><p>The First Step Act passed the Senate 87–12 in 2018 <span class="src">(Source 918)</span>; 13 States and D.C. have passed Clean Slate laws that clear eligible records automatically <span class="src">(Source 949)</span>.</p></details></li>
+  </ul>
+  <p class="note">The Core is a starting point, not a ranking of worth. Source numbers point to the <a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md">Source Reference Guide</a>.</p>
+</div></section>
+
+<section id="glance"><div class="wrap">
+  <h2>The agenda at a glance</h2>
+  <p class="sec-lede">Eight infographics, sized for social feeds and free to post. Swipe for more.</p>
+  <div class="strip" role="region" aria-label="At a Glance infographics" tabindex="0">
+<a href="ARA-at-a-glance-01.png"><img src="site/glance-01.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 1: The big picture"></a>
+<a href="ARA-at-a-glance-02.png"><img src="site/glance-02.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 2: The three pillars"></a>
+<a href="ARA-at-a-glance-03.png"><img src="site/glance-03.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 3: The six commitments"></a>
+<a href="ARA-at-a-glance-04.png"><img src="site/glance-04.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 4: The first-term priorities"></a>
+<a href="ARA-at-a-glance-05.png"><img src="site/glance-05.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 5: Healthcare"></a>
+<a href="ARA-at-a-glance-06.png"><img src="site/glance-06.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 6: The build sequence"></a>
+<a href="ARA-at-a-glance-07.png"><img src="site/glance-07.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 7: The money"></a>
+<a href="ARA-at-a-glance-08.png"><img src="site/glance-08.jpg" width="540" height="675" loading="lazy" alt="At a Glance card 8: How to check the work"></a>
+  </div>
+  <p class="note">All 40 cards are in the <a href="The%20American%20Renewal%20Agenda%20-%20Social%20Cards.zip">Social Cards zip</a>. The eight in print: <a href="The%20American%20Renewal%20Agenda%20-%20At%20a%20Glance.pdf">At a Glance</a>.</p>
+</div></section>
+
+<section id="money"><div class="wrap">
+  <h2>The money, briefly</h2>
+  <dl class="facts">
+    <dt>Ten-year cost</dt><dd>The scored proposals of the agenda&#x27;s first two phases add about $1.5 trillion to deficits over FY2030–2039, interest included; the likely range is $1.1 to $1.8 trillion. The few proposals not yet scored, and universal coverage, planned for Phase III, are outside the total. For comparison, CBO puts the 2025 tax law at $4.1 trillion over FY2025–2034, or about $5.0 trillion moved into the same window. Even with every line at its worst at once, the scored proposals come to about $3.5 trillion.</dd>
+    <dt>Taxes</dt><dd>No income-tax rate rises for anyone earning under $400,000.</dd>
+    <dt>Social Security</dt><dd>The payroll tax applies to earnings above $250,000. That closes about 57% of the long-range gap and protects every current benefit.</dd>
+  </dl>
+  <p class="note">Every amount, factor and source number lives in one inputs file. <a href="The%20American%20Renewal%20Agenda%20-%20Fiscal%20Model.zip">Download the fiscal model</a>, change an assumption and rerun it.</p>
+</div></section>
+
+<section id="checked" class="band"><div class="wrap">
+  <h2>Built to be checked, not trusted</h2>
+  <p class="sec-lede">Policy documents usually ask for trust. This one ships the machinery to check it.</p>
+  <ul class="proofs">
+    <li><strong>674 cited sources</strong>, each opened and checked against the sentence that cites it. 52 needed a correction, and every correction is listed.</li>
+    <li><strong>Every legal citation</strong> in the bills checked by program against the official U.S. Code: 172 distinct sections, every one found.</li>
+    <li><strong>One set of facts</strong>, enforced on every page by a checker that has to catch ten planted errors and the 37 problems GPT's reviews found in the first release.</li>
+    <li><strong>Every change on the record:</strong> the source guide lists all 490 changes to the text in this edition, with what it said before, what it says now, and why.</li>
+    <li><strong>Numbers that rebuild themselves:</strong> the fiscal section is generated by the model, with 20,000 simulated outcomes and stress tests.</li>
+  </ul>
+  <ul class="links">
+    <li><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md">Source Reference Guide</a></li>
+    <li><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Scoring%20Sheet.md">Scoring Sheet</a></li>
+    <li><a href="The%20American%20Renewal%20Agenda%20-%20Build%20Kit.zip">Build Kit</a></li>
+    <li><a href="US%20Code%20Extract.zip">U.S. Code extract</a></li>
+    <li><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/Release%20Notes.md">Release Notes</a></li>
+  </ul>
+</div></section>
+
+<section id="made"><div class="wrap">
+  <h2>How it was made</h2>
+  <p class="measure">One private citizen with no staff, funding, or institution set the direction and made every policy call. Claude (Anthropic) did most of the research, drafting, and legal and fiscal analysis, and built the checking tools. GPT (OpenAI) was used as a second AI model for adversarial review, prompted to find what was wrong. Legislation on AI safety is reserved for human drafters.</p>
+</div></section>
+
+<section id="use"><div class="wrap">
+  <h2>Use it, check it, argue with it</h2>
+  <p class="measure">No permission, fee, or membership required. Run on all of it, the Core, one pillar, or a single proposal. Attribution is appreciated but not required. The work is dedicated to the public domain under <a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/LICENSE">CC0 1.0</a>.</p>
+  <ul class="ways">
+    <li><b>Found an error?</b><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/issues">Open an issue</a>. Name the page or part, quote the claim, and give the source that contradicts it. Corrections backed by evidence get made and recorded.</li>
+    <li><b>Disagree with a policy?</b>Also welcome. <a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/issues">Open an issue</a> and make the case, or join the discussion on <a href="https://www.reddit.com/r/AmericanRenewal/">r/AmericanRenewal</a>.</li>
+  </ul>
+  <details class="fine"><summary>The fine print</summary><ul>
+    <li>The bills are drafts. 339 amounts, rates, thresholds, and dates in them are left open, some for sponsors and Congress, the rest for legislative counsel, CBO and the Joint Committee on Taxation.</li>
+    <li>The fiscal review follows CBO's conventions and shows its work, but only CBO and the Joint Committee on Taxation produce official scores.</li>
+    <li>Not legal advice. No government or legislative counsel has reviewed the texts. Each bill says where its legal risks are.</li>
+    <li>Not a party platform or an organization to join.</li>
+    <li>One of the two scores carries the agenda's values: agenda fit gives more weight to benefits that reach lower- and middle-income households. Case strength leaves that value out.</li>
+  </ul></details>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap foot__in">
+  <img src="site/logo.png" width="480" height="480" alt="">
+  <p class="foot__line">The ideas belong to anyone willing to fight for them.</p>
+  <p>Authored by the Reform Democrats of the New Commonwealth. Published for public adoption by the American Renewal Initiative. Public document, free to distribute.</p>
+  <ul class="links">
+    <li><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI">The repository on GitHub</a></li>
+    <li><a href="https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/Release%20Notes.md">Release Notes</a></li>
+    <li><a href="https://rdncdom.substack.com/">Substack</a></li>
+    <li><a href="https://www.reddit.com/r/AmericanRenewal/">r/AmericanRenewal</a></li>
+  </ul>
+</div></footer>
+</body>
+</html>
