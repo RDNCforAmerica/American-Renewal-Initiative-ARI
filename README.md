@@ -34,7 +34,7 @@ Policy documents usually ask for trust. This one ships the machinery to check it
 - **Every bill tested against the Constitution and Congress's rules.** Each bill sets out its constitutional basis and where the legal risk sits, budget bills show what survives the Senate's Byrd rule, prepared fallbacks cover the riskiest provisions, and every bill that changes federal taxes is numbered to start in the House, as the Origination Clause requires.
 - **Attacked before release.** Six adversarial reviews by a second AI model (GPT), each prompted to find faults, and a critical read by a separate Claude session working only from the public repository, with every finding sorted into a fix, an author decision, a note for counsel, or a disclosure, plus an internal red team that ranked every weakness by the damage it could do.
 
-All of it is in the Build Kit, with the law check's copy of the official Code in `US Code Extract.zip`, so you can run every check yourself.
+All of it is in the [Build Kit](The%20American%20Renewal%20Agenda%20-%20Build%20Kit.zip), with the law check's copy of the official Code in [`US Code Extract.zip`](US%20Code%20Extract.zip), so you can run every check yourself.
 
 ## Built from what works
 
@@ -65,44 +65,44 @@ Everything is in this repository. Open any file below to read or download it, or
 
 | File | What it is |
 |---|---|
-| `The American Renewal Agenda.pdf` | The full document. The fiscal model is attached inside the PDF (open your reader's attachments panel). |
-| `The American Renewal Agenda.md` | The same document as plain text, for searching, quoting, and reuse. |
-| `The American Renewal Agenda - Bills and Legal Review.md` | Parts VII and IX on their own: the constitutional and procedural review, and every draft bill with its notes for counsel. For readers and AI tools that cannot take the whole document at once. |
-| `The American Renewal Agenda - One-Page Summary.pdf` | The whole agenda on one page. |
-| `The American Renewal Agenda - Candidate Brief.pdf` | Four pages for candidates and staff: the ask, the twelve priorities, the fiscal case, and answers to hard questions. |
-| `The American Renewal Agenda - At a Glance.pdf` | Eight one-page infographics: the big picture, the pillars, the commitments, the first-term priorities, healthcare, the build sequence, the money, and how to check the work. |
-| `The American Renewal Agenda - Policy Areas.pdf` | Fourteen cards, one per policy area: every proposal with its vehicle, phase and two scores. |
-| `The American Renewal Agenda - The Money in Full.pdf` | Three cards on the fiscal case: what it costs and what pays for it, year by year and how sure, and who pays. |
-| `The American Renewal Agenda - The Agenda in Motion.pdf` | Four cards on the order the bills move in: the road from here, what can move before 2029, the gates and what changes the pace, and the Phase I targets. |
-| `The American Renewal Agenda - The Bills Simply.pdf` | Eleven cards: what the bills mean for a household, then the flagship bills in plain English. |
-| `ARA-at-a-glance-01.png` to `-08.png` | The same eight infographics as images sized for social feeds (1080 × 1350). Free to post. |
-| `The American Renewal Agenda - Social Cards.zip` | All 40 card images, one folder per series. Free to post. |
+| [`The American Renewal Agenda.pdf`](The%20American%20Renewal%20Agenda.pdf) | The full document. The fiscal model is attached inside the PDF (open your reader's attachments panel). |
+| [`The American Renewal Agenda.md`](The%20American%20Renewal%20Agenda.md) | The same document as plain text, for searching, quoting, and reuse. |
+| [`The American Renewal Agenda - Bills and Legal Review.md`](The%20American%20Renewal%20Agenda%20-%20Bills%20and%20Legal%20Review.md) | Parts VII and IX on their own: the constitutional and procedural review, and every draft bill with its notes for counsel. For readers and AI tools that cannot take the whole document at once. |
+| [`The American Renewal Agenda - One-Page Summary.pdf`](The%20American%20Renewal%20Agenda%20-%20One-Page%20Summary.pdf) | The whole agenda on one page. |
+| [`The American Renewal Agenda - Candidate Brief.pdf`](The%20American%20Renewal%20Agenda%20-%20Candidate%20Brief.pdf) | Four pages for candidates and staff: the ask, the twelve priorities, the fiscal case, and answers to hard questions. |
+| [`The American Renewal Agenda - At a Glance.pdf`](The%20American%20Renewal%20Agenda%20-%20At%20a%20Glance.pdf) | Eight one-page infographics: the big picture, the pillars, the commitments, the first-term priorities, healthcare, the build sequence, the money, and how to check the work. |
+| [`The American Renewal Agenda - Policy Areas.pdf`](The%20American%20Renewal%20Agenda%20-%20Policy%20Areas.pdf) | Fourteen cards, one per policy area: every proposal with its vehicle, phase and two scores. |
+| [`The American Renewal Agenda - The Money in Full.pdf`](The%20American%20Renewal%20Agenda%20-%20The%20Money%20in%20Full.pdf) | Three cards on the fiscal case: what it costs and what pays for it, year by year and how sure, and who pays. |
+| [`The American Renewal Agenda - The Agenda in Motion.pdf`](The%20American%20Renewal%20Agenda%20-%20The%20Agenda%20in%20Motion.pdf) | Four cards on the order the bills move in: the road from here, what can move before 2029, the gates and what changes the pace, and the Phase I targets. |
+| [`The American Renewal Agenda - The Bills Simply.pdf`](The%20American%20Renewal%20Agenda%20-%20The%20Bills%20Simply.pdf) | Eleven cards: what the bills mean for a household, then the flagship bills in plain English. |
+| [`ARA-at-a-glance-01.png`](ARA-at-a-glance-01.png) to [`-08.png`](ARA-at-a-glance-08.png) | The same eight infographics as images sized for social feeds (1080 × 1350). Free to post. |
+| [`The American Renewal Agenda - Social Cards.zip`](The%20American%20Renewal%20Agenda%20-%20Social%20Cards.zip) | All 40 card images, one folder per series. Free to post. |
 
 **Context**
 
 | File | What it is |
 |---|---|
-| `Project ARA White Paper.pdf` / `.md` | Eleven pages on the project itself: why it was built, how one citizen working with AI produced it, how the work is checked, and what it shows about who can write a governing plan. |
-| `ARA-where-it-sits.pdf` / `.png` | One page placing the ARA on the political landscape: six policy tracks, six factions, and where each one agrees or splits. |
+| [`Project ARA White Paper.pdf`](Project%20ARA%20White%20Paper.pdf) / [`.md`](Project%20ARA%20White%20Paper.md) | Eleven pages on the project itself: why it was built, how one citizen working with AI produced it, how the work is checked, and what it shows about who can write a governing plan. |
+| [`ARA-where-it-sits.pdf`](ARA-where-it-sits.pdf) / [`.png`](ARA-where-it-sits.png) | One page placing the ARA on the political landscape: six policy tracks, six factions, and where each one agrees or splits. |
 
 **Checking it and building on it**
 
 | File | What it is |
 |---|---|
-| `The American Renewal Agenda - Source Reference Guide.md` | The 674 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
-| `The American Renewal Agenda - Scoring Sheet.md` | Every score in the agenda: the five measures for each scored proposal, with the reason and sources for each, and the two scores and bands they make. |
-| `The American Renewal Agenda - Fiscal Model.zip` | The program, inputs, workbook, and results behind Part VI. |
-| `The American Renewal Agenda - Build Kit.zip` | The scripts that build and check the document: the consistency checker and its self-test, the check of every bill citation against the U.S. Code, the source audit tools, the scoring record, and the revision record. |
-| `US Code Extract.zip` | The parts of the official U.S. Code (release point 119-149) that the law check reads: an index of all 59,787 sections and their headings, the full text of 170 of the 172 sections the bills cite (26 U.S.C. 250 and 1563, cited since the extract was built, are found in its index), and the scripts that built them from the House's official file. |
-| `BUILD_YOUR_OWN.md` | How to use this repository to build your own platform, step by step, written for people and for the AI helping them. |
-| `Release Notes.md` | What changed in this edition and why. |
-| `LICENSE` | CC0 1.0 Universal: the project's own work is dedicated to the public domain. |
+| [`The American Renewal Agenda - Source Reference Guide.md`](The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md) | The 674 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
+| [`The American Renewal Agenda - Scoring Sheet.md`](The%20American%20Renewal%20Agenda%20-%20Scoring%20Sheet.md) | Every score in the agenda: the five measures for each scored proposal, with the reason and sources for each, and the two scores and bands they make. |
+| [`The American Renewal Agenda - Fiscal Model.zip`](The%20American%20Renewal%20Agenda%20-%20Fiscal%20Model.zip) | The program, inputs, workbook, and results behind Part VI. |
+| [`The American Renewal Agenda - Build Kit.zip`](The%20American%20Renewal%20Agenda%20-%20Build%20Kit.zip) | The scripts that build and check the document: the consistency checker and its self-test, the check of every bill citation against the U.S. Code, the source audit tools, the scoring record, and the revision record. |
+| [`US Code Extract.zip`](US%20Code%20Extract.zip) | The parts of the official U.S. Code (release point 119-149) that the law check reads: an index of all 59,787 sections and their headings, the full text of 170 of the 172 sections the bills cite (26 U.S.C. 250 and 1563, cited since the extract was built, are found in its index), and the scripts that built them from the House's official file. |
+| [`BUILD_YOUR_OWN.md`](BUILD_YOUR_OWN.md) | How to use this repository to build your own platform, step by step, written for people and for the AI helping them. |
+| [`Release Notes.md`](Release%20Notes.md) | What changed in this edition and why. |
+| [`LICENSE`](LICENSE) | CC0 1.0 Universal: the project's own work is dedicated to the public domain. |
 
 **Images**
 
 | File | What it is |
 |---|---|
-| `IMG_1800.png` / `IMG_1801.png` | The ARA logo (square) and the banner at the top of this page. |
+| [`IMG_1800.png`](IMG_1800.png) / [`IMG_1801.png`](IMG_1801.png) | The ARA logo (square) and the banner at the top of this page. |
 
 </details>
 

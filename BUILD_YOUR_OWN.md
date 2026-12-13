@@ -38,7 +38,7 @@ You don't need 282 pages. For a city council, school board or state house race:
 
 ## Starting
 
-Tell your AI: *"Read BUILD_YOUR_OWN.md in github.com/RDNCforAmerica/RDNC. Help me build a platform for [office] in [place], following its order and its rules. Here's my list."* Then give it your list. The full agenda is long; if your AI cuts it short, the bill text and its legal review are also in `The American Renewal Agenda - Bills and Legal Review.md`.
+Tell your AI: *"Read BUILD_YOUR_OWN.md in github.com/RDNCforAmerica/American-Renewal-Initiative-ARI. Help me build a platform for [office] in [place], following its order and its rules. Here's my list."* Then give it your list. The full agenda is long; if your AI cuts it short, the bill text and its legal review are also in `The American Renewal Agenda - Bills and Legal Review.md`.
 
 Your platform doesn't have to agree with this one. If the method produces something better, or something opposite, it's working.
 

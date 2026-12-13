@@ -168,7 +168,7 @@ Anyone can take part:
 - **Fork it.** Take what works, fix what does not, and publish your version.
 - **Build your own.** The method is not tied to this agenda, to national politics or to one side. A state budget, a city's housing code or a school district's plan can be built the same way.
 
-The agenda, its companions and its build tools are at [github.com/RDNCforAmerica/RDNC](https://github.com/RDNCforAmerica/RDNC). Discussion happens at [r/AmericanRenewal](https://www.reddit.com/r/AmericanRenewal/) and [rdncdom.substack.com](https://rdncdom.substack.com/).
+The agenda, its companions and its build tools are at [github.com/RDNCforAmerica/American-Renewal-Initiative-ARI](https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI). Discussion happens at [r/AmericanRenewal](https://www.reddit.com/r/AmericanRenewal/) and [rdncdom.substack.com](https://rdncdom.substack.com/).
 
 ## Conclusion
 
@@ -182,4 +182,4 @@ The ideas belong to anyone willing to fight for them.
 
 1. ProPublica Nonprofit Explorer, *The Heritage Foundation* (EIN 23-7327730), Form 990 financial data, fiscal year 2024. [projects.propublica.org](https://projects.propublica.org/nonprofits/organizations/237327730)
 2. FactCheck.org, "A Guide to Project 2025," September 2024. [factcheck.org](https://www.factcheck.org/2024/09/a-guide-to-project-2025/)
-3. *The American Renewal Agenda*, December 2026 edition, and its *Source Reference Guide*. All figures about the agenda, its scores, its fiscal case and its source audit come from these documents. [github.com/RDNCforAmerica/RDNC](https://github.com/RDNCforAmerica/RDNC)
+3. *The American Renewal Agenda*, December 2026 edition, and its *Source Reference Guide*. All figures about the agenda, its scores, its fiscal case and its source audit come from these documents. [github.com/RDNCforAmerica/American-Renewal-Initiative-ARI](https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI)
