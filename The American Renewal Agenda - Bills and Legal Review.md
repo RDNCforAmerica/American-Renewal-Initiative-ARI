@@ -148,7 +148,7 @@ Some of the largest remaining work is drafting, not constitutional risk. It is l
 - **Healthcare financing estimate.** The UCT Act now sets the financing order (Sec. 301): the healthcare contribution, State contributions, employer transition payments, the corporate surtax when it applies, and a Government contribution of such sums as needed carry the guarantee; AIPE returns, BWDS revenue, and the defense reallocation build a reserve and never carry it; and a financing warning brings a vote if general revenue passes a set share of outlays (Sec. 304). The cost estimate made before Congress sets the commencement date (Part VI) should show spending by enrollment cohort, including everyone who may join from that date; the contribution's yield at several rates, net of the waiver for workers who keep job plans and the low-earner credit (Sec. 303(f)–(g)); employer transition payments (Sec. 101(e)); the corporate surtax's yield at each step (Sec. 305); the cost of vision, hearing, and dental care (Sec. 201(f)); the effect of the payer order and State contributions; and the Government contribution's share of outlays under weak AIPE returns, an adverse ruling on the BWDS Act, and no defense certification, separately and together. It should also project the Government contribution 10, 20, and 30 years out, including the high-cost case with no response to a financing warning (Sec. 401(a)(5)), and show who pays what during the switch by income, age, employer coverage, and household type, since people who keep a private plan after their age band opens pay the contribution as well as their premium.
 - **The State contribution's legal basis.** The UCT Act asks each State to pay part of the Medicaid and CHIP spending the Fund takes over (Sec. 102(e)), collected like the Medicare Part D State contribution. Before introduction, counsel should settle its constitutional basis, collection by offset, whether the calculation is definite enough, and coercion under NFIB; the bill's notes for counsel set out each question.
 - **Provider access.** The UCT Act measures network adequacy by appointment waits as well as signed agreements (Sec. 202(d)(2)). The readiness reports should test the network for rural hospitals, independent physician practices, behavioral health, specialty care, and providers already at capacity.
-- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 0.8% of GDP by 2059, with the added debt near 11.5 points of GDP. Holding that debt steady would take about 0.4% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
+- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 1.0% of GDP by 2059, with the added debt near 13.4 points of GDP. Holding that debt steady would take about 0.5% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
 - **Policy choices among the open values.** Of the values the bills leave as [TBD], some are policy choices that belong to the sponsors and Congress, such as tax and contribution rates, eligibility and income lines, benefit levels, and start dates; others are technical or fiscal values. Legislative counsel, the agencies, CBO, and JCT advise on and draft them; the sponsors and Congress decide the policy choices.
 - **First-contract arbitration.** See above; constitutional research comes before the WFA's Sec. 101 is introduced.
 - **Reconciliation fallbacks.** Where a provision is likely to be struck under the Byrd rule (table above), the prepared fallback keeps the funding but not always the original design; each fallback is named in the bill's notes for counsel.
@@ -274,7 +274,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (4) expand access to affordable childcare for working families; and
 
-(5) improve Federal revenue efficiency within a budget-neutral framework.
+(5) pay for most of the Act's cost within the Act, through enforcement, the corporate rate and Medicare payment accuracy.
 
 #### TITLE I — TAX ADMINISTRATION AND SIMPLIFICATION
 
@@ -382,7 +382,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 **SEC. 302. IMPROPER PAYMENT REDUCTION OFFSET.**
 
-(a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments, with savings contributing to overall Act budget neutrality.
+(a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments.
 
 (b) REPORTING.—The Office of Management and Budget shall publish annual improper payment reduction totals attributed to measures under this section.
 
@@ -538,9 +538,11 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 (a) YEAR 1 (2030).—Launch pre-filled return voluntary pilot; begin IRS enforcement hiring; open childcare credit enrollment; launch first round of provider supply grants.
 
-(b) YEAR 3 (2032).—Pre-filled returns become default; full enforcement operations.
+(b) YEAR 2 (2031).—Full childcare credit.
 
-(c) YEAR 5 (2034).—Full childcare credit; comprehensive review of enforcement ROI; Secretary report on pre-filled system expansion options.
+(c) YEAR 3 (2032).—Pre-filled returns become default; full enforcement operations.
+
+(d) YEAR 5 (2034).—Comprehensive review of enforcement ROI; Secretary report on pre-filled system expansion options.
 
 **SEC. 702. INDEPENDENT OVERSIGHT BOARD.** The Secretary of the Treasury shall establish an independent oversight board to monitor implementation of this Act, including—
 
@@ -575,7 +577,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 - **Title V · Workforce and teachers.** The employer credit in Sec. 501(e) is low-risk. The Sec. 501 grant pipeline and Sec. 502 salary grants are new program structures; consistent with 2025, draft them as supplements to existing Registered Apprenticeship and Elementary and Secondary Education Act accounts or move them to regular order. The Sec. 502(c) conditions must be stated unambiguously as conditions of the grant (South Dakota v. Dole, 1987) [Source 204], and they are likely to be struck as extraneous if they ride in reconciliation.
 - **Title VI · Local news.** Taxes and tax benefits that single out the press, or select speakers within it, draw First Amendment scrutiny (Minneapolis Star & Tribune Co. v. Minnesota Commissioner of Revenue, 1983; Arkansas Writers' Project v. Ragland, 1987). Keep the eligibility tests in Sec. 601(b) free of any subject-matter criterion, and preserve the content-neutrality rule in 601(c) and the independence of the distributing entity in 602(b).
 - **Secs. 405–406 · Medicare offsets.** Both are direct-spending changes to existing Medicare payment systems, the category the Parliamentarian has consistently allowed in reconciliation, and both appear in CBO's December 2026 deficit-reduction options [Source 1283]. Sec. 405 raises a statutory floor CMS already administers (currently 5.9%); write the amendment against the subclause text in force when introduced. Sec. 406 follows the scope of CBO's option and of MedPAC's 2023 recommendation [Source 1284], services commonly furnished in physicians' offices, on campus and off; subsection (f) leaves the list to rulemaking, and counsel may prefer to name the payment classifications in the statute. The D.C. Circuit upheld CMS's own site-neutral clinic-visit policy (American Hospital Association v. Azar, 2020); placing the policy in statute removes that litigation risk. Subsection (e) is what produces federal savings; without it CMS would redistribute the reduction within the payment system. Keep the rural exceptions in (c)(2), which protect the hospitals Sec. 403 stabilizes.
-- **Sec. 304 · Corporate rate.** A rate change in section 11(b) is the clearest possible reconciliation provision. Each percentage point raises about $140 billion over ten years in CBO's options [Sources 944, 946], so the negotiating fallback is 22%, which keeps roughly half the revenue. The rate applies before the many credits that reduce corporate liability, so coordinate with the IIC Act's clean-energy and manufacturing credits; and confirm how the higher rate interacts with the base-erosion and foreign-income rules as amended in 2025, which CBO's option predates.
+- **Sec. 304 · Corporate rate.** A rate change in section 11(b) is the clearest possible reconciliation provision. CBO's December 2026 option, estimated by JCT, puts the two points at $309.8 billion over 2027–2036 [Source 1283], and CBO's earlier options put each point at about $140 billion over ten years [Sources 944, 946], so the negotiating fallback is 22%, which keeps roughly half the revenue. The rate applies before the many credits that reduce corporate liability, so coordinate with the IIC Act's semiconductor investment credits (Sec. 201(b)); and confirm how the higher rate interacts with the base-erosion and foreign-income rules as amended in 2025, which the December 2026 estimate already reflects.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, Treasury technical staff, the Joint Committee on Taxation, and the Congressional Budget Office before introduction.
 
@@ -593,7 +595,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 *Depends on:* Bill 1 momentum. *Attack:* Too expensive; government picking winners. *Fallback:* Semiconductors and inspectors are the Byrd-strongest core; grid and USPS separable.
 
-**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar credits, for projects begun through 2045, and state disaster trust accounts are Phase II sections. Does not: take government equity in companies (Sec. 204(c) bars it).
+**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar support, paid for delivered output on projects begun through 2045, and state disaster trust accounts are Phase II sections. Does not: take government equity in companies (Sec. 204(c) bars it).
 
 **Full text**
 
@@ -641,9 +643,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2029.
 
-(b) DEFICIT NEUTRALITY.—The provisions of this Act shall be implemented in a manner that does not increase the Federal deficit over the 10-year budget window, as determined by the Congressional Budget Office. Where capital investments produce long-term Federal revenue benefits, such benefits shall be counted toward budget neutrality in accordance with applicable CBO scoring rules.
-
-(c) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
+(b) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
 #### TITLE I — ENERGY GRID MODERNIZATION AND DOMESTIC CLEAN ENERGY
 
@@ -684,6 +684,12 @@ Be it enacted by the Senate and House of Representatives of the United States of
 (b) COORDINATION.—Support under this section shall be coordinated with any tax credit for wind or solar generation in effect at the time, to avoid duplicative Federal support.
 
 (c) LAST PROJECTS.—No support shall be provided under this section for a project the construction of which begins after December 31, 2045.
+
+(d) PAYMENT FOR DELIVERED OUTPUT.—Support for generation under this section shall be paid for each megawatt-hour of electricity generated and delivered to the grid, as verified by the Secretary, for not more than 10 years after the project is placed in service. Support for construction and for component manufacturing shall be paid upon verified completion of the milestones specified in the award.
+
+(e) RECAPTURE.—A recipient that fails to meet a milestone, or that ceases to operate a supported project or facility within [TBD] years, shall repay a proportional share of the support received, as specified in the award agreement.
+
+(f) APPROPRIATION.—$[TBD] for each of fiscal years [TBD] through 2055, to remain available until expended.
 
 #### TITLE II — DOMESTIC SEMICONDUCTOR AND BATTERY MANUFACTURING
 
@@ -832,7 +838,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 **Notes for counsel**
 
 - **Constitutional basis.** Spending and Commerce powers. Grants, loans, appropriations, and tax credits rest on settled authority; the questions are procedural [Source 271]. Title II's investment tax credits change Federal taxes, so the bill originates in the House (art. I, §7, cl. 1).
-- **Sec. 102(c)–(d) · Domestic-content and wage conditions.** These are the most exposed provisions in the bill: conditions on grants that read as labor and trade policy. Prepared fallback ladder: (1) keep them as terms and conditions of the 102(e) appropriation; (2) if struck, convert them into bonus-credit conditions on the energy credits then in force — the form of the 2022 domestic-content and prevailing-wage bonus credits, which survived because meeting the condition changes tax liability; (3) if Sec. 102 is struck as a whole, the appropriation and loan authority stand alone under existing Department of Energy authority and the standards are applied as award terms. Have the step-two credit language drafted before introduction, and seek a ruling on (d) specifically. Sec. 103 incorporates the same conditions and carries the same exposure.
+- **Sec. 3 · Budget.** The Act's costs are not offset within it; Part VI shows how the agenda as a whole is paid for.
+- **Sec. 102(c)–(d) · Domestic-content and wage conditions.** These are the most exposed provisions in the bill: conditions on grants that read as labor and trade policy. Prepared fallback ladder: (1) keep them as terms and conditions of the 102(e) appropriation; (2) if struck, convert them into bonus-credit conditions on the energy credits then in force — the form of the 2022 domestic-content and prevailing-wage bonus credits, which survived because meeting the condition changes tax liability; (3) if Sec. 102 is struck as a whole, the appropriation and loan authority stand alone under existing Department of Energy authority and the standards are applied as award terms. Have the step-two credit language drafted before introduction, and seek a ruling on (d) specifically. Sec. 103 incorporates the same conditions and carries the same exposure. Its payment and recapture terms in (d) and (e) operate as terms of each award, like Sec. 205.
 - **Sec. 201 · Semiconductors.** The CHIPS Act (Pub. L. 117-167) was enacted outside reconciliation because its program architecture would not survive the Byrd rule. Draft Sec. 201 as supplemental funding to the existing CHIPS incentives program (15 U.S.C. §4652) rather than a parallel program, and coordinate the investment credit in 201(b) with the §48D and §45X credits so support is not duplicated. The foreign-adversary cross-reference in (d) uses the Department of Commerce list (15 C.F.R. 791.4); confirm it against the export-control and foreign-entity definitions in force at introduction.
 - **Sec. 205 · Milestones and recapture.** Recapture operates as a term of each award; specify the formula and secure it in the award agreement so it is enforceable as a contract.
 - **Sec. 401 · Inspectors.** The structure that survived in 2025 is a direct appropriation to agency staffing under existing hiring authority (5 U.S.C. §3301 et seq.); new inspectorate bodies were the risk. The 401(c) assessments and targets operate as terms of the (d) appropriation; if struck, the appropriation continues and OMB sets the targets administratively. Ask CBO to score enforcement revenue as an offset.
@@ -2746,9 +2753,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2032.
 
-(b) DEFICIT NEUTRALITY.—The provisions of this Act shall be implemented in a manner that does not increase the Federal deficit over the 10-year budget window, as determined by the Congressional Budget Office. Workforce participation gains, EITC expansion-induced earnings increases, and childcare-induced labor force participation effects shall be counted toward budget neutrality in accordance with applicable CBO scoring rules.
-
-(c) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
+(b) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
 **SEC. 4. COORDINATION WITH COLT ACT.**
 
@@ -2772,7 +2777,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 
 (d) NO REDUCTION.—Nothing in this section reduces any credit or contribution below the level in effect for the preceding year.
 
-(e) RELATIONSHIP TO SECTION 3(b).—This section carries out the deficit-neutrality requirement of section 3(b).
+(e) DEDICATED REVENUE.—This section holds the covered programs to their dedicated revenue.
 
 #### TITLE I — CHILDCARE EXPANSION
 
@@ -2938,7 +2943,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 - **Secs. 301 and 401 · Credits.** The EITC changes and the employer credit are direct revenue provisions. The compensation threshold in Sec. 401(d) is a condition on claiming a credit — the structure that survives — and should not be converted into a mandatory allocation rule on employers; if it is challenged, the parameter can move to Treasury regulations under the credit. Because of the Sec. 401(g) coverage condition, the employer credit takes its first claims only when the Federal Healthcare Fund begins coverage under the UCT Act; CBO should score it from that date.
 - **Titles V and VI.** Children's account contributions build on the accounts created by the 2025 reconciliation law (§530A) and are direct spending. The National Infrastructure Corps is a new program and likely belongs in regular order or a supplement to existing transition programs.
 - **Sec. 4(b) · COLT coordination.** Verify the codified section numbers of the COLT Act as enacted before introduction, and have the two bills' phase-outs scored together (Sec. 702).
-- **Sec. 5 · Revenue-linked phase-in.** Making a benefit's growth contingent on an executive finding of fact is long-settled contingent legislation (Field v. Clark, 1892; J.W. Hampton, Jr., & Co. v. United States, 1928). The certifying officer must be in the executive branch; CBO may be consulted but cannot be given a binding role (Bowsher v. Synar, 1986). CBO will score the covered programs at the lesser of their cost and the projected receipts, which is what keeps the Act within section 3(b). The floor in (d) avoids taking away a credit once claimed.
+- **Sec. 5 · Revenue-linked phase-in.** Making a benefit's growth contingent on an executive finding of fact is long-settled contingent legislation (Field v. Clark, 1892; J.W. Hampton, Jr., & Co. v. United States, 1928). The certifying officer must be in the executive branch; CBO may be consulted but cannot be given a binding role (Bowsher v. Synar, 1986). CBO will score the covered programs at the lesser of their cost and the projected receipts, which holds them to their dedicated revenue (Sec. 5(e)). The floor in (d) avoids taking away a credit once claimed. The Act's costs are not offset within it: Titles I and V are held to revenue raised under the BWDS Act and the AIPE Act's distributions to children's accounts (Sec. 5(b)), and the rest, the EITC expansion among them, is paid from general revenue; Part VI shows how the agenda as a whole is paid for.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, Treasury, the Department of Labor, the Department of Health and Human Services, the Joint Committee on Taxation, and the Congressional Budget Office before introduction.
 

@@ -224,7 +224,7 @@ Phase I · Build · **Vehicle:** Standalone S-3
 |Reach (R)|4|Population-wide protection from outbreaks; measles cases in 2026 were the most since 1991.|54|
 |Who gains (W)|3|Public health protection is broad, not income-targeted.|design|
 
-**Ten-year effect in Part VI:** Public health infrastructure (S-3): costs $15 billion.
+**Ten-year effect in Part VI:** Public health infrastructure (S-3): costs $15 billion; NIH funding restored to its FY2019 level after inflation (S-3 Sec. 4): costs $45 billion.
 
 ### P15 · Affordable, Available Childcare
 
@@ -466,7 +466,7 @@ Phase II · Build · **Vehicle:** Bill 12 NFSA, Titles I–IV
 |Reach (R)|3|Fewer firearm injuries if Maryland's results hold nationally; about 28 million background checks a year mark the reach.|295, 1078|
 |Who gains (W)|3|Firearm injuries fall across income groups; the cited sources do not show a tilt.|design|
 
-**Ten-year effect in Part VI:** no line of its own in the ledger.
+**Ten-year effect in Part VI:** Voluntary firearm buyback (NFSA Sec. 302): costs $5 billion.
 
 ### P31 · Voter Choice & Majority Support Act
 
@@ -928,7 +928,7 @@ Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title I
 |Reach (R)|4|Lower power costs, by up to $500 a household a year in DOE's estimate, plus jobs and resilience.|34|
 |Who gains (W)|3|Gains spread across households and regions without income targeting.|design|
 
-**Ten-year effect in Part VI:** Restore wind and solar credits (IIC Act, Phase II stage): costs $210 billion.
+**Ten-year effect in Part VI:** Wind and solar support (IIC Act Sec. 103, Phase II): costs $210 billion; Grid modernization fund and firm clean power and transmission grants (IIC Act Secs. 101, 102(e)): costs $25 billion.
 
 ### P62 · Restore & Expand Federal Inspectors
 
@@ -988,7 +988,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III
 |Reach (R)|3|Faster, more reliable air travel and cargo for millions.|272|
 |Who gains (W)|2|Frequent air travelers, the main beneficiaries, have higher incomes.|272|
 
-**Ten-year effect in Part VI:** Finish air traffic control modernization (IIC Act Title III): costs $30 billion.
+**Ten-year effect in Part VI:** Finish air traffic control modernization (IIC Act Title III): costs $30 billion; Airport grants beyond air traffic control (IIC Act Sec. 301): costs $24 billion.
 
 ### P67 · Electrify & Modernize USPS
 

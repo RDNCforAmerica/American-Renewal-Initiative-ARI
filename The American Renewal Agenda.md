@@ -11,7 +11,7 @@ Healthcare. Education. Infrastructure.
 |                    |                                      |
 |--------------------|--------------------------------------|
 |**112** Proposals   |**16** Draft bills |
-|**680** Sources cited|**14** Policy categories        |
+|**687** Sources cited|**14** Policy categories        |
 
 *Authored by the Reform Democrats of the New Commonwealth · Published for public adoption by the American Renewal Initiative*
 
@@ -25,7 +25,7 @@ The American Renewal Agenda (Project ARA) is the single consolidated public edit
 
 It is built as a citable governing roadmap rather than a campaign pamphlet. Project 2025 showed that a detailed, sequenced plan prepared in advance is a powerful political instrument. This agenda takes the same approach in the public interest: scored and sourced so it can be audited, and published in full so it can be adopted, criticized, and improved by anyone.
 
-**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete for this edition. The bills in Part IX are draft legislation: their structure and provisions are written, but the dollar amounts, rates, thresholds, and dates marked [TBD] must be set by legislative counsel, agency technical staff, and the Congressional Budget Office before any bill is introduced. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 13, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
+**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete for this edition. The bills in Part IX are draft legislation: their structure and provisions are written, but the dollar amounts, rates, thresholds, and dates marked [TBD] must be set by legislative counsel, agency technical staff, and the Congressional Budget Office before any bill is introduced. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 14, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
 
 **How to read this document:** The volume has five sections — The Case (Parts I–II), The Platform (Parts III–V), The Analysis (Parts VI–VII), The Texts (Parts VIII–IX), and Reference (Parts X–XII and the glossary). The section name appears in every page header. Parts I–II make the argument and state the principles. Part III is the scored framework at a glance — all 112 proposals. Part IV is the implementation sequence, with the Day-1 cabinet briefing. Part V explains every proposal in depth, with the evidence behind each score. Part VI makes the fiscal-feasibility case. Part VII tests every bill against the Constitution and the Senate's rules. Part VIII supplies model texts for the executive actions. Part IX is the legislative core: a summary card and the draft text of every bill. Part X documents the scoring methodology, Part XI is the source register, and Part XII is a note on method and authorship, followed by a glossary of terms and abbreviations.
 
@@ -180,7 +180,7 @@ A governing plan should be able to answer its strongest objections in plain term
 
 **Is it too ambitious?** It is not attempted all at once. Three phases over thirty years: a five-year foundation of cost-of-living relief, anti-corruption, infrastructure, and automatic recession protection; then structural expansion of what has proven itself; then systemic change once those gains are secure. Nothing is promised before the conditions for it exist.
 
-**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $1.5 trillion to deficits over ten years, interest included, with the model's likely range at $1.2 trillion to $1.9 trillion; the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window and has no cost estimate yet for this design, are outside that total. It would be about $2.0 trillion without the two Medicare payment offsets, the line most likely to meet resistance, and the yearly effect is still rising when the window closes, at about $255 billion in 2039, and about 0.8% of GDP by 2059 if nothing changes (Part VI). That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for most of the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is not deficit-neutral, and Part VI says so; revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
+**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $1.9 trillion to deficits over ten years, interest included, with the model's likely range at $1.5 trillion to $2.3 trillion; the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window and has no cost estimate yet for this design, are outside that total. It would be about $2.3 trillion without the two Medicare payment offsets, the line most likely to meet resistance, and the yearly effect is still rising when the window closes, at about $296 billion in 2039, and about 1.0% of GDP by 2059 if nothing changes (Part VI). That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for most of the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is not deficit-neutral, and Part VI says so; revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
 
 **Will it raise taxes on working people?** Income-tax rates, no: none rises for anyone earning under $400,000. New revenue comes from closing loopholes used by the very wealthy, taxing billionaires' investment gains as income, a levy on the largest digital platforms, a corporate rate of 23% — still well below the 35% in force before 2018 — and enforcement aimed at incomes over $400,000, with a statutory bar on raising audit rates below that line. Payroll contributions, yes, in three places, and each pays for something named. In Phase II, a paid-leave premium of under 1% of wages, split equally with employers and set each year no higher than the program needs, buys a benefit workers can draw on, as in the states that already run such programs. Under S-6, the Social Security tax also applies to earnings above $250,000, which reaches people earning between $250,000 and $400,000; that money goes only to Social Security. And if Congress starts universal coverage in Phase III, a healthcare contribution on all wages pays for it, the way Medicare's hospital insurance is paid for, reaching its full rate in year nine at a rate Congress sets. That is the largest tax question in the agenda. For anyone who moves to the Fund, the contribution takes the place of premiums: the Fund charges none and caps cost-sharing by income. Households up to 150% of the poverty line get the worker's share back, and the credit tapers off above that line. Anyone may join from the first day, and a worker who keeps a job plan pays no share until their age band opens, so no one pays twice while the switch phases in. After that everyone pays, including people who keep a private plan, because a public plan that mostly sick people join cannot pay its way. If the Fund would still need more general revenue than a set share of its costs, a surtax on large corporations' profits above a routine return rises a step as each age band opens. Whether a household comes out ahead depends on the rate, so the estimate made before Congress sets the start date must show who pays more and who pays less (Part VII). Economists differ on how much of a corporate tax workers ultimately bear; the same households are the ones the agenda's lower health, childcare, and filing costs are aimed at.
 
@@ -659,8 +659,8 @@ The scores in Part III compare proposals on their case and on their fit with the
 |P6 · AI public wealth fund|Unscored|Yes — calibration panel|Statute|Medium (T 3)|
 |P93 · Paid family and medical leave|Low — $592B in benefits and administration, matched by its own contribution (net about zero)|No|Statute|Medium (T 3)|
 |P1 · Direct File and IRS enforcement|Medium — $125B revenue|No|Statute|High (T 4)|
-|P101 · Baseline zoning|Unscored|Yes — production results|Statute (incentive)|Medium (T 3)|
-|P64 · Domestic technology|Unscored|Yes — milestones and recapture|Statute|High (T 4)|
+|P101 · Baseline zoning|Low — its grants are part of the $25B housing line (HCI Act)|Yes — production results|Statute (incentive)|Medium (T 3)|
+|P64 · Domestic technology|Medium — $50B|Yes — milestones and recapture|Statute|High (T 4)|
 |P47 · Supreme Court term limits|Low|No — requires an OLC opinion before introduction|Statute or amendment|Low (T 2)|
 
 *Fiscal exposure: High at $300 billion or more, Medium at $50–300 billion, Low under $50 billion. Delivery confidence: High at T 4–5, Medium at T 3, Low at T 1–2 (path from here, Part X).*
@@ -724,7 +724,7 @@ A plan that asks to be held accountable should say in advance what success looks
 |Indicator|Baseline|Year 2|Year 5 target|Data series|Delivered by|
 |---|---|---|---|---|---|
 |Revenue first|Enforcement funding rescinded and IRS workforce reduced since 2025|Enforcement collections on pace with CBO's estimate|Net enforcement revenue at or above CBO's central estimate|Treasury; CBO|COLT Title I|
-|Net fiscal effect|Central case +$1.5 trillion with interest, FY2030–2039; the model's likely range +$1.2T to +$1.9T (Part VI)|Independent re-estimate published|Cumulative effect within the model's likely range|CBO; independent scorekeepers|All Phase I bills|
+|Net fiscal effect|Central case +$1.9 trillion with interest, FY2030–2039; the model's likely range +$1.5T to +$2.3T (Part VI)|Independent re-estimate published|Cumulative effect within the model's likely range|CBO; independent scorekeepers|All Phase I bills|
 
 *Baselines are drawn from the CDC (2026), the Department of Labor (2024–2026), the Bureau of Labor Statistics (2025), the Census Bureau (2026), the CFPB (2024), the Chartis Center for Rural Health (2026), Lawrence Berkeley National Laboratory (2025–2026), Northwestern Medill (2025), the Indian Health Service (2024), and Realtor.com (2026); full citations are in Part XI, Section 21.*
 
@@ -1415,7 +1415,7 @@ A plan that asks to be held accountable should say in advance what success looks
 
 **Reach and who gains.** Lawrence Berkeley National Laboratory (2024): IRA-driven solar/wind now lowest-cost new electricity in most US regions; DOE (2024): 80% clean electricity by 2035 reduces consumer costs up to $500/household/yr; IRA manufacturing credits support 279,000 jobs by 2030; IPCC AR6: clean energy transition is the single highest-impact climate mitigation pathway. Sources: 34.
 
-**Current status.** P.L. 119-21 phases out wind and solar credits (begin construction by July 4, 2026 or placed in service by end-2027), which would have made the original design much harder to enact. Designed to lead with technologies that kept bipartisan support and credits (nuclear, geothermal, storage), transmission and permitting reform, and federal loan authority; restoring wind/solar credits moves to Phase II, for projects begun through 2045 (IIC Sec. 103(c)). Sources: 678, 679, 680.
+**Current status.** P.L. 119-21 phases out wind and solar credits (begin construction by July 4, 2026 or placed in service by end-2027), which would have made the original design much harder to enact. Designed to lead with technologies that kept bipartisan support and credits (nuclear, geothermal, storage), transmission and permitting reform, and federal loan authority; Energy Department support for wind and solar, paid for delivered output, moves to Phase II, for projects begun through 2045 (IIC Sec. 103(c)). Sources: 678, 679, 680.
 
 ### P62 · Restore & Expand Federal Inspectors
 *Dramatically increase federal auditors and inspectors to restore corporate and governmental accountability.*
@@ -1972,11 +1972,11 @@ A plan that asks to be held accountable should say in advance what success looks
 
 <!-- FISCAL_CHART -->
 
-- **The answer.** The agenda adds about $1.5 trillion to federal deficits over ten years, interest included (▲ $1.5T). Costs actually paid, after the pay-as-you-go limit, total $3.45 trillion; revenue and savings $2.15 trillion, leaving $1.30 trillion before interest; interest on the added debt adds $224 billion.
-- **How sure.** A simulation that varies every line at once puts the model's likely range at ▲ $1.2T to ▲ $1.9T (the middle 80 percent of its outcomes). Adding together every line's worst case gives ▲ $3.6T; every line's best case gives ▼ $944B. Linking the lines differently moves the edges of that range but not its center; if every cost runs high and every revenue line runs short together, the median rises to ▲ $2.0T and the 90th percentile to ▲ $2.6T.
-- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Even with every line at its worst at once, the scored lines would add $3.6 trillion, still below either figure; the simulation cannot go higher, because it draws each line between its own low and high values, which are this agenda's judgments. If every uncertain revenue line failed, those lines would add $1.8 trillion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
+- **The answer.** The agenda adds about $1.9 trillion to federal deficits over ten years, interest included (▲ $1.9T). Costs actually paid, after the pay-as-you-go limit, total $3.73 trillion; revenue and savings $2.15 trillion, leaving $1.58 trillion before interest; interest on the added debt adds $276 billion.
+- **How sure.** A simulation that varies every line at once puts the model's likely range at ▲ $1.5T to ▲ $2.3T (the middle 80 percent of its outcomes). Adding together every line's worst case gives ▲ $4.0T; every line's best case gives ▼ $751B. Linking the lines differently moves the edges of that range but not its center; if every cost runs high and every revenue line runs short together, the median rises to ▲ $2.4T and the 90th percentile to ▲ $3.0T.
+- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Even with every line at its worst at once, the scored lines would add $4.0 trillion, still below either figure; the simulation cannot go higher, because it draws each line between its own low and high values, which are this agenda's judgments. If every uncertain revenue line failed, those lines would add $2.1 trillion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
 - **How it is paid for without cutting guaranteed benefits.** The paid-leave contribution is set each year to cover the program, as Social Security's is. Ending Medicare Advantage overbilling and paying the same price for the same outpatient service save $379 billion, with rural hospitals exempt. A corporate rate of 23%, still well below the 35% in force before 2018, raises $319 billion. And the Phase II childcare expansion and children's accounts may spend only what the billionaire tax, loophole closures, and digital levy bring in each year; in the central case that holds back about $180 billion of their cost within the window rather than borrowing it, and that revenue covers about four-fifths of their designed cost through 2059 (the thirty-year projection below).
-- **Not deficit-neutral, and said so.** The yearly effect grows to about $255 billion by 2039, about 0.5% of GDP, because Indian Health Service funding and the clean-power credits, which have no revenue of their own, grow through the decade, and interest builds on the added debt. Debt in 2039 would be about 3.0 points of GDP higher than under current law. The pay-as-you-go rule keeps the Phase II family programs from widening it, but neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, so how the growth stops after 2039 is not yet written (Part VII). Carried forward with no new policy, the yearly effect reaches about 0.8% of GDP by 2059 (the thirty-year projection below).
+- **Not deficit-neutral, and said so.** The yearly effect grows to about $296 billion by 2039, about 0.6% of GDP, because Indian Health Service funding and wind and solar support, which have no revenue of their own, grow through the decade, and interest builds on the added debt. Debt in 2039 would be about 3.6 points of GDP higher than under current law. The pay-as-you-go rule keeps the Phase II family programs from widening it, but neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, so how the growth stops after 2039 is not yet written (Part VII). Carried forward with no new policy, the yearly effect reaches about 1.0% of GDP by 2059 (the thirty-year projection below).
 - **Social Security is separate.** The payroll tax on earnings above $250,000 raises about $1.8 trillion over the same years for the Social Security trust funds alone; it is not used to pay for anything in this ledger.
 
 
@@ -2003,7 +2003,7 @@ Each rule below is the one an official or leading independent scorekeeper uses. 
 |Ten-year window|FY2030–2039: the ten fiscal years after the Phase I bills, dated 2029, are enacted. That is the window CBO would use to score them. A FY2027–2036 view, matching CBO's current baseline, is also shown.|CBO; CRFB starts a platform's window when its policies take effect [Source 929]|
 |Timing|Year by year, never by fraction. Phase I takes effect in FY2030 and Phase II in FY2033, the dates written into its bills, with a half-year first year. Hiring, take-up, and construction ramp up. Phase III falls outside the window and is reported separately.|CBO; Australia's Parliamentary Budget Office [Source 934]|
 |What is counted|Conventional scoring: people's responses are counted (take-up, avoidance, state participation), but effects on the whole economy are not. Those are discussed separately.|CBO and JCT|
-|Budget category|Each line is labeled mandatory spending, revenue, or spending subject to appropriation. Appropriations are counted as if the authorized amount is provided.|CBO|
+|Budget category|Each line is labeled mandatory spending, revenue, or spending subject to appropriation. Appropriations are counted as if the authorized amount is provided. The executive-led lines P69, P75 and P89 assume regular appropriations, since no bill in the series appropriates them.|CBO|
 |Older estimates|An older estimate is turned into a yearly amount at the middle of its own window, grown with the thing that drives it (wages, health costs, childcare costs, or capital income), and stripped of parts this agenda does not propose. The formula is printed at the end of this Part.|CBO practice; formula published here|
 |Overlapping revenue|Revenue lines are scored in a fixed order — enforcement, then loophole closures, then the billionaire income tax — each after the ones before it, so no dollar is counted twice.|JCT; CRFB|
 |Legal risk|Revenue with a real chance of being struck down is counted at a stated, probability-weighted value in the central case; the low case keeps only what the bill's own fallback would collect.|Rated as uncertainty, as the UK Office for Budget Responsibility does [Source 933]|
@@ -2029,20 +2029,22 @@ Ten-year totals for FY2030–2039, in billions of dollars, before interest. *Low
 |**P15** · Childcare expansion to near-universal (FSW Act Title I)|FY2033 · Mandatory|201|**267**|361|The remaining half of the same CBO-based cost, effective for tax years after 2031 (FY2033), half-year first year. The bill's capacity check may delay it; see the timing sensitivity. Pay-as-you-go: this line and the children's accounts may spend only what the billionaire tax, loophole closures, and digital levy bring in that year (FSW Act Sec. 5); any shortfall delays the phase-in rather than adding to the deficit.|814, 925, 926|High (Data M · Model M · Behavior H)|
 |**P16** · Children's investment accounts, progressive top-up (FSW Act Title V)|FY2033 · Mandatory|231|**578**|780|Amounts are not yet set in the bill, so the line is sized to the Booker baby-bond design, which Booker's office put at about $60B a year in 2019, consistent with CRFB's estimate of about $650B over a decade [942], scaled to deposits for ages 1–16 and grown 3% a year. Low: newborn deposits only. High: larger deposits than the Booker design. Subject to the same pay-as-you-go limit as the childcare expansion (FSW Act Sec. 5).|942|Very high (Data H · Model M · Behavior M)|
 |**P93** · Paid family and medical leave benefits (WFA Title II)|FY2033 · Mandatory|503|**592**|680|CBO: FAMILY Act direct spending of $547B over 2020–2030 ($521B in benefits, $27B in administration), paid over about nine benefit years [815, 1044]. Grown with average wages (4%). Shown gross; the dedicated contribution is a separate revenue line below.|815, 1044|Medium (Data L · Model M · Behavior M)|
-|**P19** · Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV)|FY2030 · Mandatory|387|**421**|455|CBO/JCT: $349.8B over 2026–2035 for permanent extension [813]. Shifted to the ARA window with health-cost growth (5%). FY2030 counts three quarters (credits restart in January 2030).|813, 320|Medium (Data L · Model M · Behavior M)|
+|**P19** · Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV)|FY2030 · Mandatory|387|**421**|455|CBO/JCT: $349.8B over 2026–2035 for permanent extension [813]. Shifted to the ARA window with health-cost growth (5%). FY2030 counts three quarters (credits restart in January 2030).|813|Medium (Data L · Model M · Behavior M)|
 |**P23** · Rural Health Transformation Program, made permanent (COLT Act Title IV)|FY2031 · Mandatory|90|**90**|102|$10B a year, the current-law level, for each year after current funding ends in FY2030 [454]. High: indexed at 3%.|454|Low (Data L · Model L · Behavior L)|
 |**P111** · Indian Health Service full funding, phased (TSTR Act Title I)|FY2030 · Mandatory|278|**556**|943|Gap between the tribal workgroup's FY2028 recommendation ($76.1B) and FY2026 enacted funding ($8.05B), about $68B a year [827, 1045], grown 5%. Central phases in evenly to full funding in FY2039. Low: phase to half the gap. High: full funding from FY2030. The source is a consultation output (tier C); the final figure is set in consultation.|827, 1045|High (Data H · Model M · Behavior L)|
 |**P14** · Public health infrastructure (S-3)|FY2030 · Appropriation|5|**15**|25|Restoring CDC and vaccine programs, about $0.5–2.5B a year, subject to appropriation.|—|Medium (Data M · Model L · Behavior L)|
 |**P112** · Truth and Healing Commission (TSTR Act Title II)|FY2030 · Appropriation|0.1|**0.1**|0.1|CBO estimate for S.761, about $90M in total [446].|446|Low (Data L · Model L · Behavior L)|
 |**P7** · Wage floor indexing (ECFA Title I)|FY2030 · Mandatory|6|**59**|76|The starting wage is not yet set in the bill. Central assumes a start near $17, the level CBO scored in the Raise the Wage Act of 2023: +$46B conventional over 2024–2033 [816], shifted to the window at 4%. Low: indexing only. CBO's dynamic estimate is not included here.|816|High (Data L · Model M · Behavior H)|
-|**P61** · Restore wind and solar credits (IIC Act, Phase II stage)|FY2033 · Revenue loss|136|**210**|336|JCT: the 2025 law's cuts to the 45Y and 48E clean electricity credits save about $152B over FY2026–2033 [927]. Restoration is costed at that rate, growing 8% a year with the build-out. High: Resources for the Future's larger estimate [825]. Support ends for projects begun after 2045 (IIC Sec. 103(c)), outside this window.|927, 825|High (Data M · Model M · Behavior H)|
+|**P61** · Wind and solar support (IIC Act Sec. 103, Phase II)|FY2033 · Appropriation|136|**210**|336|Sized at the rate of the credits it stands in for. JCT: the 2025 law's cuts to the 45Y and 48E clean electricity credits save about $152B over FY2026–2033 [927]. Support is costed at that rate, growing 8% a year with the build-out. High: Resources for the Future's larger estimate [825]. Support ends for projects begun after 2045 (IIC Sec. 103(c)), outside this window.|927, 825|High (Data M · Model M · Behavior H)|
 |**P66** · Finish air traffic control modernization (IIC Act Title III)|FY2030 · Appropriation|19|**30**|30|DOT's stated remaining need, $19B (July 2025) to $30B (September 2026 request), spread over five years.|—|Medium (Data M · Model L · Behavior L)|
 |**P87** · Water infrastructure fund (IIC Act Title V)|FY2030 · Appropriation|82|**98**|108|Continues FY2026 infrastructure-law levels: about $8.2B a year for the state revolving funds and lead lines, plus $1.6B a year to replace earmarked funds [823]. High adds emerging contaminants.|823|Medium (Data L · Model L · Behavior L)|
-|**P28** · Local news sustainability (COLT Act Title VI)|FY2030 · Appropriation|5|**11**|17|Analog: the former public broadcasting appropriation, about $1.1B a year. The journalism credit itself is unscored.|—|Medium (Data M · Model M · Behavior M)|
+|**P28** · Local news sustainability (COLT Act Title VI)|FY2030 · Appropriation|5|**11**|17|Analog: the former public broadcasting appropriation, about $1.1B a year. The journalism credit (Sec. 601) is carried in the small-items allowance.|—|Medium (Data M · Model M · Behavior M)|
 |**P69** · Cyber defense: restore CISA staffing|FY2030 · Appropriation|3|**5**|8|Reverses the proposed FY2027 cut of about $0.5B a year.|—|Medium (Data L · Model L · Behavior L)|
 |**P75** · UN peacekeeping: clear arrears and pay assessments|FY2033 · Appropriation|6|**13**|19|US arrears of $4.3B ($2.04B regular, $2.25B peacekeeping, April 2026) paid in the first year, then about $1.3B a year in assessments.|—|Medium (Data L · Model L · Behavior M)|
 |**P82** · Climate preparedness and pre-disaster mitigation (IIC Act Title VI)|FY2030 · Appropriation|5|**10**|15|Analog: the BRIC pre-disaster mitigation program, about $1B a year.|—|Medium (Data L · Model M · Behavior L)|
-|**Total**||**2,229**|**3,315**|**4,442**||||
+|**FSW** · EITC for workers without children (FSW Act Title III)|FY2033 · Mandatory|117|**138**|158|Working value: the 2021 expansion under the American Rescue Plan Act, made permanent. JCT: $135B over FY2022–2031 for the permanent expansion [1288], uprated from that window with average wages (4%). Starts in FY2033 with a full first year, because refunds for tax year 2032 are paid early in 2033. Not under the FSW Act Sec. 5 pay-as-you-go limit, which covers only Titles I and V.|1288|Medium (Data L · Model M · Behavior M)|
+|**P14** · NIH funding restored to its FY2019 level after inflation (S-3 Sec. 4)|FY2030 · Appropriation|0|**45**|67|NIH's program level was $39.313B in FY2019 and $47.493B in FY2026 [1293]. Carried forward by the CPI-U, whose fiscal-year averages rose from 254.4 (FY2019) to 330.8 (FY2026, an average of 11 months: BLS published no October 2025 index during the 2025 lapse in appropriations), a ratio of about 1.30 [1294], the FY2019 level comes to about $51.1B, $3.6B above FY2026. Grown with inflation (2.5%). Low: appropriations restore it anyway. High: half again as much, for a biomedical research price index, which rises faster than the CPI. The CDC and vaccine programs are the separate P14 line.|1293, 1294|Medium (Data L · Model M · Behavior L)|
+|**Total**||**2,346**|**3,498**|**4,667**||||
 
 ### Costs Benchmarked to the Closest Scored Proposal
 
@@ -2057,8 +2059,12 @@ These proposals have no official score, so each is matched to the closest propos
 |**P64** · Strategic domestic technology investment (IIC Act Title II)|FY2030 · Appropriation|20|**50**|100|Analog: the CHIPS Act appropriated about $52.7B over five years [938]; the central case assumes half that pace, set by appropriation.|938|High (Data M · Model M · Behavior M)|
 |**P89** · Diplomatic restoration and development finance|FY2030 · Appropriation|5|**10**|20|Analog: restoring Millennium Challenge Corporation and development finance levels, about $1B a year.|—|Medium (Data M · Model L · Behavior L)|
 |**P24** · EMS stabilization grants (COLT Act Title IV)|FY2030 · Appropriation|2|**5**|15|The grant amount is not yet set; the central case assumes $0.5B a year. Ambulance billing protections mainly regulate private charges.|—|High (Data H · Model M · Behavior L)|
-|**Small items** · allowance (itemized below)|FY2030 · Appropriation|20|**40**|120|A placeholder of $4B a year for items each likely under $1B a year: voting holiday, free voter IDs and state grants, free firearm certificates, federal inspectors, USPS electrification, agricultural electrification, Pentagon audit, FDA reform, the MMIW office, and the S-1, S-2, S-3 and S-5 vehicles. High allows for a larger NASA and Space Force expansion.|—|High (Data H · Model M · Behavior L)|
-|**Total**||**143**|**318**|**808**||||
+|**HCI** · Housing supply grants and loan guarantees (HCI Act Titles I–IV)|FY2031 · Appropriation|12|**25**|50|The amounts are not yet set. Analog: the House-passed Build Back Better Act's $25B for the HOME program, $14.9B of it allocated by the Housing Trust Fund formula [1289]: $25B in all for the construction grants and loan guarantees (Title III) and the grants under Titles I, II and IV, spread evenly over FY2031–2037, the years the Act authorizes. Low: $12B. High: $50B.|1289|High (Data H · Model M · Behavior L)|
+|**P61** · Grid modernization fund and firm clean power and transmission grants (IIC Act Secs. 101, 102(e))|FY2030 · Appropriation|12|**25**|50|The amounts are not yet set. The grid fund (Sec. 101) runs at the pace of DOE's Grid Resilience and Innovation Partnerships program, about $10.5B over the five fiscal years FY2022–2026 [1290], or $2.1B a year; the grants for firm clean power and transmission (Sec. 102(e)) are $1B a year. FY2030–2037, the years the Act sets. Loan authority (Sec. 102(b)) is listed among the proposals not yet scored. Low: half. High: double.|1290|High (Data H · Model M · Behavior L)|
+|**P66** · Airport grants beyond air traffic control (IIC Act Sec. 301)|FY2030 · Appropriation|12|**24**|30|The amount is not yet set. Analog: the 2021 infrastructure law's Airport Infrastructure Grants, $14.5B over five years [1291], and Airport Terminals Program, $5B over five years [1292]: about $4B a year for terminals, runways and ground access, FY2030–2035, the years Sec. 301(e) sets. Air traffic control is the separate P66 line. Low: half. High: a quarter more.|1291, 1292|Medium (Data M · Model L · Behavior L)|
+|**P30** · Voluntary firearm buyback (NFSA Sec. 302)|FY2033 · Appropriation|1|**5**|5|The authorization is not yet set. Working value: a cap of $1B a year for the five fiscal years after enactment, FY2033–2037 (Sec. 302(d)), counted in full. Low: $0.2B a year, if few owners take part.|—|Medium (Data M · Model L · Behavior M)|
+|**Small items** · allowance (itemized below)|FY2030 · Appropriation|30|**55**|150|A placeholder of $5.5B a year for items each likely under $1B a year: voting holiday, free voter IDs and state grants, free firearm certificates, federal inspectors, USPS electrification, Postal Service network modernization and budget restoration, agricultural electrification, Pentagon audit, FDA reform, the MMIW office, the second-chance grant programs, the National Infrastructure Corps, federally financed extra unemployment weeks during training, the local news credit, and the S-1, S-2, S-3 and S-5 vehicles. High allows for a larger NASA and Space Force expansion.|—|High (Data H · Model M · Behavior L)|
+|**Total**||**191**|**411**|**972**||||
 
 ### Revenue and Savings
 
@@ -2066,13 +2072,13 @@ These proposals have no official score, so each is matched to the closest propos
 |---|---|---|---|---|---|---|---|
 |**P1** · IRS enforcement and statutory Direct File, net of cost (COLT Act Title I)|FY2030 · Revenue|60|**125**|450|Central uses CBO's net return on enforcement funding, about $125B a decade [308, 309], with a hiring ramp because the IRS lost much of its workforce in 2025–26 [311]. CBO's estimates include some deterrence effects but assume lower returns than Treasury's. Low: capacity rebuilds slowly. High: Treasury's larger return and deterrence estimates [4]. The funding is permanent (COLT Sec. 103(a)), so the line continues after the window.|308, 309, 311, 4|High (Data M · Model M · Behavior H)|
 |**P4** · Close wealth-accumulation loopholes (BWDS Act Title III)|FY2033 · Revenue|184|**283**|326|Treasury Greenbook: capital income reform about $289B, estate, gift and trust reforms $97.2B, carried interest $6.6B; $392.4B over 2025–2034 [821]. Reduced 15% for the changed baseline and grown 4%. Scored before the billionaire income tax (stacking order).|821|High (Data M · Model M · Behavior H)|
-|**P5** · Billionaire income tax (BWDS Act Title II)|FY2033 · Revenue|191|**335**|622|The bill taxes billionaires' gains each year as income (mark-to-market on traded assets, a deferral charge on other assets, and tax at death), the design JCT scored at $557B over 2022–2031 [930]; Penn Wharton found $507B [931]. Reduced 10% for overlap with the loophole closures, grown 4% a year, and weighted 50% for legal risk, a modeling convention rather than a forecast of how the Court would rule, since four Justices in Moore signaled that realization is required: if a court strikes the annual inclusion, Sec. 204(f) keeps the deferral charge and tax at death, assumed to keep 40% of revenue within the window. Low: fallback only. High: upheld, with a rate above the capital gains rate.|930, 931, 316|Very high (Data M · Model H · Behavior H · Legal M)|
+|**P5** · Billionaire income tax (BWDS Act Title II)|FY2033 · Revenue|191|**335**|622|The bill taxes billionaires' gains each year as income (mark-to-market on traded assets, a deferral charge on other assets, and tax at death), the design JCT scored at $557B over 2022–2031 [930]; Penn Wharton found $507B [931]. Reduced 10% for overlap with the loophole closures, grown 4% a year, and weighted 50% for legal risk, a modeling convention rather than a forecast of how the Court would rule, since four Justices in Moore signaled that realization is required: if a court strikes the annual inclusion, Sec. 204(f) keeps the deferral charge and tax at death, assumed to keep 40% of revenue within the window. Low: fallback only. High: upheld, with a rate above the capital gains rate.|930, 931|Very high (Data M · Model H · Behavior H · Legal M)|
 |**P93** · Paid leave dedicated contribution, set to cover the program (WFA Title II Sec. 203)|FY2033 · Revenue|533|**592**|609|Sec. 203 sets the contribution each year at the rate the Social Security Chief Actuary certifies will cover projected benefits and administration, so the program pays for itself. Shown equal to the benefit line above. Low: a year's lag in adjusting the rate.|815|Low (Data L · Model L · Behavior M)|
 |**P5** · Digital services levy (BWDS Act Title I)|FY2033 · Revenue|24|**47**|95|The rate is not yet set. The UK's 2% levy was projected to raise about £0.4B a year and France's about €0.5B [943]; the UK's raised about £0.8B in 2024–25 [1176]. U.S. internet advertising revenue alone was $258.6B in 2024 [1177]; a 2–3% levy on large companies' in-scope revenue, net of thresholds and avoidance, raises about $6B a year, growing 6%. High: a 3% rate on a broader base. Low: avoidance and narrow thresholds.|943, 1176, 1177|High (Data H · Model M · Behavior M)|
 |**P19** · Medicare Advantage coding accuracy: minimum adjustment raised from 5.9% to 7% in 2030 and 8% from 2031 (COLT Act Sec. 405)|FY2030 · Mandatory savings|144|**192**|221|CBO's December 2026 option: raising the across-the-board Medicare Advantage adjustment from 5.9% to 8.0% saves $136B over 2027–2036, $126B of it in FY2030–2036 [1283]. Grown 7% a year with Medicare Advantage spending, close to the growth in CBO's own figures. Payments run by calendar year (7% in 2030, 8% from 2031) and fiscal years start in October, so FY2030 counts three quarters of the 2030 step. Insurers' overstated diagnoses pay for much of the coverage bridge. Medicare's guaranteed benefits and cost-sharing limits are unchanged (Sec. 405(b)); CBO expects enrollees, on average, to pay more out of pocket and receive fewer supplemental benefits, while average premiums fall.|1283|Medium (Data L · Model M · Behavior M)|
 |**P23** · Site-neutral Medicare payment for services commonly furnished in physicians' offices, on campus and off; rural hospitals exempt (COLT Act Sec. 406)|FY2030 · Mandatory savings|131|**187**|205|CBO's December 2026 option: site-neutral payment for services commonly furnished in physicians' offices, at on-campus and off-campus hospital outpatient departments, saves $183B over 2027–2036, $159B of it in FY2030–2036 [1283]; MedPAC recommends the same alignment [1284]. Reduced 17% for the exemption of rural, critical access, and sole community hospitals (rural hospitals furnish about 17% of Medicare outpatient encounters [1285]), and 3% because imaging without contrast at off-campus departments has been paid site-neutral since 2027, under a CMS rule CBO's February 2026 baseline predates [1286]. Grown 5% a year, slower than CBO's own figures. Half the reduction in calendar 2030; FY2030 counts three quarters of that half. Patients' coinsurance falls with the payment.|1283, 1284, 1285, 1286|Medium (Data L · Model M · Behavior M)|
-|**COLT** · Corporate income tax rate from 21% to 23% (COLT Act Sec. 304)|FY2030 · Revenue|255|**319**|335|CBO option: each percentage point on the corporate rate raises about $140B over 2026–2035 [944, 946], so two points raise about $280B. Grown with GDP; 60% in FY2030 because the rate starts with tax years after 2029. Low: more profit shifting and interaction with the 2025 law's international rules, which CBO's estimate predates. Fallback at 22%: about half.|944, 946|Medium (Data L · Model M · Behavior M)|
-|**P19** · Public option savings (POHE Act)|FY2033 · Mandatory savings|0|**73**|243|CBO (2013): a public plan saves $158B over ten years [57]. Grown with health costs and cut by 70% because the estimate is old and later CBO work ties savings to payment rates [319]. High: the full updated estimate.|57, 319|Very high (Data H · Model H · Behavior M)|
+|**COLT** · Corporate income tax rate from 21% to 23% (COLT Act Sec. 304)|FY2030 · Revenue|255|**319**|335|CBO's December 2026 option, from JCT: raising the corporate rate two points, to 23%, reduces deficits by $309.8B over 2027–2036 [1283]; its full-year figures run $31.9–33.0B a year in FY2030–2036. The model keeps CBO's earlier per-point estimate, about $140B over 2026–2035 [944, 946], doubled to about $280B and grown with GDP: on a full-year basis about 5% less than the newer figures over FY2030–2036, lower through 2034 and higher from 2035. 60% in FY2030 because the rate starts with tax years after 2029. Low: more profit shifting than JCT assumes. Fallback at 22%: about half.|1283, 944, 946|Medium (Data L · Model M · Behavior M)|
+|**P19** · Public option savings (POHE Act)|FY2033 · Mandatory savings|0|**73**|243|CBO (2013): a public plan saves $158B over ten years [57]. Grown with health costs and cut by 70% because the estimate is old, because later CBO work ties savings to payment rates [319], and because eligibility starts in limited areas and small-business pools (POHE Sec. 102(a)). High: the full updated estimate.|57, 319|Very high (Data H · Model H · Behavior M)|
 |**P73** · Military contractor savings (executive)|Not counted|0|**0**|100|No mechanism is specified and no scorekeeper has estimated it, so nothing is counted. The high case shows $100B to mark the potential.|—|Very high|
 |**Total**||**1,522**|**2,153**|**3,206**||||
 
@@ -2080,33 +2086,33 @@ These proposals have no official score, so each is matched to the closest propos
 
 |Ten-year effect, FY2030–2039|Favorable case|Central case|Conservative case|
 |---|---|---|---|
-|Costs|▲ $2.4T|▲ $3.6T|▲ $5.2T|
+|Costs|▲ $2.5T|▲ $3.9T|▲ $5.6T|
 |Revenue and savings|▼ $3.2T|▼ $2.2T|▼ $1.5T|
 |Pay-as-you-go limit on Phase II family programs|Not binding|▼ $180B|▼ $742B|
-|Effect before interest|▼ $834B|▲ $1.3T|▲ $3.0T|
-|Interest on the change in debt|▼ $110B|▲ $224B|▲ $566B|
-|**Ten-year effect on the deficit**|**▼ $944B**|**▲ $1.5T**|**▲ $3.6T**|
-|Same, FY2027–2036 (CBO's current window)|▼ $467B|▲ $839B|▲ $2.1T|
+|Effect before interest|▼ $669B|▲ $1.6T|▲ $3.4T|
+|Interest on the change in debt|▼ $82B|▲ $276B|▲ $644B|
+|**Ten-year effect on the deficit**|**▼ $751B**|**▲ $1.9T**|**▲ $4.0T**|
+|Same, FY2027–2036 (CBO's current window)|▼ $352B|▲ $1.0T|▲ $2.4T|
 
-*The favorable case takes every cost at its low end and every revenue line at its high end; the conservative case does the reverse. Both are extremes: they require every line to land at the same edge at once. The model's likely range comes from the simulation below. Counting only the lines with an official or independent estimate, the central case is ▲ $1.1T.*
+*The favorable case takes every cost at its low end and every revenue line at its high end; the conservative case does the reverse. Both are extremes: they require every line to land at the same edge at once. The model's likely range comes from the simulation below. Counting only the lines with an official or independent estimate, the central case is ▲ $1.4T.*
 
 ### Year by Year
 
 |Fiscal year|Costs|Revenue and savings|Before interest|Interest|Effect on the deficit|
 |---|---|---|---|---|---|
-|2030|▲ $87B|▼ $32B|▲ $55B|▲ $1B|**▲ $56B**|
-|2031|▲ $137B|▼ $63B|▲ $74B|▲ $4B|**▲ $78B**|
-|2032|▲ $163B|▼ $73B|▲ $90B|▲ $7B|**▲ $97B**|
-|2033|▲ $283B|▼ $168B|▲ $115B|▲ $11B|**▲ $126B**|
-|2034|▲ $400B|▼ $271B|▲ $129B|▲ $16B|**▲ $145B**|
-|2035|▲ $419B|▼ $283B|▲ $136B|▲ $22B|**▲ $158B**|
-|2036|▲ $446B|▼ $296B|▲ $150B|▲ $29B|**▲ $179B**|
-|2037|▲ $475B|▼ $309B|▲ $166B|▲ $36B|**▲ $202B**|
-|2038|▲ $505B|▼ $322B|▲ $183B|▲ $44B|**▲ $228B**|
-|2039|▲ $538B|▼ $336B|▲ $202B|▲ $53B|**▲ $255B**|
-|**Total**|**▲ $3.5T**|**▼ $2.2T**|**▲ $1.3T**|**▲ $224B**|**▲ $1.5T**|
+|2030|▲ $99B|▼ $32B|▲ $68B|▲ $1B|**▲ $69B**|
+|2031|▲ $154B|▼ $63B|▲ $90B|▲ $4B|**▲ $95B**|
+|2032|▲ $179B|▼ $73B|▲ $106B|▲ $8B|**▲ $114B**|
+|2033|▲ $318B|▼ $168B|▲ $149B|▲ $14B|**▲ $163B**|
+|2034|▲ $436B|▼ $271B|▲ $164B|▲ $20B|**▲ $185B**|
+|2035|▲ $456B|▼ $283B|▲ $172B|▲ $28B|**▲ $200B**|
+|2036|▲ $479B|▼ $296B|▲ $184B|▲ $36B|**▲ $220B**|
+|2037|▲ $509B|▼ $309B|▲ $201B|▲ $45B|**▲ $245B**|
+|2038|▲ $533B|▼ $322B|▲ $211B|▲ $54B|**▲ $265B**|
+|2039|▲ $567B|▼ $336B|▲ $231B|▲ $65B|**▲ $296B**|
+|**Total**|**▲ $3.7T**|**▼ $2.2T**|**▲ $1.6T**|**▲ $276B**|**▲ $1.9T**|
 
-Costs are shown after the pay-as-you-go limit. Phase II begins in FY2033, which is why costs and revenue both step up that year. The yearly effect widens through the decade as Indian Health Service funding and the clean-power credits, which have no revenue of their own, phase in.
+Costs are shown after the pay-as-you-go limit. Phase II begins in FY2033, which is why costs and revenue both step up that year. The yearly effect widens through the decade as Indian Health Service funding and wind and solar support, which have no revenue of their own, phase in.
 
 -----
 
@@ -2116,36 +2122,36 @@ Each line has a low, central, and high value, each with its own year-by-year pat
 
 |Simulated ten-year effect, with interest|Amount|
 |---|---|
-|5th percentile — better than 95 of 100 simulated outcomes|▲ $1.1T|
-|10th percentile|▲ $1.2T|
-|Median|▲ $1.6T|
-|Average|▲ $1.6T|
-|90th percentile|▲ $1.9T|
-|95th percentile — worse than 95 of 100 simulated outcomes|▲ $2.0T|
+|5th percentile — better than 95 of 100 simulated outcomes|▲ $1.4T|
+|10th percentile|▲ $1.5T|
+|Median|▲ $1.9T|
+|Average|▲ $1.9T|
+|90th percentile|▲ $2.3T|
+|95th percentile — worse than 95 of 100 simulated outcomes|▲ $2.4T|
 
-The median (▲ $1.6T) sits slightly above the central case (▲ $1.5T) because several lines have more room to cost more than to cost less. Uncertainty ratings follow the UK Office for Budget Responsibility: *Low* means a recent official estimate of nearly the same policy; *Very high* means the design is still open or the line depends on a court or on behavior with little precedent.
+The median (▲ $1.90T) sits slightly above the central case (▲ $1.85T) because several lines have more room to cost more than to cost less. Uncertainty ratings follow the UK Office for Budget Responsibility: *Low* means a recent official estimate of nearly the same policy; *Very high* means the design is still open or the line depends on a court or on behavior with little precedent.
 
 ## What Could Change the Answer
 
-Each row changes one thing and holds everything else at the central case of ▲ $1.5T.
+Each row changes one thing and holds everything else at the central case of ▲ $1.9T.
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Interest rates 0.5 point higher than assumed|▲ $1.6T|▲ $32B|
-|Interest rates 0.5 point lower than assumed|▲ $1.5T|▼ $31B|
-|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $1.6T|▲ $65B|
-|Billionaire tax: annual mark-to-market struck down, fallback applies|▲ $1.5T|About the same|
-|Billionaire tax: upheld in full at a higher rate|▲ $1.4T|▼ $121B|
-|Every uncertain revenue line fails (IRS, loopholes, billionaire tax, digital levy, public option)|▲ $1.8T|▲ $230B|
-|Medicare offsets not enacted|▲ $2.0T|▲ $448B|
-|Corporate rate set at 22% instead of 23%|▲ $1.7T|▲ $190B|
-|Phase II takes effect two years later (FY2035)|▲ $1.5T|▼ $68B|
-|Phase II is never enacted|▲ $1.3T|▼ $246B|
-|Family-program take-up 25% higher|▲ $1.8T|▲ $274B|
-|Family-program take-up 25% lower|▲ $1.2T|▼ $310B|
-|IRS enforcement at the high (deterrence-inclusive) estimate|▲ $1.1T|▼ $381B|
+|Interest rates 0.5 point higher than assumed|▲ $1.9T|▲ $39B|
+|Interest rates 0.5 point lower than assumed|▲ $1.8T|▼ $38B|
+|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $1.9T|▲ $80B|
+|Billionaire tax: annual mark-to-market struck down, fallback applies|▲ $1.9T|About the same|
+|Billionaire tax: upheld in full at a higher rate|▲ $1.7T|▼ $121B|
+|Every uncertain revenue line fails (IRS, loopholes, billionaire tax, digital levy, public option)|▲ $2.1T|▲ $230B|
+|Medicare offsets not enacted|▲ $2.3T|▲ $448B|
+|Corporate rate set at 22% instead of 23%|▲ $2.0T|▲ $190B|
+|Phase II takes effect two years later (FY2035)|▲ $1.7T|▼ $115B|
+|Phase II is never enacted|▲ $1.4T|▼ $409B|
+|Family-program take-up 25% higher|▲ $2.1T|▲ $274B|
+|Family-program take-up 25% lower|▲ $1.5T|▼ $310B|
+|IRS enforcement at the high (deterrence-inclusive) estimate|▲ $1.5T|▼ $381B|
 
-Three results stand out. The Medicare offsets are the largest single protection: without them the agenda would add $2.0 trillion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $1.5 trillion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $32 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
+Three results stand out. The Medicare offsets are the largest single protection: without them the agenda would add $2.3 trillion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $1.9 trillion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $39 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
 
 ### Stress Tests of the Model Itself
 
@@ -2153,36 +2159,36 @@ The tests above change one policy line at a time. These change the model's own a
 
 |How the simulation links the lines|10th percentile|Median|90th percentile|
 |---|---|---|---|
-|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $1.20T|▲ $1.57T|▲ $1.92T|
-|No links: every line varies on its own|▲ $1.24T|▲ $1.57T|▲ $1.91T|
-|Stronger links: 0.9 within the same two groups|▲ $1.16T|▲ $1.57T|▲ $1.93T|
-|One shared factor (0.5): every cost moves with it and every revenue line against it, in either direction|▲ $636B|▲ $1.57T|▲ $2.38T|
-|The same shared factor held in its bad direction: costs up and revenue down together|▲ $1.58T|▲ $2.01T|▲ $2.59T|
-|Two factors: every cost linked at 0.5 through one, every revenue line at 0.5 through another|▲ $905B|▲ $1.57T|▲ $2.21T|
-|The links as used above, with heavier tails: lines more likely to reach their extremes together (a t-copula, 4 degrees of freedom)|▲ $1.21T|▲ $1.57T|▲ $1.91T|
-|Wider ranges: every line's low and high half again as far from its central value|▲ $960B|▲ $1.56T|▲ $2.10T|
-|One court ruling decides the loophole closures (P4) and the billionaire income tax (P5): each at its low case if the ruling goes against it and its high case if for it, weighted to keep its central value|▲ $1.13T|▲ $1.53T|▲ $1.90T|
+|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $1.52T|▲ $1.90T|▲ $2.25T|
+|No links: every line varies on its own|▲ $1.57T|▲ $1.90T|▲ $2.24T|
+|Stronger links: 0.9 within the same two groups|▲ $1.49T|▲ $1.90T|▲ $2.26T|
+|One shared factor (0.5): every cost moves with it and every revenue line against it, in either direction|▲ $915B|▲ $1.90T|▲ $2.76T|
+|The same shared factor held in its bad direction: costs up and revenue down together|▲ $1.92T|▲ $2.37T|▲ $2.98T|
+|Two factors: every cost linked at 0.5 through one, every revenue line at 0.5 through another|▲ $1.19T|▲ $1.90T|▲ $2.59T|
+|The links as used above, with heavier tails: lines more likely to reach their extremes together (a t-copula, 4 degrees of freedom)|▲ $1.54T|▲ $1.90T|▲ $2.24T|
+|Wider ranges: every line's low and high half again as far from its central value|▲ $1.30T|▲ $1.90T|▲ $2.44T|
+|One court ruling decides the loophole closures (P4) and the billionaire income tax (P5): each at its low case if the ruling goes against it and its high case if for it, weighted to keep its central value|▲ $1.46T|▲ $1.86T|▲ $2.23T|
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Every revenue and savings line comes in 10% below its central estimate|▲ $1.7T|▲ $173B|
-|Every revenue and savings line comes in 20% below its central estimate|▲ $1.9T|▲ $345B|
-|Every cost line comes in 20% above its central estimate|▲ $2.2T|▲ $650B|
-|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $1.6T|▲ $98B|
-|Revenue 20% short and interest at 5.4%, together|▲ $2.0T|▲ $464B|
+|Every revenue and savings line comes in 10% below its central estimate|▲ $2.0T|▲ $173B|
+|Every revenue and savings line comes in 20% below its central estimate|▲ $2.2T|▲ $345B|
+|Every cost line comes in 20% above its central estimate|▲ $2.6T|▲ $716B|
+|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $2.0T|▲ $121B|
+|Revenue 20% short and interest at 5.4%, together|▲ $2.3T|▲ $487B|
 
 |If growth is one point lower or higher…|Ten-year effect, with interest|Change|
 |---|---|---|
-|The economy, 4% a year: IRS collections, the corporate rate's revenue and the wage floor's cost|▲ $1.5T or ▲ $1.5T|▲ $11B or ▼ $11B|
-|Wages, 4% a year: paid leave, whose premium is set to cover its benefits|▲ $1.5T or ▲ $1.5T|no change|
-|Health costs, 5% a year: the coverage bridge, Indian Health Service funding and the public option's savings|▲ $1.5T or ▲ $1.6T|▼ $53B or ▲ $56B|
-|Childcare costs, 4.5% a year: the childcare credit and its expansion|▲ $1.5T or ▲ $1.6T|▼ $33B or ▲ $36B|
-|Wealth and capital income, 4% a year: the loophole closures and the billionaire income tax|▲ $1.5T or ▲ $1.5T|no change|
-|Construction costs, 8% a year: the wind and solar credits|▲ $1.5T or ▲ $1.5T|▼ $15B or ▲ $15B|
-|Every growth assumption one point in its costlier direction at once|▲ $1.6T|▲ $118B|
+|The economy, 4% a year: IRS collections, the corporate rate's revenue and the wage floor's cost|▲ $1.9T or ▲ $1.8T|▲ $11B or ▼ $11B|
+|Wages, 4% a year: the credit for workers without children, and paid leave, whose premium is set to cover its benefits|▲ $1.8T or ▲ $1.9T|▼ $14B or ▲ $15B|
+|Health costs, 5% a year: the coverage bridge, Indian Health Service funding and the public option's savings|▲ $1.8T or ▲ $1.9T|▼ $53B or ▲ $56B|
+|Childcare costs, 4.5% a year: the childcare credit and its expansion|▲ $1.8T or ▲ $1.9T|▼ $33B or ▲ $36B|
+|Wealth and capital income, 4% a year: the loophole closures and the billionaire income tax|▲ $1.9T or ▲ $1.9T|no change|
+|Construction costs, 8% a year: wind and solar support|▲ $1.8T or ▲ $1.9T|▼ $15B or ▲ $15B|
+|Every growth assumption one point in its costlier direction at once|▲ $2.0T|▲ $133B|
 
-How the lines are linked moves the edges of the model's likely range, not its center: the median stays near ▲ $1.6T in every linking structure. With no links the range narrows to ▲ $1.2T to ▲ $1.9T; with one shared factor, which can run either way, it widens to ▲ $636B to ▲ $2.4T. Held in its bad direction, that factor puts the median at ▲ $2.0T and the 90th percentile at ▲ $2.6T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $650 billion. A 20% revenue shortfall removes about $431 billion of revenue but adds $345 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $2.6T (the 90th percentile with every cost high and every revenue line short together), is below the 2025 tax law's cost in either window.
-The other structures tell the same story. Linking every cost through one factor and every revenue line through another gives ▲ $905B to ▲ $2.2T; heavier joint tails give ▲ $1.2T to ▲ $1.9T; ranges half again as wide give ▲ $960B to ▲ $2.1T; and a single court ruling that decides both the loophole closures and the billionaire income tax gives ▲ $1.1T to ▲ $1.9T. Growth matters less: the largest single effect, health costs growing a point faster, adds $56B. Faster or slower growth of wealth changes nothing, because the family programs gated on that revenue spend exactly what it brings in (FSW Act Sec. 5), and wage growth moves paid leave's premium and benefits together. Every growth assumption one point in its costlier direction at once gives ▲ $1.6T.
+How the lines are linked moves the edges of the model's likely range, not its center: the median stays near ▲ $1.9T in every linking structure. With no links the range narrows to ▲ $1.6T to ▲ $2.2T; with one shared factor, which can run either way, it widens to ▲ $915B to ▲ $2.8T. Held in its bad direction, that factor puts the median at ▲ $2.4T and the 90th percentile at ▲ $3.0T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $716 billion. A 20% revenue shortfall removes about $431 billion of revenue but adds $345 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $3.0T (the 90th percentile with every cost high and every revenue line short together), is below the 2025 tax law's cost in either window.
+The other structures tell the same story. Linking every cost through one factor and every revenue line through another gives ▲ $1.2T to ▲ $2.6T; heavier joint tails give ▲ $1.5T to ▲ $2.2T; ranges half again as wide give ▲ $1.3T to ▲ $2.4T; and a single court ruling that decides both the loophole closures and the billionaire income tax gives ▲ $1.5T to ▲ $2.2T. Growth matters less: the largest single effect, health costs growing a point faster, adds $56B. Faster or slower growth of wealth changes nothing, because the family programs gated on that revenue spend exactly what it brings in (FSW Act Sec. 5), and wage growth moves paid leave's premium and benefits together, so it changes the total only through the credit for workers without children, by $14 billion or $15 billion. Every growth assumption one point in its costlier direction at once gives ▲ $2.0T.
 
 -----
 
@@ -2190,14 +2196,14 @@ The other structures tell the same story. Linking every cost through one factor 
 
 S-6 applies the payroll tax to earnings above $250,000. CBO estimates a policy of this kind at $1,426.8 billion over 2025–2034 [Source 811]; shifted to the agenda's window, it raises about **$1.8 trillion** over FY2030–2039. The Social Security Chief Actuary estimates it closes about 57% of the program's 75-year gap [Source 810]. CRFB, using CBO's projections, put the same policy at about $1.6 trillion over FY2026–2035, closing about 70% of the 75-year shortfall [Source 1019]; the shortfall has since grown, from 3.82% to 4.42% of taxable payroll in the 2026 Trustees Report [Source 936].
 
-The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $630B instead of ▲ $1.5T.
+The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $301B instead of ▲ $1.9T.
 
 ## Comparison with Other Agendas
 
 |Agenda|Who estimated it|Window|Effect with interest|Range|
 |---|---|---|---|---|
-|This agenda|This review|FY2030–2039|▲ $1.5T|▲ $1.2T to ▲ $1.9T likely; ▼ $944B to ▲ $3.6T at the extremes|
-|This agenda, CBO's current window|This review|FY2027–2036|▲ $839B|—|
+|This agenda|This review|FY2030–2039|▲ $1.9T|▲ $1.5T to ▲ $2.3T likely; ▼ $751B to ▲ $4.0T at the extremes|
+|This agenda, CBO's current window|This review|FY2027–2036|▲ $1.0T|—|
 |Public Law 119-21 (enacted 2025)|CBO|FY2025–2034|▲ $4.1T|▲ $3.4T before interest; ▲ $5.0T if its temporary provisions are extended [Sources 804, 805]|
 |Public Law 119-21, moved into this agenda's window|This review, from CBO's estimate|FY2030–2039|▲ $5.0T|▲ $4.0T to ▲ $6.3T at the extremes|
 |2024 Democratic campaign plan (Harris–Walz)|CRFB|FY2026–2035|▲ $3.95T|▲ $0.3T to ▲ $8.3T [Source 929]|
@@ -2228,7 +2234,7 @@ Several bills name the same revenue as a funding source. The rule is simple: wit
 
 ## What the Small-Items Allowance Covers
 
-These items are too small or too open to estimate one by one. Each is likely under $1 billion a year; together they are carried as an allowance of $4 billion a year (range $2–12 billion). The figures are orders of magnitude, not estimates.
+These items are too small or too open to estimate one by one. Each is likely under $1 billion a year; together they are carried as an allowance of $5.5 billion a year (range $3–15 billion). The figures are orders of magnitude, not estimates.
 
 |Item|Proposal or vehicle|Likely size|
 |---|---|---|
@@ -2240,6 +2246,11 @@ These items are too small or too open to estimate one by one. Each is likely und
 |Agricultural electrification grants|P79 · executive|$0.2–0.5B a year|
 |Pentagon audit, FDA reform study, MMIW cold-case office|P72, P84, P113|Under $0.3B a year together|
 |Standalone vehicles S-1, S-2, S-3 (beyond P14), S-5|P22, P32, P14, P60|Under $0.3B a year together|
+|Postal Service network modernization and budget restoration|P67 · IIC Sec. 302(b)–(c)|$0.3–1B a year|
+|Second-chance grants: record sealing, reentry employment, prison programming, and State earned-time and pretrial grants|P96, P97, P99 · SCPS Secs. 102, 103, 201, 202, 403|$0.3–1B a year together|
+|National Infrastructure Corps for separating service members|P74 · FSW Title VI|$0.1–0.5B a year|
+|Federally financed extra weeks of unemployment benefits during training|P54 · FSW Sec. 201(d)|$0.2–1B a year; more in a recession|
+|Local news employment credit|P28 · COLT Sec. 601|$0.2–0.5B a year|
 |NASA and Space Force expansion (Phase II)|P70 · NDAA|Open; drives the high end of the range|
 
 ## Proposals Not Yet Scored
@@ -2253,36 +2264,37 @@ These proposals have budget effects but cannot yet be estimated responsibly, usu
 |P6 · AI sovereign wealth fund (AIPE Act)|II|Open|A scoring convention for equity holdings (cash or fair-value basis); returns are credited under AIPE Sec. 7.|
 |P11 · Debt-equity tax parity|II|Revenue-raising; counted at zero until scored|A Joint Committee on Taxation estimate of restoring the stricter interest limit (BWDS Title IV).|
 |P7 · Benefit-threshold indexing (ECFA Sec. 103)|I|▲ Small to moderate cost|OMB's list of unindexed thresholds; most large programs are already indexed.|
-|P61 · Transmission and loan authority|I|▲ Cost|Loan volumes, scored on a credit-reform basis.|
+|P61 · Loan authority (IIC Sec. 102(b))|I|▲ Cost|Loan volumes, scored on a credit-reform basis. The grid fund (Sec. 101) and the grants for firm clean power and transmission (Sec. 102(e)) are counted in the ledger.|
 |P10, P12 · Technology prizes and industrial commons|I|▲ Cost, set by appropriation|The appropriated amounts.|
 |P88 · State disaster trust accounts|II|Restructures existing aid|FEMA reform estimates.|
 |P108 · Underbanked access pilot|II|▲ Small|Postal Service Inspector General analyses.|
 |P9 · SAFE Banking|I|Small|Effect of bank access on reported income.|
 
-Proposals that work mainly as rules rather than spending — antitrust, fair pricing, lending, data rights, zoning, permitting, workforce, second-chance, and governance titles — carry administrative costs (likely under $5 billion per decade each) or costs that fall on the regulated parties, not the budget. CBO counts those separately as mandates; the paid sick leave standard is an example, costing employers tens of billions of dollars a year but the budget about $0.1 billion [Source 928].
+Proposals that work mainly as rules rather than spending — antitrust, fair pricing, lending, data rights, zoning, permitting, workforce, second-chance, and governance titles — carry administrative costs (likely under $5 billion per decade each) or costs that fall on the regulated parties, not the budget. CBO counts those separately as mandates; the paid sick leave standard is an example, costing employers tens of billions of dollars a year but the budget about $0.1 billion [Source 928]. Where those bills carry grant programs, as the housing and second-chance bills do, the grants are counted above.
 
 ## Long-Run Commitments Outside the Ten-Year Window
 
 |Proposal|Long-run fiscal profile|Source|
 |---|---|---|
 |P19 · Universal coverage (Phase III)|Upper bound if enrollment becomes universal: federal cost of $32.6–38.8 trillion over a ten-year period in 2020-era estimates of single-payer designs, largely replacing private premiums and out-of-pocket spending; national health expenditure ranges from $0.7 trillion lower to $0.3 trillion higher in 2030 depending on provider payment rates. This agenda's design, a Fund beside private and employer plans paid for by a healthcare contribution on all wages at a rate Congress sets (UCT Sec. 303), has no cost estimate yet. It is to be estimated before Congress sets the commencement date, including everyone who may join from that date (UCT Sec. 101), the payer order and State contributions (Sec. 102), the credits, employer transition payments, and corporate surtax (Secs. 101(e), 303, 305), and vision, hearing, and dental care (Sec. 201(f)), and tested against the financing cases listed under Open Drafting Before Introduction (Part VII). Each readiness report must also carry the CMS Chief Actuary's 30-year projection, including the case where Congress never answers a financing warning (Sec. 401(a)(5)).|CBO (2020); Urban Institute (2019); Mercatus Center (2018) [Sources 817, 818, 819]|
+|P56 · Employer training credit (FSW Act Title IV)|Takes its first claims only when the Federal Healthcare Fund begins coverage under the UCT Act (FSW Sec. 401(g)), after the window; no cost estimate yet, and CBO should score it from that date.|—|
 |P21 · Social Security Modernization (first stage in S-6, before 2032)|Financed in its own trust-fund ledger: about $1.8 trillion over FY2030–2039, closing about 57% of the 75-year gap.|CBO budget options, Dec. 2024 (Option 62); Social Security Chief Actuary (Sept. 2026) [Sources 811, 810]|
 |P68 · National High-Speed Rail Network (Phase III)|Not yet estimated; to be scored against corridor-level engineering estimates before Phase III.|—|
-|The agenda as a whole|The yearly effect reaches about $255 billion in 2039 (about 0.5% of GDP) and is still rising. It grows because costs that phase in over the decade outpace the agenda's revenue, the largest being Indian Health Service full funding (about $116 billion a year by 2039) and the clean-power credits (about $40 billion), neither with revenue of its own, and because interest on the added debt compounds. The pay-as-you-go rule holds only the Phase II family programs to their revenue. Neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, and the agenda does not yet say how the growth stops after 2039 (Part VII).|This review|
+|The agenda as a whole|The yearly effect reaches about $296 billion in 2039 (about 0.6% of GDP) and is still rising. It grows because costs that phase in over the decade outpace the agenda's revenue, the largest being Indian Health Service full funding (about $116 billion a year by 2039) and wind and solar support (about $40 billion), neither with revenue of its own, and because interest on the added debt compounds. The pay-as-you-go rule holds only the Phase II family programs to their revenue. Neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, and the agenda does not yet say how the growth stops after 2039 (Part VII).|This review|
 
 ### The Thirty-Year Projection, FY2030–2059
 
-This is a projection, not an estimate. FY2030–2039 is the model's estimate above, unchanged. From 2040 every line is carried forward from its 2039 level with no new policy, at long-run rates: the economy grows 3.8% a year and new debt pays 4% interest, CBO's long-run averages [Source 1287]. Revenue and savings lines grow no faster than the economy, among them the IRS enforcement revenue, whose funding is permanent (COLT Sec. 103(a)); the paid-leave contribution matches its benefits, as the law sets it; cost lines keep their own growth rates, except the clean-power credits, which grow with the economy once the build-out decade ends and stop for projects begun after 2045 (IIC Sec. 103(c)), the line falling to zero over the next 10 years as support already committed runs out; appropriations are renewed at a constant share of GDP; amounts fixed in law stay fixed; and lines that end within the window stay ended. Universal coverage (Phase III) and high-speed rail are not in it: neither has an estimate, and Phase III would replace the coverage bridge carried here.
+This is a projection, not an estimate. FY2030–2039 is the model's estimate above, unchanged. From 2040 every line is carried forward from its 2039 level with no new policy, at long-run rates: the economy grows 3.8% a year and new debt pays 4% interest, CBO's long-run averages [Source 1287]. Revenue and savings lines grow no faster than the economy, among them the IRS enforcement revenue, whose funding is permanent (COLT Sec. 103(a)); the paid-leave contribution matches its benefits, as the law sets it; cost lines keep their own growth rates, except wind and solar support, which grows with the economy once the build-out decade ends and stops for projects begun after 2045 (IIC Sec. 103(c)), the line falling to zero over the next 10 years as support already committed runs out; appropriations are renewed at a constant share of GDP; amounts fixed in law stay fixed; and lines that end within the window stay ended. Universal coverage (Phase III) and high-speed rail are not in it: neither has an estimate, and Phase III would replace the coverage bridge carried here.
 
 |Fiscal year|Effect before interest|Interest|Yearly effect|Share of GDP|The model's likely range|Added debt, points of GDP|The model's likely range|
 |---|---|---|---|---|---|---|---|
-|2039|▲ $202B|▲ $53B|▲ $255B|0.50%|0.37% to 0.58%|3.0|2.4 to 3.8|
-|2044|▲ $255B|▲ $116B|▲ $371B|0.61%|0.45% to 0.71%|5.1|3.9 to 6.1|
-|2049|▲ $300B|▲ $201B|▲ $502B|0.68%|0.48% to 0.81%|7.3|5.5 to 8.6|
-|2054|▲ $348B|▲ $315B|▲ $663B|0.74%|0.49% to 0.92%|9.4|6.8 to 11.2|
-|2059|▲ $438B|▲ $467B|▲ $904B|0.84%|0.52% to 1.08%|11.5|8.1 to 13.9|
+|2039|▲ $231B|▲ $65B|▲ $296B|0.58%|0.45% to 0.66%|3.6|3.0 to 4.4|
+|2044|▲ $290B|▲ $137B|▲ $427B|0.70%|0.53% to 0.80%|6.1|4.9 to 7.1|
+|2049|▲ $342B|▲ $235B|▲ $577B|0.78%|0.57% to 0.92%|8.5|6.7 to 9.9|
+|2054|▲ $398B|▲ $366B|▲ $764B|0.86%|0.59% to 1.05%|10.9|8.3 to 12.8|
+|2059|▲ $498B|▲ $541B|▲ $1.0T|0.97%|0.63% to 1.22%|13.4|9.8 to 15.9|
 
-Carried forward with no new policy, the effect comes to about $3.9 trillion in FY2040–2049 and $7.0 trillion in FY2050–2059, interest included: $12.3 trillion over the thirty years (the model's likely range $8.6 trillion to $15.0 trillion). The yearly effect rises from 0.5% of GDP in 2039 to 0.8% in 2059, and the added debt reaches about 11.5 points of GDP. Nearly all of that growth is interest on the added debt: interest is 21% of the yearly effect in 2039 and 52% in 2059. The effect before interest holds near 0.4% of GDP: Indian Health Service funding and the coverage bridge, which grow with health costs, and the childcare credit grow faster than the economy, while the clean-power credits wind down after 2045, so spending moves only from 1.06% of GDP in 2039 to 1.07% in 2059, and revenue keeps its share, 0.66%. The Phase II childcare expansion and children's accounts add nothing here: the pay-as-you-go limit holds them to their revenue. For scale, CBO projects debt held by the public at 175% of GDP in 2056 under current law [Source 1287].
+Carried forward with no new policy, the effect comes to about $4.4 trillion in FY2040–2049 and $8.0 trillion in FY2050–2059, interest included: $14.3 trillion over the thirty years (the model's likely range $10.5 trillion to $17.1 trillion). The yearly effect rises from 0.6% of GDP in 2039 to 1.0% in 2059, and the added debt reaches about 13.4 points of GDP. Nearly all of that growth is interest on the added debt: interest is 22% of the yearly effect in 2039 and 52% in 2059. The effect before interest holds near 0.5% of GDP: Indian Health Service funding and the coverage bridge, which grow with health costs, and the childcare credit grow faster than the economy, while wind and solar support winds down after 2045, so spending moves only from 1.11% of GDP in 2039 to 1.13% in 2059, and revenue keeps its share, 0.66%. The Phase II childcare expansion and children's accounts add nothing here: the pay-as-you-go limit holds them to their revenue. For scale, CBO projects debt held by the public at 175% of GDP in 2056 under current law [Source 1287].
 
 How each part is paid for in the twenty years after the window, FY2040–2059:
 
@@ -2292,25 +2304,25 @@ How each part is paid for in the twenty years after the window, FY2040–2059:
 |Phase II childcare expansion and children's accounts (P15, P16)|$4.2 trillion sought, $3.5 trillion paid|Paced by their own revenue, the billionaire income tax, loophole closures and digital levy (FSW Act Sec. 5). That revenue covers 80% of their designed cost in 2039 and 84% in 2059, so about $725 billion of their cost goes unpaid in these years unless Congress adds revenue.|
 |Coverage bridge (P19)|$1.8 trillion|Offset in its own bill by the two Medicare payment changes: 90% in the 2030s, 91% in the 2040s and 81% in the 2050s, because the savings are held to the economy's growth here.|
 |The childcare credit's first stage, teacher salary grants and apprenticeships (P15, P58, P13)|$2.0 trillion|Offset in their own bill (COLT Titles II and V) by the corporate rate and high-income enforcement: 88% in the 2030s, 88% in the 2040s and 84% in the 2050s, as the credit grows with childcare costs, faster than the economy.|
-|Programs on general revenue: Indian Health Service funding, the clean-power credits (projects begun through 2045), the wage floor and rural health|$5.0 trillion|No dedicated revenue.|
-|Annual appropriations (12 lines)|$1.1 trillion|New appropriations each year; carried here at a constant share of GDP.|
+|Programs on general revenue: Indian Health Service funding, the credit for workers without children, the wage floor and rural health|$5.1 trillion|No dedicated revenue.|
+|Annual appropriations (14 lines, wind and solar support among them)|$1.8 trillion|New appropriations each year; carried here at a constant share of GDP, except wind and solar support, which winds down after 2045.|
 |The public option's savings (P19)|▼ $390 billion|Permanent law; counted as general revenue.|
-|Air traffic control and the Truth and Healing Commission|—|End within the window.|
+|Air traffic control and airport grants, the grid fund and the grants for firm clean power, housing supply grants, the firearm buyback and the Truth and Healing Commission|—|End within the window.|
 |Social Security above $250,000 (S-6)|$6.9 trillion into the trust funds|Its own ledger; never counted here.|
 
 |If, from 2040 on…|Yearly effect, 2049|Yearly effect, 2059|Added debt in 2059, points of GDP|Thirty-year effect|
 |---|---|---|---|---|
-|Nothing else changes (the central projection)|0.68% of GDP|0.84% of GDP|11.5|▲ $12.3T|
-|Health costs grow 1 point faster|0.72% of GDP|0.96% of GDP|12.4|▲ $13.3T|
-|Interest is 1 point higher (CBO's higher-rate scenario reaches a full point)|0.77% of GDP|1.02% of GDP|13.0|▲ $14.0T|
-|Every revenue and savings line grows 1 point slower|0.71% of GDP|0.90% of GDP|12.0|▲ $12.9T|
-|Every line keeps its own ten-year growth rate|0.64% of GDP|0.69% of GDP|10.5|▲ $11.2T|
-|Appropriations stay at their 2039 amounts in dollars|0.64% of GDP|0.77% of GDP|10.9|▲ $11.7T|
-|Health costs, interest and revenue all go the adverse way at once|0.84% of GDP|1.21% of GDP|14.5|▲ $15.5T|
+|Nothing else changes (the central projection)|0.78% of GDP|0.97% of GDP|13.4|▲ $14.3T|
+|Health costs grow 1 point faster|0.83% of GDP|1.09% of GDP|14.2|▲ $15.2T|
+|Interest is 1 point higher (CBO's higher-rate scenario reaches a full point)|0.89% of GDP|1.17% of GDP|15.1|▲ $16.2T|
+|Every revenue and savings line grows 1 point slower|0.81% of GDP|1.03% of GDP|13.8|▲ $14.8T|
+|Every line keeps its own ten-year growth rate|0.74% of GDP|0.81% of GDP|12.3|▲ $13.2T|
+|Appropriations stay at their 2039 amounts in dollars|0.72% of GDP|0.88% of GDP|12.5|▲ $13.4T|
+|Health costs, interest and revenue all go the adverse way at once|0.96% of GDP|1.37% of GDP|16.6|▲ $17.8T|
 
 The model's likely ranges come from the simulation: each of its 20,000 draws keeps its ten-year draw and adds, from 2040, a lasting drift in the growth of each group of lines (one standard deviation of 1 point for health costs, 0.75 for childcare and for revenue, 0.5 for other spending) and in the interest rate (0.75 point). Those spreads are this agenda's judgments, and the range widens every year: a thirty-year projection is far less certain than a ten-year estimate.
 
-What it would take to stop the growth: with interest and growth rates this close, the added debt stops rising as a share of GDP only when the yearly effect before interest is about zero, so closing it would take about 0.4% of GDP a year from 2039 on, in new revenue or savings. No lever in the bills does that yet: AIPE Fund returns go by law to the healthcare reserve, the Social Security trust funds and the children's accounts (AIPE Sec. 7), and added Phase II revenue would first fill the Phase II programs' own shortfall (FSW Sec. 5), so neither reaches the general fund (Part VII).
+What it would take to stop the growth: with interest and growth rates this close, the added debt stops rising as a share of GDP only when the yearly effect before interest is about zero, so closing it would take about 0.5% of GDP a year from 2039 on, in new revenue or savings. No lever in the bills does that yet: AIPE Fund returns go by law to the healthcare reserve, the Social Security trust funds and the children's accounts (AIPE Sec. 7), and added Phase II revenue would first fill the Phase II programs' own shortfall (FSW Sec. 5), so neither reaches the general fund (Part VII).
 
 ### Universal Coverage: The Contribution Beside the People It Would Cover
 
@@ -2342,9 +2354,9 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 ## Five Conclusions
 
-1. **Its scored first two phases cost less than recent choices.** Their central effect is ▲ $1.5T over ten years with interest. The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. Even with every line at its worst at once they would add $3.6 trillion, still below either figure; the proposals not yet scored are outside the totals.
-2. **It is not deficit-neutral, and the gap grows.** The yearly effect reaches about $255 billion by 2039. Four provisions keep it in check without cutting a guaranteed benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, and a pay-as-you-go limit on the Phase II family programs — but what would stop the growth after 2039 is not yet written: AIPE Fund returns go by law to the healthcare reserve, Social Security and the children's accounts, not the general fund (Part VII).
-3. **The revenue side is the largest uncertainty, stated rather than hidden.** The billionaire income tax is counted at a risk-weighted value; if its annual inclusion is struck down and only the bill's fallback survives, the agenda adds $1.5 trillion. If every uncertain revenue line fails, it adds $1.8 trillion.
+1. **Its scored first two phases cost less than recent choices.** Their central effect is ▲ $1.9T over ten years with interest. The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. Even with every line at its worst at once they would add $4.0 trillion, still below either figure; the proposals not yet scored are outside the totals.
+2. **It is not deficit-neutral, and the gap grows.** The yearly effect reaches about $296 billion by 2039. Four provisions keep it in check without cutting a guaranteed benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, and a pay-as-you-go limit on the Phase II family programs — but what would stop the growth after 2039 is not yet written: AIPE Fund returns go by law to the healthcare reserve, Social Security and the children's accounts, not the general fund (Part VII).
+3. **The revenue side is the largest uncertainty, stated rather than hidden.** The billionaire income tax is counted at a risk-weighted value; if its annual inclusion is struck down and only the bill's fallback survives, the agenda adds $1.9 trillion. If every uncertain revenue line fails, it adds $2.1 trillion.
 4. **Interest rates now matter more than any single proposal.** Rates 0.5 point above CBO's path add $1.9 trillion to the nation's deficits through 2036. That makes the revenue-first sequence a fiscal requirement, not a preference.
 5. **Social Security is financed in its own ledger.** Applying the payroll tax to earnings above $250,000 closes about 57% of the long-range gap [Source 810]; it is never used to offset general spending.
 
@@ -2352,7 +2364,7 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 |Dimension|This Agenda|Project 2025|
 |---|---|---|
-|Legislative development|Sixteen bills and five drafted standalone vehicles, with one sequencing map. Not ready to introduce: 339 amounts, rates, thresholds, and dates remain [TBD], and no lawyer has reviewed the bills.|A policy book of recommendations, Mandate for Leadership, nearly 900 pages, rather than bill text [Source 1183]; much of its fiscal program was enacted in Public Law 119-21.|
+|Legislative development|Sixteen bills and five drafted standalone vehicles, with one sequencing map. Not ready to introduce: 342 amounts, rates, thresholds, and dates remain [TBD], and no lawyer has reviewed the bills.|A policy book of recommendations, Mandate for Leadership, nearly 900 pages, rather than bill text [Source 1183]; much of its fiscal program was enacted in Public Law 119-21.|
 |Executive readiness|Position profiles and a selection method written; no vetted-personnel database yet.|A personnel database, training for candidates, and a playbook for the first 180 days, built alongside the policy book [Source 1183].|
 |Durability of what is enacted|Its main programs are written as statutes, which only a later Act of Congress can repeal; untested, since none has been enacted.|Carried out largely by executive action, which a later administration can reverse, and in Public Law 119-21, which only Congress can.|
 |Fiscal transparency|A line-item ledger built to scorekeeper rules and a published model anyone can rerun; not scored by CBO or JCT, and a few proposals are not yet scored.|No overall cost estimate; Public Law 119-21 adds about $4.1 trillion to deficits over FY2025–2034, interest included, by CBO's count [Source 805].|
@@ -2361,7 +2373,7 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 ## Working Values for Amounts the Bills Leave Open
 
-The bills mark 339 amounts, rates, thresholds, and dates as [TBD]. Some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT (Part VII). About fifteen of them drive the numbers in this Part. The values below are the ones this review assumes, so the bills and the ledger describe the same policy. Counsel and CBO may change any of them; if they do, the inputs file changes and every table is rebuilt.
+The bills mark 342 amounts, rates, thresholds, and dates as [TBD]. Some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT (Part VII). About twenty of them drive the numbers in this Part. The values below are the ones this review assumes, so the bills and the ledger describe the same policy. Counsel and CBO may change any of them; if they do, the inputs file changes and every table is rebuilt.
 
 |Bill and section|Open amount|Working value used in this Part|Basis|
 |---|---|---|---|
@@ -2373,13 +2385,18 @@ The bills mark 339 amounts, rates, thresholds, and dates as [TBD]. Some are poli
 |COLT Act Sec. 502|Teacher salary floor and grants|$60,000 floor; grants reaching $15 billion a year by FY2032|Gap-filling grants only; see the ledger note|
 |ECFA Sec. 101|Starting wage floor|$17 an hour, reached over four years, then indexed|The level CBO scored in 2023 [Source 816]|
 |FSW Act Sec. 101|Near-universal childcare expansion|7% cap extended to nearly all families, as in the 2021 design|The other half of the CBO-based cost|
+|FSW Act Sec. 301|EITC for workers without children|The 2021 American Rescue Plan Act expansion, made permanent, from tax year 2032|JCT's estimate of that design [Source 1288]|
 |FSW Act Sec. 501|Children's account contributions|Up to $2,000 a year at or below the poverty line, phasing to zero at 500% of poverty|Booker-scale design [Source 942]|
 |WFA Sec. 202|Paid leave weeks and benefit|12 weeks; replacement rate and weekly cap set so total benefits match the FAMILY Act design (two-thirds of wages up to $4,000 a month, indexed to wages)|CBO's FAMILY Act estimate [Sources 815, 1044]|
 |WFA Sec. 203|Reserve and rate ceiling|Six months of benefits in reserve; contribution ceiling of 1% of wages|Covers the program with a margin|
 |BWDS Act Sec. 101|Digital services levy|3% on U.S. digital revenue of companies with more than $1 billion in global revenue and $50 million in U.S. digital revenue|Scaled from the UK and French levies and the U.S. digital advertising market [Sources 943, 1177]|
 |BWDS Act Sec. 201(e)|Rate above the capital gains rate|None in the central case; up to the ordinary income rate in the high case|The design JCT scored [Source 930]|
-|IIC Act Titles III, V, VI|Air traffic control, water, and preparedness funding|$30 billion over five years; $9.8 billion a year; $1 billion a year|See the ledger notes [Source 823]|
+|IIC Act Secs. 101(b), 102(e)|Grid modernization fund; grants for firm clean power and transmission|$2.1 billion and $1 billion a year, FY2030–2037|The pace of DOE's grid resilience grants [Source 1290]|
+|IIC Act Titles III, V, VI|Air traffic control and airport grants, water, and preparedness funding|$30 billion over five years for air traffic control and $4 billion a year in airport grants through FY2035; $9.8 billion a year; $1 billion a year|See the ledger notes [Sources 823, 1291, 1292]|
+|HCI Act Secs. 101(g), 201(f), 301(h), 406(d)|Housing grants and loan guarantees|$25 billion in all over FY2031–2037|The House-passed Build Back Better Act's HOME amount, including its Housing Trust Fund share [Source 1289]|
 |TSTR Act Title I|Indian Health Service funding|Set in tribal consultation; the ledger's even phase-in to the workgroup's figure is illustrative only|[Source 827]|
+|S-3 Sec. 4|Years of the CDC and NIH restoration|Each year from FY2030; NIH at its FY2019 program level, adjusted by the CPI-U|[Sources 1293, 1294]|
+|NFSA Sec. 302(d)|Voluntary buyback authorization|$1 billion a year for the five fiscal years after enactment, FY2033–2037|A cap, counted in full|
 
 ## Reproducing These Numbers
 
@@ -2396,7 +2413,7 @@ Every figure in this Part is produced by the ARA Fiscal Model. Its files are att
 |Simulation|Triangular distribution per line over (low, central, high), each draw's yearly path interpolated between the line's low, central and high paths; revenue lines that depend on enforcement and courts correlated at 0.6, family take-up lines at 0.5 (Gaussian copula on the underlying normal draws); 20,000 draws, fixed seed 2028|
 |Stress tests|Links: none; 0.9 within the two groups; one shared factor at 0.5 that moves costs and revenue lines in opposite directions, either way; and that factor held in its bad direction. Each line's own draws are unchanged. Shortfalls: every revenue and savings line × 0.9 or × 0.8 (the paid-leave contribution included, although WFA Sec. 203 would reset its rate); every cost line × 1.2. Interest: the assumed rate + 1.5 points|
 |GDP for debt ratios|About $45 trillion in 2036, implied by CBO's higher-rate scenario ($1.9 trillion of added debt equals 4.2 points of GDP) [Source 922], grown 4% a year after 2036|
-|Data vintages|CBO outlook, February 2026 · CBO tariff update, August 20, 2026 · CBO rules of thumb, April 2026 · CBO higher-rate scenarios, October 8, 2026 · Social Security and Medicare Trustees, 2026 · FY2026 Treasury results, October 16, 2026 · Treasury yields, early November 2026|
+|Data vintages|CBO outlook, February 2026 · CBO tariff update, August 20, 2026 · CBO rules of thumb, April 2026 · CBO higher-rate scenarios, October 8, 2026 · Social Security and Medicare Trustees, 2026 · FY2026 Treasury results, October 16, 2026 · Treasury yields, early November 2026 · CPI-U through September 2026|
 |Update rule|When CBO issues a new baseline, or CBO or JCT scores any bill in this agenda, the inputs file is updated and every table is rebuilt; an official score replaces any analog. Published versions are kept with a record of what changed.|
 
 -----
@@ -2504,7 +2521,7 @@ Some of the largest remaining work is drafting, not constitutional risk. It is l
 - **Healthcare financing estimate.** The UCT Act now sets the financing order (Sec. 301): the healthcare contribution, State contributions, employer transition payments, the corporate surtax when it applies, and a Government contribution of such sums as needed carry the guarantee; AIPE returns, BWDS revenue, and the defense reallocation build a reserve and never carry it; and a financing warning brings a vote if general revenue passes a set share of outlays (Sec. 304). The cost estimate made before Congress sets the commencement date (Part VI) should show spending by enrollment cohort, including everyone who may join from that date; the contribution's yield at several rates, net of the waiver for workers who keep job plans and the low-earner credit (Sec. 303(f)–(g)); employer transition payments (Sec. 101(e)); the corporate surtax's yield at each step (Sec. 305); the cost of vision, hearing, and dental care (Sec. 201(f)); the effect of the payer order and State contributions; and the Government contribution's share of outlays under weak AIPE returns, an adverse ruling on the BWDS Act, and no defense certification, separately and together. It should also project the Government contribution 10, 20, and 30 years out, including the high-cost case with no response to a financing warning (Sec. 401(a)(5)), and show who pays what during the switch by income, age, employer coverage, and household type, since people who keep a private plan after their age band opens pay the contribution as well as their premium.
 - **The State contribution's legal basis.** The UCT Act asks each State to pay part of the Medicaid and CHIP spending the Fund takes over (Sec. 102(e)), collected like the Medicare Part D State contribution. Before introduction, counsel should settle its constitutional basis, collection by offset, whether the calculation is definite enough, and coercion under NFIB; the bill's notes for counsel set out each question.
 - **Provider access.** The UCT Act measures network adequacy by appointment waits as well as signed agreements (Sec. 202(d)(2)). The readiness reports should test the network for rural hospitals, independent physician practices, behavioral health, specialty care, and providers already at capacity.
-- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 0.8% of GDP by 2059, with the added debt near 11.5 points of GDP. Holding that debt steady would take about 0.4% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
+- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 1.0% of GDP by 2059, with the added debt near 13.4 points of GDP. Holding that debt steady would take about 0.5% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
 - **Policy choices among the open values.** Of the values the bills leave as [TBD], some are policy choices that belong to the sponsors and Congress, such as tax and contribution rates, eligibility and income lines, benefit levels, and start dates; others are technical or fiscal values. Legislative counsel, the agencies, CBO, and JCT advise on and draft them; the sponsors and Congress decide the policy choices.
 - **First-contract arbitration.** See above; constitutional research comes before the WFA's Sec. 101 is introduced.
 - **Reconciliation fallbacks.** Where a provision is likely to be struck under the Byrd rule (table above), the prepared fallback keeps the funding but not always the original design; each fallback is named in the bill's notes for counsel.
@@ -2525,7 +2542,7 @@ At the time of the research, several pending matters could move the law during t
 
 ## How to Read This Part
 
-Of the agenda's proposals, 26 can be carried out primarily through executive authority. Part IV sets their timing; this Part supplies a model text for each — 27 texts in all, because E-8 is a companion directive to the Public Health Integrity Act (S-3) rather than a stand-alone executive proposal — so that the executive layer of the agenda is as concrete as the legislative series that follows.
+Of the agenda's proposals, 23 can be carried out primarily through executive authority. Part IV sets their timing; this Part supplies a model text for each, and companion texts for three proposals carried by legislation (E-7, E-8 and E-26) — 26 texts in all — so that the executive layer of the agenda is as concrete as the legislative series that follows.
 
 Each text identifies its instrument, its legal authority, and its tier — **Day 1**, **Month 1–6**, or **Held until conditions exist**. Three instruments are used:
 
@@ -2652,7 +2669,7 @@ Three actions are not executive in the strict sense, and are presented honestly.
 
 **Section 1. Purpose.** Food safety and drug regulation are distinct missions with distinct science, and both suffer when they compete for the same leadership attention and resources.
 
-**Sec. 2. Directives.** (a) There is established an FDA Reorganization Task Force, chaired by the Secretary of Health and Human Services, to compare three options — separate leadership and budgets within the FDA, distinct food and drug agencies within the Department, and full statutory separation — on cost, inspection capacity, time to action, scientific quality, and accountability, and to recommend one. (b) Pending reorganization, the Secretary shall elevate the leadership of food safety programs and adopt a risk-based review of food additives and contaminants, using comparable European standards as benchmarks. (c) The Task Force shall report within 180 days with proposed legislation. (c) Before recommending an option, the Task Force, with the General Counsel of the Department, shall identify which elements can be carried out under existing authority and which require legislation, and shall transmit any required legislative proposal to Congress with its recommendation.
+**Sec. 2. Directives.** (a) There is established an FDA Reorganization Task Force, chaired by the Secretary of Health and Human Services, to compare three options — separate leadership and budgets within the FDA, distinct food and drug agencies within the Department, and full statutory separation — on cost, inspection capacity, time to action, scientific quality, and accountability, and to recommend one. (b) Pending reorganization, the Secretary shall elevate the leadership of food safety programs and adopt a risk-based review of food additives and contaminants, using comparable European standards as benchmarks. (c) The Task Force shall report within 180 days with proposed legislation. (d) Before recommending an option, the Task Force, with the General Counsel of the Department, shall identify which elements can be carried out under existing authority and which require legislation, and shall transmit any required legislative proposal to Congress with its recommendation.
 
 **Sec. 3. Durability.** Executive reorganization authority lapsed in 1984, so the separation requires legislation; the Task Force plan and proposed bill are the path to a permanent structure.
 
@@ -2966,7 +2983,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (4) expand access to affordable childcare for working families; and
 
-(5) improve Federal revenue efficiency within a budget-neutral framework.
+(5) pay for most of the Act's cost within the Act, through enforcement, the corporate rate and Medicare payment accuracy.
 
 #### TITLE I — TAX ADMINISTRATION AND SIMPLIFICATION
 
@@ -3074,7 +3091,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 **SEC. 302. IMPROPER PAYMENT REDUCTION OFFSET.**
 
-(a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments, with savings contributing to overall Act budget neutrality.
+(a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments.
 
 (b) REPORTING.—The Office of Management and Budget shall publish annual improper payment reduction totals attributed to measures under this section.
 
@@ -3230,9 +3247,11 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 (a) YEAR 1 (2030).—Launch pre-filled return voluntary pilot; begin IRS enforcement hiring; open childcare credit enrollment; launch first round of provider supply grants.
 
-(b) YEAR 3 (2032).—Pre-filled returns become default; full enforcement operations.
+(b) YEAR 2 (2031).—Full childcare credit.
 
-(c) YEAR 5 (2034).—Full childcare credit; comprehensive review of enforcement ROI; Secretary report on pre-filled system expansion options.
+(c) YEAR 3 (2032).—Pre-filled returns become default; full enforcement operations.
+
+(d) YEAR 5 (2034).—Comprehensive review of enforcement ROI; Secretary report on pre-filled system expansion options.
 
 **SEC. 702. INDEPENDENT OVERSIGHT BOARD.** The Secretary of the Treasury shall establish an independent oversight board to monitor implementation of this Act, including—
 
@@ -3267,7 +3286,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 - **Title V · Workforce and teachers.** The employer credit in Sec. 501(e) is low-risk. The Sec. 501 grant pipeline and Sec. 502 salary grants are new program structures; consistent with 2025, draft them as supplements to existing Registered Apprenticeship and Elementary and Secondary Education Act accounts or move them to regular order. The Sec. 502(c) conditions must be stated unambiguously as conditions of the grant (South Dakota v. Dole, 1987) [Source 204], and they are likely to be struck as extraneous if they ride in reconciliation.
 - **Title VI · Local news.** Taxes and tax benefits that single out the press, or select speakers within it, draw First Amendment scrutiny (Minneapolis Star & Tribune Co. v. Minnesota Commissioner of Revenue, 1983; Arkansas Writers' Project v. Ragland, 1987). Keep the eligibility tests in Sec. 601(b) free of any subject-matter criterion, and preserve the content-neutrality rule in 601(c) and the independence of the distributing entity in 602(b).
 - **Secs. 405–406 · Medicare offsets.** Both are direct-spending changes to existing Medicare payment systems, the category the Parliamentarian has consistently allowed in reconciliation, and both appear in CBO's December 2026 deficit-reduction options [Source 1283]. Sec. 405 raises a statutory floor CMS already administers (currently 5.9%); write the amendment against the subclause text in force when introduced. Sec. 406 follows the scope of CBO's option and of MedPAC's 2023 recommendation [Source 1284], services commonly furnished in physicians' offices, on campus and off; subsection (f) leaves the list to rulemaking, and counsel may prefer to name the payment classifications in the statute. The D.C. Circuit upheld CMS's own site-neutral clinic-visit policy (American Hospital Association v. Azar, 2020); placing the policy in statute removes that litigation risk. Subsection (e) is what produces federal savings; without it CMS would redistribute the reduction within the payment system. Keep the rural exceptions in (c)(2), which protect the hospitals Sec. 403 stabilizes.
-- **Sec. 304 · Corporate rate.** A rate change in section 11(b) is the clearest possible reconciliation provision. Each percentage point raises about $140 billion over ten years in CBO's options [Sources 944, 946], so the negotiating fallback is 22%, which keeps roughly half the revenue. The rate applies before the many credits that reduce corporate liability, so coordinate with the IIC Act's clean-energy and manufacturing credits; and confirm how the higher rate interacts with the base-erosion and foreign-income rules as amended in 2025, which CBO's option predates.
+- **Sec. 304 · Corporate rate.** A rate change in section 11(b) is the clearest possible reconciliation provision. CBO's December 2026 option, estimated by JCT, puts the two points at $309.8 billion over 2027–2036 [Source 1283], and CBO's earlier options put each point at about $140 billion over ten years [Sources 944, 946], so the negotiating fallback is 22%, which keeps roughly half the revenue. The rate applies before the many credits that reduce corporate liability, so coordinate with the IIC Act's semiconductor investment credits (Sec. 201(b)); and confirm how the higher rate interacts with the base-erosion and foreign-income rules as amended in 2025, which the December 2026 estimate already reflects.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, Treasury technical staff, the Joint Committee on Taxation, and the Congressional Budget Office before introduction.
 
@@ -3285,7 +3304,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 *Depends on:* Bill 1 momentum. *Attack:* Too expensive; government picking winners. *Fallback:* Semiconductors and inspectors are the Byrd-strongest core; grid and USPS separable.
 
-**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar credits, for projects begun through 2045, and state disaster trust accounts are Phase II sections. Does not: take government equity in companies (Sec. 204(c) bars it).
+**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar support, paid for delivered output on projects begun through 2045, and state disaster trust accounts are Phase II sections. Does not: take government equity in companies (Sec. 204(c) bars it).
 
 **Full text**
 
@@ -3333,9 +3352,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2029.
 
-(b) DEFICIT NEUTRALITY.—The provisions of this Act shall be implemented in a manner that does not increase the Federal deficit over the 10-year budget window, as determined by the Congressional Budget Office. Where capital investments produce long-term Federal revenue benefits, such benefits shall be counted toward budget neutrality in accordance with applicable CBO scoring rules.
-
-(c) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
+(b) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
 #### TITLE I — ENERGY GRID MODERNIZATION AND DOMESTIC CLEAN ENERGY
 
@@ -3376,6 +3393,12 @@ Be it enacted by the Senate and House of Representatives of the United States of
 (b) COORDINATION.—Support under this section shall be coordinated with any tax credit for wind or solar generation in effect at the time, to avoid duplicative Federal support.
 
 (c) LAST PROJECTS.—No support shall be provided under this section for a project the construction of which begins after December 31, 2045.
+
+(d) PAYMENT FOR DELIVERED OUTPUT.—Support for generation under this section shall be paid for each megawatt-hour of electricity generated and delivered to the grid, as verified by the Secretary, for not more than 10 years after the project is placed in service. Support for construction and for component manufacturing shall be paid upon verified completion of the milestones specified in the award.
+
+(e) RECAPTURE.—A recipient that fails to meet a milestone, or that ceases to operate a supported project or facility within [TBD] years, shall repay a proportional share of the support received, as specified in the award agreement.
+
+(f) APPROPRIATION.—$[TBD] for each of fiscal years [TBD] through 2055, to remain available until expended.
 
 #### TITLE II — DOMESTIC SEMICONDUCTOR AND BATTERY MANUFACTURING
 
@@ -3524,7 +3547,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 **Notes for counsel**
 
 - **Constitutional basis.** Spending and Commerce powers. Grants, loans, appropriations, and tax credits rest on settled authority; the questions are procedural [Source 271]. Title II's investment tax credits change Federal taxes, so the bill originates in the House (art. I, §7, cl. 1).
-- **Sec. 102(c)–(d) · Domestic-content and wage conditions.** These are the most exposed provisions in the bill: conditions on grants that read as labor and trade policy. Prepared fallback ladder: (1) keep them as terms and conditions of the 102(e) appropriation; (2) if struck, convert them into bonus-credit conditions on the energy credits then in force — the form of the 2022 domestic-content and prevailing-wage bonus credits, which survived because meeting the condition changes tax liability; (3) if Sec. 102 is struck as a whole, the appropriation and loan authority stand alone under existing Department of Energy authority and the standards are applied as award terms. Have the step-two credit language drafted before introduction, and seek a ruling on (d) specifically. Sec. 103 incorporates the same conditions and carries the same exposure.
+- **Sec. 3 · Budget.** The Act's costs are not offset within it; Part VI shows how the agenda as a whole is paid for.
+- **Sec. 102(c)–(d) · Domestic-content and wage conditions.** These are the most exposed provisions in the bill: conditions on grants that read as labor and trade policy. Prepared fallback ladder: (1) keep them as terms and conditions of the 102(e) appropriation; (2) if struck, convert them into bonus-credit conditions on the energy credits then in force — the form of the 2022 domestic-content and prevailing-wage bonus credits, which survived because meeting the condition changes tax liability; (3) if Sec. 102 is struck as a whole, the appropriation and loan authority stand alone under existing Department of Energy authority and the standards are applied as award terms. Have the step-two credit language drafted before introduction, and seek a ruling on (d) specifically. Sec. 103 incorporates the same conditions and carries the same exposure. Its payment and recapture terms in (d) and (e) operate as terms of each award, like Sec. 205.
 - **Sec. 201 · Semiconductors.** The CHIPS Act (Pub. L. 117-167) was enacted outside reconciliation because its program architecture would not survive the Byrd rule. Draft Sec. 201 as supplemental funding to the existing CHIPS incentives program (15 U.S.C. §4652) rather than a parallel program, and coordinate the investment credit in 201(b) with the §48D and §45X credits so support is not duplicated. The foreign-adversary cross-reference in (d) uses the Department of Commerce list (15 C.F.R. 791.4); confirm it against the export-control and foreign-entity definitions in force at introduction.
 - **Sec. 205 · Milestones and recapture.** Recapture operates as a term of each award; specify the formula and secure it in the award agreement so it is enforceable as a contract.
 - **Sec. 401 · Inspectors.** The structure that survived in 2025 is a direct appropriation to agency staffing under existing hiring authority (5 U.S.C. §3301 et seq.); new inspectorate bodies were the risk. The 401(c) assessments and targets operate as terms of the (d) appropriation; if struck, the appropriation continues and OMB sets the targets administratively. Ask CBO to score enforcement revenue as an offset.
@@ -5438,9 +5462,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2032.
 
-(b) DEFICIT NEUTRALITY.—The provisions of this Act shall be implemented in a manner that does not increase the Federal deficit over the 10-year budget window, as determined by the Congressional Budget Office. Workforce participation gains, EITC expansion-induced earnings increases, and childcare-induced labor force participation effects shall be counted toward budget neutrality in accordance with applicable CBO scoring rules.
-
-(c) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
+(b) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
 **SEC. 4. COORDINATION WITH COLT ACT.**
 
@@ -5464,7 +5486,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 
 (d) NO REDUCTION.—Nothing in this section reduces any credit or contribution below the level in effect for the preceding year.
 
-(e) RELATIONSHIP TO SECTION 3(b).—This section carries out the deficit-neutrality requirement of section 3(b).
+(e) DEDICATED REVENUE.—This section holds the covered programs to their dedicated revenue.
 
 #### TITLE I — CHILDCARE EXPANSION
 
@@ -5630,7 +5652,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 - **Secs. 301 and 401 · Credits.** The EITC changes and the employer credit are direct revenue provisions. The compensation threshold in Sec. 401(d) is a condition on claiming a credit — the structure that survives — and should not be converted into a mandatory allocation rule on employers; if it is challenged, the parameter can move to Treasury regulations under the credit. Because of the Sec. 401(g) coverage condition, the employer credit takes its first claims only when the Federal Healthcare Fund begins coverage under the UCT Act; CBO should score it from that date.
 - **Titles V and VI.** Children's account contributions build on the accounts created by the 2025 reconciliation law (§530A) and are direct spending. The National Infrastructure Corps is a new program and likely belongs in regular order or a supplement to existing transition programs.
 - **Sec. 4(b) · COLT coordination.** Verify the codified section numbers of the COLT Act as enacted before introduction, and have the two bills' phase-outs scored together (Sec. 702).
-- **Sec. 5 · Revenue-linked phase-in.** Making a benefit's growth contingent on an executive finding of fact is long-settled contingent legislation (Field v. Clark, 1892; J.W. Hampton, Jr., & Co. v. United States, 1928). The certifying officer must be in the executive branch; CBO may be consulted but cannot be given a binding role (Bowsher v. Synar, 1986). CBO will score the covered programs at the lesser of their cost and the projected receipts, which is what keeps the Act within section 3(b). The floor in (d) avoids taking away a credit once claimed.
+- **Sec. 5 · Revenue-linked phase-in.** Making a benefit's growth contingent on an executive finding of fact is long-settled contingent legislation (Field v. Clark, 1892; J.W. Hampton, Jr., & Co. v. United States, 1928). The certifying officer must be in the executive branch; CBO may be consulted but cannot be given a binding role (Bowsher v. Synar, 1986). CBO will score the covered programs at the lesser of their cost and the projected receipts, which holds them to their dedicated revenue (Sec. 5(e)). The floor in (d) avoids taking away a credit once claimed. The Act's costs are not offset within it: Titles I and V are held to revenue raised under the BWDS Act and the AIPE Act's distributions to children's accounts (Sec. 5(b)), and the rest, the EITC expansion among them, is paid from general revenue; Part VI shows how the agenda as a whole is paid for.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, Treasury, the Department of Labor, the Department of Health and Human Services, the Joint Committee on Taxation, and the Congressional Budget Office before introduction.
 
@@ -8320,7 +8342,7 @@ Where Part X sets out how proposals are scored, this register shows the evidence
 
 Every entry carries an evidence-tier rating: **A** authoritative non-partisan, **B** peer-reviewed or major think-tank with documented methodology, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **680 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 989 numbered sources, including 309 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
+This register lists the **687 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 996 numbered sources, including 309 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
 
 ### 1. Taxation & Fiscal Policy (11 entries)
 
@@ -8772,7 +8794,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |944|CBO, Options for Reducing the Deficit: 2025 to 2034 (Dec. 12, 2024)|Gov/Agency|A|
 |946|CRFB, "CBO's Revenue Savings Options" (Feb. 10, 2025)|Think Tank|B|
 
-### 21. Recent Additions (340 entries, 947–1287)
+### 21. Recent Additions (347 entries, 947–1294)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -9111,11 +9133,18 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1280|Internal Revenue Service, Statistics of Income—2022, Corporation Income Tax Returns, Complete Report, Publication 16 (Rev. 9-2025)|Gov/Agency|A|
 |1281|Social Security Administration, Annual Statistical Supplement, 2025, Table 4.B1 (workers with Social Security taxable earnings and amount of earnings, selected years 1937–2024)|Gov/Agency|A|
 |1282|U.S. Census Bureau, "2020 Census Apportionment Results Delivered to the President," press release CB21-CN.30 (April 26, 2021)|Gov/Agency|A|
-|1283|Congressional Budget Office, Options for Reducing the Deficit: 2027 to 2036 (December 10, 2026), Mandatory Spending Options 14 ("Reduce Payments for Hospital Outpatient Departments") and 15 ("Modify Payments to Medicare Advantage Plans")|Gov/Agency|A|
+|1283|Congressional Budget Office, Options for Reducing the Deficit: 2027 to 2036 (December 10, 2026), Mandatory Spending Options 14 ("Reduce Payments for Hospital Outpatient Departments") and 15 ("Modify Payments to Medicare Advantage Plans"), and the revenue option "Increase the Corporate Income Tax Rate"|Gov/Agency|A|
 |1284|Medicare Payment Advisory Commission, Report to the Congress: Medicare and the Health Care Delivery System (June 2023), Chapter 8, "Aligning fee-for-service payment rates across ambulatory settings"|Gov/Agency|A|
 |1285|Medicare Payment Advisory Commission, Report to the Congress: Medicare Payment Policy (March 2026), Chapter 3, "Hospital inpatient and outpatient services"|Gov/Agency|A|
 |1286|Centers for Medicare & Medicaid Services, "Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center (ASC) Final Rule (CMS-1850-F)," fact sheet (November 4, 2026)|Gov/Agency|A|
 |1287|Congressional Budget Office, letter to the Honorable Jeff Merkley, "Projections of Deficits and Debt Under Alternative Scenarios for Interest Rates and the Budget" (September 24, 2026)|Gov/Agency|A|
+|1288|Congressional Research Service, "The Earned Income Tax Credit (EITC) in the House-Passed Build Back Better Act: Summary Table," Insight IN11823 (December 13, 2021)|Congress|A|
+|1289|Congressional Research Service, FY2022 Reconciliation: Title IV, House Financial Services Committee Provisions, R46916 (December 7, 2021)|Congress|A|
+|1290|U.S. Department of Energy, National Energy Technology Laboratory, "IIJA: Grid Resilience and Innovation Partnerships (GRIP)"|Gov/Agency|A|
+|1291|Federal Aviation Administration, "Bipartisan Infrastructure Law: Airport Infrastructure Grants"|Gov/Agency|A|
+|1292|Federal Aviation Administration, "Infrastructure Investment and Jobs Act: Airport Terminals Program"|Gov/Agency|A|
+|1293|Congressional Research Service, National Institutes of Health (NIH) Funding: FY1996-FY2026, R43341 (May 18, 2026)|Congress|A|
+|1294|U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers (CPI-U), U.S. city average, all items, not seasonally adjusted, 1982-84=100 (series CUUR0000SA0)|Gov/Agency|A|
 
 *Tier legend: A authoritative non-partisan · B peer-reviewed or major think-tank · C use with caution · D partisan outlier. Tiers for Sources 400–833 were assigned at registration; consultation outputs are rated C and used only with explicit framing.*
 
