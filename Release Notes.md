@@ -15,21 +15,25 @@ The edition went up with the text as it stood after the second source pass. Thes
 - The law check says what it establishes: each citation in the bills points to a section of the official U.S. Code that exists, is in force and has the subsection named. What the law there says, and whether a bill achieves its aim, is for legislative counsel (README, white paper, Part XII).
 - The fiscal model can be checked as published: `verify.py` rebuilds every output in a scratch folder and compares it with the published one, and `SHA256SUMS` lists the checksum of every file. The workbook no longer records when it was saved, so a rebuild matches it, and the rival platforms' summary now carries the model's current figures for the agenda, which it had kept from an earlier run (the rival totals are unchanged).
 - The checks run from any folder: the checker, its self-test, its acceptance test and the law check find every file from one root, and the acceptance test's inputs (the first December release as published) now ship in the Build Kit. In the Build Kit, `python3 lint/check.py --all` runs them all on the release's own files.
+- More tests, from the same review: each part of the fiscal model is tested on its own (ramps, uprating, interest, the pay-as-you-go gate, the three cases, the draws and the links between lines); the checker computes each key fact a second way, from a different file (counts against the scoring record, bill titles against their own text, the fiscal total rebuilt from the yearly amounts, the open values recounted); and the release carries `SHA256SUMS`, a checksum for every file, which the checker confirms.
+- Mutation tests of the checker (`lint/mutations.py`): on its first run it caught 41 of 55 changes it was not written for and flagged 3 of 10 harmless edits; the gaps it found are closed (the 2025 tax law's figures, the yearly effect in 2039, the count of changes, a proposal's phase, two phrasings), and a fresh run caught 48 of 55, with none of the 10 harmless edits flagged. Both reports are in the Build Kit.
+- Two new kinds of stress test in Part VI: each growth assumption a point slower or faster (health costs matter most; wealth growth changes nothing, because the family programs gated on that revenue spend what it brings in), and four more ways the lines could move together, including one court ruling that decides both the loophole closures and the billionaire income tax. None changes the central estimate or the likely range.
+- Phase III in Part VI: a table puts what the healthcare contribution would raise at several rates beside what the people the Fund would cover spend on health care now, from every payer. It is not a cost estimate, and the rate stays blank for Congress, as the author decided. Sources 1281–1282 were added.
 - The American Renewal Initiative (ARI) is back as the agenda's public brand, as in the first December release: the RDNC writes and maintains the agenda, and the ARI publishes it for public adoption. The repository moved with it, to github.com/RDNCforAmerica/American-Renewal-Initiative-ARI (the old address forwards). The checker's acceptance test drops its two findings about the ARI name and catches all 37 that remain.
 
 ## Sources
 
-- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **674 sources the text cites**: 622 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
+- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **676 sources the text cites**: 624 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
 - Sources that support no claim are retired from the public guide; their numbers are never reused, and their audit records stay in the Build Kit.
 - A final source-quality pass replaced 28 entries that cited a law-firm summary, a news copy, an encyclopedia or an advocacy page with the court decision, statute, official record or neutral study itself: for example the Supreme Court opinions in *Trump v. Slaughter*, *Louisiana v. Callais* and *Free Speech Coalition v. Paxton*, GAO decision B-338788, the House and Senate roll calls, and CBO's budget review. Ten citations were dropped: nine repeated what another cited source already shows, and one supported a clause that was cut.
 - The Core Agenda table, the most-read page, now rests on the IRS report to Congress and a YouGov survey instead of polls sponsored by party-aligned or advocacy groups; counts that come from an advocacy or research group are attributed to it.
-- 313 sources were added (968–1280), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
+- 315 sources were added (968–1282), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
 - Catch-all entries such as "CRS Reports — Various" were replaced with the specific document or dropped.
-- A new claim table shows what each paragraph rests on. Of 424 lines, 415 are supported by checked sources and 9 are the agenda's own analysis.
+- A new claim table shows what each paragraph rests on. Of 425 lines, 416 are supported by checked sources and 9 are the agenda's own analysis.
 
 ## Corrections in the text
 
-The guide's change record lists all 496 changes to the text. Some of the larger corrections:
+The guide's change record lists all 498 changes to the text. Some of the larger corrections:
 
 - Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
@@ -99,9 +103,9 @@ The guide's change record lists all 496 changes to the text. Some of the larger 
 
 ## Files
 
-- `The American Renewal Agenda.pdf` and `.md`: the full agenda (282 pages)
+- `The American Renewal Agenda.pdf` and `.md`: the full agenda (283 pages)
 - `The American Renewal Agenda - Bills and Legal Review.md`: Parts VII and IX on their own (the legal review, and every draft bill with its notes for counsel), for readers and AI tools that cannot take the full document at once
-- `The American Renewal Agenda - Source Reference Guide.md`: the 674 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda - Source Reference Guide.md`: the 676 cited sources, their audit status, the claim table and the change record
 - `The American Renewal Agenda - Scoring Sheet.md`: every score, with the reason and sources for each
 - `The American Renewal Agenda - One-Page Summary.pdf` and `- Candidate Brief.pdf`
 - `The American Renewal Agenda - At a Glance.pdf`, its eight card images, and `ARA-where-it-sits`

@@ -8,7 +8,7 @@
 
 *Fix the Foundations · Same Rules for Everyone · Build What Lasts*
 
-**December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 674 sources cited · 282 pages
+**December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 676 sources cited · 283 pages
 
 > The playbook behind Project 2025 came from a think tank that spent $142 million in 2024 and drew on hundreds of contributors. This plan was built by one private citizen with consumer AI, no staff and no funding, and it ships with the tools to check it.
 
@@ -19,7 +19,7 @@
 - **Model executive texts** for the 23 proposals a president can start by executive action, plus three companion texts.
 - **A thirty-year build sequence** with a Day-1 cabinet briefing and dependency gates, led by a twelve-priority Core Agenda with evidence of support across party lines.
 - **A fiscal ledger and the model behind it:** about $1.5 trillion over ten years for the scored first two phases, 20,000 simulated outcomes, stress tests, and the model itself attached inside the PDF.
-- **674 cited sources,** each one opened and checked against the sentence that cites it.
+- **676 cited sources,** each one opened and checked against the sentence that cites it.
 
 **No permission, fee, or membership required.** Run on all of it, the Core, one pillar, or a single proposal. Attribution is appreciated but not required. The work is dedicated to the public domain under [CC0 1.0](LICENSE).
 
@@ -29,9 +29,9 @@ Policy documents usually ask for trust. This one ships the machinery to check it
 
 - **Every legal citation, traced to the official Code.** A program reads the official U.S. Code as the House's Office of the Law Revision Counsel publishes it, all 59,787 sections, after confirming the file against an independent checksum record. Every reference to federal law in the bills must point to a section that exists, is in force and contains the subsection named. The bills cite 172 distinct sections of the Code; every one is found. Public laws are matched to the Code's source credits, and regulations to the current Code of Federal Regulations. The check confirms where each citation points, not what the law there says or whether a bill achieves its aim; that is for legislative counsel.
 - **One set of facts, enforced on every page.** The plan's facts (its counts, bill titles and years, phase dates, fiscal results and page count) live in one table generated from the documents that own them. Before release, a checker runs twelve kinds of tests across all 51 published files: numbers that drift, wording retired by a decision, references to sections that don't exist, procedures used outside their legal scope, prose that no longer matches the model that produced it, and scores that do not follow their formulas.
-- **A checker that is itself tested.** Ten known errors are planted in copies of the files, and the checker has to catch all ten. Its acceptance test is the 37 problems that GPT's reviews found in the first release, and it catches every one.
-- **Every claim traced to its source.** Of the 674 cited sources, 622 were verified as cited and 52 corrected. A claim table maps 424 lines to what they rest on: 415 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
-- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 496 changes to the text in this edition, each with what the text said before, what it says now, and why.
+- **A checker that is itself tested.** Ten known errors are planted in copies of the files, and the checker has to catch all ten. Its acceptance test is the 37 problems that GPT's reviews found in the first release, and it catches every one. Tested against changes it was not written for, placed at random in a copy of the release, it caught 41 of 55 on its first run; after the gaps that run found were closed, a fresh run caught 48 of 55, with no error on the clean files and none of the 10 harmless edits flagged. A fact changed consistently in every file and in its data is caught only by the release's checksums and the model's rebuild.
+- **Every claim traced to its source.** Of the 676 cited sources, 624 were verified as cited and 52 corrected. A claim table maps 425 lines to what they rest on: 416 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
+- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 498 changes to the text in this edition, each with what the text said before, what it says now, and why.
 - **Numbers that rebuild themselves.** The fiscal section is generated by the model, not typed; one command rebuilds every figure. Stress tests push revenue 20 percent short, costs 20 percent high, interest 1.5 points higher, and everything wrong at once, and even the harshest case stays below the cost of the 2025 tax law.
 - **Every bill tested against the Constitution and Congress's rules.** Each bill sets out its constitutional basis and where the legal risk sits, budget bills show what survives the Senate's Byrd rule, prepared fallbacks cover the riskiest provisions, and every bill that changes federal taxes is numbered to start in the House, as the Origination Clause requires.
 - **Attacked before release.** Six adversarial reviews by a second AI model (GPT), each prompted to find faults, and a critical read by a separate Claude session working only from the public repository, with every finding sorted into a fix, an author decision, a note for counsel, or a disclosure, plus an internal red team that ranked every weakness by the damage it could do.
@@ -99,7 +99,7 @@ Everything is in this repository. Open any file below to read or download it, or
 
 | File | What it is |
 |---|---|
-| [`The American Renewal Agenda - Source Reference Guide.md`](The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md) | The 674 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
+| [`The American Renewal Agenda - Source Reference Guide.md`](The%20American%20Renewal%20Agenda%20-%20Source%20Reference%20Guide.md) | The 676 sources the agenda cites. Each has a link, what it says, where the agenda cites it and its audit status. A claim table shows what each paragraph rests on, and every correction is listed. |
 | [`The American Renewal Agenda - Scoring Sheet.md`](The%20American%20Renewal%20Agenda%20-%20Scoring%20Sheet.md) | Every score in the agenda: the five measures for each scored proposal, with the reason and sources for each, and the two scores and bands they make. |
 | [`The American Renewal Agenda - Fiscal Model.zip`](The%20American%20Renewal%20Agenda%20-%20Fiscal%20Model.zip) | The program, inputs, workbook, and results behind Part VI, with its tests, its checksums and a command that rebuilds every output and compares it with the published one. |
 | [`The American Renewal Agenda - Build Kit.zip`](The%20American%20Renewal%20Agenda%20-%20Build%20Kit.zip) | The scripts that build and check the document: the consistency checker and its self-test, the check of every bill citation against the U.S. Code, the source audit tools, the scoring record, and the revision record. |
@@ -107,6 +107,7 @@ Everything is in this repository. Open any file below to read or download it, or
 | [`BUILD_YOUR_OWN.md`](BUILD_YOUR_OWN.md) | How to use this repository to build your own platform, step by step, written for people and for the AI helping them. |
 | [`Release Notes.md`](Release%20Notes.md) | What changed in this edition and why. |
 | [`LICENSE`](LICENSE) | CC0 1.0 Universal: the project's own work is dedicated to the public domain. |
+| [`SHA256SUMS`](SHA256SUMS) | The SHA-256 checksum of every other file in the release: `sha256sum -c SHA256SUMS` confirms your copies are the published ones, and the Build Kit's check does the same. |
 
 **Images**
 

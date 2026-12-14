@@ -11,7 +11,7 @@ Healthcare. Education. Infrastructure.
 |                    |                                      |
 |--------------------|--------------------------------------|
 |**112** Proposals   |**16** Draft bills |
-|**674** Sources cited|**14** Policy categories        |
+|**676** Sources cited|**14** Policy categories        |
 
 *Authored by the Reform Democrats of the New Commonwealth · Published for public adoption by the American Renewal Initiative*
 
@@ -2149,7 +2149,7 @@ Three results stand out. The Medicare offsets are the largest single protection:
 
 ### Stress Tests of the Model Itself
 
-The tests above change one policy line at a time. These change the model's own assumptions instead: how strongly the lines move together in the simulation, how far every revenue or cost line could miss at once, and how high interest rates could go.
+The tests above change one policy line at a time. These change the model's own assumptions instead: how strongly the lines move together in the simulation, how far every revenue or cost line could miss at once, how high interest rates could go, and how fast costs and revenues grow.
 
 |How the simulation links the lines|10th percentile|Median|90th percentile|
 |---|---|---|---|
@@ -2158,6 +2158,10 @@ The tests above change one policy line at a time. These change the model's own a
 |Stronger links: 0.9 within the same two groups|▲ $1.09T|▲ $1.50T|▲ $1.86T|
 |One shared factor (0.5): every cost moves with it and every revenue line against it, in either direction|▲ $561B|▲ $1.50T|▲ $2.31T|
 |The same shared factor held in its bad direction: costs up and revenue down together|▲ $1.51T|▲ $1.95T|▲ $2.53T|
+|Two factors: every cost linked at 0.5 through one, every revenue line at 0.5 through another|▲ $834B|▲ $1.50T|▲ $2.14T|
+|The links as used above, with heavier tails: lines more likely to reach their extremes together (a t-copula, 4 degrees of freedom)|▲ $1.14T|▲ $1.50T|▲ $1.84T|
+|Wider ranges: every line's low and high half again as far from its central value|▲ $890B|▲ $1.49T|▲ $2.03T|
+|One court ruling decides the loophole closures (P4) and the billionaire income tax (P5): each at its low case if the ruling goes against it and its high case if for it, weighted to keep its central value|▲ $1.06T|▲ $1.46T|▲ $1.83T|
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
@@ -2167,7 +2171,18 @@ The tests above change one policy line at a time. These change the model's own a
 |Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $1.5T|▲ $92B|
 |Revenue 20% short and interest at 5.4%, together|▲ $1.9T|▲ $474B|
 
+|If growth is one point lower or higher…|Ten-year effect, with interest|Change|
+|---|---|---|
+|The economy, 4% a year: IRS collections, the corporate rate's revenue and the wage floor's cost|▲ $1.5T or ▲ $1.4T|▲ $11B or ▼ $11B|
+|Wages, 4% a year: paid leave, whose premium is set to cover its benefits|▲ $1.5T or ▲ $1.5T|no change|
+|Health costs, 5% a year: the coverage bridge, Indian Health Service funding and the public option's savings|▲ $1.4T or ▲ $1.5T|▼ $53B or ▲ $56B|
+|Childcare costs, 4.5% a year: the childcare credit and its expansion|▲ $1.4T or ▲ $1.5T|▼ $33B or ▲ $36B|
+|Wealth and capital income, 4% a year: the loophole closures and the billionaire income tax|▲ $1.5T or ▲ $1.5T|no change|
+|Construction costs, 8% a year: the wind and solar credits|▲ $1.4T or ▲ $1.5T|▼ $15B or ▲ $15B|
+|Every growth assumption one point in its costlier direction at once|▲ $1.6T|▲ $118B|
+
 How the lines are linked moves the edges of the model's likely range, not its center: the median stays near ▲ $1.5T in every linking structure. With no links the range narrows to ▲ $1.2T to ▲ $1.8T; with one shared factor, which can run either way, it widens to ▲ $561B to ▲ $2.3T. Held in its bad direction, that factor puts the median at ▲ $1.9T and the 90th percentile at ▲ $2.5T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $650 billion. A 20% revenue shortfall removes about $443 billion of revenue but adds $360 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $2.5T (the 90th percentile with every cost high and every revenue line short together), is below the 2025 tax law's cost in either window.
+The other structures tell the same story. Linking every cost through one factor and every revenue line through another gives ▲ $834B to ▲ $2.1T; heavier joint tails give ▲ $1.1T to ▲ $1.8T; ranges half again as wide give ▲ $890B to ▲ $2.0T; and a single court ruling that decides both the loophole closures and the billionaire income tax gives ▲ $1.1T to ▲ $1.8T. Growth matters less: the largest single effect, health costs growing a point faster, adds $56B. Faster or slower growth of wealth changes nothing, because the family programs gated on that revenue spend exactly what it brings in (FSW Act Sec. 5), and wage growth moves paid leave's premium and benefits together. Every growth assumption one point in its costlier direction at once gives ▲ $1.6T.
 
 -----
 
@@ -2254,6 +2269,26 @@ Proposals that work mainly as rules rather than spending — antitrust, fair pri
 |P21 · Social Security Modernization (first stage in S-6, before 2032)|Financed in its own trust-fund ledger: about $1.8 trillion over FY2030–2039, closing about 57% of the 75-year gap.|CBO budget options, Dec. 2024 (Option 62); Social Security Chief Actuary (Sept. 2026) [Sources 811, 810]|
 |P68 · National High-Speed Rail Network (Phase III)|Not yet estimated; to be scored against corridor-level engineering estimates before Phase III.|—|
 |The agenda as a whole|The yearly effect reaches about $246 billion in 2039 (about 0.5% of GDP) and is still rising. Costs that phase in over the decade grow faster than the revenue that pays for them, the largest being Indian Health Service full funding (about $116 billion a year by 2039), children's investment accounts and the childcare credits, and interest on the added debt compounds. The pay-as-you-go rule holds only the Phase II family programs to their revenue. AIPE Fund returns and added Phase II revenue are the levers named, and neither is sized: the agenda does not yet say how the growth stops after 2039 (Part VII).|This review|
+
+### Universal Coverage: The Contribution Beside the People It Would Cover
+
+The rate of the healthcare contribution is left for Congress to set (UCT Sec. 303). These tables put the two sides of that choice on the same footing, in 2020, the latest year with health spending by age: what the people the Fund would cover spend on health care now, from every payer, and what a contribution on all earnings would raise. They are not an estimate of the Fund's cost.
+
+|Who the Fund would cover|People in 2020|Health spending per person, every payer|Together|Share of all earnings|
+|---|---|---|---|---|
+|Children (0–18), who may join in year 1|about 76 million|$4,217|about $321 billion|3.4%|
+|Adults 19 to 64, who join by age band from year 1 to year 9|about 199 million|$9,154|about $1.82 trillion|19.4%|
+|Everyone under 65|about 275 million|—|about $2.14 trillion|22.8%|
+
+|Contribution rate, employer and employee together, on all earnings|Raises at 2020 earnings|At 2024 earnings|
+|---|---|---|
+|2%|$188 billion|$246 billion|
+|4%|$376 billion|$492 billion|
+|6%|$563 billion|$738 billion|
+|8%|$751 billion|$985 billion|
+|10%|$939 billion|$1.23 trillion|
+
+People 65 and older stay in Medicare (UCT Sec. 102(g)). Much of what the people under 65 spend now would go on being paid in other ways or be offset: by Medicaid and the Children's Health Insurance Program, with which the Fund coordinates (Sec. 102); by State contributions (Sec. 301); and by the premiums employers and families would no longer pay. The low-earner credit and the waiver for workers who keep a job plan reduce what the contribution raises (Sec. 303(f)–(g)). The estimate this agenda asks for before Congress sets the commencement date nets all of these out, cohort by cohort; only then is there a rate to set. Spending per person and each group's share of the population are from CMS [Source 1194], the population from the 2020 Census [Source 1282], and earnings in covered employment, wages and self-employment income, from the Social Security Administration [Source 1281].
 
 ## Effects on the Economy and on Households
 
@@ -8239,7 +8274,7 @@ Where Part X sets out how proposals are scored, this register shows the evidence
 
 Every entry carries an evidence-tier rating: **A** authoritative non-partisan, **B** peer-reviewed or major think-tank with documented methodology, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **674 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 982 numbered sources, including 308 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
+This register lists the **676 sources cited in this volume**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. The Source Reference Guide lists all 984 numbered sources, including 308 that informed the work without being cited here, and gives each one a link, a summary, and its audit status.
 
 ### 1. Taxation & Fiscal Policy (11 entries)
 
@@ -8692,7 +8727,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |945|CRFB, "CBO's Medicare Savings Options" (2025)|Think Tank|B|
 |946|CRFB, "CBO's Revenue Savings Options" (Feb. 10, 2025)|Think Tank|B|
 
-### 21. Recent Additions (333 entries, 947–1280)
+### 21. Recent Additions (335 entries, 947–1282)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -9029,6 +9064,8 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1278|OECD, frequently asked questions on the GloBE Model Rules (the Pillar Two global minimum tax), May 2025|OECD|A|
 |1279|Laura Power and Austin Frerick, "Have Excess Returns to Corporations Been Increasing Over Time?", Office of Tax Analysis Working Paper 111, U.S. Department of the Treasury (Nov. 2016)|Gov/Agency|A|
 |1280|Internal Revenue Service, Statistics of Income—2022, Corporation Income Tax Returns, Complete Report, Publication 16 (Rev. 9-2025)|Gov/Agency|A|
+|1281|Social Security Administration, Annual Statistical Supplement, 2025, Table 4.B1 (workers with Social Security taxable earnings and amount of earnings, selected years 1937–2024)|Gov/Agency|A|
+|1282|U.S. Census Bureau, "2020 Census Apportionment Results Delivered to the President," press release CB21-CN.30 (April 26, 2021)|Gov/Agency|A|
 
 *Tier legend: A authoritative non-partisan · B peer-reviewed or major think-tank · C use with caution · D partisan outlier. Tiers for Sources 400–833 were assigned at registration; consultation outputs are rated C and used only with explicit framing.*
 
