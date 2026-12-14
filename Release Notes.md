@@ -20,21 +20,23 @@ The edition went up with the text as it stood after the second source pass. Thes
 - Two new kinds of stress test in Part VI: each growth assumption a point slower or faster (health costs matter most; wealth growth changes nothing, because the family programs gated on that revenue spend what it brings in), and four more ways the lines could move together, including one court ruling that decides both the loophole closures and the billionaire income tax. None changes the central estimate or the likely range.
 - Phase III in Part VI: a table puts what the healthcare contribution would raise at several rates beside what the people the Fund would cover spend on health care now, from every payer. It is not a cost estimate, and the rate stays blank for Congress, as the author decided. Sources 1281–1282 were added.
 - The Medicare offsets, re-derived after an outside review from CBO's December 2026 deficit-reduction options. The Medicare Advantage coding adjustment (COLT Act Sec. 405) now rests on CBO's own estimate rather than a think tank's re-estimate of an older one: about $192 billion, not $258 billion. Site-neutral payment (Sec. 406) had been costed at CBO's scope, every hospital outpatient department, while the bill reached only off-campus departments and on-campus clinic visits. By the author's decision the bill now covers services commonly furnished in physicians' offices, on campus and off, as CBO costs it and MedPAC recommends, with rural, critical access and sole community hospitals still exempt: about $187 billion. Together they save about $379 billion, about 90% of the coverage bridge's $421 billion cost, and the agenda no longer says the bridge is fully offset. The central estimate stays about $1.5 trillion; the model's likely range is now $1.2–1.9 trillion. The text now gives CBO's view that Medicare Advantage enrollees would on average pay more out of pocket and receive fewer supplemental benefits, while average premiums fall. Sources 1283–1286 were added.
+- A thirty-year projection in Part VI, FY2030–2059, as two outside reviews asked. It is a projection, not an estimate: the ten-year figures are unchanged, and from 2040 every line is carried forward with no new policy at CBO's long-run growth and interest rates. The yearly effect rises from about 0.5% of GDP in 2039 to about 1.0% in 2059, and the added debt to about 13 points of GDP (the model's likely range 10–16), with a table of how each part is paid for and the cases where costs, interest or revenue stay adverse for decades. The fiscal model gains `long_run.py` and its tests. Source 1287 was added.
+- A Source Map, as the same reviews asked: one interactive page that follows any proposal to the claims it makes and the sources behind them, and any source to every claim that rests on it, with each source's tier, kind and audit status and each claim's status. It says plainly that a source verified as cited is not proof that a claim is true. It is on the project's site and in the release files.
 - The American Renewal Initiative (ARI) is back as the agenda's public brand, as in the first December release: the RDNC writes and maintains the agenda, and the ARI publishes it for public adoption. The repository moved with it, to github.com/RDNCforAmerica/American-Renewal-Initiative-ARI (the old address forwards). The checker's acceptance test drops its two findings about the ARI name and catches all 37 that remain.
 
 ## Sources
 
-- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **679 sources the text cites**: 627 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
+- Every source the agenda cites was opened and checked against the sentence that cites it. The register now lists the **680 sources the text cites**: 628 verified as cited and 52 corrected (a figure, a date, a citation detail, or the claim attached to it), each fix listed. The first release's "661" counted register entries, some of which the text never cited.
 - Sources that support no claim are retired from the public guide; their numbers are never reused, and their audit records stay in the Build Kit.
 - A final source-quality pass replaced 28 entries that cited a law-firm summary, a news copy, an encyclopedia or an advocacy page with the court decision, statute, official record or neutral study itself: for example the Supreme Court opinions in *Trump v. Slaughter*, *Louisiana v. Callais* and *Free Speech Coalition v. Paxton*, GAO decision B-338788, the House and Senate roll calls, and CBO's budget review. Ten citations were dropped: nine repeated what another cited source already shows, and one supported a clause that was cut.
 - The Core Agenda table, the most-read page, now rests on the IRS report to Congress and a YouGov survey instead of polls sponsored by party-aligned or advocacy groups; counts that come from an advocacy or research group are attributed to it.
-- 319 sources were added (968–1286), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
+- 320 sources were added (968–1287), each checked when it was added, mostly for lines that had no source or cited only a catch-all entry.
 - Catch-all entries such as "CRS Reports — Various" were replaced with the specific document or dropped.
-- A new claim table shows what each paragraph rests on. Of 425 lines, 416 are supported by checked sources and 9 are the agenda's own analysis.
+- A new claim table shows what each paragraph rests on. Of 427 lines, 418 are supported by checked sources and 9 are the agenda's own analysis.
 
 ## Corrections in the text
 
-The guide's change record lists all 509 changes to the text. Some of the larger corrections:
+The guide's change record lists all 512 changes to the text. Some of the larger corrections:
 
 - Nine lines the rescoring flagged are corrected: the wealth-tax bill's vote path (P4, P5), the funding P14 needs from Congress, the Quebec study's finding on children (P15), figures that belonged to the Child Tax Credit (P16), a study that did not test districting (P25), what the detention board does (P40), the First Amendment limits on advertising rules (P42, with a new note for counsel), and an uncited claim about social media (P55). P54 now follows its bill: Phase II, costed from FY2032. Sources 1211–1214 were added for these lines.
 - Firearm checks: NICS ran about 28.1 million firearm background checks in 2024 (checks, not sales). The first release's figure, about 65 million acquisition events a year, had no source.
@@ -104,9 +106,9 @@ The guide's change record lists all 509 changes to the text. Some of the larger 
 
 ## Files
 
-- `The American Renewal Agenda.pdf` and `.md`: the full agenda (284 pages)
+- `The American Renewal Agenda.pdf` and `.md`: the full agenda (286 pages)
 - `The American Renewal Agenda - Bills and Legal Review.md`: Parts VII and IX on their own (the legal review, and every draft bill with its notes for counsel), for readers and AI tools that cannot take the full document at once
-- `The American Renewal Agenda - Source Reference Guide.md`: the 679 cited sources, their audit status, the claim table and the change record
+- `The American Renewal Agenda - Source Reference Guide.md`: the 680 cited sources, their audit status, the claim table and the change record
 - `The American Renewal Agenda - Scoring Sheet.md`: every score, with the reason and sources for each
 - `The American Renewal Agenda - One-Page Summary.pdf` and `- Candidate Brief.pdf`
 - `The American Renewal Agenda - At a Glance.pdf`, its eight card images, and `ARA-where-it-sits`
