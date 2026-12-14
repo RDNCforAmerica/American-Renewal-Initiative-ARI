@@ -299,7 +299,7 @@ Phase I → III · Long horizon · **Vehicle:** Bill 1 COLT Act, Title IV — br
 |Reach (R)|5|Coverage for everyone without it, and protection from medical debt behind about 530,000 bankruptcies a year.|1192, 1193|
 |Who gains (W)|4|Coverage gaps and cost-sharing burden lower-income households most; who pays the contribution by income is still to be estimated.|40, Part VII|
 
-**Ten-year effect in Part VI:** Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV): costs $421 billion; Medicare Advantage coding accuracy: minimum adjustment raised from 5.9% to 7% in 2030 and 8% from 2031 (COLT Act Sec. 405): raises $258 billion; Public option savings (POHE Act): raises $74 billion.
+**Ten-year effect in Part VI:** Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV): costs $421 billion; Medicare Advantage coding accuracy: minimum adjustment raised from 5.9% to 7% in 2030 and 8% from 2031 (COLT Act Sec. 405): raises $192 billion; Public option savings (POHE Act): raises $74 billion.
 
 ### P20 · Bodily Autonomy Legal Framework
 
@@ -359,7 +359,7 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title IV
 |Reach (R)|4|Hospital and maternity care for tens of millions of rural residents; more than half of counties lack labor and delivery care.|451|
 |Who gains (W)|4|Rural residents have lower incomes on average, and rural hospitals serve many Medicaid patients.|design|
 
-**Ten-year effect in Part VI:** Rural Health Transformation Program, made permanent (COLT Act Title IV): costs $90 billion; Site-neutral Medicare payment for off-campus outpatient services, rural hospitals exempt (COLT Act Sec. 406): raises $180 billion.
+**Ten-year effect in Part VI:** Rural Health Transformation Program, made permanent (COLT Act Title IV): costs $90 billion; Site-neutral Medicare payment for services commonly furnished in physicians' offices, on campus and off; rural hospitals exempt (COLT Act Sec. 406): raises $187 billion.
 
 ### P24 · Ground Ambulance Billing Protection & EMS Stabilization Act
 
