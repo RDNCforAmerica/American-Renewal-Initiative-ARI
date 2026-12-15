@@ -96,7 +96,8 @@ Budget reconciliation lets the Senate pass budget legislation by simple majority
 |ECFA, Title II — recession stabilizers|Direct-spending triggers|Low|Automatic payments and matching-rate increases are direct budget effects.|
 |WFA, Title II — paid leave insurance|New social-insurance program with dedicated contribution|Moderate–High|Budgetary in substance, but a new program architecture; job-protection provisions are already separated into a standalone title.|
 |FSW — family and workforce|Credits; supplements; children's accounts; infrastructure corps|Low (credits, accounts); high (new training architecture)|Training provisions follow the 2025 lesson: supplement existing accounts; avoid new eligibility and governance structures and wage-parity conditions.|
-|BWDS — revenue|Tax code amendments|Low (procedurally)|Tax provisions are budgetary by nature; the risk here is constitutional, not procedural.|
+|BWDS, Titles I–IV — revenue|Tax code amendments|Low (procedurally)|Tax provisions are budgetary by nature; the risk here is constitutional, not procedural.|
+|BWDS, Title VI — general revenue for the series|Tax code amendments; a surtax rate set each year by a written rule; a report|Low (taxes and the balancing rate); high (the Sec. 606 report)|Each step of the surtax rate changes revenue, so the balancing rule has a direct budgetary effect. Sec. 606 requires only a report and has no budgetary effect of its own; it is severable under Sec. 3(c) and can move to a standalone bill.|
 |S-6 — Social Security protection|Payroll tax and benefit provisions|Not available|Section 310(g) of the Congressional Budget Act bars Social Security changes in reconciliation, so S-6 is a standalone bill that needs 60 Senate votes and is kept out of every reconciliation package.|
 
 ## Bill-by-Bill Constitutional Profile
@@ -148,7 +149,7 @@ Some of the largest remaining work is drafting, not constitutional risk. It is l
 - **Healthcare financing estimate.** The UCT Act now sets the financing order (Sec. 301): the healthcare contribution, State contributions, employer transition payments, the corporate surtax when it applies, and a Government contribution of such sums as needed carry the guarantee; AIPE returns, BWDS revenue, and the defense reallocation build a reserve and never carry it; and a financing warning brings a vote if general revenue passes a set share of outlays (Sec. 304). The cost estimate made before Congress sets the commencement date (Part VI) should show spending by enrollment cohort, including everyone who may join from that date; the contribution's yield at several rates, net of the waiver for workers who keep job plans and the low-earner credit (Sec. 303(f)–(g)); employer transition payments (Sec. 101(e)); the corporate surtax's yield at each step (Sec. 305); the cost of vision, hearing, and dental care (Sec. 201(f)); the effect of the payer order and State contributions; and the Government contribution's share of outlays under weak AIPE returns, an adverse ruling on the BWDS Act, and no defense certification, separately and together. It should also project the Government contribution 10, 20, and 30 years out, including the high-cost case with no response to a financing warning (Sec. 401(a)(5)), and show who pays what during the switch by income, age, employer coverage, and household type, since people who keep a private plan after their age band opens pay the contribution as well as their premium.
 - **The State contribution's legal basis.** The UCT Act asks each State to pay part of the Medicaid and CHIP spending the Fund takes over (Sec. 102(e)), collected like the Medicare Part D State contribution. Before introduction, counsel should settle its constitutional basis, collection by offset, whether the calculation is definite enough, and coercion under NFIB; the bill's notes for counsel set out each question.
 - **Provider access.** The UCT Act measures network adequacy by appointment waits as well as signed agreements (Sec. 202(d)(2)). The readiness reports should test the network for rural hospitals, independent physician practices, behavioral health, specialty care, and providers already at capacity.
-- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 1.0% of GDP by 2059, with the added debt near 13.4 points of GDP. Holding that debt steady would take about 0.5% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
+- **The fiscal path after 2039.** The BWDS Act's general revenue for the series (Title VI) now answers it: a surtax on high incomes rises half a point a year, up to 4%, while the covered Acts add to deficits before interest (Sec. 604), and it reaches the cap by FY2038 in the central case. Part VI's thirty-year projection carries the yearly effect to about 0.14% of GDP by 2059, with the added debt near 2.0 points of GDP. At the cap a gap of up to about 0.06% of GDP a year remains, and Sec. 606 then requires Treasury to report options to close it, including a tax on financial transactions, with estimates from the Joint Committee on Taxation. Before Phase II is enacted, CBO and JCT should estimate the surtax at each rate it can reach, since people respond more to higher rates.
 - **Policy choices among the open values.** Of the values the bills leave as [TBD], some are policy choices that belong to the sponsors and Congress, such as tax and contribution rates, eligibility and income lines, benefit levels, and start dates; others are technical or fiscal values. Legislative counsel, the agencies, CBO, and JCT advise on and draft them; the sponsors and Congress decide the policy choices.
 - **First-contract arbitration.** See above; constitutional research comes before the WFA's Sec. 101 is introduced.
 - **Reconciliation fallbacks.** Where a provision is likely to be struck under the Byrd rule (table above), the prepared fallback keeps the funding but not always the original design; each fallback is named in the bill's notes for counsel.
@@ -380,7 +381,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 **SEC. 301. ENFORCEMENT-BASED REVENUE.** Revenue generated through enforcement activities under section 103 shall be scored by CBO as a budget offset and applied to the cost of Titles I and II of this Act.
 
-**SEC. 302. IMPROPER PAYMENT REDUCTION OFFSET.**
+**SEC. 302. IMPROPER PAYMENT REDUCTION.**
 
 (a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments.
 
@@ -2446,10 +2447,11 @@ Paragraph (3) does not apply to a project requiring review under a State or Fede
 - II · Billionaire income tax (mark-to-market / deemed realization) with aggregation and anti-splitting — P5
 - III · Close wealth accumulation loopholes — P4
 - IV · Debt-equity tax parity — P11
+- VI · General revenue for the series: full tax on foreign income, investment income tax on business income, high-income surtax with a balancing rate
 
-*Depends on:* Phase I coalition; international coordination. *Attack:* Capital flight; punishing success. *Fallback:* Capital-income reform and offshore closures without the billionaire income tax.
+*Depends on:* Phase I coalition; international coordination. *Attack:* Capital flight; punishing success. *Fallback:* Capital-income reform and offshore closures without the billionaire income tax; if the balancing rule is struck, the Title VI surtax follows its fixed schedule: 2% through 2034, 3% for 2035–2037 and 4% from 2038 (Sec. 604(e)); if a year's determination is missed, the rate rises half a point, up to 4% (Sec. 604(b)).
 
-**What this bill does.** Taxes billionaires' gains on publicly traded assets as they accrue (mark-to-market), adds an interest charge on deferred gains from non-traded assets when they are sold or transferred, and treats assets as sold at death. Imposes a levy on large digital platforms' U.S. revenue; tightens offshore, trust, and carried-interest rules; and restores the stricter limit on business interest deductions. Does not: impose an annual tax on net worth. It is an income-tax reform built around the realization question left open in Moore, with a prepared fallback.
+**What this bill does.** Taxes billionaires' gains on publicly traded assets as they accrue (mark-to-market), adds an interest charge on deferred gains from non-traded assets when they are sold or transferred, and treats assets as sold at death. Imposes a levy on large digital platforms' U.S. revenue; tightens offshore, trust, and carried-interest rules; and restores the stricter limit on business interest deductions. Taxes capital gains and dividends at ordinary rates on taxable income above $1 million, and treats appreciated property left at death, or given away once a person's lifetime gifts pass $1 million, as sold, with exclusions for spouses, charities, homes, small business stock and the first $5 million of gain at death, and a deferral for family businesses; limits how long a trust's generation-skipping exemption lasts. Raises general revenue for the series: U.S. companies' foreign income is taxed at the full corporate rate, the 3.8% investment income tax reaches the business income of high earners that now escapes both it and payroll taxes, and a surtax applies to adjusted gross income above $600,000 for couples ($300,000 for others, including estates and trusts), starting at 2% and moving half a point a year, between 2% and 4%, as the series' bills together add to deficits before interest or run a clear surplus. Does not: impose an annual tax on net worth. It is an income-tax reform built around the realization question left open in Moore, with a prepared fallback.
 
 **Full text**
 
@@ -2459,7 +2461,7 @@ Paragraph (3) does not apply to a project requiring review under a State or Fede
 
 *H. R. ____*
 
-To establish a digital services revenue levy on large technology platforms; to impose a progressive annual billionaire income tax on mark-to-market and deemed realization basis; to strengthen offshore tax enforcement; and for other purposes.
+To establish a digital services revenue levy on large technology platforms; to impose a progressive annual billionaire income tax on mark-to-market and deemed realization basis; to strengthen offshore tax enforcement; to tax the capital gains of the highest-income taxpayers at ordinary rates and on transfer by gift or at death; to raise general revenue for the series through a high-income surtax with a balancing rate; and for other purposes.
 
 **A BILL**
 
@@ -2487,15 +2489,21 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (3) impose a deferral charge on non-traded covered assets payable upon a Realization Event, parallel to sections 1291 and 453A interest charges;
 
-(4) treat death as a recognized realization event for covered assets, parallel to section 877A treatment of expatriation; and
+(4) treat death as a recognized realization event for covered assets, parallel to section 877A treatment of expatriation;
 
-(5) strengthen offshore tax enforcement through expanded FATCA reporting, beneficial ownership disclosure, and civil and criminal penalties for concealment.
+(5) strengthen offshore tax enforcement through expanded FATCA reporting, beneficial ownership disclosure, and civil and criminal penalties for concealment;
+
+(6) tax the capital gains and dividends of the highest-income taxpayers at the rates that apply to ordinary income, and treat a transfer of appreciated property by gift or at death as a realization of its gain, with exclusions for transfers to a spouse or charity, homes, small business stock and an exempt amount of other gain, and a deferral for family businesses;
+
+(7) limit how long the generation-skipping transfer tax exemption shelters a trust, and close valuation, gift and trust rules that let wealth pass between generations without tax; and
+
+(8) raise general revenue, deposited in the general fund, toward the net cost of the Acts listed in section 604(d), by taxing the foreign income of domestic corporations at the full rate, applying the net investment income tax to active business income, and imposing a surtax on high incomes whose rate moves, within fixed limits, with the estimated balance of those Acts before interest.
 
 **SEC. 3. BUDGETARY COMPLIANCE.**
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2033.
 
-(b) DIRECT REVENUE EFFECT.—All titles of this Act produce direct revenue effects: Title I (digital services levy) is a direct revenue-raising provision; Title II (billionaire income tax) operates as Subtitle A income tax amendments; Title III (offshore enforcement) is revenue-positive through FATCA expansion. All provisions carry direct budgetary effect and are reconciliation-eligible.
+(b) DIRECT REVENUE EFFECT.—Title I (digital services levy) is a direct revenue-raising provision; Title II (billionaire income tax) operates as Subtitle A income tax amendments; Title III (offshore enforcement and capital income) is revenue-positive through FATCA expansion, the grantor trust and carried interest rules of sections 302 and 303, and sections 305 through 309, which tax the capital gains and dividends of high-income taxpayers at ordinary rates, tax the gain on appreciated property transferred by gift or at death, and amend the estate, gift and generation-skipping transfer tax rules; Title IV (debt-equity tax parity) raises revenue by restoring the stricter limit on business interest deductions; and Title VI (general revenue for the series) raises revenue under sections 601 through 603, and each adjustment of the surtax rate under section 604 changes revenue. These provisions carry direct budgetary effect and are reconciliation-eligible. Section 606 requires a report and has no budgetary effect of its own; it is severable under subsection (c).
 
 (c) BYRD RULE COMPLIANCE.—Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act. Sec 204(f) establishes additional severability and prepared fallback architecture for Title II constitutional severability.
 
@@ -2605,7 +2613,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (2) the mark-to-market accounting method under section 201(b) may be administered by the Secretary of the Treasury as a covered-taxpayer election under section 446(c)(4) authority, with annual income inclusion limited to taxpayers electing the method, pending judicial resolution.
 
-#### TITLE III — OFFSHORE ENFORCEMENT
+#### TITLE III — OFFSHORE ENFORCEMENT AND CAPITAL INCOME
 
 **SEC. 301. STRENGTHENED OFFSHORE TAX ENFORCEMENT.**
 
@@ -2633,11 +2641,79 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (1) treat a transfer to or from a grantor trust as a transfer for income and gift tax purposes; and
 
-(2) require a minimum term of [TBD] years and a minimum remainder value of [TBD] percent for grantor retained annuity trusts.
+(2) require a minimum term of 10 years and a minimum remainder value equal to the greater of 25 percent of the value of the property transferred to the trust or $500,000, but not more than that value, for grantor retained annuity trusts.
 
 **SEC. 303. CARRIED INTEREST.** Section 1061 of the Internal Revenue Code of 1986 is amended to treat income from an applicable partnership interest as ordinary income.
 
 **SEC. 304. AGGREGATION AND ANTI-SPLITTING.** For purposes of any wealth, income, or asset threshold in this Act, assets and income of all entities and trusts under common control or for the primary benefit of the same individual or family shall be aggregated, and an arrangement with a principal purpose of avoiding a threshold shall be disregarded.
+
+**SEC. 305. CAPITAL GAINS AND DIVIDENDS OF HIGH-INCOME TAXPAYERS.**
+
+(a) IN GENERAL.—Section 1(h) of the Internal Revenue Code of 1986 is amended so that, in the case of a taxpayer whose taxable income exceeds the threshold amount, net capital gain (including qualified dividend income, as provided in paragraph (11)) is taxed at the rates applicable to ordinary income to the extent that taxable income exceeds the threshold amount, and subparagraphs (E) and (F) of paragraph (1) do not apply to that extent.
+
+(b) THRESHOLD AMOUNT.—The threshold amount is $1,000,000 ($500,000 in the case of a married individual filing a separate return), adjusted for inflation for taxable years beginning after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act.
+
+(c) EFFECTIVE DATE.—This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 306. TRANSFERS OF APPRECIATED PROPERTY BY GIFT OR AT DEATH.**
+
+(a) REALIZATION.—A transfer of property by gift, or by reason of the death of its owner, is treated as a sale of the property at its fair market value on the date of the gift or of death. The gain is income of the donor or of the decedent, reported on the gift or estate tax return or on a return the Secretary prescribes. Capital losses and carryforwards are allowed against the gain, and against up to $3,000 of ordinary income on the decedent's final return. Tax imposed under this subsection is deductible in computing the estate tax.
+
+(b) EXCLUSIONS.—Subsection (a) does not apply to—
+
+(1) a transfer to a spouse who is a citizen of the United States, or to an organization described in section 170(c), each of which takes the transferor's basis, and the charitable share of a transfer to a split-interest trust;
+
+(2) household furnishings and personal effects, other than collectibles;
+
+(3) gain excluded under section 121, which for this purpose applies to any residence and is portable to a surviving spouse;
+
+(4) gain excluded under section 1202; and
+
+(5) the first $5,000,000 of other gain of each transferor, portable to a surviving spouse in the manner of section 2010(c)(4), and adjusted for inflation for transfers after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act.
+
+A gift, including a transfer into a trust or to an entity that has the effect of a gift, is treated as a sale or a recognition event only to the extent that it is included in taxable gifts (as defined in section 2503(a)) and the transferor's cumulative lifetime taxable gifts, including that gift, exceed $1,000,000, adjusted for inflation for gifts after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act; the recipient takes the transferor's basis in the rest. The exclusion in paragraph (5) applies to gain on a gift only to the extent that the transferor's cumulative lifetime taxable gifts, including that gift, exceed the basic exclusion amount in effect when the gift is made; any part of it not so used applies to gain at death.
+
+(c) PROPERTY HELD BY TRUSTS AND OTHER ENTITIES.—A trust, partnership or other noncorporate entity recognizes gain on property that has not been the subject of a recognition event within the preceding 90 years. For property held on January 1, 1944, and not the subject of a recognition event since, the first recognition date is December 31, 2033. Transfers into, and distributions in kind from, a trust other than a fully revocable grantor trust are recognition events, as are transfers to or by a partnership or other noncorporate entity that have the effect of a gift. All gain on the assets of a revocable grantor trust is recognized at the deemed owner's death or when the trust becomes irrevocable.
+
+(d) FAMILY BUSINESSES AND PAYMENT.—
+
+(1) An estate may elect not to recognize gain on an interest in a family-owned and family-operated business until the interest is sold or the business ceases to be family-owned and family-operated.
+
+(2) Tax on gain recognized at death, other than on publicly traded assets and on interests covered by an election under paragraph (1), may be paid in equal annual installments over not more than 15 years at a fixed rate of interest. The Secretary may require security for any installment.
+
+(e) BASIS.—To the extent subsection (a) applies, the recipient's basis in the property is the value used under subsection (a).
+
+(f) COORDINATION WITH TITLE II.—Gain recognized under section 203 is not recognized again under this section, and the covered assets of a covered taxpayer are governed by section 203.
+
+(g) ADMINISTRATION.—The Secretary shall prescribe regulations under this section, including a deduction for the cost of appraisals, liens to secure payment, a waiver of the estimated tax penalty for gain recognized at death, consistent valuation for transfer tax and income tax purposes, safe harbors for basis where records are incomplete, and reporting of transfers of appreciated property.
+
+(h) EFFECTIVE DATE.—This section applies to gifts made, and decedents dying, after December 31, 2032, and to transfers, distributions and recognition dates under subsection (c) after that date.
+
+**SEC. 307. DURATION OF THE GENERATION-SKIPPING TRANSFER TAX EXEMPTION.**
+
+(a) IN GENERAL.—Section 2642 of the Internal Revenue Code of 1986 is amended so that the GST exemption allocated to a trust shields from tax only (1) direct skips and taxable distributions to beneficiaries no more than two generations below the transferor, or to younger beneficiaries living when the trust was created, and (2) taxable terminations while such a beneficiary holds an interest in the trust. When the exemption ends, the trust's inclusion ratio becomes one.
+
+(b) GENERATION ASSIGNMENT.—Section 2653 does not apply in determining whether the exemption has ended.
+
+(c) EXISTING TRUSTS.—For this section only, a trust in existence on the date of enactment is treated as created on that date, with the transferor assigned to the generation immediately above the oldest generation of beneficiaries then living.
+
+**SEC. 308. VALUATION OF CERTAIN PROPERTY.**
+
+(a) PROMISSORY NOTES.—If a taxpayer treats a promissory note as bearing enough interest to avoid treatment of any part of the transaction as a gift or as foregone interest, the note is valued for gift and estate tax purposes at a discount rate no higher than the greater of its stated rate and the applicable Federal rate for its remaining term, and its term is shortened when it is reasonably likely to be paid sooner.
+
+(b) INTRAFAMILY PARTIAL INTERESTS.—Section 2704(b) is replaced by a rule that values a partial interest in property that is not publicly traded, when transferred to or for a member of the transferor's family, at its pro rata share of the value of all interests in the property held by the transferor and the transferor's family, as if held by one individual. In a trade or business, assets not actively used in it are valued separately, as if held directly. This subsection applies only where the transferor's family together holds at least 25 percent of the whole of the property; for that test only, an interest held through an entity or trust is attributed to each person to whom it could be allocated. The transferor's family is the transferor, the transferor's ancestors and descendants, and the spouse of each.
+
+**SEC. 309. ADMINISTRATION OF TRUSTS AND ESTATES.**
+
+(a) FORMULA CLAUSES.—A gift or bequest defined by a formula that depends on the result of enforcement by the Internal Revenue Service is valued without regard to that formula, unless the value is fixed by an appraisal made soon after the transfer, or the formula defines a marital or exemption-equivalent bequest at death.
+
+(b) ANNUAL EXCLUSION.—The present-interest requirement of section 2503(b) is replaced by a limit of $50,000 a year per donor, adjusted for inflation after 2033 in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act, on the donor's transfers in a new category that would otherwise qualify for the annual exclusion: transfers in trust (other than to a trust described in section 2642(c)(2)), transfers of interests in pass-through entities, transfers of interests subject to a prohibition on sale, transfers of partial interests in property, and other transfers of property that, without regard to any withdrawal, put or similar right, the donee cannot immediately liquidate. The limit is a further limit within the per-donee exclusion, not an exclusion in addition to it.
+
+(c) EXECUTOR.—The definition of executor in section 2203 applies for all purposes of the Internal Revenue Code of 1986.
+
+(d) LOANS FROM TRUSTS.—A loan from a trust to a beneficiary is treated as a distribution for income and generation-skipping transfer tax purposes.
+
+(e) EFFECTIVE DATE.—Sections 307 through 309 apply to transfers, valuations and taxable years after December 31, 2032.
 
 #### TITLE IV — DEBT-EQUITY TAX PARITY
 
@@ -2651,7 +2727,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 501. IMPLEMENTATION TIMELINE.**
 
-(a) YEAR 1 (2033).—Title I digital services levy effective; Treasury §446(c)(4) election regulations published for Title II; Title III FATCA expansion effective.
+(a) YEAR 1 (2033).—Title I digital services levy effective; Treasury §446(c)(4) election regulations published for Title II; Title III FATCA expansion and sections 305 through 309 effective; Title VI effective.
 
 (b) YEAR 3 (2035).—First Title II compliance cycle complete; CBO interim report on revenue capture, billionaire compliance, and constitutional litigation status.
 
@@ -2663,9 +2739,11 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (2) Title II annual income inclusion participation, deferral charge accumulation, and deemed-realization-at-death revenue, with separate accounting for elective §446(c)(4) participation under Sec 204(f)(2);
 
-(3) Title III FATCA expansion revenue, beneficial ownership disclosures, and civil and criminal enforcement actions; and
+(3) Title III FATCA expansion revenue, revenue under sections 305 through 309, beneficial ownership disclosures, and civil and criminal enforcement actions;
 
-(4) constitutional litigation status, including any judicial proceedings affecting Sec 201(a) operative authority and Sec 204(f) prepared fallback activation.
+(4) Title VI receipts under sections 601 through 603, the covered balance determined under section 604(a), and the applicable percentage under section 604; and
+
+(5) constitutional litigation status, including any judicial proceedings affecting Sec 201(a) operative authority and Sec 204(f) prepared fallback activation.
 
 **SEC. 503. TREASURY CONSTITUTIONAL DEFENSE COORDINATION.**
 
@@ -2681,6 +2759,56 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (c) ANNUAL CONSTITUTIONAL STATUS REPORT.—The annual report under section 502 shall include a section on constitutional litigation status and Sec 204(f) prepared fallback architecture readiness.
 
+#### TITLE VI — GENERAL REVENUE FOR THE SERIES
+
+**SEC. 601. FOREIGN INCOME OF DOMESTIC CORPORATIONS.**
+
+(a) FULL RATE.—Section 250(a)(1) of the Internal Revenue Code of 1986 is amended by striking subparagraph (B), so that net CFC tested income is taxed at the full rate under section 11.
+
+(b) FOREIGN TAX CREDIT.—Section 960(d) is amended to allow credit for 100 percent of the foreign income taxes properly attributable to tested income, in place of 90 percent.
+
+(c) NO OTHER CHANGE.—The exception for income subject to a high foreign rate of tax and the corporate alternative minimum tax under section 55 are unchanged.
+
+(d) EFFECTIVE DATE.—This section applies to taxable years of foreign corporations beginning after December 31, 2032, and to taxable years of United States shareholders in which or with which those years end.
+
+**SEC. 602. NET INVESTMENT INCOME TAX ON ACTIVE BUSINESS INCOME.**
+
+(a) IN GENERAL.—Section 1411(c) of the Internal Revenue Code of 1986 is amended so that net investment income includes gross income and net gain from a trade or business, other than wages or other compensation for services as an employee and other than any item taken into account in determining self-employment income on which tax is imposed by section 1401(b), less the deductions properly allocable to that income, in the case of an individual whose modified adjusted gross income exceeds the threshold amount in section 1411(b), and in the case of an estate or trust, to the extent that its adjusted gross income (as defined in section 67(e)) exceeds $200,000.
+
+(b) EFFECTIVE DATE.—This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 603. SURTAX ON HIGH INCOMES.**
+
+Subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by inserting after section 1 the following:
+
+"SEC. 1A. SURTAX ON HIGH INCOMES.
+
+"(a) IN GENERAL.—In the case of an individual, estate or trust, there is imposed, in addition to any other tax, a tax equal to the applicable percentage of so much of the adjusted gross income of the taxpayer (in the case of an estate or trust, as defined in section 67(e)) as exceeds $600,000 in the case of a joint return or a surviving spouse, and $300,000 in any other case.
+
+"(b) APPLICABLE PERCENTAGE.—2 percent, as adjusted under section 604 of the Billionaire Wealth Gains and Digital Services Tax Act of 2032.
+
+"(c) INFLATION ADJUSTMENT.—For taxable years beginning after December 31, 2033, each dollar amount in subsection (a) is increased by that amount multiplied by the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which the taxable year begins, determined by substituting 'calendar year 2032' for 'calendar year 2016' in subparagraph (A)(ii) thereof, and rounded to the nearest multiple of $1,000.
+
+"(d) CHARITABLE TRUSTS.—This section does not apply to a trust all of the unexpired interests in which are devoted to one or more of the purposes described in section 170(c)(2)(B)."
+
+This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 604. BALANCING ADJUSTMENT.**
+
+(a) COVERED BALANCE.—Not later than August 15 of each year beginning with 2033, the Director of the Office of Management and Budget shall determine the covered balance for the fiscal year beginning on the following October 1, using estimates of the Office of Management and Budget that take into account the estimates of the Congressional Budget Office. The covered balance is the amount by which the receipts and savings under the covered Acts exceed the outlays and revenue reductions under the covered Acts, before interest. Outlays under the covered Acts include outlays from appropriations those Acts authorize, and from any later law that continues a program those Acts establish or fund. In making the estimates, the Director counts receipts under section 603 at the applicable percentage in force when the determination is made. The estimates start from those made at enactment, are extended beyond the budget window by long-term projection methods, and are revised at least once every five years. The Director shall publish each determination with the estimates on which it rests and an explanation of any material difference from the estimates of the Congressional Budget Office.
+
+(b) ADJUSTMENT.—If the covered balance is negative, the applicable percentage for taxable years beginning in the following calendar year is the current percentage plus 0.5 percentage point. If it is positive by more than 10 percent of the receipts under this title estimated for that fiscal year, the applicable percentage is the current percentage minus 0.5 percentage point. Unless subsection (e) applies, if no determination is made by the date subsection (a) requires, the applicable percentage for taxable years beginning in the following calendar year is the current percentage plus 0.5 percentage point, and a determination made after that date does not change it. The applicable percentage is never below 2 percent or above 4 percent.
+
+(c) PUBLICATION.—The Secretary of the Treasury shall publish the applicable percentage for each calendar year not later than October 1 of the preceding year.
+
+(d) COVERED ACTS.—The covered Acts are the Cost of Living Reduction and Tax Simplification Act of 2029, the Infrastructure and Industrial Capacity Act of 2029, the Economic Cycle Fairness Act of 2029, the Accountability and Elections Act of 2030, the Workforce Fairness Act of 2031, the Family Stability and Workforce Investment Act of 2031, the Housing and Community Investment Act of 2031, the Second Chance and Public Safety Act of 2031, the Public Option Healthcare Expansion Act of 2032, the National Firearm Standards Act of 2032, the Tribal Sovereignty and Trust Responsibility Act, the Public Health Integrity Act, the Emerging Reproductive Technology Protection and Oversight Act, the Education Functions Restoration and Oversight Act, and this Act. Title II of the Workforce Fairness Act of 2031 and its contribution, which finance each other, are excluded.
+
+(e) FALLBACK SCHEDULE.—If subsection (a) or (b) is held invalid, the applicable percentage is 2 percent for taxable years beginning before January 1, 2035, 3 percent for taxable years beginning after December 31, 2034, and before January 1, 2038, and 4 percent for taxable years beginning after December 31, 2037.
+
+**SEC. 605. GENERAL FUND.** Receipts under this title are deposited in the general fund of the Treasury and are not dedicated to any trust fund, reserve or account. Section 1411 receipts under section 602 are general fund receipts, as under current law.
+
+**SEC. 606. FURTHER REVENUE.** If the applicable percentage under section 604 is 4 percent and a covered balance determined under section 604(a) is negative, or no determination is made by the date section 604(a) requires, the Secretary of the Treasury shall, within 90 days after that determination or date, report to Congress options to close the remaining gap, including a tax on financial transactions, with an estimate of each from the Joint Committee on Taxation.
+
 **Notes for counsel**
 
 - **Constitutional basis.** The Sixteenth Amendment for Title II; the excise power, which requires only geographic uniformity, for the digital levy. With the firearms bill, this carries the highest constitutional risk in the series. Department of Justice Office of Legal Counsel review is required before introduction, addressing each title separately. It imposes Federal taxes, so the bill originates in the House (art. I, §7, cl. 1).
@@ -2691,7 +2819,16 @@ Be it enacted by the Senate and House of Representatives of the United States of
 - **Apportionment.** If any component were held a direct tax, apportionment by population would make it unworkable. Sec. 204(d) disclaims any property or net-worth framing; keep every component an income inclusion, an interest charge, or an excise. Net wealth in Sec. 201(c) is a coverage threshold, not the tax base; its valuation rules for non-traded assets should borrow estate-tax machinery (§§2031, 2512) with safe harbors.
 - **Sec. 101 · Digital levy.** Framed as an excise on the privilege of doing business (Flint v. Stone Tracy Co., 1911) [Source 227]. The Fourth Circuit struck Maryland's ban on passing its digital advertising tax through to customers as a restriction on speech about the tax [Source 228]; Sec. 101(d)–(e) avoid that defect. Treasury should review treaty, trade, and foreign-creditability consequences.
 - **Title IV · Interest limitation.** Restores a measure in force for taxable years 2022 through 2024; no delegation of rates to Treasury remains. Revenue effect requires a Joint Committee on Taxation estimate [Source 966].
-- **Byrd rule.** Every title has a direct revenue effect. Keep any behavioral mandate on platforms out of the reconciliation vehicle [Source 271].
+- **Secs. 305–306 · Capital income.** Gains are taxed at a realization event: a sale, a gift or death. This is income taxation within the Sixteenth Amendment and needs no annual inclusion, so it does not present the question Moore reserved. The death rule follows the same reasoning as Sec. 203 and §877A. Coordinate the deduction against the estate tax, the family-business deferral and the 15-year payment plan with existing §6166.
+- **Sec. 306 · Gifts.** Treasury's FY2025 design treats every gift as a sale. The bill adds a floor: a gift counts only to the extent it is included in taxable gifts and the transferor's cumulative lifetime taxable gifts pass $1,000,000, so gifts within the annual exclusion, and the first $1,000,000 of other gifts, keep today's carryover basis. Above the floor, the exclusion in (b)(5) follows Treasury's design and reaches gain on gifts only beyond the basic exclusion amount. Public Law 119-21 set that amount at $15,000,000, about twice what Treasury's estimate assumed for years after 2025; with the floor, the gift side should be estimated again.
+- **Secs. 307–309 · Estate and gift rules.** Treasury's FY2025 design. Sec. 308(b) replaces §2704(b) by statute. Sec. 309(b) changes the annual exclusion; keep it from reducing the per-donee exclusion for outright gifts.
+- **Sec. 601 · Foreign income.** Confirm the cross-references to §§250 and 960 as Public Law 119-21 amended them (net CFC tested income replaced GILTI). The Joint Committee on Taxation should score it after COLT Sec. 304's 23% rate, since a higher rate raises more on foreign income. Check treaty, foreign tax credit and global minimum tax interactions.
+- **Sec. 602 · Investment income tax.** Revenue stays in the general fund, as §1411 receipts are now. Coordinate with the self-employment tax and with S corporation reasonable-compensation rules.
+- **Sec. 602 · Dispositions.** Coordinate with section 1411(c)(4), the exception for dispositions of active interests in partnerships and S corporations: CBO's option reaches all business income not subject to the additional Medicare tax.
+- **Secs. 602–603 · Estates and trusts.** The surtax reaches estates and trusts above $300,000, and Sec. 602's new base above $200,000, of adjusted gross income as section 67(e) defines it: the lines a single filer faces. Sec. 304 aggregates trusts under common control, so income cannot be split among trusts to stay under them.
+- **Secs. 603–604 · Surtax and balancing rate.** The rate changes by a rule written in the law, on a fact OMB determines from its own estimates, taking CBO's into account, which leaves the executive no choice of rate once the balance is determined; publishing each determination with an explanation of any difference from CBO's estimates is the check. CBO's estimates inform the determination but do not bind it, since a binding role for a legislative-branch agency in carrying out the law would raise the problem in Bowsher v. Synar (1986); the FSW Act's notes say the same. The tariff cases upheld rates contingent on a determined fact (Field v. Clark, 1892; J.W. Hampton, 1928). If the rule is struck, Sec. 604(e)'s fixed schedule applies. Every step changes revenue, so the section has a direct budgetary effect for the Byrd rule, and it lowers deficits in the out-years.
+- **Sec. 606 · Report.** It has no budgetary effect of its own, so the Parliamentarian may find it extraneous. It is severable under Sec. 3(c), and can move to a standalone bill.
+- **Byrd rule.** Titles I through IV and VI have a direct revenue effect; Title V and Sec. 606 do not, and are severable under Sec. 3(c). Keep any behavioral mandate on platforms out of the reconciliation vehicle [Source 271].
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the Department of Justice Office of Legal Counsel, the Treasury Office of Tax Policy, the Joint Committee on Taxation, and the Senate Finance Committee before introduction.
 

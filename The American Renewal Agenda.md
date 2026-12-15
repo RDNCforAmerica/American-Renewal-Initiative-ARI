@@ -180,9 +180,9 @@ A governing plan should be able to answer its strongest objections in plain term
 
 **Is it too ambitious?** It is not attempted all at once. Three phases over thirty years: a five-year foundation of cost-of-living relief, anti-corruption, infrastructure, and automatic recession protection; then structural expansion of what has proven itself; then systemic change once those gains are secure. Nothing is promised before the conditions for it exist.
 
-**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $1.9 trillion to deficits over ten years, interest included, with the model's likely range at $1.5 trillion to $2.3 trillion; the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window and has no cost estimate yet for this design, are outside that total. It would be about $2.3 trillion without the two Medicare payment offsets, the line most likely to meet resistance, and the yearly effect is still rising when the window closes, at about $296 billion in 2039, and about 1.0% of GDP by 2059 if nothing changes (Part VI). That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for most of the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is not deficit-neutral, and Part VI says so; revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
+**Can the country afford it?** The fiscal case in Part VI is built line by line to the rules the Congressional Budget Office uses, with every assumption and source shown and a published model anyone can rerun. Where credible estimates disagree, it takes the higher cost and the lower revenue, and it counts the billionaire income tax only at a risk-weighted value because a court could narrow it. On that basis the scored proposals of the agenda's first two phases add about $0.5 trillion to deficits over ten years, interest included (the model's likely range $0.4–0.9 trillion); the few proposals not yet scored (listed in Part VI) and universal coverage, which begins in Phase III after the window and has no cost estimate yet for this design, are outside that total. It would be about $0.9 trillion without the two Medicare payment offsets, the line most likely to meet resistance, and about $1.9 trillion without the general revenue the BWDS Act raises for the series (Title VI), whose surtax on high incomes rises, up to 4%, while the bills together add to deficits before interest. The yearly effect is about $31 billion in 2039 and, if nothing changes, about 0.14% of GDP by 2059, with about 2 points of added debt (Part VI). That is well under what the 2025 tax law adds: $4.1 trillion over FY2025–2034 by CBO's count, and about $5.0 trillion moved into the same FY2030–2039 window by the same rules. Paid leave pays for itself, ending Medicare overbilling pays for most of the coverage bridge, corporations pay a 23% rate (still below the 35% in force before 2018), and the Phase II family programs may spend only what their revenue brings in. It is still not deficit-neutral, and Part VI says so: at the surtax's cap a gap of up to about 0.06% of GDP a year remains, and Treasury must then report options to close it. Revenue measures come before new spending. The status quo is not free either: Americans pay far more for healthcare than any comparable country, and hundreds of billions in owed taxes go uncollected each year.
 
-**Will it raise taxes on working people?** Income-tax rates, no: none rises for anyone earning under $400,000. New revenue comes from closing loopholes used by the very wealthy, taxing billionaires' investment gains as income, a levy on the largest digital platforms, a corporate rate of 23% — still well below the 35% in force before 2018 — and enforcement aimed at incomes over $400,000, with a statutory bar on raising audit rates below that line. Payroll contributions, yes, in three places, and each pays for something named. In Phase II, a paid-leave premium of under 1% of wages, split equally with employers and set each year no higher than the program needs, buys a benefit workers can draw on, as in the states that already run such programs. Under S-6, the Social Security tax also applies to earnings above $250,000, which reaches people earning between $250,000 and $400,000; that money goes only to Social Security. And if Congress starts universal coverage in Phase III, a healthcare contribution on all wages pays for it, the way Medicare's hospital insurance is paid for, reaching its full rate in year nine at a rate Congress sets. That is the largest tax question in the agenda. For anyone who moves to the Fund, the contribution takes the place of premiums: the Fund charges none and caps cost-sharing by income. Households up to 150% of the poverty line get the worker's share back, and the credit tapers off above that line. Anyone may join from the first day, and a worker who keeps a job plan pays no share until their age band opens, so no one pays twice while the switch phases in. After that everyone pays, including people who keep a private plan, because a public plan that mostly sick people join cannot pay its way. If the Fund would still need more general revenue than a set share of its costs, a surtax on large corporations' profits above a routine return rises a step as each age band opens. Whether a household comes out ahead depends on the rate, so the estimate made before Congress sets the start date must show who pays more and who pays less (Part VII). Economists differ on how much of a corporate tax workers ultimately bear; the same households are the ones the agenda's lower health, childcare, and filing costs are aimed at.
+**Will it raise taxes on working people?** Income-tax rates, no, with three exceptions at the top: a surtax of 2%, rising to at most 4% while the agenda's bills add to deficits, on income above $300,000 for a single filer or $600,000 for a couple; the 3.8% investment income tax on the business income of owners who actively run a partnership or S corporation and earn over $200,000 ($250,000 for couples), as wage earners at that level already pay on their wages; and capital gains and dividends taxed at the same rates as wages on income above $1 million. New revenue comes from closing loopholes used by the very wealthy, taxing billionaires' investment gains as income, a levy on the largest digital platforms, U.S. corporations' foreign income taxed at the full rate, a corporate rate of 23% — still well below the 35% in force before 2018 — and enforcement aimed at incomes over $400,000, with a statutory bar on raising audit rates below that line. Payroll contributions, yes, in three places, and each pays for something named. In Phase II, a paid-leave premium of under 1% of wages, split equally with employers and set each year no higher than the program needs, buys a benefit workers can draw on, as in the states that already run such programs. Under S-6, the Social Security tax also applies to earnings above $250,000, so it reaches some people below the income-tax lines above; that money goes only to Social Security. And if Congress starts universal coverage in Phase III, a healthcare contribution on all wages pays for it, the way Medicare's hospital insurance is paid for, reaching its full rate in year nine at a rate Congress sets. That is the largest tax question in the agenda. For anyone who moves to the Fund, the contribution takes the place of premiums: the Fund charges none and caps cost-sharing by income. Households up to 150% of the poverty line get the worker's share back, and the credit tapers off above that line. Anyone may join from the first day, and a worker who keeps a job plan pays no share until their age band opens, so no one pays twice while the switch phases in. After that everyone pays, including people who keep a private plan, because a public plan that mostly sick people join cannot pay its way. If the Fund would still need more general revenue than a set share of its costs, a surtax on large corporations' profits above a routine return rises a step as each age band opens. Whether a household comes out ahead depends on the rate, so the estimate made before Congress sets the start date must show who pays more and who pays less (Part VII). Economists differ on how much of a corporate tax workers ultimately bear; the same households are the ones the agenda's lower health, childcare, and filing costs are aimed at.
 
 **Is this socialism?** The proposals exist and work in countries such as Germany, Canada, Australia, Japan, Denmark, and the United Kingdom. A public health option alongside private insurance is not a takeover; antitrust enforcement is a tradition as old as Theodore Roosevelt; pre-filled tax returns are standard across most advanced tax systems. The agenda tests each proposal against the record of comparable democracies, and Part X says openly which values its scores weigh. Free-market conservatives and progressives alike have long opposed the capture of government by concentrated interests.
 
@@ -544,7 +544,7 @@ Every proposal carries a phase assignment and an implementation route. The phasi
 4. **Design for partial passage.** Every bill must still deliver if cut in half.
 5. **Expect counterattack.** Every bill carries an attack surface and a defense.
 6. **Name policies for survivability.** Frame every policy around what it delivers, not what it restricts.
-7. **Revenue first.** Revenue and savings titles are enacted before or alongside the spending they finance — enforcement revenue opens Phase I; the wealth and digital-services tax bill opens Phase II in the same reconciliation window as the family and workforce bill.
+7. **Revenue first.** Revenue and savings titles are enacted before or alongside the spending they finance — enforcement revenue opens Phase I; the wealth and digital-services tax bill, which also raises general revenue for the whole series, opens Phase II in the same reconciliation window as the family and workforce bill.
 8. **Durability through statute.** The 2025–26 period showed that administrative programs can be switched off by the next administration. Where a goal matters long-term, this agenda writes it into statute, the tax code, or a vehicle the other party built.
 
 ## Phase 0 — Winning Power, Before Legislation Begins
@@ -613,7 +613,7 @@ Years are counted from the start of a new term in January 2029.
 
 **Phase I — Foundation (Years 0–5).** The anchor is the COLT Act (Months 1–18): statutory free tax filing, a childcare credit capping costs at 7% of income, and a coverage bridge restoring the premium tax credits that expired in January 2026. The infrastructure bill and the first part of the anti-corruption bill follow, then automatic recession protections, sick leave and worker-mobility protections, reentry and recidivism reforms, housing supply and ownership reforms, the trust-responsibility bill once tribal consultation is complete, and — after its recorded vote — the anti-corruption bill's second part covering redistricting, emergency powers, and election integrity. The Social Security bill (S-6) must also be law in this phase, before the retirement trust fund runs short in late 2032.
 
-**Phase II — Structural Expansion (Years 5–15).** Opens with revenue: the billionaire income and digital-services tax bill and the family and workforce bill share the second reconciliation window, which the bills' titles date to 2031–2032; Part VI uses those dates and tests a two-year slip. The public option, digital rights, firearm-standards, and public-investment fund bills follow, each expanding a system already proven popular.
+**Phase II — Structural Expansion (Years 5–15).** Opens with revenue: the billionaire income and digital-services tax bill and the family and workforce bill share the second reconciliation window, which the bills' titles date to 2031–2032; Part VI uses those dates and tests a two-year slip. The revenue bill also taxes the capital gains of the highest-income taxpayers at ordinary rates and at gift or death, and raises general revenue for the whole series (Title VI), including a surtax on high incomes whose rate rises while the bills add to deficits before interest. The public option, digital rights, firearm-standards, and public-investment fund bills follow, each expanding a system already proven popular.
 
 **Phase III — Systemic Transformation (Years 15–30).** Universal coverage from a date Congress sets in the Act: anyone eligible may join from that date, with the move from job-based plans phased by age band; constitutional and structural reforms of the courts and campaign finance once durable conditions exist.
 
@@ -724,7 +724,7 @@ A plan that asks to be held accountable should say in advance what success looks
 |Indicator|Baseline|Year 2|Year 5 target|Data series|Delivered by|
 |---|---|---|---|---|---|
 |Revenue first|Enforcement funding rescinded and IRS workforce reduced since 2025|Enforcement collections on pace with CBO's estimate|Net enforcement revenue at or above CBO's central estimate|Treasury; CBO|COLT Title I|
-|Net fiscal effect|Central case +$1.9 trillion with interest, FY2030–2039; the model's likely range +$1.5T to +$2.3T (Part VI)|Independent re-estimate published|Cumulative effect within the model's likely range|CBO; independent scorekeepers|All Phase I bills|
+|Net fiscal effect|Central case about $0.5 trillion added with interest, FY2030–2039 (the model's likely range $0.4–0.9 trillion; Part VI)|Independent re-estimate published|Cumulative effect within the model's likely range|CBO; independent scorekeepers|All Phase I bills|
 
 *Baselines are drawn from the CDC (2026), the Department of Labor (2024–2026), the Bureau of Labor Statistics (2025), the Census Bureau (2026), the CFPB (2024), the Chartis Center for Rural Health (2026), Lawrence Berkeley National Laboratory (2025–2026), Northwestern Medill (2025), the Indian Health Service (2024), and Realtor.com (2026); full citations are in Part XI, Section 21.*
 
@@ -776,7 +776,7 @@ A plan that asks to be held accountable should say in advance what success looks
 **Reach and who gains.** After China's 2018 import ban, illegal plastic-waste shipments rose sharply, with a surge to Malaysia mostly from Europe and North America; U.S. enforcement reaches only the waste that is hazardous, and much of its environmental benefit accrues to destination countries; domestic benefit concentrates near processing facilities; recycling and reuse already account for 757,000 US jobs in a single year. Sources: 1070, 1071, 1080.
 
 ### P4 · Close Wealth Accumulation Loopholes
-*Eliminate offshore accounts, shell corporations, and investment-account loopholes that enable indefinite tax-deferred wealth accumulation.*
+*Eliminate offshore accounts, shell corporations, and investment-account loopholes that enable indefinite tax-deferred wealth accumulation; tax capital gains as ordinary income above $1 million of taxable income, gains at death above a $5 million exclusion, and gains on gifts once a person's lifetime gifts pass $1 million.*
 
 **Vehicle:** Bill 5 BWDS Act, Title III · **Phase II** · **Case strength 7.5 · Solid** (E 4 / T 3 / L 4) · **Agenda fit 8 · Strong** (R 3 / W 5) · ● **Build**
 
@@ -1972,11 +1972,11 @@ A plan that asks to be held accountable should say in advance what success looks
 
 <!-- FISCAL_CHART -->
 
-- **The answer.** The agenda adds about $1.9 trillion to federal deficits over ten years, interest included (▲ $1.9T). Costs actually paid, after the pay-as-you-go limit, total $3.73 trillion; revenue and savings $2.15 trillion, leaving $1.58 trillion before interest; interest on the added debt adds $276 billion.
-- **How sure.** A simulation that varies every line at once puts the model's likely range at ▲ $1.5T to ▲ $2.3T (the middle 80 percent of its outcomes). Adding together every line's worst case gives ▲ $4.0T; every line's best case gives ▼ $751B. Linking the lines differently moves the edges of that range but not its center; if every cost runs high and every revenue line runs short together, the median rises to ▲ $2.4T and the 90th percentile to ▲ $3.0T.
-- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Even with every line at its worst at once, the scored lines would add $4.0 trillion, still below either figure; the simulation cannot go higher, because it draws each line between its own low and high values, which are this agenda's judgments. If every uncertain revenue line failed, those lines would add $2.1 trillion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
-- **How it is paid for without cutting guaranteed benefits.** The paid-leave contribution is set each year to cover the program, as Social Security's is. Ending Medicare Advantage overbilling and paying the same price for the same outpatient service save $379 billion, with rural hospitals exempt. A corporate rate of 23%, still well below the 35% in force before 2018, raises $319 billion. And the Phase II childcare expansion and children's accounts may spend only what the billionaire tax, loophole closures, and digital levy bring in each year; in the central case that holds back about $180 billion of their cost within the window rather than borrowing it, and that revenue covers about four-fifths of their designed cost through 2059 (the thirty-year projection below).
-- **Not deficit-neutral, and said so.** The yearly effect grows to about $296 billion by 2039, about 0.6% of GDP, because Indian Health Service funding and wind and solar support, which have no revenue of their own, grow through the decade, and interest builds on the added debt. Debt in 2039 would be about 3.6 points of GDP higher than under current law. The pay-as-you-go rule keeps the Phase II family programs from widening it, but neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, so how the growth stops after 2039 is not yet written (Part VII). Carried forward with no new policy, the yearly effect reaches about 1.0% of GDP by 2059 (the thirty-year projection below).
+- **The answer.** The agenda adds about $0.5 trillion to federal deficits over ten years, interest included (▲ $506B; the model's likely range $0.4–0.9 trillion). Costs actually paid, after the pay-as-you-go limit, total $3.73 trillion; revenue and savings $3.35 trillion, $1.2 trillion of it from the BWDS Act's general revenue for the series (Title VI), leaving $0.38 trillion before interest; interest on the added debt adds $126 billion.
+- **How sure.** A simulation that varies every line at once puts the model's likely range at ▲ $361B to ▲ $946B (the middle 80 percent of its outcomes). Adding together every line's worst case gives ▲ $2.9T; every line's best case gives ▼ $2.0T. Linking the lines differently moves the edges of that range but not its center; if every cost runs high and every revenue line runs short together, the median rises to ▲ $1.1T and the 90th percentile to ▲ $1.8T.
+- **Against recent choices.** The 2025 tax law (Public Law 119-21) adds $4.1 trillion with interest over FY2025–2034, by CBO's count; moved into this agenda's FY2030–2039 window by the same rules used here, it adds about $5.0 trillion. Even with every line at its worst at once, the scored lines would add $2.9 trillion, still below either figure; the simulation cannot go higher, because it draws each line between its own low and high values, which are this agenda's judgments. If every uncertain revenue line failed, those lines would add $721 billion, because Phase II family spending slows when its revenue falls short. The proposals not yet scored, listed below, are outside these totals.
+- **How it is paid for without cutting guaranteed benefits.** The paid-leave contribution is set each year to cover the program, as Social Security's is. Ending Medicare Advantage overbilling and paying the same price for the same outpatient service save $379 billion, with rural hospitals exempt. A corporate rate of 23%, still well below the 35% in force before 2018, raises $319 billion. General revenue for the series (BWDS Act Title VI) raises $1.2 trillion: U.S. companies' foreign income is taxed at the full corporate rate, the investment income tax reaches business income that now escapes both it and payroll taxes, and a surtax on high incomes moves with the gap, between 2% and 4%. And the Phase II childcare expansion and children's accounts may spend only what the billionaire tax, loophole closures, and digital levy bring in each year; in the central case that holds back about $180 billion of their cost within the window rather than borrowing it, and that revenue covers about four-fifths of their designed cost through 2059 (the thirty-year projection below).
+- **Not deficit-neutral, and said so.** The agenda still adds about $0.5 trillion over ten years, and carried forward with no new policy the added debt reaches about 2.0 points of GDP by 2059 (the thirty-year projection below). General revenue for the series (BWDS Act Title VI) closes most of the gap: its surtax rises half a point a year while the bills it covers add to deficits before interest, and it reaches its 4% cap by FY2038 in the central case. The yearly effect in 2039 is about $31 billion, about 0.06% of GDP, most of it interest on the debt added in the first years, and debt in 2039 would be about 1.0 points of GDP higher than under current law. At the cap a gap of up to about 0.06% of GDP a year remains before interest, so Treasury's report of options to close it (BWDS Sec. 606) is due from about FY2039 in the central case. The model assumes that surtax receipts scale with the rate; people respond more to higher rates, so receipts at 4% may come in lower, and the gap larger.
 - **Social Security is separate.** The payroll tax on earnings above $250,000 raises about $1.8 trillion over the same years for the Social Security trust funds alone; it is not used to pay for anything in this ledger.
 
 
@@ -2071,7 +2071,7 @@ These proposals have no official score, so each is matched to the closest propos
 |What pays for it ▼|Starts · type|Low|Central|High|How it is estimated|Sources|Uncertainty|
 |---|---|---|---|---|---|---|---|
 |**P1** · IRS enforcement and statutory Direct File, net of cost (COLT Act Title I)|FY2030 · Revenue|60|**125**|450|Central uses CBO's net return on enforcement funding, about $125B a decade [308, 309], with a hiring ramp because the IRS lost much of its workforce in 2025–26 [311]. CBO's estimates include some deterrence effects but assume lower returns than Treasury's. Low: capacity rebuilds slowly. High: Treasury's larger return and deterrence estimates [4]. The funding is permanent (COLT Sec. 103(a)), so the line continues after the window.|308, 309, 311, 4|High (Data M · Model M · Behavior H)|
-|**P4** · Close wealth-accumulation loopholes (BWDS Act Title III)|FY2033 · Revenue|184|**283**|326|Treasury Greenbook: capital income reform about $289B, estate, gift and trust reforms $97.2B, carried interest $6.6B; $392.4B over 2025–2034 [821]. Reduced 15% for the changed baseline and grown 4%. Scored before the billionaire income tax (stacking order).|821|High (Data M · Model M · Behavior H)|
+|**P4** · Close wealth-accumulation loopholes (BWDS Act Title III)|FY2033 · Revenue|184|**283**|326|Treasury Greenbook: capital income reform about $289B, estate, gift and trust reforms $97.2B, carried interest $6.6B; $392.4B over 2025–2034 [821]. Reduced 15% for the changed baseline and grown 4%. Scored before the billionaire income tax (stacking order). Treasury's estimate assumed the basic exclusion amount then in law; Public Law 119-21 raised it to $15,000,000, which changes the gift side of Sec. 306. The bill also adds a $1 million floor on gifts, which Treasury's design does not have and which lowers the gift side. The ledger keeps Treasury's estimate.|821|High (Data M · Model M · Behavior H)|
 |**P5** · Billionaire income tax (BWDS Act Title II)|FY2033 · Revenue|191|**335**|622|The bill taxes billionaires' gains each year as income (mark-to-market on traded assets, a deferral charge on other assets, and tax at death), the design JCT scored at $557B over 2022–2031 [930]; Penn Wharton found $507B [931]. Reduced 10% for overlap with the loophole closures, grown 4% a year, and weighted 50% for legal risk, a modeling convention rather than a forecast of how the Court would rule, since four Justices in Moore signaled that realization is required: if a court strikes the annual inclusion, Sec. 204(f) keeps the deferral charge and tax at death, assumed to keep 40% of revenue within the window. Low: fallback only. High: upheld, with a rate above the capital gains rate.|930, 931|Very high (Data M · Model H · Behavior H · Legal M)|
 |**P93** · Paid leave dedicated contribution, set to cover the program (WFA Title II Sec. 203)|FY2033 · Revenue|533|**592**|609|Sec. 203 sets the contribution each year at the rate the Social Security Chief Actuary certifies will cover projected benefits and administration, so the program pays for itself. Shown equal to the benefit line above. Low: a year's lag in adjusting the rate.|815|Low (Data L · Model L · Behavior M)|
 |**P5** · Digital services levy (BWDS Act Title I)|FY2033 · Revenue|24|**47**|95|The rate is not yet set. The UK's 2% levy was projected to raise about £0.4B a year and France's about €0.5B [943]; the UK's raised about £0.8B in 2024–25 [1176]. U.S. internet advertising revenue alone was $258.6B in 2024 [1177]; a 2–3% levy on large companies' in-scope revenue, net of thresholds and avoidance, raises about $6B a year, growing 6%. High: a 3% rate on a broader base. Low: avoidance and narrow thresholds.|943, 1176, 1177|High (Data H · Model M · Behavior M)|
@@ -2079,22 +2079,26 @@ These proposals have no official score, so each is matched to the closest propos
 |**P23** · Site-neutral Medicare payment for services commonly furnished in physicians' offices, on campus and off; rural hospitals exempt (COLT Act Sec. 406)|FY2030 · Mandatory savings|131|**187**|205|CBO's December 2026 option: site-neutral payment for services commonly furnished in physicians' offices, at on-campus and off-campus hospital outpatient departments, saves $183B over 2027–2036, $159B of it in FY2030–2036 [1283]; MedPAC recommends the same alignment [1284]. Reduced 17% for the exemption of rural, critical access, and sole community hospitals (rural hospitals furnish about 17% of Medicare outpatient encounters [1285]), and 3% because imaging without contrast at off-campus departments has been paid site-neutral since 2027, under a CMS rule CBO's February 2026 baseline predates [1286]. Grown 5% a year, slower than CBO's own figures. Half the reduction in calendar 2030; FY2030 counts three quarters of that half. Patients' coinsurance falls with the payment.|1283, 1284, 1285, 1286|Medium (Data L · Model M · Behavior M)|
 |**COLT** · Corporate income tax rate from 21% to 23% (COLT Act Sec. 304)|FY2030 · Revenue|255|**319**|335|CBO's December 2026 option, from JCT: raising the corporate rate two points, to 23%, reduces deficits by $309.8B over 2027–2036 [1283]; its full-year figures run $31.9–33.0B a year in FY2030–2036. The model keeps CBO's earlier per-point estimate, about $140B over 2026–2035 [944, 946], doubled to about $280B and grown with GDP: on a full-year basis about 5% less than the newer figures over FY2030–2036, lower through 2034 and higher from 2035. 60% in FY2030 because the rate starts with tax years after 2029. Low: more profit shifting than JCT assumes. Fallback at 22%: about half.|1283, 944, 946|Medium (Data L · Model M · Behavior M)|
 |**P19** · Public option savings (POHE Act)|FY2033 · Mandatory savings|0|**73**|243|CBO (2013): a public plan saves $158B over ten years [57]. Grown with health costs and cut by 70% because the estimate is old, because later CBO work ties savings to payment rates [319], and because eligibility starts in limited areas and small-business pools (POHE Sec. 102(a)). High: the full updated estimate.|57, 319|Very high (Data H · Model H · Behavior M)|
+|**BWDS** · Foreign income of domestic corporations at the full rate (BWDS Act Sec. 601)|FY2033 · Revenue|288|**360**|396|The bill taxes net CFC tested income at the full corporate rate and allows credit for all the foreign income taxes deemed paid on it; section 960(d)(4) is unchanged (Sec. 601). JCT's yearly estimates of this change, in CBO's December 2026 options, total $353.3B over FY2030–2036 [1283]; the model grows them at JCT's own rate, 2.4% a year, counting 60% in FY2033 because the section starts with tax years after 2032. JCT's estimate is against current law, with its 21% corporate rate; after COLT Sec. 304's 23% rate the change would raise more. Low: 20% less, for more profit shifted abroad. High: 10% more.|1283|Medium (Data L · Model M · Behavior M)|
+|**BWDS** · Net investment income tax on active business income (BWDS Act Sec. 602)|FY2033 · Revenue|219|**273**|301|The bill applies the 3.8% net investment income tax, above the tax's income thresholds, to active business income that now escapes both it and payroll taxes (Sec. 602). The bill also reaches estates and trusts, at a single filer's lines; JCT's estimate does not say whether it does, so the ledger keeps the estimate as published. JCT's yearly estimates of this change, in CBO's December 2026 options, total $257.1B over FY2030–2036 [1283]; the model grows them at JCT's own rate, 3.7% a year, counting 60% in FY2033 because the section starts with tax years after 2032. Low: 20% less, for more income paid as wages or kept in corporations. High: 10% more.|1283|Medium (Data L · Model M · Behavior M)|
+|**BWDS** · Surtax on high incomes, at the balancing rate (BWDS Act Secs. 603–604)|FY2033 · Revenue|451|**563**|619|A surtax on adjusted gross income above $600,000 for joint returns and $300,000 for others (Sec. 603), at the rate the balancing rule sets each year (Sec. 604). The bill also reaches estates and trusts, at a single filer's lines; JCT's estimate does not say whether it does, so the ledger keeps the estimate as published. JCT's yearly estimates of this surtax at 2 percent, in CBO's December 2026 options, total $349.9B over FY2030–2036 [1283]. The option indexes its thresholds for inflation after 2027 and Sec. 603 after 2033, so the bill's base is slightly broader than the option's; the ledger keeps the option's lower figure. The model grows them at JCT's own rate, 4.0% a year, counts 60% in FY2033 because the surtax starts with tax years after 2032, and cuts them 10% at every rate for overlap with the agenda's other taxes on high incomes, as the billionaire income tax is cut. Receipts are assumed to scale with the rate, although people respond more to higher rates, so receipts at 4 percent may come in lower; the rule is set out at the end of this Part. Low: 20% less, for more avoidance than JCT assumes. High: 10% more. The rate is 2% in FY2033 and reaches the 4% cap by FY2038 in the central case.|1283|Medium (Data L · Model M · Behavior M)|
 |**P73** · Military contractor savings (executive)|Not counted|0|**0**|100|No mechanism is specified and no scorekeeper has estimated it, so nothing is counted. The high case shows $100B to mark the potential.|—|Very high|
-|**Total**||**1,522**|**2,153**|**3,206**||||
+|**Total**||**2,478**|**3,350**|**4,521**||||
 
 ### The Bottom Line
 
 |Ten-year effect, FY2030–2039|Favorable case|Central case|Conservative case|
 |---|---|---|---|
 |Costs|▲ $2.5T|▲ $3.9T|▲ $5.6T|
-|Revenue and savings|▼ $3.2T|▼ $2.2T|▼ $1.5T|
+|Revenue and savings|▼ $4.5T|▼ $3.3T|▼ $2.5T|
+|Surtax at this case's balancing rate, against the central case's (BWDS Act Sec. 604)|▲ $248B|—|▼ $11B|
 |Pay-as-you-go limit on Phase II family programs|Not binding|▼ $180B|▼ $742B|
-|Effect before interest|▼ $669B|▲ $1.6T|▲ $3.4T|
-|Interest on the change in debt|▼ $82B|▲ $276B|▲ $644B|
-|**Ten-year effect on the deficit**|**▼ $751B**|**▲ $1.9T**|**▲ $4.0T**|
-|Same, FY2027–2036 (CBO's current window)|▼ $352B|▲ $1.0T|▲ $2.4T|
+|Effect before interest|▼ $1.7T|▲ $380B|▲ $2.4T|
+|Interest on the change in debt|▼ $224B|▲ $126B|▲ $523B|
+|**Ten-year effect on the deficit**|**▼ $2.0T**|**▲ $506B**|**▲ $2.9T**|
+|Same, FY2027–2036 (CBO's current window)|▼ $945B|▲ $430B|▲ $1.9T|
 
-*The favorable case takes every cost at its low end and every revenue line at its high end; the conservative case does the reverse. Both are extremes: they require every line to land at the same edge at once. The model's likely range comes from the simulation below. Counting only the lines with an official or independent estimate, the central case is ▲ $1.4T.*
+*The favorable case takes every cost at its low end and every revenue line at its high end; the conservative case does the reverse. Both are extremes: they require every line to land at the same edge at once. The model's likely range comes from the simulation below. Counting only the lines with an official or independent estimate, the central case is ▲ $8B. The surtax's rate follows the balancing rule in each case (BWDS Act Sec. 604), so it is lower in the favorable case and higher in the conservative case than at the central case's rates, which the ledger shows.*
 
 ### Year by Year
 
@@ -2103,16 +2107,16 @@ These proposals have no official score, so each is matched to the closest propos
 |2030|▲ $99B|▼ $32B|▲ $68B|▲ $1B|**▲ $69B**|
 |2031|▲ $154B|▼ $63B|▲ $90B|▲ $4B|**▲ $95B**|
 |2032|▲ $179B|▼ $73B|▲ $106B|▲ $8B|**▲ $114B**|
-|2033|▲ $318B|▼ $168B|▲ $149B|▲ $14B|**▲ $163B**|
-|2034|▲ $436B|▼ $271B|▲ $164B|▲ $20B|**▲ $185B**|
-|2035|▲ $456B|▼ $283B|▲ $172B|▲ $28B|**▲ $200B**|
-|2036|▲ $479B|▼ $296B|▲ $184B|▲ $36B|**▲ $220B**|
-|2037|▲ $509B|▼ $309B|▲ $201B|▲ $45B|**▲ $245B**|
-|2038|▲ $533B|▼ $322B|▲ $211B|▲ $54B|**▲ $265B**|
-|2039|▲ $567B|▼ $336B|▲ $231B|▲ $65B|**▲ $296B**|
-|**Total**|**▲ $3.7T**|**▼ $2.2T**|**▲ $1.6T**|**▲ $276B**|**▲ $1.9T**|
+|2033|▲ $318B|▼ $248B|▲ $70B|▲ $12B|**▲ $82B**|
+|2034|▲ $436B|▼ $420B|▲ $16B|▲ $14B|**▲ $30B**|
+|2035|▲ $456B|▼ $449B|▲ $7B|▲ $15B|**▲ $22B**|
+|2036|▲ $479B|▼ $479B|about $0|▲ $16B|**▲ $16B**|
+|2037|▲ $509B|▼ $499B|▲ $10B|▲ $17B|**▲ $27B**|
+|2038|▲ $533B|▼ $533B|about $0|▲ $18B|**▲ $18B**|
+|2039|▲ $567B|▼ $554B|▲ $12B|▲ $19B|**▲ $31B**|
+|**Total**|**▲ $3.7T**|**▼ $3.3T**|**▲ $380B**|**▲ $126B**|**▲ $506B**|
 
-Costs are shown after the pay-as-you-go limit. Phase II begins in FY2033, which is why costs and revenue both step up that year. The yearly effect widens through the decade as Indian Health Service funding and wind and solar support, which have no revenue of their own, phase in.
+Costs are shown after the pay-as-you-go limit. Phase II begins in FY2033, which is why costs and revenue both step up that year; the BWDS Act's general revenue for the series (Title VI) begins then too. As its surtax rises toward the cap, the effect before interest falls to about zero by FY2036, and what remains each year is mostly interest on the debt added in the first years.
 
 -----
 
@@ -2122,36 +2126,38 @@ Each line has a low, central, and high value, each with its own year-by-year pat
 
 |Simulated ten-year effect, with interest|Amount|
 |---|---|
-|5th percentile — better than 95 of 100 simulated outcomes|▲ $1.4T|
-|10th percentile|▲ $1.5T|
-|Median|▲ $1.9T|
-|Average|▲ $1.9T|
-|90th percentile|▲ $2.3T|
-|95th percentile — worse than 95 of 100 simulated outcomes|▲ $2.4T|
+|5th percentile — better than 95 of 100 simulated outcomes|▲ $296B|
+|10th percentile|▲ $361B|
+|Median|▲ $595B|
+|Average|▲ $624B|
+|90th percentile|▲ $946B|
+|95th percentile — worse than 95 of 100 simulated outcomes|▲ $1.0T|
 
-The median (▲ $1.90T) sits slightly above the central case (▲ $1.85T) because several lines have more room to cost more than to cost less. Uncertainty ratings follow the UK Office for Budget Responsibility: *Low* means a recent official estimate of nearly the same policy; *Very high* means the design is still open or the line depends on a court or on behavior with little precedent.
+The median (▲ $595B) sits above the central case (▲ $506B), which falls at about the 34th percentile of the simulated outcomes, because several lines have more room to cost more, or to raise less, than the reverse: Indian Health Service funding and the teacher salary grants could cost far more than their central values, and Title VI's three revenue lines could fall 20% short but exceed their estimates by only 10%. The balancing rule narrows the range from below: where costs come in low, the surtax steps down and gives back part of the saving, so the 10th percentile is ▲ $361B, where with the surtax held at the central case's rates it would be ▲ $211B. Uncertainty ratings follow the UK Office for Budget Responsibility: *Low* means a recent official estimate of nearly the same policy; *Very high* means the design is still open or the line depends on a court or on behavior with little precedent.
 
 ## What Could Change the Answer
 
-Each row changes one thing and holds everything else at the central case of ▲ $1.9T.
+Each row changes one thing and holds everything else at the central case of ▲ $506B.
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Interest rates 0.5 point higher than assumed|▲ $1.9T|▲ $39B|
-|Interest rates 0.5 point lower than assumed|▲ $1.8T|▼ $38B|
-|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $1.9T|▲ $80B|
-|Billionaire tax: annual mark-to-market struck down, fallback applies|▲ $1.9T|About the same|
-|Billionaire tax: upheld in full at a higher rate|▲ $1.7T|▼ $121B|
-|Every uncertain revenue line fails (IRS, loopholes, billionaire tax, digital levy, public option)|▲ $2.1T|▲ $230B|
-|Medicare offsets not enacted|▲ $2.3T|▲ $448B|
-|Corporate rate set at 22% instead of 23%|▲ $2.0T|▲ $190B|
-|Phase II takes effect two years later (FY2035)|▲ $1.7T|▼ $115B|
-|Phase II is never enacted|▲ $1.4T|▼ $409B|
-|Family-program take-up 25% higher|▲ $2.1T|▲ $274B|
-|Family-program take-up 25% lower|▲ $1.5T|▼ $310B|
-|IRS enforcement at the high (deterrence-inclusive) estimate|▲ $1.5T|▼ $381B|
+|Interest rates 0.5 point higher than assumed|▲ $525B|▲ $19B|
+|Interest rates 0.5 point lower than assumed|▲ $488B|▼ $18B|
+|Interest at today's 10-year Treasury yield (4.9%) throughout|▲ $544B|▲ $38B|
+|Billionaire tax: annual mark-to-market struck down, fallback applies|▲ $506B|About the same|
+|Billionaire tax: upheld in full at a higher rate|▲ $458B|▼ $48B|
+|Every uncertain revenue line fails (IRS, loopholes, billionaire tax, digital levy, public option)|▲ $721B|▲ $215B|
+|Medicare offsets not enacted|▲ $939B|▲ $433B|
+|Corporate rate set at 22% instead of 23%|▲ $682B|▲ $176B|
+|Phase II takes effect two years later (FY2035)|▲ $829B|▲ $323B|
+|Phase II is never enacted|▲ $1.4T|▲ $937B|
+|Family-program take-up 25% higher|▲ $766B|▲ $260B|
+|Family-program take-up 25% lower|▲ $254B|▼ $252B|
+|IRS enforcement at the high (deterrence-inclusive) estimate|▲ $328B|▼ $178B|
+|Title VI at its fallback schedule|▲ $549B|▲ $43B|
+|Title VI not enacted|▲ $1.9T|▲ $1.3T|
 
-Three results stand out. The Medicare offsets are the largest single protection: without them the agenda would add $2.3 trillion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $1.9 trillion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $39 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
+Several results stand out. Title VI is the largest single protection: without it the agenda would add $1.9 trillion, the figure before the backstop was added, and at the fixed schedule Sec. 604(e) sets if the balancing rule is struck it would add $549 billion. The Medicare offsets are the next largest: without them the agenda would add $939 billion. They are also the estimate most in need of independent actuarial review, because their size depends on how Medicare Advantage plans and providers respond: provider participation, hospital finances, and the extra benefits plans now offer. Family take-up is the largest cost uncertainty. Phase II now raises more than it costs within the window, because Title VI is part of it: never enacting Phase II would add $937 billion, and enacting it two years later adds $323 billion, because Title VI's revenue starts two years later and the balancing rule absorbs most of what the delay saves on the other Phase II lines (delayed alone, they save $29 billion, where with the surtax held at the central case's rates they would save $115 billion). And because the Phase II family programs are paced by Phase II revenue, a court loss on the billionaire income tax mostly slows those programs instead of adding to the deficit; the bill also keeps its deferral charge and tax at death if the annual inclusion is struck down (BWDS Sec. 204(f)), and with only that fallback the ten-year effect is $506 billion. Interest rates matter more for the baseline than for this agenda: 0.5 point higher adds $19 billion to the agenda's own interest cost, but $1.9 trillion to the nation's, which is why revenue comes first in the sequence.
 
 ### Stress Tests of the Model Itself
 
@@ -2159,36 +2165,36 @@ The tests above change one policy line at a time. These change the model's own a
 
 |How the simulation links the lines|10th percentile|Median|90th percentile|
 |---|---|---|---|
-|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $1.52T|▲ $1.90T|▲ $2.25T|
-|No links: every line varies on its own|▲ $1.57T|▲ $1.90T|▲ $2.24T|
-|Stronger links: 0.9 within the same two groups|▲ $1.49T|▲ $1.90T|▲ $2.26T|
-|One shared factor (0.5): every cost moves with it and every revenue line against it, in either direction|▲ $915B|▲ $1.90T|▲ $2.76T|
-|The same shared factor held in its bad direction: costs up and revenue down together|▲ $1.92T|▲ $2.37T|▲ $2.98T|
-|Two factors: every cost linked at 0.5 through one, every revenue line at 0.5 through another|▲ $1.19T|▲ $1.90T|▲ $2.59T|
-|The links as used above, with heavier tails: lines more likely to reach their extremes together (a t-copula, 4 degrees of freedom)|▲ $1.54T|▲ $1.90T|▲ $2.24T|
-|Wider ranges: every line's low and high half again as far from its central value|▲ $1.30T|▲ $1.90T|▲ $2.44T|
-|One court ruling decides the loophole closures (P4) and the billionaire income tax (P5): each at its low case if the ruling goes against it and its high case if for it, weighted to keep its central value|▲ $1.46T|▲ $1.86T|▲ $2.23T|
+|As used above: revenue lines that depend on enforcement and the courts linked at 0.6, family take-up lines at 0.5|▲ $361B|▲ $595B|▲ $946B|
+|No links: every line varies on its own|▲ $382B|▲ $595B|▲ $931B|
+|Stronger links: 0.9 within the same two groups|▲ $349B|▲ $595B|▲ $955B|
+|One shared factor (0.5): every cost moves with it and every revenue line against it, in either direction|▼ $222B|▲ $582B|▲ $1.52T|
+|The same shared factor held in its bad direction: costs up and revenue down together|▲ $617B|▲ $1.10T|▲ $1.77T|
+|Two factors: every cost linked at 0.5 through one, every revenue line at 0.5 through another|▲ $84B|▲ $595B|▲ $1.30T|
+|The links as used above, with heavier tails: lines more likely to reach their extremes together (a t-copula, 4 degrees of freedom)|▲ $370B|▲ $595B|▲ $929B|
+|Wider ranges: every line's low and high half again as far from its central value|▲ $220B|▲ $629B|▲ $1.16T|
+|One court ruling decides the loophole closures (P4) and the billionaire income tax (P5): each at its low case if the ruling goes against it and its high case if for it, weighted to keep its central value|▲ $334B|▲ $570B|▲ $925B|
 
 |If…|Ten-year effect, with interest|Change|
 |---|---|---|
-|Every revenue and savings line comes in 10% below its central estimate|▲ $2.0T|▲ $173B|
-|Every revenue and savings line comes in 20% below its central estimate|▲ $2.2T|▲ $345B|
-|Every cost line comes in 20% above its central estimate|▲ $2.6T|▲ $716B|
-|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $2.0T|▲ $121B|
-|Revenue 20% short and interest at 5.4%, together|▲ $2.3T|▲ $487B|
+|Every revenue and savings line comes in 10% below its central estimate|▲ $800B|▲ $294B|
+|Every revenue and savings line comes in 20% below its central estimate|▲ $1.1T|▲ $603B|
+|Every cost line comes in 20% above its central estimate|▲ $1.2T|▲ $701B|
+|Interest 1.5 points above the assumed rate (5.4%) throughout, the largest of CBO's higher-rate scenarios|▲ $564B|▲ $58B|
+|Revenue 20% short and interest at 5.4%, together|▲ $1.2T|▲ $694B|
 
 |If growth is one point lower or higher…|Ten-year effect, with interest|Change|
 |---|---|---|
-|The economy, 4% a year: IRS collections, the corporate rate's revenue and the wage floor's cost|▲ $1.9T or ▲ $1.8T|▲ $11B or ▼ $11B|
-|Wages, 4% a year: the credit for workers without children, and paid leave, whose premium is set to cover its benefits|▲ $1.8T or ▲ $1.9T|▼ $14B or ▲ $15B|
-|Health costs, 5% a year: the coverage bridge, Indian Health Service funding and the public option's savings|▲ $1.8T or ▲ $1.9T|▼ $53B or ▲ $56B|
-|Childcare costs, 4.5% a year: the childcare credit and its expansion|▲ $1.8T or ▲ $1.9T|▼ $33B or ▲ $36B|
-|Wealth and capital income, 4% a year: the loophole closures and the billionaire income tax|▲ $1.9T or ▲ $1.9T|no change|
-|Construction costs, 8% a year: wind and solar support|▲ $1.8T or ▲ $1.9T|▼ $15B or ▲ $15B|
-|Every growth assumption one point in its costlier direction at once|▲ $2.0T|▲ $133B|
+|The economy, 4% a year: IRS collections, the corporate rate's revenue and the wage floor's cost|▲ $517B or ▲ $495B|▲ $11B or ▼ $11B|
+|Wages, 4% a year: the credit for workers without children, and paid leave, whose premium is set to cover its benefits|▲ $492B or ▲ $521B|▼ $14B or ▲ $15B|
+|Health costs, 5% a year: the coverage bridge, Indian Health Service funding and the public option's savings|▲ $482B or ▲ $547B|▼ $24B or ▲ $41B|
+|Childcare costs, 4.5% a year: the childcare credit and its expansion|▲ $473B or ▲ $527B|▼ $33B or ▲ $21B|
+|Wealth and capital income, 4% a year: the loophole closures and the billionaire income tax|▲ $506B or ▲ $506B|no change|
+|Construction costs, 8% a year: wind and solar support|▲ $491B or ▲ $521B|▼ $15B or ▲ $15B|
+|Every growth assumption one point in its costlier direction at once|▲ $624B|▲ $118B|
 
-How the lines are linked moves the edges of the model's likely range, not its center: the median stays near ▲ $1.9T in every linking structure. With no links the range narrows to ▲ $1.6T to ▲ $2.2T; with one shared factor, which can run either way, it widens to ▲ $915B to ▲ $2.8T. Held in its bad direction, that factor puts the median at ▲ $2.4T and the 90th percentile at ▲ $3.0T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $716 billion. A 20% revenue shortfall removes about $431 billion of revenue but adds $345 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $3.0T (the 90th percentile with every cost high and every revenue line short together), is below the 2025 tax law's cost in either window.
-The other structures tell the same story. Linking every cost through one factor and every revenue line through another gives ▲ $1.2T to ▲ $2.6T; heavier joint tails give ▲ $1.5T to ▲ $2.2T; ranges half again as wide give ▲ $1.3T to ▲ $2.4T; and a single court ruling that decides both the loophole closures and the billionaire income tax gives ▲ $1.5T to ▲ $2.2T. Growth matters less: the largest single effect, health costs growing a point faster, adds $56B. Faster or slower growth of wealth changes nothing, because the family programs gated on that revenue spend exactly what it brings in (FSW Act Sec. 5), and wage growth moves paid leave's premium and benefits together, so it changes the total only through the credit for workers without children, by $14 billion or $15 billion. Every growth assumption one point in its costlier direction at once gives ▲ $2.0T.
+How the lines are linked moves the edges of the model's likely range, not its center: the median stays near ▲ $595B in every linking structure. With no links the range narrows to ▲ $382B to ▲ $931B; with one shared factor, which can run either way, it widens to ▼ $222B to ▲ $1.5T. Held in its bad direction, that factor puts the median at ▲ $1.1T and the 90th percentile at ▲ $1.8T. The model's largest exposure is a broad cost overrun: every cost 20% higher adds $701 billion. A 20% revenue shortfall removes about $670 billion of revenue but adds $603 billion, interest included, because the pay-as-you-go limit slows the Phase II family programs when their revenue falls short. The harshest result in these tests, ▲ $1.8T (the 90th percentile with every cost high and every revenue line short together), is below the 2025 tax law's cost in either window.
+The other structures tell the same story. Linking every cost through one factor and every revenue line through another gives ▲ $84B to ▲ $1.3T; heavier joint tails give ▲ $370B to ▲ $929B; ranges half again as wide give ▲ $220B to ▲ $1.2T; and a single court ruling that decides both the loophole closures and the billionaire income tax gives ▲ $334B to ▲ $925B. Growth matters less: the largest single effect, health costs growing a point faster, adds $41B. Faster or slower growth of wealth changes nothing, because the family programs gated on that revenue spend exactly what it brings in (FSW Act Sec. 5), and wage growth moves paid leave's premium and benefits together, so it changes the total only through the credit for workers without children, by $14 billion or $15 billion. Every growth assumption one point in its costlier direction at once gives ▲ $624B.
 
 -----
 
@@ -2196,14 +2202,14 @@ The other structures tell the same story. Linking every cost through one factor 
 
 S-6 applies the payroll tax to earnings above $250,000. CBO estimates a policy of this kind at $1,426.8 billion over 2025–2034 [Source 811]; shifted to the agenda's window, it raises about **$1.8 trillion** over FY2030–2039. The Social Security Chief Actuary estimates it closes about 57% of the program's 75-year gap [Source 810]. CRFB, using CBO's projections, put the same policy at about $1.6 trillion over FY2026–2035, closing about 70% of the 75-year shortfall [Source 1019]; the shortfall has since grown, from 3.82% to 4.42% of taxable payroll in the 2026 Trustees Report [Source 936].
 
-The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $301B instead of ▲ $1.9T.
+The money goes only to the Social Security trust funds and is never used to offset other spending (S-6 Sec. 3). CBO reports trust-fund revenue in the unified budget, so for comparison: counting S-6 there, the agenda's ten-year effect would be ▼ $1.6T instead of ▲ $506B.
 
 ## Comparison with Other Agendas
 
 |Agenda|Who estimated it|Window|Effect with interest|Range|
 |---|---|---|---|---|
-|This agenda|This review|FY2030–2039|▲ $1.9T|▲ $1.5T to ▲ $2.3T likely; ▼ $751B to ▲ $4.0T at the extremes|
-|This agenda, CBO's current window|This review|FY2027–2036|▲ $1.0T|—|
+|This agenda|This review|FY2030–2039|▲ $506B|▲ $361B to ▲ $946B likely; ▼ $2.0T to ▲ $2.9T at the extremes|
+|This agenda, CBO's current window|This review|FY2027–2036|▲ $430B|—|
 |Public Law 119-21 (enacted 2025)|CBO|FY2025–2034|▲ $4.1T|▲ $3.4T before interest; ▲ $5.0T if its temporary provisions are extended [Sources 804, 805]|
 |Public Law 119-21, moved into this agenda's window|This review, from CBO's estimate|FY2030–2039|▲ $5.0T|▲ $4.0T to ▲ $6.3T at the extremes|
 |2024 Democratic campaign plan (Harris–Walz)|CRFB|FY2026–2035|▲ $3.95T|▲ $0.3T to ▲ $8.3T [Source 929]|
@@ -2223,6 +2229,9 @@ Several bills name the same revenue as a funding source. The rule is simple: wit
 |Corporate income tax, 21% to 23%|COLT Act Sec. 304|▼ $319B|Offsets COLT Titles II and V|Fixed|
 |Medicare payment accuracy|COLT Act Secs. 405–406|▼ $379B|Offsets COLT Title IV (Sec. 303); no transfer out of the Medicare trust funds|Fixed|
 |Debt-equity parity|BWDS Act Title IV|Revenue-raising; not scored, counted at zero|None|Fixed|
+|Foreign income of domestic corporations at the full rate|BWDS Act Sec. 601|▼ $360B|General fund; not dedicated, and not counted toward the FSW Act Sec. 5 limit (BWDS Sec. 605)|Fixed|
+|Net investment income tax on active business income|BWDS Act Sec. 602|▼ $273B|General fund, as section 1411 receipts are now; not counted toward the FSW Act Sec. 5 limit (BWDS Sec. 605)|Fixed|
+|Surtax on high incomes|BWDS Act Secs. 603–604|▼ $563B (at the balancing rate)|General fund; not dedicated, and not counted toward the FSW Act Sec. 5 limit (BWDS Sec. 605)|Fixed; the rate is set each year between 2 and 4 percent (Sec. 604)|
 |Paid leave contribution|WFA Sec. 203|▼ $592B|Paid Family and Medical Leave Trust Fund|Rate set each year to cover benefits|
 |Payroll tax above $250,000|S-6 Sec. 4|▼ $1.8T|Social Security trust funds only|Fixed — never offsets other spending|
 |AIPE Fund returns|AIPE Act Sec. 7|Unscored (Phase II onward)|Federal Healthcare Fund reserve (no benefit depends on it), Social Security trust funds, children's accounts|Percentages set by statute and must total 100 percent|
@@ -2280,21 +2289,21 @@ Proposals that work mainly as rules rather than spending — antitrust, fair pri
 |P56 · Employer training credit (FSW Act Title IV)|Takes its first claims only when the Federal Healthcare Fund begins coverage under the UCT Act (FSW Sec. 401(g)), after the window; no cost estimate yet, and CBO should score it from that date.|—|
 |P21 · Social Security Modernization (first stage in S-6, before 2032)|Financed in its own trust-fund ledger: about $1.8 trillion over FY2030–2039, closing about 57% of the 75-year gap.|CBO budget options, Dec. 2024 (Option 62); Social Security Chief Actuary (Sept. 2026) [Sources 811, 810]|
 |P68 · National High-Speed Rail Network (Phase III)|Not yet estimated; to be scored against corridor-level engineering estimates before Phase III.|—|
-|The agenda as a whole|The yearly effect reaches about $296 billion in 2039 (about 0.6% of GDP) and is still rising. It grows because costs that phase in over the decade outpace the agenda's revenue, the largest being Indian Health Service full funding (about $116 billion a year by 2039) and wind and solar support (about $40 billion), neither with revenue of its own, and because interest on the added debt compounds. The pay-as-you-go rule holds only the Phase II family programs to their revenue. Neither AIPE Fund returns nor added Phase II revenue reaches the general fund as the bills route them, and the agenda does not yet say how the growth stops after 2039 (Part VII).|This review|
+|The agenda as a whole|The yearly effect is about $31 billion in 2039 (about 0.06% of GDP), most of it interest on the debt added in the first years. Costs that phase in over the decade outpace the agenda's other revenue, the largest being Indian Health Service full funding (about $116 billion a year by 2039) and wind and solar support (about $40 billion), neither with revenue of its own; the BWDS Act's general revenue for the series (Title VI) meets most of the difference, its surtax rising to the 4% cap by FY2038 in the central case. At the cap a gap of up to about 0.06% of GDP a year remains before interest, and Treasury must then report options to close it (BWDS Sec. 606).|This review|
 
 ### The Thirty-Year Projection, FY2030–2059
 
-This is a projection, not an estimate. FY2030–2039 is the model's estimate above, unchanged. From 2040 every line is carried forward from its 2039 level with no new policy, at long-run rates: the economy grows 3.8% a year and new debt pays 4% interest, CBO's long-run averages [Source 1287]. Revenue and savings lines grow no faster than the economy, among them the IRS enforcement revenue, whose funding is permanent (COLT Sec. 103(a)); the paid-leave contribution matches its benefits, as the law sets it; cost lines keep their own growth rates, except wind and solar support, which grows with the economy once the build-out decade ends and stops for projects begun after 2045 (IIC Sec. 103(c)), the line falling to zero over the next 10 years as support already committed runs out; appropriations are renewed at a constant share of GDP; amounts fixed in law stay fixed; and lines that end within the window stay ended. Universal coverage (Phase III) and high-speed rail are not in it: neither has an estimate, and Phase III would replace the coverage bridge carried here.
+This is a projection, not an estimate. FY2030–2039 is the model's estimate above, unchanged. From 2040 every line is carried forward from its 2039 level with no new policy, at long-run rates: the economy grows 3.8% a year and new debt pays 4% interest, CBO's long-run averages [Source 1287]. Revenue and savings lines grow no faster than the economy, among them the IRS enforcement revenue, whose funding is permanent (COLT Sec. 103(a)); the paid-leave contribution matches its benefits, as the law sets it; cost lines keep their own growth rates, except wind and solar support, which grows with the economy once the build-out decade ends and stops for projects begun after 2045 (IIC Sec. 103(c)), the line falling to zero over the next 10 years as support already committed runs out; appropriations are renewed at a constant share of GDP; amounts fixed in law stay fixed; the Title VI surtax keeps its balancing rule, never above its 4% cap (BWDS Sec. 604); and lines that end within the window stay ended. Universal coverage (Phase III) and high-speed rail are not in it: neither has an estimate, and Phase III would replace the coverage bridge carried here.
 
 |Fiscal year|Effect before interest|Interest|Yearly effect|Share of GDP|The model's likely range|Added debt, points of GDP|The model's likely range|
 |---|---|---|---|---|---|---|---|
-|2039|▲ $231B|▲ $65B|▲ $296B|0.58%|0.45% to 0.66%|3.6|3.0 to 4.4|
-|2044|▲ $290B|▲ $137B|▲ $427B|0.70%|0.53% to 0.80%|6.1|4.9 to 7.1|
-|2049|▲ $342B|▲ $235B|▲ $577B|0.78%|0.57% to 0.92%|8.5|6.7 to 9.9|
-|2054|▲ $398B|▲ $366B|▲ $764B|0.86%|0.59% to 1.05%|10.9|8.3 to 12.8|
-|2059|▲ $498B|▲ $541B|▲ $1.0T|0.97%|0.63% to 1.22%|13.4|9.8 to 15.9|
+|2039|▲ $12B|▲ $19B|▲ $31B|0.06%|0.02% to 0.16%|1.0|0.7 to 1.9|
+|2044|▲ $32B|▲ $28B|▲ $60B|0.10%|0.02% to 0.21%|1.2|0.7 to 2.4|
+|2049|▲ $36B|▲ $42B|▲ $78B|0.11%|0.00% to 0.25%|1.5|0.6 to 3.0|
+|2054|▲ $36B|▲ $59B|▲ $94B|0.11%|−0.01% to 0.30%|1.7|0.5 to 3.8|
+|2059|▲ $68B|▲ $82B|▲ $150B|0.14%|−0.01% to 0.39%|2.0|0.4 to 4.7|
 
-Carried forward with no new policy, the effect comes to about $4.4 trillion in FY2040–2049 and $8.0 trillion in FY2050–2059, interest included: $14.3 trillion over the thirty years (the model's likely range $10.5 trillion to $17.1 trillion). The yearly effect rises from 0.6% of GDP in 2039 to 1.0% in 2059, and the added debt reaches about 13.4 points of GDP. Nearly all of that growth is interest on the added debt: interest is 22% of the yearly effect in 2039 and 52% in 2059. The effect before interest holds near 0.5% of GDP: Indian Health Service funding and the coverage bridge, which grow with health costs, and the childcare credit grow faster than the economy, while wind and solar support winds down after 2045, so spending moves only from 1.11% of GDP in 2039 to 1.13% in 2059, and revenue keeps its share, 0.66%. The Phase II childcare expansion and children's accounts add nothing here: the pay-as-you-go limit holds them to their revenue. For scale, CBO projects debt held by the public at 175% of GDP in 2056 under current law [Source 1287].
+Carried forward with no new policy, the effect comes to about $598 billion in FY2040–2049 and $1.0 trillion in FY2050–2059, interest included: $2.2 trillion over the thirty years (the model's likely range $0.4 trillion to $5.0 trillion). The yearly effect rises from 0.06% of GDP in 2039 to 0.14% in 2059, and the added debt reaches about 2.0 points of GDP. About half of that growth is interest on the added debt: interest is 60% of the yearly effect in 2039 and 55% in 2059. The rest is the gap the surtax leaves at its cap: the effect before interest holds near 0.05% of GDP on average and is still rising when the projection ends, from 0.04% in 2055 to 0.06% in 2059. Indian Health Service funding and the coverage bridge, which grow with health costs, and the childcare credit grow faster than the economy, while wind and solar support winds down after 2045, so spending moves only from 1.11% of GDP in 2039 to 1.13% in 2059; revenue's share slips from 1.09% to 1.06%, because the foreign income line grows at JCT's own rate, 2.4% a year, slower than the economy, while the surtax holds at its cap. The Phase II childcare expansion and children's accounts add nothing here: the pay-as-you-go limit holds them to their revenue. For scale, CBO projects debt held by the public at 175% of GDP in 2056 under current law [Source 1287].
 
 How each part is paid for in the twenty years after the window, FY2040–2059:
 
@@ -2307,22 +2316,23 @@ How each part is paid for in the twenty years after the window, FY2040–2059:
 |Programs on general revenue: Indian Health Service funding, the credit for workers without children, the wage floor and rural health|$5.1 trillion|No dedicated revenue.|
 |Annual appropriations (14 lines, wind and solar support among them)|$1.8 trillion|New appropriations each year; carried here at a constant share of GDP, except wind and solar support, which winds down after 2045.|
 |The public option's savings (P19)|▼ $390 billion|Permanent law; counted as general revenue.|
+|General revenue for the series (BWDS Act Title VI): foreign income at the full rate, the investment income tax on business income and the surtax at its balancing rate|▼ $6.3 trillion|General fund (Sec. 605); the surtax's rate rises half a point a year, to at most 4 percent, while the covered Acts add to deficits before interest (Sec. 604).|
 |Air traffic control and airport grants, the grid fund and the grants for firm clean power, housing supply grants, the firearm buyback and the Truth and Healing Commission|—|End within the window.|
 |Social Security above $250,000 (S-6)|$6.9 trillion into the trust funds|Its own ledger; never counted here.|
 
 |If, from 2040 on…|Yearly effect, 2049|Yearly effect, 2059|Added debt in 2059, points of GDP|Thirty-year effect|
 |---|---|---|---|---|
-|Nothing else changes (the central projection)|0.78% of GDP|0.97% of GDP|13.4|▲ $14.3T|
-|Health costs grow 1 point faster|0.83% of GDP|1.09% of GDP|14.2|▲ $15.2T|
-|Interest is 1 point higher (CBO's higher-rate scenario reaches a full point)|0.89% of GDP|1.17% of GDP|15.1|▲ $16.2T|
-|Every revenue and savings line grows 1 point slower|0.81% of GDP|1.03% of GDP|13.8|▲ $14.8T|
-|Every line keeps its own ten-year growth rate|0.74% of GDP|0.81% of GDP|12.3|▲ $13.2T|
-|Appropriations stay at their 2039 amounts in dollars|0.72% of GDP|0.88% of GDP|12.5|▲ $13.4T|
-|Health costs, interest and revenue all go the adverse way at once|0.96% of GDP|1.37% of GDP|16.6|▲ $17.8T|
+|Nothing else changes (the central projection)|0.11% of GDP|0.14% of GDP|2.0|▲ $2.2T|
+|Health costs grow 1 point faster|0.15% of GDP|0.26% of GDP|2.9|▲ $3.1T|
+|Interest is 1 point higher (CBO's higher-rate scenario reaches a full point)|0.12% of GDP|0.17% of GDP|2.3|▲ $2.5T|
+|Every revenue and savings line grows 1 point slower|0.18% of GDP|0.30% of GDP|3.3|▲ $3.5T|
+|Every line keeps its own ten-year growth rate|0.05% of GDP|0.03% of GDP|1.1|▲ $1.2T|
+|Appropriations stay at their 2039 amounts in dollars|0.04% of GDP|0.05% of GDP|1.1|▲ $1.2T|
+|Health costs, interest and revenue all go the adverse way at once|0.25% of GDP|0.48% of GDP|4.6|▲ $4.9T|
 
 The model's likely ranges come from the simulation: each of its 20,000 draws keeps its ten-year draw and adds, from 2040, a lasting drift in the growth of each group of lines (one standard deviation of 1 point for health costs, 0.75 for childcare and for revenue, 0.5 for other spending) and in the interest rate (0.75 point). Those spreads are this agenda's judgments, and the range widens every year: a thirty-year projection is far less certain than a ten-year estimate.
 
-What it would take to stop the growth: with interest and growth rates this close, the added debt stops rising as a share of GDP only when the yearly effect before interest is about zero, so closing it would take about 0.5% of GDP a year from 2039 on, in new revenue or savings. No lever in the bills does that yet: AIPE Fund returns go by law to the healthcare reserve, the Social Security trust funds and the children's accounts (AIPE Sec. 7), and added Phase II revenue would first fill the Phase II programs' own shortfall (FSW Sec. 5), so neither reaches the general fund (Part VII).
+What it would take to stop the growth: with interest and growth rates this close, the added debt stops rising as a share of GDP only when the yearly effect before interest is about zero. The BWDS Act's general revenue for the series (Title VI) is built to do that: its surtax rises half a point a year while the covered Acts add to deficits before interest (Sec. 604), and it reaches its 4% cap by FY2038 in the central case. At the cap a gap of up to about 0.06% of GDP a year remains before interest (from 0.03% in 2040 to 0.06% in 2045, 0.04% in the mid-2050s and 0.06% in 2059) and is still rising when the projection ends, so the added debt reaches about 2.0 points of GDP by 2059. Sec. 606 then requires Treasury to report options to close the rest, with estimates from the Joint Committee on Taxation; in the central case that report is due from about FY2039. The further lever it names is a tax on financial transactions: CBO's December 2026 option, 0.01 percent on purchases of most securities and on derivative payments from January 2028, would reduce deficits by $339.9 billion over 2027–2036, although its first year adds to them, about 0.09% of GDP a year over that decade and more than the gap that remains [Source 1283]. The model assumes surtax receipts scale with the rate; people respond more to higher rates, so receipts at 4% may come in lower, and the gap larger.
 
 ### Universal Coverage: The Contribution Beside the People It Would Cover
 
@@ -2354,9 +2364,9 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 ## Five Conclusions
 
-1. **Its scored first two phases cost less than recent choices.** Their central effect is ▲ $1.9T over ten years with interest. The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. Even with every line at its worst at once they would add $4.0 trillion, still below either figure; the proposals not yet scored are outside the totals.
-2. **It is not deficit-neutral, and the gap grows.** The yearly effect reaches about $296 billion by 2039. Four provisions keep it in check without cutting a guaranteed benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, and a pay-as-you-go limit on the Phase II family programs — but what would stop the growth after 2039 is not yet written: AIPE Fund returns go by law to the healthcare reserve, Social Security and the children's accounts, not the general fund (Part VII).
-3. **The revenue side is the largest uncertainty, stated rather than hidden.** The billionaire income tax is counted at a risk-weighted value; if its annual inclusion is struck down and only the bill's fallback survives, the agenda adds $1.9 trillion. If every uncertain revenue line fails, it adds $2.1 trillion.
+1. **Its scored first two phases cost less than recent choices.** Their central effect is about $0.5 trillion over ten years with interest (the model's likely range $0.4–0.9 trillion). The 2025 tax law adds $4.1 trillion by CBO's count over FY2025–2034, and about $5.0 trillion moved into this agenda's window. Even with every line at its worst at once they would add $2.9 trillion, still below either figure; the proposals not yet scored are outside the totals.
+2. **It is still not deficit-neutral.** It adds about $0.5 trillion over ten years, and about 2 points of added debt by 2059 if nothing changes. Five provisions keep it in check without cutting a guaranteed benefit — a self-financing paid-leave contribution, two Medicare payment-accuracy offsets, a 23% corporate rate, a pay-as-you-go limit on the Phase II family programs, and the BWDS Act's general revenue for the series, whose surtax rises while the bills it covers add to deficits before interest and reaches its 4% cap by FY2038 in the central case. At the cap a gap of up to about 0.06% of GDP a year remains, so Treasury's report of further options (BWDS Sec. 606) is due from about FY2039 in the central case. The model assumes surtax receipts scale with the rate; people respond more to higher rates, so receipts at 4% may come in lower.
+3. **The revenue side is the largest uncertainty, stated rather than hidden.** The billionaire income tax is counted at a risk-weighted value; if its annual inclusion is struck down and only the bill's fallback survives, the agenda adds $506 billion. If every uncertain revenue line fails, it adds $721 billion.
 4. **Interest rates now matter more than any single proposal.** Rates 0.5 point above CBO's path add $1.9 trillion to the nation's deficits through 2036. That makes the revenue-first sequence a fiscal requirement, not a preference.
 5. **Social Security is financed in its own ledger.** Applying the payroll tax to earnings above $250,000 closes about 57% of the long-range gap [Source 810]; it is never used to offset general spending.
 
@@ -2364,7 +2374,7 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 |Dimension|This Agenda|Project 2025|
 |---|---|---|
-|Legislative development|Sixteen bills and five drafted standalone vehicles, with one sequencing map. Not ready to introduce: 342 amounts, rates, thresholds, and dates remain [TBD], and no lawyer has reviewed the bills.|A policy book of recommendations, Mandate for Leadership, nearly 900 pages, rather than bill text [Source 1183]; much of its fiscal program was enacted in Public Law 119-21.|
+|Legislative development|Sixteen bills and five drafted standalone vehicles, with one sequencing map. Not ready to introduce: 340 amounts, rates, thresholds, and dates remain [TBD], and no lawyer has reviewed the bills.|A policy book of recommendations, Mandate for Leadership, nearly 900 pages, rather than bill text [Source 1183]; much of its fiscal program was enacted in Public Law 119-21.|
 |Executive readiness|Position profiles and a selection method written; no vetted-personnel database yet.|A personnel database, training for candidates, and a playbook for the first 180 days, built alongside the policy book [Source 1183].|
 |Durability of what is enacted|Its main programs are written as statutes, which only a later Act of Congress can repeal; untested, since none has been enacted.|Carried out largely by executive action, which a later administration can reverse, and in Public Law 119-21, which only Congress can.|
 |Fiscal transparency|A line-item ledger built to scorekeeper rules and a published model anyone can rerun; not scored by CBO or JCT, and a few proposals are not yet scored.|No overall cost estimate; Public Law 119-21 adds about $4.1 trillion to deficits over FY2025–2034, interest included, by CBO's count [Source 805].|
@@ -2373,7 +2383,7 @@ The ledger uses conventional scoring, as CBO's cost estimates do: it does not ad
 
 ## Working Values for Amounts the Bills Leave Open
 
-The bills mark 342 amounts, rates, thresholds, and dates as [TBD]. Some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT (Part VII). About twenty of them drive the numbers in this Part. The values below are the ones this review assumes, so the bills and the ledger describe the same policy. Counsel and CBO may change any of them; if they do, the inputs file changes and every table is rebuilt.
+The bills mark 340 amounts, rates, thresholds, and dates as [TBD]. Some are policy choices for the sponsors and Congress, the rest technical or fiscal values for legislative counsel, CBO, and JCT (Part VII). About twenty of them drive the numbers in this Part. The values below are the ones this review assumes, so the bills and the ledger describe the same policy. Counsel and CBO may change any of them; if they do, the inputs file changes and every table is rebuilt.
 
 |Bill and section|Open amount|Working value used in this Part|Basis|
 |---|---|---|---|
@@ -2410,6 +2420,7 @@ Every figure in this Part is produced by the ARA Fiscal Model. Its files are att
 |Revenue stacking order|IRS enforcement → loophole closures → billionaire income tax (×0.9 for overlap) → public option savings|
 |Legal-risk weight|Billionaire income tax: an even (0.5) chance the annual inclusion is upheld; if not, the Sec. 204(f) fallback keeps 40% of revenue in the window (central factor 0.70; low case 0.4, fallback only; high case 1.3, upheld at a higher rate)|
 |Pay-as-you-go limit|In each year, gated cost = the lesser of (childcare expansion + children's accounts) and (billionaire income tax + loophole closures + digital levy)|
+|Balancing rate (BWDS Act Sec. 604)|Surtax rate in FY t = the rate in FY t − 1, plus 0.5 point if the covered Acts' effect before interest in FY t − 1 added to the deficit, or minus 0.5 point if it reduced the deficit by more than 10% of Title VI's receipts that year; never below 2% or above 4%. 2% in FY2033, the first year, and first adjusted in FY2034. The covered Acts are those Sec. 604(d) lists: every line in the ledger but paid leave, the executive-led lines (P69, P73, P75, P89) and the 7% of the small-items allowance carried by executive action, the NDAA or a Senate resolution. Surtax receipts scale with the rate. If the rule is struck, the fixed schedule of Sec. 604(e): 2% from FY2033, 3% from FY2035, 4% from FY2038; if a year's determination is missed, the rate rises half a point, up to 4%. Each step is counted in full in its fiscal year; if receipts follow tax years, the ten-year effect is about $23 billion higher. The bill reads OMB's estimate for the coming fiscal year; the model reads the year just ended, which is slightly conservative: read the bill's way, the ten-year effect is about $15 billion lower and the cap comes a year sooner.|
 |Simulation|Triangular distribution per line over (low, central, high), each draw's yearly path interpolated between the line's low, central and high paths; revenue lines that depend on enforcement and courts correlated at 0.6, family take-up lines at 0.5 (Gaussian copula on the underlying normal draws); 20,000 draws, fixed seed 2028|
 |Stress tests|Links: none; 0.9 within the two groups; one shared factor at 0.5 that moves costs and revenue lines in opposite directions, either way; and that factor held in its bad direction. Each line's own draws are unchanged. Shortfalls: every revenue and savings line × 0.9 or × 0.8 (the paid-leave contribution included, although WFA Sec. 203 would reset its rate); every cost line × 1.2. Interest: the assumed rate + 1.5 points|
 |GDP for debt ratios|About $45 trillion in 2036, implied by CBO's higher-rate scenario ($1.9 trillion of added debt equals 4.2 points of GDP) [Source 922], grown 4% a year after 2036|
@@ -2469,7 +2480,8 @@ Budget reconciliation lets the Senate pass budget legislation by simple majority
 |ECFA, Title II — recession stabilizers|Direct-spending triggers|Low|Automatic payments and matching-rate increases are direct budget effects.|
 |WFA, Title II — paid leave insurance|New social-insurance program with dedicated contribution|Moderate–High|Budgetary in substance, but a new program architecture; job-protection provisions are already separated into a standalone title.|
 |FSW — family and workforce|Credits; supplements; children's accounts; infrastructure corps|Low (credits, accounts); high (new training architecture)|Training provisions follow the 2025 lesson: supplement existing accounts; avoid new eligibility and governance structures and wage-parity conditions.|
-|BWDS — revenue|Tax code amendments|Low (procedurally)|Tax provisions are budgetary by nature; the risk here is constitutional, not procedural.|
+|BWDS, Titles I–IV — revenue|Tax code amendments|Low (procedurally)|Tax provisions are budgetary by nature; the risk here is constitutional, not procedural.|
+|BWDS, Title VI — general revenue for the series|Tax code amendments; a surtax rate set each year by a written rule; a report|Low (taxes and the balancing rate); high (the Sec. 606 report)|Each step of the surtax rate changes revenue, so the balancing rule has a direct budgetary effect. Sec. 606 requires only a report and has no budgetary effect of its own; it is severable under Sec. 3(c) and can move to a standalone bill.|
 |S-6 — Social Security protection|Payroll tax and benefit provisions|Not available|Section 310(g) of the Congressional Budget Act bars Social Security changes in reconciliation, so S-6 is a standalone bill that needs 60 Senate votes and is kept out of every reconciliation package.|
 
 ## Bill-by-Bill Constitutional Profile
@@ -2521,7 +2533,7 @@ Some of the largest remaining work is drafting, not constitutional risk. It is l
 - **Healthcare financing estimate.** The UCT Act now sets the financing order (Sec. 301): the healthcare contribution, State contributions, employer transition payments, the corporate surtax when it applies, and a Government contribution of such sums as needed carry the guarantee; AIPE returns, BWDS revenue, and the defense reallocation build a reserve and never carry it; and a financing warning brings a vote if general revenue passes a set share of outlays (Sec. 304). The cost estimate made before Congress sets the commencement date (Part VI) should show spending by enrollment cohort, including everyone who may join from that date; the contribution's yield at several rates, net of the waiver for workers who keep job plans and the low-earner credit (Sec. 303(f)–(g)); employer transition payments (Sec. 101(e)); the corporate surtax's yield at each step (Sec. 305); the cost of vision, hearing, and dental care (Sec. 201(f)); the effect of the payer order and State contributions; and the Government contribution's share of outlays under weak AIPE returns, an adverse ruling on the BWDS Act, and no defense certification, separately and together. It should also project the Government contribution 10, 20, and 30 years out, including the high-cost case with no response to a financing warning (Sec. 401(a)(5)), and show who pays what during the switch by income, age, employer coverage, and household type, since people who keep a private plan after their age band opens pay the contribution as well as their premium.
 - **The State contribution's legal basis.** The UCT Act asks each State to pay part of the Medicaid and CHIP spending the Fund takes over (Sec. 102(e)), collected like the Medicare Part D State contribution. Before introduction, counsel should settle its constitutional basis, collection by offset, whether the calculation is definite enough, and coercion under NFIB; the bill's notes for counsel set out each question.
 - **Provider access.** The UCT Act measures network adequacy by appointment waits as well as signed agreements (Sec. 202(d)(2)). The readiness reports should test the network for rural hospitals, independent physician practices, behavioral health, specialty care, and providers already at capacity.
-- **The fiscal path after 2039.** The ten-year estimate ends with the yearly effect still rising, and Part VI's thirty-year projection carries it to about 1.0% of GDP by 2059, with the added debt near 13.4 points of GDP. Holding that debt steady would take about 0.5% of GDP a year from 2039 on, and no lever in the bills yet reaches the general fund (Part VI). Before Phase II is enacted, the agenda should show how that growth stops: which revenue grows with the programs, or which programs slow.
+- **The fiscal path after 2039.** The BWDS Act's general revenue for the series (Title VI) now answers it: a surtax on high incomes rises half a point a year, up to 4%, while the covered Acts add to deficits before interest (Sec. 604), and it reaches the cap by FY2038 in the central case. Part VI's thirty-year projection carries the yearly effect to about 0.14% of GDP by 2059, with the added debt near 2.0 points of GDP. At the cap a gap of up to about 0.06% of GDP a year remains, and Sec. 606 then requires Treasury to report options to close it, including a tax on financial transactions, with estimates from the Joint Committee on Taxation. Before Phase II is enacted, CBO and JCT should estimate the surtax at each rate it can reach, since people respond more to higher rates.
 - **Policy choices among the open values.** Of the values the bills leave as [TBD], some are policy choices that belong to the sponsors and Congress, such as tax and contribution rates, eligibility and income lines, benefit levels, and start dates; others are technical or fiscal values. Legislative counsel, the agencies, CBO, and JCT advise on and draft them; the sponsors and Congress decide the policy choices.
 - **First-contract arbitration.** See above; constitutional research comes before the WFA's Sec. 101 is introduced.
 - **Reconciliation fallbacks.** Where a provision is likely to be struck under the Byrd rule (table above), the prepared fallback keeps the funding but not always the original design; each fallback is named in the bill's notes for counsel.
@@ -3089,7 +3101,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 **SEC. 301. ENFORCEMENT-BASED REVENUE.** Revenue generated through enforcement activities under section 103 shall be scored by CBO as a budget offset and applied to the cost of Titles I and II of this Act.
 
-**SEC. 302. IMPROPER PAYMENT REDUCTION OFFSET.**
+**SEC. 302. IMPROPER PAYMENT REDUCTION.**
 
 (a) IN GENERAL.—Federal agencies shall implement measures to identify and reduce improper payments.
 
@@ -5155,10 +5167,11 @@ Paragraph (3) does not apply to a project requiring review under a State or Fede
 - II · Billionaire income tax (mark-to-market / deemed realization) with aggregation and anti-splitting — P5
 - III · Close wealth accumulation loopholes — P4
 - IV · Debt-equity tax parity — P11
+- VI · General revenue for the series: full tax on foreign income, investment income tax on business income, high-income surtax with a balancing rate
 
-*Depends on:* Phase I coalition; international coordination. *Attack:* Capital flight; punishing success. *Fallback:* Capital-income reform and offshore closures without the billionaire income tax.
+*Depends on:* Phase I coalition; international coordination. *Attack:* Capital flight; punishing success. *Fallback:* Capital-income reform and offshore closures without the billionaire income tax; if the balancing rule is struck, the Title VI surtax follows its fixed schedule: 2% through 2034, 3% for 2035–2037 and 4% from 2038 (Sec. 604(e)); if a year's determination is missed, the rate rises half a point, up to 4% (Sec. 604(b)).
 
-**What this bill does.** Taxes billionaires' gains on publicly traded assets as they accrue (mark-to-market), adds an interest charge on deferred gains from non-traded assets when they are sold or transferred, and treats assets as sold at death. Imposes a levy on large digital platforms' U.S. revenue; tightens offshore, trust, and carried-interest rules; and restores the stricter limit on business interest deductions. Does not: impose an annual tax on net worth. It is an income-tax reform built around the realization question left open in Moore, with a prepared fallback.
+**What this bill does.** Taxes billionaires' gains on publicly traded assets as they accrue (mark-to-market), adds an interest charge on deferred gains from non-traded assets when they are sold or transferred, and treats assets as sold at death. Imposes a levy on large digital platforms' U.S. revenue; tightens offshore, trust, and carried-interest rules; and restores the stricter limit on business interest deductions. Taxes capital gains and dividends at ordinary rates on taxable income above $1 million, and treats appreciated property left at death, or given away once a person's lifetime gifts pass $1 million, as sold, with exclusions for spouses, charities, homes, small business stock and the first $5 million of gain at death, and a deferral for family businesses; limits how long a trust's generation-skipping exemption lasts. Raises general revenue for the series: U.S. companies' foreign income is taxed at the full corporate rate, the 3.8% investment income tax reaches the business income of high earners that now escapes both it and payroll taxes, and a surtax applies to adjusted gross income above $600,000 for couples ($300,000 for others, including estates and trusts), starting at 2% and moving half a point a year, between 2% and 4%, as the series' bills together add to deficits before interest or run a clear surplus. Does not: impose an annual tax on net worth. It is an income-tax reform built around the realization question left open in Moore, with a prepared fallback.
 
 **Full text**
 
@@ -5168,7 +5181,7 @@ Paragraph (3) does not apply to a project requiring review under a State or Fede
 
 *H. R. ____*
 
-To establish a digital services revenue levy on large technology platforms; to impose a progressive annual billionaire income tax on mark-to-market and deemed realization basis; to strengthen offshore tax enforcement; and for other purposes.
+To establish a digital services revenue levy on large technology platforms; to impose a progressive annual billionaire income tax on mark-to-market and deemed realization basis; to strengthen offshore tax enforcement; to tax the capital gains of the highest-income taxpayers at ordinary rates and on transfer by gift or at death; to raise general revenue for the series through a high-income surtax with a balancing rate; and for other purposes.
 
 **A BILL**
 
@@ -5196,15 +5209,21 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (3) impose a deferral charge on non-traded covered assets payable upon a Realization Event, parallel to sections 1291 and 453A interest charges;
 
-(4) treat death as a recognized realization event for covered assets, parallel to section 877A treatment of expatriation; and
+(4) treat death as a recognized realization event for covered assets, parallel to section 877A treatment of expatriation;
 
-(5) strengthen offshore tax enforcement through expanded FATCA reporting, beneficial ownership disclosure, and civil and criminal penalties for concealment.
+(5) strengthen offshore tax enforcement through expanded FATCA reporting, beneficial ownership disclosure, and civil and criminal penalties for concealment;
+
+(6) tax the capital gains and dividends of the highest-income taxpayers at the rates that apply to ordinary income, and treat a transfer of appreciated property by gift or at death as a realization of its gain, with exclusions for transfers to a spouse or charity, homes, small business stock and an exempt amount of other gain, and a deferral for family businesses;
+
+(7) limit how long the generation-skipping transfer tax exemption shelters a trust, and close valuation, gift and trust rules that let wealth pass between generations without tax; and
+
+(8) raise general revenue, deposited in the general fund, toward the net cost of the Acts listed in section 604(d), by taxing the foreign income of domestic corporations at the full rate, applying the net investment income tax to active business income, and imposing a surtax on high incomes whose rate moves, within fixed limits, with the estimated balance of those Acts before interest.
 
 **SEC. 3. BUDGETARY COMPLIANCE.**
 
 (a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2033.
 
-(b) DIRECT REVENUE EFFECT.—All titles of this Act produce direct revenue effects: Title I (digital services levy) is a direct revenue-raising provision; Title II (billionaire income tax) operates as Subtitle A income tax amendments; Title III (offshore enforcement) is revenue-positive through FATCA expansion. All provisions carry direct budgetary effect and are reconciliation-eligible.
+(b) DIRECT REVENUE EFFECT.—Title I (digital services levy) is a direct revenue-raising provision; Title II (billionaire income tax) operates as Subtitle A income tax amendments; Title III (offshore enforcement and capital income) is revenue-positive through FATCA expansion, the grantor trust and carried interest rules of sections 302 and 303, and sections 305 through 309, which tax the capital gains and dividends of high-income taxpayers at ordinary rates, tax the gain on appreciated property transferred by gift or at death, and amend the estate, gift and generation-skipping transfer tax rules; Title IV (debt-equity tax parity) raises revenue by restoring the stricter limit on business interest deductions; and Title VI (general revenue for the series) raises revenue under sections 601 through 603, and each adjustment of the surtax rate under section 604 changes revenue. These provisions carry direct budgetary effect and are reconciliation-eligible. Section 606 requires a report and has no budgetary effect of its own; it is severable under subsection (c).
 
 (c) BYRD RULE COMPLIANCE.—Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act. Sec 204(f) establishes additional severability and prepared fallback architecture for Title II constitutional severability.
 
@@ -5314,7 +5333,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (2) the mark-to-market accounting method under section 201(b) may be administered by the Secretary of the Treasury as a covered-taxpayer election under section 446(c)(4) authority, with annual income inclusion limited to taxpayers electing the method, pending judicial resolution.
 
-#### TITLE III — OFFSHORE ENFORCEMENT
+#### TITLE III — OFFSHORE ENFORCEMENT AND CAPITAL INCOME
 
 **SEC. 301. STRENGTHENED OFFSHORE TAX ENFORCEMENT.**
 
@@ -5342,11 +5361,79 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (1) treat a transfer to or from a grantor trust as a transfer for income and gift tax purposes; and
 
-(2) require a minimum term of [TBD] years and a minimum remainder value of [TBD] percent for grantor retained annuity trusts.
+(2) require a minimum term of 10 years and a minimum remainder value equal to the greater of 25 percent of the value of the property transferred to the trust or $500,000, but not more than that value, for grantor retained annuity trusts.
 
 **SEC. 303. CARRIED INTEREST.** Section 1061 of the Internal Revenue Code of 1986 is amended to treat income from an applicable partnership interest as ordinary income.
 
 **SEC. 304. AGGREGATION AND ANTI-SPLITTING.** For purposes of any wealth, income, or asset threshold in this Act, assets and income of all entities and trusts under common control or for the primary benefit of the same individual or family shall be aggregated, and an arrangement with a principal purpose of avoiding a threshold shall be disregarded.
+
+**SEC. 305. CAPITAL GAINS AND DIVIDENDS OF HIGH-INCOME TAXPAYERS.**
+
+(a) IN GENERAL.—Section 1(h) of the Internal Revenue Code of 1986 is amended so that, in the case of a taxpayer whose taxable income exceeds the threshold amount, net capital gain (including qualified dividend income, as provided in paragraph (11)) is taxed at the rates applicable to ordinary income to the extent that taxable income exceeds the threshold amount, and subparagraphs (E) and (F) of paragraph (1) do not apply to that extent.
+
+(b) THRESHOLD AMOUNT.—The threshold amount is $1,000,000 ($500,000 in the case of a married individual filing a separate return), adjusted for inflation for taxable years beginning after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act.
+
+(c) EFFECTIVE DATE.—This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 306. TRANSFERS OF APPRECIATED PROPERTY BY GIFT OR AT DEATH.**
+
+(a) REALIZATION.—A transfer of property by gift, or by reason of the death of its owner, is treated as a sale of the property at its fair market value on the date of the gift or of death. The gain is income of the donor or of the decedent, reported on the gift or estate tax return or on a return the Secretary prescribes. Capital losses and carryforwards are allowed against the gain, and against up to $3,000 of ordinary income on the decedent's final return. Tax imposed under this subsection is deductible in computing the estate tax.
+
+(b) EXCLUSIONS.—Subsection (a) does not apply to—
+
+(1) a transfer to a spouse who is a citizen of the United States, or to an organization described in section 170(c), each of which takes the transferor's basis, and the charitable share of a transfer to a split-interest trust;
+
+(2) household furnishings and personal effects, other than collectibles;
+
+(3) gain excluded under section 121, which for this purpose applies to any residence and is portable to a surviving spouse;
+
+(4) gain excluded under section 1202; and
+
+(5) the first $5,000,000 of other gain of each transferor, portable to a surviving spouse in the manner of section 2010(c)(4), and adjusted for inflation for transfers after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act.
+
+A gift, including a transfer into a trust or to an entity that has the effect of a gift, is treated as a sale or a recognition event only to the extent that it is included in taxable gifts (as defined in section 2503(a)) and the transferor's cumulative lifetime taxable gifts, including that gift, exceed $1,000,000, adjusted for inflation for gifts after December 31, 2033, in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act; the recipient takes the transferor's basis in the rest. The exclusion in paragraph (5) applies to gain on a gift only to the extent that the transferor's cumulative lifetime taxable gifts, including that gift, exceed the basic exclusion amount in effect when the gift is made; any part of it not so used applies to gain at death.
+
+(c) PROPERTY HELD BY TRUSTS AND OTHER ENTITIES.—A trust, partnership or other noncorporate entity recognizes gain on property that has not been the subject of a recognition event within the preceding 90 years. For property held on January 1, 1944, and not the subject of a recognition event since, the first recognition date is December 31, 2033. Transfers into, and distributions in kind from, a trust other than a fully revocable grantor trust are recognition events, as are transfers to or by a partnership or other noncorporate entity that have the effect of a gift. All gain on the assets of a revocable grantor trust is recognized at the deemed owner's death or when the trust becomes irrevocable.
+
+(d) FAMILY BUSINESSES AND PAYMENT.—
+
+(1) An estate may elect not to recognize gain on an interest in a family-owned and family-operated business until the interest is sold or the business ceases to be family-owned and family-operated.
+
+(2) Tax on gain recognized at death, other than on publicly traded assets and on interests covered by an election under paragraph (1), may be paid in equal annual installments over not more than 15 years at a fixed rate of interest. The Secretary may require security for any installment.
+
+(e) BASIS.—To the extent subsection (a) applies, the recipient's basis in the property is the value used under subsection (a).
+
+(f) COORDINATION WITH TITLE II.—Gain recognized under section 203 is not recognized again under this section, and the covered assets of a covered taxpayer are governed by section 203.
+
+(g) ADMINISTRATION.—The Secretary shall prescribe regulations under this section, including a deduction for the cost of appraisals, liens to secure payment, a waiver of the estimated tax penalty for gain recognized at death, consistent valuation for transfer tax and income tax purposes, safe harbors for basis where records are incomplete, and reporting of transfers of appreciated property.
+
+(h) EFFECTIVE DATE.—This section applies to gifts made, and decedents dying, after December 31, 2032, and to transfers, distributions and recognition dates under subsection (c) after that date.
+
+**SEC. 307. DURATION OF THE GENERATION-SKIPPING TRANSFER TAX EXEMPTION.**
+
+(a) IN GENERAL.—Section 2642 of the Internal Revenue Code of 1986 is amended so that the GST exemption allocated to a trust shields from tax only (1) direct skips and taxable distributions to beneficiaries no more than two generations below the transferor, or to younger beneficiaries living when the trust was created, and (2) taxable terminations while such a beneficiary holds an interest in the trust. When the exemption ends, the trust's inclusion ratio becomes one.
+
+(b) GENERATION ASSIGNMENT.—Section 2653 does not apply in determining whether the exemption has ended.
+
+(c) EXISTING TRUSTS.—For this section only, a trust in existence on the date of enactment is treated as created on that date, with the transferor assigned to the generation immediately above the oldest generation of beneficiaries then living.
+
+**SEC. 308. VALUATION OF CERTAIN PROPERTY.**
+
+(a) PROMISSORY NOTES.—If a taxpayer treats a promissory note as bearing enough interest to avoid treatment of any part of the transaction as a gift or as foregone interest, the note is valued for gift and estate tax purposes at a discount rate no higher than the greater of its stated rate and the applicable Federal rate for its remaining term, and its term is shortened when it is reasonably likely to be paid sooner.
+
+(b) INTRAFAMILY PARTIAL INTERESTS.—Section 2704(b) is replaced by a rule that values a partial interest in property that is not publicly traded, when transferred to or for a member of the transferor's family, at its pro rata share of the value of all interests in the property held by the transferor and the transferor's family, as if held by one individual. In a trade or business, assets not actively used in it are valued separately, as if held directly. This subsection applies only where the transferor's family together holds at least 25 percent of the whole of the property; for that test only, an interest held through an entity or trust is attributed to each person to whom it could be allocated. The transferor's family is the transferor, the transferor's ancestors and descendants, and the spouse of each.
+
+**SEC. 309. ADMINISTRATION OF TRUSTS AND ESTATES.**
+
+(a) FORMULA CLAUSES.—A gift or bequest defined by a formula that depends on the result of enforcement by the Internal Revenue Service is valued without regard to that formula, unless the value is fixed by an appraisal made soon after the transfer, or the formula defines a marital or exemption-equivalent bequest at death.
+
+(b) ANNUAL EXCLUSION.—The present-interest requirement of section 2503(b) is replaced by a limit of $50,000 a year per donor, adjusted for inflation after 2033 in the manner provided in section 1A(c) of the Internal Revenue Code of 1986, as added by section 603 of this Act, on the donor's transfers in a new category that would otherwise qualify for the annual exclusion: transfers in trust (other than to a trust described in section 2642(c)(2)), transfers of interests in pass-through entities, transfers of interests subject to a prohibition on sale, transfers of partial interests in property, and other transfers of property that, without regard to any withdrawal, put or similar right, the donee cannot immediately liquidate. The limit is a further limit within the per-donee exclusion, not an exclusion in addition to it.
+
+(c) EXECUTOR.—The definition of executor in section 2203 applies for all purposes of the Internal Revenue Code of 1986.
+
+(d) LOANS FROM TRUSTS.—A loan from a trust to a beneficiary is treated as a distribution for income and generation-skipping transfer tax purposes.
+
+(e) EFFECTIVE DATE.—Sections 307 through 309 apply to transfers, valuations and taxable years after December 31, 2032.
 
 #### TITLE IV — DEBT-EQUITY TAX PARITY
 
@@ -5360,7 +5447,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 501. IMPLEMENTATION TIMELINE.**
 
-(a) YEAR 1 (2033).—Title I digital services levy effective; Treasury §446(c)(4) election regulations published for Title II; Title III FATCA expansion effective.
+(a) YEAR 1 (2033).—Title I digital services levy effective; Treasury §446(c)(4) election regulations published for Title II; Title III FATCA expansion and sections 305 through 309 effective; Title VI effective.
 
 (b) YEAR 3 (2035).—First Title II compliance cycle complete; CBO interim report on revenue capture, billionaire compliance, and constitutional litigation status.
 
@@ -5372,9 +5459,11 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (2) Title II annual income inclusion participation, deferral charge accumulation, and deemed-realization-at-death revenue, with separate accounting for elective §446(c)(4) participation under Sec 204(f)(2);
 
-(3) Title III FATCA expansion revenue, beneficial ownership disclosures, and civil and criminal enforcement actions; and
+(3) Title III FATCA expansion revenue, revenue under sections 305 through 309, beneficial ownership disclosures, and civil and criminal enforcement actions;
 
-(4) constitutional litigation status, including any judicial proceedings affecting Sec 201(a) operative authority and Sec 204(f) prepared fallback activation.
+(4) Title VI receipts under sections 601 through 603, the covered balance determined under section 604(a), and the applicable percentage under section 604; and
+
+(5) constitutional litigation status, including any judicial proceedings affecting Sec 201(a) operative authority and Sec 204(f) prepared fallback activation.
 
 **SEC. 503. TREASURY CONSTITUTIONAL DEFENSE COORDINATION.**
 
@@ -5390,6 +5479,56 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (c) ANNUAL CONSTITUTIONAL STATUS REPORT.—The annual report under section 502 shall include a section on constitutional litigation status and Sec 204(f) prepared fallback architecture readiness.
 
+#### TITLE VI — GENERAL REVENUE FOR THE SERIES
+
+**SEC. 601. FOREIGN INCOME OF DOMESTIC CORPORATIONS.**
+
+(a) FULL RATE.—Section 250(a)(1) of the Internal Revenue Code of 1986 is amended by striking subparagraph (B), so that net CFC tested income is taxed at the full rate under section 11.
+
+(b) FOREIGN TAX CREDIT.—Section 960(d) is amended to allow credit for 100 percent of the foreign income taxes properly attributable to tested income, in place of 90 percent.
+
+(c) NO OTHER CHANGE.—The exception for income subject to a high foreign rate of tax and the corporate alternative minimum tax under section 55 are unchanged.
+
+(d) EFFECTIVE DATE.—This section applies to taxable years of foreign corporations beginning after December 31, 2032, and to taxable years of United States shareholders in which or with which those years end.
+
+**SEC. 602. NET INVESTMENT INCOME TAX ON ACTIVE BUSINESS INCOME.**
+
+(a) IN GENERAL.—Section 1411(c) of the Internal Revenue Code of 1986 is amended so that net investment income includes gross income and net gain from a trade or business, other than wages or other compensation for services as an employee and other than any item taken into account in determining self-employment income on which tax is imposed by section 1401(b), less the deductions properly allocable to that income, in the case of an individual whose modified adjusted gross income exceeds the threshold amount in section 1411(b), and in the case of an estate or trust, to the extent that its adjusted gross income (as defined in section 67(e)) exceeds $200,000.
+
+(b) EFFECTIVE DATE.—This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 603. SURTAX ON HIGH INCOMES.**
+
+Subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by inserting after section 1 the following:
+
+"SEC. 1A. SURTAX ON HIGH INCOMES.
+
+"(a) IN GENERAL.—In the case of an individual, estate or trust, there is imposed, in addition to any other tax, a tax equal to the applicable percentage of so much of the adjusted gross income of the taxpayer (in the case of an estate or trust, as defined in section 67(e)) as exceeds $600,000 in the case of a joint return or a surviving spouse, and $300,000 in any other case.
+
+"(b) APPLICABLE PERCENTAGE.—2 percent, as adjusted under section 604 of the Billionaire Wealth Gains and Digital Services Tax Act of 2032.
+
+"(c) INFLATION ADJUSTMENT.—For taxable years beginning after December 31, 2033, each dollar amount in subsection (a) is increased by that amount multiplied by the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which the taxable year begins, determined by substituting 'calendar year 2032' for 'calendar year 2016' in subparagraph (A)(ii) thereof, and rounded to the nearest multiple of $1,000.
+
+"(d) CHARITABLE TRUSTS.—This section does not apply to a trust all of the unexpired interests in which are devoted to one or more of the purposes described in section 170(c)(2)(B)."
+
+This section applies to taxable years beginning after December 31, 2032.
+
+**SEC. 604. BALANCING ADJUSTMENT.**
+
+(a) COVERED BALANCE.—Not later than August 15 of each year beginning with 2033, the Director of the Office of Management and Budget shall determine the covered balance for the fiscal year beginning on the following October 1, using estimates of the Office of Management and Budget that take into account the estimates of the Congressional Budget Office. The covered balance is the amount by which the receipts and savings under the covered Acts exceed the outlays and revenue reductions under the covered Acts, before interest. Outlays under the covered Acts include outlays from appropriations those Acts authorize, and from any later law that continues a program those Acts establish or fund. In making the estimates, the Director counts receipts under section 603 at the applicable percentage in force when the determination is made. The estimates start from those made at enactment, are extended beyond the budget window by long-term projection methods, and are revised at least once every five years. The Director shall publish each determination with the estimates on which it rests and an explanation of any material difference from the estimates of the Congressional Budget Office.
+
+(b) ADJUSTMENT.—If the covered balance is negative, the applicable percentage for taxable years beginning in the following calendar year is the current percentage plus 0.5 percentage point. If it is positive by more than 10 percent of the receipts under this title estimated for that fiscal year, the applicable percentage is the current percentage minus 0.5 percentage point. Unless subsection (e) applies, if no determination is made by the date subsection (a) requires, the applicable percentage for taxable years beginning in the following calendar year is the current percentage plus 0.5 percentage point, and a determination made after that date does not change it. The applicable percentage is never below 2 percent or above 4 percent.
+
+(c) PUBLICATION.—The Secretary of the Treasury shall publish the applicable percentage for each calendar year not later than October 1 of the preceding year.
+
+(d) COVERED ACTS.—The covered Acts are the Cost of Living Reduction and Tax Simplification Act of 2029, the Infrastructure and Industrial Capacity Act of 2029, the Economic Cycle Fairness Act of 2029, the Accountability and Elections Act of 2030, the Workforce Fairness Act of 2031, the Family Stability and Workforce Investment Act of 2031, the Housing and Community Investment Act of 2031, the Second Chance and Public Safety Act of 2031, the Public Option Healthcare Expansion Act of 2032, the National Firearm Standards Act of 2032, the Tribal Sovereignty and Trust Responsibility Act, the Public Health Integrity Act, the Emerging Reproductive Technology Protection and Oversight Act, the Education Functions Restoration and Oversight Act, and this Act. Title II of the Workforce Fairness Act of 2031 and its contribution, which finance each other, are excluded.
+
+(e) FALLBACK SCHEDULE.—If subsection (a) or (b) is held invalid, the applicable percentage is 2 percent for taxable years beginning before January 1, 2035, 3 percent for taxable years beginning after December 31, 2034, and before January 1, 2038, and 4 percent for taxable years beginning after December 31, 2037.
+
+**SEC. 605. GENERAL FUND.** Receipts under this title are deposited in the general fund of the Treasury and are not dedicated to any trust fund, reserve or account. Section 1411 receipts under section 602 are general fund receipts, as under current law.
+
+**SEC. 606. FURTHER REVENUE.** If the applicable percentage under section 604 is 4 percent and a covered balance determined under section 604(a) is negative, or no determination is made by the date section 604(a) requires, the Secretary of the Treasury shall, within 90 days after that determination or date, report to Congress options to close the remaining gap, including a tax on financial transactions, with an estimate of each from the Joint Committee on Taxation.
+
 **Notes for counsel**
 
 - **Constitutional basis.** The Sixteenth Amendment for Title II; the excise power, which requires only geographic uniformity, for the digital levy. With the firearms bill, this carries the highest constitutional risk in the series. Department of Justice Office of Legal Counsel review is required before introduction, addressing each title separately. It imposes Federal taxes, so the bill originates in the House (art. I, §7, cl. 1).
@@ -5400,7 +5539,16 @@ Be it enacted by the Senate and House of Representatives of the United States of
 - **Apportionment.** If any component were held a direct tax, apportionment by population would make it unworkable. Sec. 204(d) disclaims any property or net-worth framing; keep every component an income inclusion, an interest charge, or an excise. Net wealth in Sec. 201(c) is a coverage threshold, not the tax base; its valuation rules for non-traded assets should borrow estate-tax machinery (§§2031, 2512) with safe harbors.
 - **Sec. 101 · Digital levy.** Framed as an excise on the privilege of doing business (Flint v. Stone Tracy Co., 1911) [Source 227]. The Fourth Circuit struck Maryland's ban on passing its digital advertising tax through to customers as a restriction on speech about the tax [Source 228]; Sec. 101(d)–(e) avoid that defect. Treasury should review treaty, trade, and foreign-creditability consequences.
 - **Title IV · Interest limitation.** Restores a measure in force for taxable years 2022 through 2024; no delegation of rates to Treasury remains. Revenue effect requires a Joint Committee on Taxation estimate [Source 966].
-- **Byrd rule.** Every title has a direct revenue effect. Keep any behavioral mandate on platforms out of the reconciliation vehicle [Source 271].
+- **Secs. 305–306 · Capital income.** Gains are taxed at a realization event: a sale, a gift or death. This is income taxation within the Sixteenth Amendment and needs no annual inclusion, so it does not present the question Moore reserved. The death rule follows the same reasoning as Sec. 203 and §877A. Coordinate the deduction against the estate tax, the family-business deferral and the 15-year payment plan with existing §6166.
+- **Sec. 306 · Gifts.** Treasury's FY2025 design treats every gift as a sale. The bill adds a floor: a gift counts only to the extent it is included in taxable gifts and the transferor's cumulative lifetime taxable gifts pass $1,000,000, so gifts within the annual exclusion, and the first $1,000,000 of other gifts, keep today's carryover basis. Above the floor, the exclusion in (b)(5) follows Treasury's design and reaches gain on gifts only beyond the basic exclusion amount. Public Law 119-21 set that amount at $15,000,000, about twice what Treasury's estimate assumed for years after 2025; with the floor, the gift side should be estimated again.
+- **Secs. 307–309 · Estate and gift rules.** Treasury's FY2025 design. Sec. 308(b) replaces §2704(b) by statute. Sec. 309(b) changes the annual exclusion; keep it from reducing the per-donee exclusion for outright gifts.
+- **Sec. 601 · Foreign income.** Confirm the cross-references to §§250 and 960 as Public Law 119-21 amended them (net CFC tested income replaced GILTI). The Joint Committee on Taxation should score it after COLT Sec. 304's 23% rate, since a higher rate raises more on foreign income. Check treaty, foreign tax credit and global minimum tax interactions.
+- **Sec. 602 · Investment income tax.** Revenue stays in the general fund, as §1411 receipts are now. Coordinate with the self-employment tax and with S corporation reasonable-compensation rules.
+- **Sec. 602 · Dispositions.** Coordinate with section 1411(c)(4), the exception for dispositions of active interests in partnerships and S corporations: CBO's option reaches all business income not subject to the additional Medicare tax.
+- **Secs. 602–603 · Estates and trusts.** The surtax reaches estates and trusts above $300,000, and Sec. 602's new base above $200,000, of adjusted gross income as section 67(e) defines it: the lines a single filer faces. Sec. 304 aggregates trusts under common control, so income cannot be split among trusts to stay under them.
+- **Secs. 603–604 · Surtax and balancing rate.** The rate changes by a rule written in the law, on a fact OMB determines from its own estimates, taking CBO's into account, which leaves the executive no choice of rate once the balance is determined; publishing each determination with an explanation of any difference from CBO's estimates is the check. CBO's estimates inform the determination but do not bind it, since a binding role for a legislative-branch agency in carrying out the law would raise the problem in Bowsher v. Synar (1986); the FSW Act's notes say the same. The tariff cases upheld rates contingent on a determined fact (Field v. Clark, 1892; J.W. Hampton, 1928). If the rule is struck, Sec. 604(e)'s fixed schedule applies. Every step changes revenue, so the section has a direct budgetary effect for the Byrd rule, and it lowers deficits in the out-years.
+- **Sec. 606 · Report.** It has no budgetary effect of its own, so the Parliamentarian may find it extraneous. It is severable under Sec. 3(c), and can move to a standalone bill.
+- **Byrd rule.** Titles I through IV and VI have a direct revenue effect; Title V and Sec. 606 do not, and are severable under Sec. 3(c). Keep any behavioral mandate on platforms out of the reconciliation vehicle [Source 271].
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the Department of Justice Office of Legal Counsel, the Treasury Office of Tax Policy, the Joint Committee on Taxation, and the Senate Finance Committee before introduction.
 
@@ -9133,7 +9281,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1280|Internal Revenue Service, Statistics of Income—2022, Corporation Income Tax Returns, Complete Report, Publication 16 (Rev. 9-2025)|Gov/Agency|A|
 |1281|Social Security Administration, Annual Statistical Supplement, 2025, Table 4.B1 (workers with Social Security taxable earnings and amount of earnings, selected years 1937–2024)|Gov/Agency|A|
 |1282|U.S. Census Bureau, "2020 Census Apportionment Results Delivered to the President," press release CB21-CN.30 (April 26, 2021)|Gov/Agency|A|
-|1283|Congressional Budget Office, Options for Reducing the Deficit: 2027 to 2036 (December 10, 2026), Mandatory Spending Options 14 ("Reduce Payments for Hospital Outpatient Departments") and 15 ("Modify Payments to Medicare Advantage Plans"), and the revenue option "Increase the Corporate Income Tax Rate"|Gov/Agency|A|
+|1283|Congressional Budget Office, Options for Reducing the Deficit: 2027 to 2036 (December 10, 2026), Mandatory Spending Options 14 ("Reduce Payments for Hospital Outpatient Departments") and 15 ("Modify Payments to Medicare Advantage Plans"), and the revenue options "Increase the Corporate Income Tax Rate", "Tax Different Types of Foreign Income of U.S. Corporations More Uniformly", "Expand the Base of the Net Investment Income Tax to Include the Income of Active Participants in S Corporations and Limited Partnerships", "Impose a Surtax on Individuals' Adjusted Gross Income" and "Impose a Tax on Financial Transactions"|Gov/Agency|A|
 |1284|Medicare Payment Advisory Commission, Report to the Congress: Medicare and the Health Care Delivery System (June 2023), Chapter 8, "Aligning fee-for-service payment rates across ambulatory settings"|Gov/Agency|A|
 |1285|Medicare Payment Advisory Commission, Report to the Congress: Medicare Payment Policy (March 2026), Chapter 3, "Hospital inpatient and outpatient services"|Gov/Agency|A|
 |1286|Centers for Medicare & Medicaid Services, "Calendar Year 2027 Hospital Outpatient Prospective Payment System (OPPS) and Ambulatory Surgical Center (ASC) Final Rule (CMS-1850-F)," fact sheet (November 4, 2026)|Gov/Agency|A|
@@ -9141,7 +9289,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |1288|Congressional Research Service, "The Earned Income Tax Credit (EITC) in the House-Passed Build Back Better Act: Summary Table," Insight IN11823 (December 13, 2021)|Congress|A|
 |1289|Congressional Research Service, FY2022 Reconciliation: Title IV, House Financial Services Committee Provisions, R46916 (December 7, 2021)|Congress|A|
 |1290|U.S. Department of Energy, National Energy Technology Laboratory, "IIJA: Grid Resilience and Innovation Partnerships (GRIP)"|Gov/Agency|A|
-|1291|Federal Aviation Administration, "Bipartisan Infrastructure Law: Airport Infrastructure Grants"|Gov/Agency|A|
+|1291|Federal Aviation Administration, "Infrastructure Investment and Jobs Act - Airport Infrastructure Grants (AIG)"|Gov/Agency|A|
 |1292|Federal Aviation Administration, "Infrastructure Investment and Jobs Act: Airport Terminals Program"|Gov/Agency|A|
 |1293|Congressional Research Service, National Institutes of Health (NIH) Funding: FY1996-FY2026, R43341 (May 18, 2026)|Congress|A|
 |1294|U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers (CPI-U), U.S. city average, all items, not seasonally adjusted, 1982-84=100 (series CUUR0000SA0)|Gov/Agency|A|
