@@ -6,7 +6,7 @@
 
 ## Abstract
 
-This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 proposals in 14 policy areas (all but one scored and sourced), 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 687 sources it cites, each checked against the claim it supports. It runs to 296 pages and is free for anyone to use.
+This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 proposals in 14 policy areas (all but one scored and sourced), 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 687 sources it cites, each checked against the claim it supports. It runs to 299 pages and is free for anyone to use.
 
 It was produced by one private citizen with no institutional affiliation, no staff and no funding, working with consumer AI systems.
 
