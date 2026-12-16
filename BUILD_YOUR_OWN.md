@@ -29,7 +29,7 @@ This agenda began as one person's unedited list. It opened: *"I keep seeing peop
 
 ## Scaling it down
 
-You don't need 299 pages. For a city council, school board or state house race:
+You don't need 305 pages. For a city council, school board or state house race:
 
 - Steps 1–4 and 8 matter at any size. A ten-proposal platform with a published scoring method and checked sources is more credible than a hundred unchecked ones.
 - For step 5, find the ordinance or state statute you'd change, and say how.

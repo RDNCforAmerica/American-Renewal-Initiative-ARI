@@ -4,17 +4,17 @@
 
 *Authored by the Reform Democrats of the New Commonwealth · Published for public adoption by the American Renewal Initiative*
 
-**A complete governing plan for the United States: 112 proposals, 16 draft bills, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked against its sentence. Every citation in the bills checked against the official U.S. Code. Free for anyone to use.**
+**A complete governing plan for the United States: 113 proposals, 16 draft bills, a thirty-year build sequence and a fiscal model you can rerun. Every cited source checked against its sentence. Every citation in the bills checked against the official U.S. Code. Free for anyone to use.**
 
 *Fix the Foundations · Same Rules for Everyone · Build What Lasts*
 
-**December 2026 edition** · 112 proposals · 16 draft bills + 6 standalone measures · 687 sources cited · 299 pages
+**December 2026 edition** · 113 proposals · 16 draft bills + 6 standalone measures · 687 sources cited · 305 pages
 
 > The playbook behind Project 2025 came from a think tank that spent $142 million in 2024 and drew on hundreds of contributors. This plan was built by one private citizen with consumer AI, no staff and no funding, and it ships with the tools to check it.
 
 ## What you get
 
-- **112 proposals in 14 policy areas.** Each scored proposal carries two scores, kept apart: case strength (will it work, can it be done, will it hold up in court) and agenda fit (how many people it reaches, and who gains). The reason and sources for every score are in the scoring sheet.
+- **113 proposals in 14 policy areas.** Each scored proposal carries two scores, kept apart: case strength (will it work, can it be done, will it hold up in court) and agenda fit (how many people it reaches, and who gains). The reason and sources for every score are in the scoring sheet.
 - **16 draft bills and 6 standalone measures** in legislative form, each with notes for counsel and a constitutional profile.
 - **Model executive texts** for the 23 proposals a president can start by executive action, plus three companion texts.
 - **A thirty-year build sequence** with a Day-1 cabinet briefing and dependency gates, led by a twelve-priority Core Agenda with evidence of support across party lines.
@@ -29,9 +29,9 @@ Policy documents usually ask for trust. This one ships the machinery to check it
 
 - **Every citation in the bills, traced to the official Code.** A program reads the official U.S. Code as the House's Office of the Law Revision Counsel publishes it, all 59,787 sections, after confirming the file against an independent checksum record. Every reference to federal law in the bills must point to a section that exists, is in force and contains the subsection named. The bills cite 173 distinct sections of the Code; every one is found. Public laws are matched to the Code's source credits, and regulations to the current Code of Federal Regulations. The check confirms where each citation points, not what the law there says or whether a bill achieves its aim; that is for legislative counsel.
 - **One set of facts, enforced on every page.** The plan's facts (its counts, bill titles and years, phase dates, fiscal results and page count) live in one table generated from the documents that own them. Before release, a checker runs twelve kinds of tests across all 51 published files: numbers that drift, wording retired by a decision, references to sections that don't exist, procedures used outside their legal scope, prose that no longer matches the model that produced it, and scores that do not follow their formulas.
-- **A checker that is itself tested.** Eleven known errors are planted in copies of the files, and the checker has to catch all eleven. Its acceptance test is the 37 problems that GPT's reviews found in the first release, and it catches every one. Tested against changes it was not written for, placed at random in a copy of the release, it caught 41 of 55 on its first run; after the gaps that run found were closed, a fresh run caught 55 of 59, with no error on the clean files and none of the 10 harmless edits flagged. A fact changed consistently in every file and in its data is caught only by the release's checksums and the model's rebuild.
-- **Every claim traced to its source.** Of the 687 cited sources, 631 were verified as cited and 56 corrected. A claim table maps 440 lines to what they rest on: 431 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
-- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 600 changes to the text in this edition, each with what the text said before, what it says now, and why.
+- **A checker that is itself tested.** Twelve known errors are planted in copies of the files, and the checker has to catch all twelve. Its acceptance test is the 37 problems that GPT's reviews found in the first release, and it catches every one. Tested against changes it was not written for, placed at random in a copy of the release, it caught 41 of 55 on its first run; after the gaps that run found were closed, a fresh run caught 56 of 59, with no error on the clean files and none of the 10 harmless edits flagged. A fact changed consistently in every file and in its data is caught only by the release's checksums and the model's rebuild.
+- **Every claim traced to its source.** Of the 687 cited sources, 631 were verified as cited and 56 corrected. A claim table maps 445 lines to what they rest on: 436 to checked sources, 9 marked as the plan's own analysis. The source guide refuses to build if the table and the text disagree. Wherever one exists, the source is the court decision, statute, official record or neutral study itself.
+- **Every change on the record.** Nothing in the agenda is edited by hand. Each correction is a numbered script that reruns from a saved copy, and the source guide lists all 709 changes to the text in this edition, each with what the text said before, what it says now, and why.
 - **Numbers that rebuild themselves.** The fiscal section is generated by the model, not typed; one command rebuilds every figure. Stress tests push revenue 20 percent short, costs 20 percent high, interest 1.5 points higher, and everything wrong at once, and even the harshest case stays below the cost of the 2025 tax law.
 - **Every bill tested against the Constitution and Congress's rules.** Each bill sets out its constitutional basis and where the legal risk sits, budget bills show what survives the Senate's Byrd rule, prepared fallbacks cover the riskiest provisions, and every bill that changes federal taxes is numbered to start in the House, as the Origination Clause requires.
 - **Attacked before release.** Six adversarial reviews by a second AI model (GPT), each prompted to find faults, and a critical read by a separate Claude session working only from the public repository, with every finding sorted into a fix, an author decision, a note for counsel, or a disclosure, plus an internal red team that ranked every weakness by the damage it could do.
@@ -44,7 +44,7 @@ unzip "US Code Extract.zip"
 cd build-kit && python3 lint/check.py --all
 ```
 
-That runs the checker on the release's own files, with the law check, its eleven planted errors and its acceptance test on the first December release, whose files are in the kit (the PDFs are read with `pdftotext`, from poppler-utils).
+That runs the checker on the release's own files, with the law check, its twelve planted errors and its acceptance test on the first December release, whose files are in the kit (the PDFs are read with `pdftotext`, from poppler-utils).
 
 ## Built from what works
 
@@ -123,7 +123,7 @@ Everything is in this repository. Open any file below to read or download it, or
 | Section | Parts | What's in it |
 |---|---|---|
 | The Case | I–II | The argument, the principles, and the six commitments |
-| The Platform | III–V | The Core Agenda, all 112 proposals at a glance, the implementation sequence, and each proposal in depth |
+| The Platform | III–V | The Core Agenda, all 113 proposals at a glance, the implementation sequence, and each proposal in depth |
 | The Analysis | VI–VII | The fiscal case, and the constitutional and procedural review |
 | The Texts | VIII–IX | Model executive actions and the draft bills, each with notes for counsel |
 | Reference | X–XII | Scoring method, source register, method and authorship, and glossary |

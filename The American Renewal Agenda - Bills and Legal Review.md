@@ -82,23 +82,27 @@ The research converges on three principles that apply across every bill; the 202
 
 ## The Senate's Rules: Reconciliation Exposure
 
-Budget reconciliation lets the Senate pass budget legislation by simple majority, but the Byrd rule (2 U.S.C. §644) allows any senator to strike provisions that are "extraneous" — most often, provisions whose budgetary effect is "merely incidental" to their policy effect. The test is applied by the Parliamentarian, and dollar size alone does not save a provision: in 2021, immigration provisions scored at $140 billion were struck as primarily policy. The 2025 reconciliation law is the controlling recent precedent. Tax credits, direct appropriations, and Medicare and Medicaid spending adjustments survived; new regulatory architecture did not — including a workforce Pell expansion to unaccredited providers, the closest analog to this agenda's workforce titles.
+Budget reconciliation lets the Senate pass budget legislation by simple majority, but the Byrd rule (2 U.S.C. §644) allows any senator to strike provisions that are "extraneous" — most often, provisions whose budgetary effect is "merely incidental" to their policy effect. The test is applied by the Parliamentarian. The 2025 reconciliation law is the controlling recent precedent: tax credits, direct appropriations, Medicare and Medicaid spending changes, and Workforce Pell grants for short programs at eligible institutions, built into the existing Pell program, were enacted (Public Law 119-21, sec. 83002).
 
 |Bill and title|Structure|Exposure|Design response|
 |---|---|---|---|
 |COLT, Title I — free filing|Appropriation plus statutory permanence|Moderate|The appropriation is low-risk; the free-standing permanence mandate is the higher-risk element. Fallback: fund operations in reconciliation and enact permanence in standalone legislation.|
 |COLT, Title II — childcare credit|Refundable tax credit|Low|The tax-credit form is the most Byrd-compliant structure for the 7% cap.|
 |COLT, Title III — revenue and offsets|Corporate rate change; offset-scoring rules|Low|A rate change in section 11(b) is the clearest reconciliation provision there is; the scoring-direction sections are incidental and severable.|
-|COLT, Title IV — coverage bridge and Medicare offsets|Tax credit restoration; matching-rate change; appropriation; Medicare payment changes|Low (credits, funding, Medicare payment); moderate (ambulance billing)|Medicare Advantage and outpatient payment changes are direct spending of the kind the Parliamentarian has routinely allowed. Ground-ambulance billing protections affect premiums but are largely regulatory; Parliamentarian determination required, with standalone health legislation as the fallback.|
+|COLT, Title IV — coverage bridge and Medicare offsets|Tax credit restoration; matching-rate change; appropriation; Medicare payment changes|Low (credits, funding, Medicare payment); moderate (ambulance billing); open (years after the window)|Medicare Advantage and outpatient payment changes are direct spending of the kind the Parliamentarian has routinely allowed. Ground-ambulance billing protections affect premiums but are largely regulatory; Parliamentarian determination required, with standalone health legislation as the fallback. The credits have no end date, and in Part VI's projection they grow faster than the offsets; whether the title meets the Byrd rule's test for the years after the window is left to counsel (Part IX).|
 |COLT, Title V — workforce and teachers|New pipeline grants; employer tax credit; incentive grants|Moderate–High|The employer apprenticeship credit is low-risk. The grant pipeline should be structured as supplements to existing registered-apprenticeship and workforce accounts rather than new program architecture.|
 |COLT, Title VI — local journalism|Tax credit; block grants|Low|Content-neutral tax credit and formula grants.|
 |IIC — energy and manufacturing|Grants, loans, loan authority; domestic-content and wage conditions|Low (funding); moderate–high (conditions)|Domestic-content and prevailing-wage conditions on grants face strike risk; the prepared fallback converts them into bonus-credit conditions on tax credits, which survived in 2022.|
 |ECFA, Title II — recession stabilizers|Direct-spending triggers|Low|Automatic payments and matching-rate increases are direct budget effects.|
 |WFA, Title II — paid leave insurance|New social-insurance program with dedicated contribution|Moderate–High|Budgetary in substance, but a new program architecture; job-protection provisions are already separated into a standalone title.|
-|FSW — family and workforce|Credits; supplements; children's accounts; infrastructure corps|Low (credits, accounts); high (new training architecture)|Training provisions follow the 2025 lesson: supplement existing accounts; avoid new eligibility and governance structures and wage-parity conditions.|
+|FSW — family and workforce|Credits; supplements; children's accounts; infrastructure corps|Low (credits, accounts); high (new training architecture)|Training provisions follow the 2025 lesson: supplement existing accounts; build any new eligibility into an existing program, as Workforce Pell was, and avoid new governance structures and wage-parity conditions.|
 |BWDS, Titles I–IV — revenue|Tax code amendments|Low (procedurally)|Tax provisions are budgetary by nature; the risk here is constitutional, not procedural.|
 |BWDS, Title VI — general revenue for the series|Tax code amendments; a surtax rate set each year by a written rule; a report|Low (taxes and the balancing rate); high (the Sec. 606 report)|Each step of the surtax rate changes revenue, so the balancing rule has a direct budgetary effect. Sec. 606 requires only a report and has no budgetary effect of its own; it is severable under Sec. 3(c) and can move to a standalone bill.|
 |S-6 — Social Security protection|Payroll tax and benefit provisions|Not available|Section 310(g) of the Congressional Budget Act bars Social Security changes in reconciliation, so S-6 is a standalone bill that needs 60 Senate votes and is kept out of every reconciliation package.|
+
+**Statutory PAYGO.** The Statutory Pay-As-You-Go Act of 2010 has OMB record each new law's effect on direct spending and revenues on five- and ten-year scorecards; if either shows a net cost after a session ends, the law requires an across-the-board cut in mandatory programs that are not exempt, with Medicare cut by no more than 4 percent. The Phase I reconciliation bill adds to deficits in its first years (Part VI), and a provision exempting it may itself be struck under the Byrd rule, so relief must come in a separate law, as it did in 2017, 2021 and 2025. As an ordinary bill, that law needs 60 Senate votes to end debate. The agenda seeks it in the first funding law after each Phase I package, and the Phase II revenue bill, which reduces deficits, then leaves a credit on the scorecards.
+
+Each budget resolution should also make room for its reconciliation bill under the Senate's own pay-as-you-go rule and exempt it from the Senate's deficit points of order, as the resolution for fiscal year 2026 did; otherwise waiving them takes 60 votes.
 
 ## Bill-by-Bill Constitutional Profile
 
@@ -111,7 +115,7 @@ The table summarizes each bill. Provision-level analysis, prepared fallbacks, an
 |3 · ACFM Part A|Art. I §5, Commerce Clause, Fourteenth Amendment §5|Real-time financial disclosure (*Duplantier*); 1–2 year revolving-door limits; stock trading is not a legislative act (*Brewster*)|Evidence drawn from committee briefings (*Helstoski*; the *Rayburn*/*Renzi* split) — handled by Ethics Committee primary enforcement and segregation of privileged evidence; graduated officer liability scaled to the *Park*, *DeCoster*, and *Staples* standards|
 |3 · ACFM Part B|Elections Clause; Congress's powers over appropriations and the armed forces|Congressional redistricting commissions (*AIRC*, *Moore v. Harper*); automatic registration; standards for State voter-identification rules, with free ID (*Crawford*); disclosure|Insurrection Act limits (untested against Commander-in-Chief claims); a statutory foreign-interference offense must stay confined to knowing falsehoods coordinated with foreign principals|
 |4 · FSW|Taxing and Spending Powers|Credits and account deposits|Training architecture (procedural)|
-|5 · BWDS|Sixteenth Amendment; excise power|Deemed realization at death (exit-tax analog); interest charge collected at realization; digital levy as a uniform excise|Annual mark-to-market on individuals' unrealized gains (*Moore* reserved; four Justices skeptical)|
+|5 · BWDS|Sixteenth Amendment; excise power|Deemed realization at death (exit-tax analog); interest charge collected at realization; digital levy as a uniform excise|Annual mark-to-market on individuals' unrealized gains (*Moore* reserved; four Justices skeptical); the surtax's half-point steps, set by OMB's yearly determination (an intelligible principle, decided by an executive officer)|
 |6 · POHE|Taxing and Spending Powers; Necessary and Proper|Self-executing expansion formula (nondelegation stable)|Coordination with ERISA's remedy provisions (drafting precision, not preemption)|
 |7 · DRDO|Commerce, Spending|Generally applicable fiduciary duties; portability of user-provided data; under-13 protections anchored in existing law; limits on behavioral advertising, which regulate data use rather than message|Teen feed protections (opt-in defaults are more defensible than bans; no federal court has upheld a categorical algorithmic-feed ban for minors); any later limits on the content of truthful advertising to children (Central Hudson; Lorillard)|
 |8 · HCI|Spending; Commerce Clause|Grant preferences well below the coercion threshold (*NFIB*, *Dole*); ownership registry (stronger than the Corporate Transparency Act, upheld in 2025)|Induced state ownership limits must be prospective; foreign-adversary acquisition limits (state analogs remain in litigation)|
@@ -175,14 +179,14 @@ At the time of the research, several pending matters could move the law during t
 |1|**COLT Act** — Cost of Living Reduction & Tax Simplification Act of 2029|A — Budget Reconciliation|I|Making taxes easier, not higher.|
 |2|**IIC Act** — Infrastructure & Industrial Capacity Act of 2029|A — Budget Reconciliation|I|Building what America needs. Jobs that can't be offshored.|
 |3A|**ACFM Act — Part A** — Anti-Corruption & Fair Markets Act of 2029 — Part A: Fair Markets & Official Integrity|C — High-Salience Standalone|I|Same rules for everyone.|
-|16|**ECFA** — Economic Cycle Fairness Act of 2029|Split — Title I standalone; Title II may ride Bill 1 reconciliation|I|When the economy turns, help arrives automatically.|
-|13|**WFA** — Workforce Fairness Act of 2031|Split — Title II reconciliation; others standalone|I / II|Work should pay, and a family emergency shouldn't cost you your job.|
+|16|**ECFA** — Economic Cycle Fairness Act of 2029|Split — Title I standalone; Title II rides in the Phase I reconciliation bill|I|When the economy turns, help arrives automatically.|
+|13|**WFA** — Workforce Fairness Act of 2031|Split — Title II in the second reconciliation bill, with BWDS and FSW; others standalone|I / II|Work should pay, and a family emergency shouldn't cost you your job.|
 |15|**TSTR Act** — Tribal Sovereignty & Trust Responsibility Act — Consultation Draft|Standalone after government-to-government consultation|I / II|Keeping the promises the United States already made.|
 |3B|**ACFM Act — Part B** — Anti-Corruption & Fair Markets Act — Part B: Accountability & Elections Act of 2030|C — Standalone (introduce after the Part A vote)|I|Same rules apply to how we draw the districts, fund campaigns, and use emergency power.|
 |14|**SCPS Act** — Second Chance & Public Safety Act of 2031|C — Standalone; state titles via grant conditions|I / II / III|Fewer repeat offenders, safer streets, and a real second chance.|
 |8|**HCI Act** — Housing & Community Investment Act of 2031|C — Federal-State Partnership|I / II|Homes for Americans. Not investment portfolios.|
-|5|**BWDS Act** — Billionaire Wealth Gains & Digital Services Tax Act of 2032|A — Second Reconciliation Window (paired with FSW)|II|Fair contribution from those who benefited most.|
-|4|**FSW Act** — Family Stability & Workforce Investment Act of 2031|A — Second Reconciliation Window (paired with BWDS)|II|We did what we said. It worked. Now we expand it.|
+|5|**BWDS Act** — Billionaire Wealth Gains & Digital Services Tax Act of 2032|A — Second Reconciliation Window (one bill with FSW)|II|Fair contribution from those who benefited most.|
+|4|**FSW Act** — Family Stability & Workforce Investment Act of 2031|A — Second Reconciliation Window (one bill with BWDS)|II|We did what we said. It worked. Now we expand it.|
 |6|**POHE Act** — Public Option Healthcare Expansion Act of 2032|B — Sectoral Legislation|II|If you like your plan, keep it. If you want a better option, one exists.|
 |7|**DRDO Act** — Digital Rights & Data Fiduciary Act of 2031|B — Sectoral Legislation|I / II|Your data is yours. And your kids' brains are not a product.|
 |12|**NFSA** — National Firearm Standards Act of 2032|B — Sectoral Legislation|II|The military will train you for free. The right is preserved. Accountability comes with it.|
@@ -194,21 +198,21 @@ At the time of the research, several pending matters could move the law during t
 
 ## How the Bills Hold Together
 
-Each bill ends with notes for counsel, set apart from its text: the constitutional basis, exposure under the Senate's reconciliation rules, prepared fallbacks, and the drafting questions to resolve before introduction. Each bill is written so that a partial win still does something. The table shows what stands if only part of a bill passes, what it depends on, and its legislative route. Reconciliation titles carry only provisions with a direct budgetary effect; the rest of each bill moves by ordinary order.
+Each bill ends with notes for counsel, set apart from its text: the constitutional basis, exposure under the Senate's reconciliation rules, prepared fallbacks, and the drafting questions to resolve before introduction. Each bill is written so that a partial win still does something. The table shows what stands if only part of a bill passes, what it depends on, and its legislative route. Reconciliation titles carry only provisions with a direct budgetary effect; the rest of each bill moves by ordinary order. The COLT and IIC Acts, with Title II of the ECFA, move as one reconciliation bill: under one budget resolution the Senate allows one reconciliation bill each for spending, revenue and the debt limit, and both Acts change spending and revenue. The bill moves under the budget resolution for fiscal year 2030 and is enacted in 2029, so its programs start in fiscal year 2030; a resolution's instructions can be used only until its fiscal year ends, so they lapse on September 30, 2030, and the resolution for fiscal year 2031 is the second chance for any title that slips. The BWDS and FSW Acts, with Title II of the WFA, move as one reconciliation bill under the budget resolution for fiscal year 2032, passed by September 30, 2032, so the revenue is enacted with the programs it pays for and the Byrd rule's test for the years after the window reads the new taxes and the new credits in the same committee title.
 
 |Bill|If only part passes, this stands|Depends on|Route|
 |---|---|---|---|
-|1 · COLT|Pre-filled returns and the childcare credit; Titles IV–VI can move in a second reconciliation bill|— (anchor bill)|Reconciliation|
-|2 · IIC|Semiconductors and the inspector workforce; grid and Postal Service titles separable|Bill 1 momentum|Reconciliation|
+|1 · COLT|Pre-filled returns and the childcare credit; Titles IV–VI can move to a second reconciliation bill under the next fiscal year's budget resolution|— (anchor bill)|Reconciliation|
+|2 · IIC|Semiconductors and the inspector workforce; grid and Postal Service titles separable|One reconciliation bill with Bill 1|Reconciliation|
 |3A · ACFM Part A|Disclosure with delayed trading windows; each consumer title stands alone|Political capital from Bills 1–2|Ordinary order|
-|16 · ECFA|Title II (automatic stabilizers) alone|—|Title I ordinary; Title II may ride Bill 1|
-|13 · WFA|Sick leave and non-compete titles alone|COLT Act operating|Title II reconciliation; others ordinary|
+|16 · ECFA|Title II (automatic stabilizers) alone|—|Title I ordinary; Title II in the Phase I reconciliation bill|
+|13 · WFA|Sick leave and non-compete titles alone|COLT Act operating|Title II in the second reconciliation bill; others ordinary|
 |15 · TSTR|Title II (Truth and Healing Commission) alone|Tribal consultation completed|Ordinary order|
 |3B · ACFM Part B|Emergency-powers and inspector-general titles; redistricting through state adoption|Part A recorded vote|Ordinary order|
 |14 · SCPS|Titles I–II (record sealing, First Step expansion)|ACFM Part A|Ordinary order; state titles by grant condition|
 |8 · HCI|Each title severable (Sec. 3(f)); voluntary state models if grants fail|ROAD to Housing Act implementation|Ordinary order|
 |5 · BWDS|Capital-income reform and offshore enforcement without the billionaire tax|Phase I coalition|Second reconciliation window|
-|4 · FSW|Targeted credits if full expansion fails|COLT childcare; BWDS in the same window|Second reconciliation window|
+|4 · FSW|Targeted credits if full expansion fails|COLT childcare; BWDS in the same bill|Second reconciliation window|
 |6 · POHE|A stronger ACA-style expansion|COLT coverage bridge|Ordinary order|
 |7 · DRDO|Portability, consent, and the minors title|FTC enforcement capacity|Ordinary order|
 |12 · NFSA|Track A (hunting and sporting licenses) alone|Bruen and Rahimi review|Ordinary order|
@@ -227,7 +231,7 @@ Each bill ends with notes for counsel, set apart from its text: the constitution
 - VI · Local journalism employment credit and state civic-information block grants — P28
 - VII · Implementation and oversight
 
-*Depends on:* None — anchor bill. *Attack:* IRS expansion; government doing your taxes; childcare spending. *Fallback:* Pre-filled returns and childcare credit are the core; Titles IV–VI can move to the second reconciliation window.
+*Depends on:* None — anchor bill. *Attack:* IRS expansion; government doing your taxes; childcare spending. *Fallback:* Pre-filled returns and childcare credit are the core; Titles IV–VI can move to a second reconciliation bill under the next fiscal year's budget resolution.
 
 **What this bill does.** Requires the IRS to offer free pre-filled returns and a permanent Direct File option, and funds enforcement aimed at incomes over $400,000. Creates a refundable childcare credit capping costs at 7% of income for households up to about 300% of the poverty line, with provider supply grants; restores the enhanced ACA premium credits, mostly paid for by ending Medicare Advantage overbilling and paying hospital outpatient departments the same as doctors' offices for the same service, with rural hospitals exempt; makes the rural health program permanent; and funds apprenticeships, teacher-salary incentive grants, and local-news credits. Raises the corporate income tax rate from 21% to 23%, still well below the 35% rate in force before 2018. Voluntary: using Direct File, and state or school participation in grant programs. Does not: abolish paid tax preparation, create universal childcare (the FSW Act's later stage), or create a public option.
 
@@ -276,6 +280,12 @@ Be it enacted by the Senate and House of Representatives of the United States of
 (4) expand access to affordable childcare for working families; and
 
 (5) pay for most of the Act's cost within the Act, through enforcement, the corporate rate and Medicare payment accuracy.
+
+**SEC. 3. BUDGETARY COMPLIANCE.**
+
+(a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2030.
+
+(b) BYRD RULE COMPLIANCE.—Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
 #### TITLE I — TAX ADMINISTRATION AND SIMPLIFICATION
 
@@ -567,16 +577,19 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 
 - **Constitutional basis.** Taxing and Spending Powers. Refundable credits, IRS appropriations, and grants rest on settled authority; the open questions are procedural — what survives the Byrd rule in a reconciliation bill [Source 271]. It raises the corporate income tax rate and changes credits, so the bill originates in the House (art. I, §7, cl. 1).
 - **Byrd rule — controlling precedent.** The most recent review, of the 2025 reconciliation law (P.L. 119-21), kept tax credits, direct appropriations to existing accounts, and Medicare and Medicaid spending changes, and struck free-standing program mandates and regulatory changes even when they were large in dollar terms. Request a pre-introduction Byrd letter from Senate Budget Committee staff and an advisory ruling on each provision flagged below [Source 271].
-- **Byrd rule — years after the window.** Under 2 U.S.C. §644(b)(1)(E), a provision that increases the deficit in a year after the budget window is extraneous unless other provisions of the same title offset it in that year. Sec. 401(b) (premium credits with no end date) and any other permanent credit or spending must be offset in each out-year within its title or end with the window; ask CBO and JCT to score the out-years before introduction.
+- **Byrd rule — years after the window.** Under 2 U.S.C. §644(b)(1)(E), a provision that increases the deficit in a year after the budget window is extraneous unless other provisions of the same title offset it in that year. The test reads the titles of the bill as the Senate considers it, normally one for each committee; in Part VI's projection the Act's permanent Finance Committee provisions together add to deficits in every year after the window, about $2 billion in 2040 and $35 billion in 2059. Sec. 401(b) (premium credits with no end date) and any other permanent credit or spending must be offset in each out-year within its title or end with the window; ask CBO and JCT to score the out-years before introduction.
+- **Statutory PAYGO.** A provision keeping this Act's effects off the PAYGO scorecards may be extraneous here (2 U.S.C. §644(b)(1)(A)); carry it in a separate law, as in 2017 (Pub. L. 115-96, sec. 5002), so no automatic cut to Medicare and other programs follows.
+- **Last fiscal years.** Secs. 404(c), 501(b), 502(a) and 602(a) leave their last fiscal year open. In reconciliation, set each no later than the last fiscal year the budget resolution covers; a later year is extraneous unless offset in the same title (2 U.S.C. §644(b)(1)(E)).
 - **Sec. 102 · Direct File permanence.** The bar on executive discontinuation in (a), the functional requirements in (b), and the contracting limit in (c) are the most exposed provisions in Title I because they read as program design. They are drafted as terms and conditions of the (d) appropriation. Prepared fallback: if (a)–(c) are struck, (d) stands alone and funds the program under existing Treasury authority (31 U.S.C. §321; 26 U.S.C. §7801) — the pattern of 2022, when Direct File study funding survived and an operating-plan mandate was struck and then imposed administratively — and statutory permanence moves to standalone legislation. Seek a ruling on (b) and (c) specifically.
 - **Sec. 101 · Default enrollment.** The move to default enrollment in new section 7529(c) is the second Byrd exposure in Title I. If it is struck, the voluntary program continues under the Code amendment and default enrollment can be adopted administratively. Confirm that sections 7529 and 7530A are unoccupied in chapter 77 after the 2022 and 2025 amendments.
 - **Sec. 103 · Enforcement funding.** A direct appropriation to IRS enforcement, with the middle-income limit in (c) as a condition on its use, follows the structure that survived in 2022. Sec. 301 depends on CBO counting enforcement revenue as an offset; request that estimate early. The appropriation continues after 2039, adjusted for inflation, so the out-year test above applies to it as well: in CBO's estimate its revenue in those years must cover its cost.
 - **Sec. 104 · Penalties.** Build on existing penalties rather than new categories, which risk a "merely incidental" ruling. Subsection (a) should amend the §6662 accuracy-related penalty schedule — for example, a higher rate for repeated high-income understatements — with the multiplier and threshold set from Treasury and JCT estimates. Subsection (b) should extend the responsible-person doctrine of §6672 to officers who willfully direct corporate tax-evasion schemes, drafted jointly by the Department of Justice and Treasury.
 - **Title II · Childcare.** A refundable credit is the most Byrd-compliant form of the 7% cap. Set the income limit and phase-out from Treasury modeling so there is no cliff, and coordinate with the §21 credit so the same expenses are not counted twice. Draft the Sec. 202 supply grants as supplemental funding to the Child Care and Development Block Grant (42 U.S.C. §9858 et seq.) rather than a new program.
 - **Sec. 403(a) · Rural Health Transformation Program.** The program is section 2105(h) of the Social Security Act (42 U.S.C. 1397ee(h)), which appropriates $10 billion for each of fiscal years 2026 through 2030. Extending it also requires conforming amendments to the fiscal-year limits in (h)(2)(C) and (h)(3)(A) and to the return of unobligated funds in (h)(1)(B).
-- **Sec. 404 · Ambulance billing.** Subsections (a) and (b) affect premiums, and therefore premium tax credit outlays, but are largely regulatory; a Parliamentarian determination is required before they ride in reconciliation, with standalone health legislation as the fallback vehicle. Subsection (c) is a direct appropriation. The designation requirement in (d) is a grant condition and must be stated with the clarity Pennhurst State School and Hospital v. Halderman (1981) requires.
+- **Sec. 404 · Ambulance billing.** Subsections (a) and (b) affect premiums, and therefore premium tax credit outlays, but are largely regulatory; a Parliamentarian determination is required before they ride in reconciliation, with standalone health legislation as the fallback vehicle. They amend the Public Health Service Act, which the Committee on Health, Education, Labor, and Pensions oversees, so in reconciliation that committee reports them, in its own title. Subsection (c) is a direct appropriation. The designation requirement in (d) is a grant condition and must be stated with the clarity Pennhurst State School and Hospital v. Halderman (1981) requires.
 - **Title V · Workforce and teachers.** The employer credit in Sec. 501(e) is low-risk. The Sec. 501 grant pipeline and Sec. 502 salary grants are new program structures; consistent with 2025, draft them as supplements to existing Registered Apprenticeship and Elementary and Secondary Education Act accounts or move them to regular order. The Sec. 502(c) conditions must be stated unambiguously as conditions of the grant (South Dakota v. Dole, 1987) [Source 204], and they are likely to be struck as extraneous if they ride in reconciliation.
 - **Title VI · Local news.** Taxes and tax benefits that single out the press, or select speakers within it, draw First Amendment scrutiny (Minneapolis Star & Tribune Co. v. Minnesota Commissioner of Revenue, 1983; Arkansas Writers' Project v. Ragland, 1987). Keep the eligibility tests in Sec. 601(b) free of any subject-matter criterion, and preserve the content-neutrality rule in 601(c) and the independence of the distributing entity in 602(b).
+- **Title VII · Implementation and oversight.** The timeline, the oversight board and the reports change no outlays or revenues, so in reconciliation they are likely extraneous (2 U.S.C. §644(b)(1)(A)); they are severable, and the board can be set up in ordinary order or by the Secretary under existing authority.
 - **Secs. 405–406 · Medicare offsets.** Both are direct-spending changes to existing Medicare payment systems, the category the Parliamentarian has consistently allowed in reconciliation, and both appear in CBO's December 2026 deficit-reduction options [Source 1283]. Sec. 405 raises a statutory floor CMS already administers (currently 5.9%); write the amendment against the subclause text in force when introduced. Sec. 406 follows the scope of CBO's option and of MedPAC's 2023 recommendation [Source 1284], services commonly furnished in physicians' offices, on campus and off; subsection (f) leaves the list to rulemaking, and counsel may prefer to name the payment classifications in the statute. The D.C. Circuit upheld CMS's own site-neutral clinic-visit policy (American Hospital Association v. Azar, 2020); placing the policy in statute removes that litigation risk. Subsection (e) is what produces federal savings; without it CMS would redistribute the reduction within the payment system. Keep the rural exceptions in (c)(2), which protect the hospitals Sec. 403 stabilizes.
 - **Sec. 304 · Corporate rate.** A rate change in section 11(b) is the clearest possible reconciliation provision. CBO's December 2026 option, estimated by JCT, puts the two points at $309.8 billion over 2027–2036 [Source 1283], and CBO's earlier options put each point at about $140 billion over ten years [Sources 944, 946], so the negotiating fallback is 22%, which keeps roughly half the revenue. The rate applies before the many credits that reduce corporate liability, so coordinate with the IIC Act's semiconductor investment credits (Sec. 201(b)); and confirm how the higher rate interacts with the base-erosion and foreign-income rules as amended in 2025, which the December 2026 estimate already reflects.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
@@ -585,7 +598,7 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 -----
 
 ### Bill 2 · IIC Act
-**Infrastructure & Industrial Capacity Act of 2029** · A — Budget Reconciliation · Months 6–24
+**Infrastructure & Industrial Capacity Act of 2029** · A — Budget Reconciliation · Months 1–18
 
 - I · Clean firm power, grid, and energy investment — P61
 - II · Strategic domestic technology; disruptive technology incentive mechanisms; industrial commons — P64, P10, P12
@@ -594,9 +607,9 @@ Chapter 77 of the Internal Revenue Code of 1986, as amended by section 101, is f
 - V · Water infrastructure modernization fund — P87
 - VI · Disaster resilience: statutory preparedness mandate & pre-disaster mitigation fund; state disaster relief trust accounts as Phase II amendment — P82, P88
 
-*Depends on:* Bill 1 momentum. *Attack:* Too expensive; government picking winners. *Fallback:* Semiconductors and inspectors are the Byrd-strongest core; grid and USPS separable.
+*Depends on:* One reconciliation bill with Bill 1. *Attack:* Too expensive; government picking winners. *Fallback:* Semiconductors and inspectors are the Byrd-strongest core; grid and USPS separable.
 
-**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar support, paid for delivered output on projects begun through 2045, and state disaster trust accounts are Phase II sections. Does not: take government equity in companies (Sec. 204(c) bars it).
+**What this bill does.** Funds grid modernization, firm clean power and transmission, semiconductor and battery manufacturing (paid by milestone, with recapture), airport and air-traffic-control modernization, Postal Service modernization, a larger federal inspector workforce, water revolving funds and lead-pipe replacement, and a pre-disaster mitigation fund. Wind and solar support, paid for delivered output on projects begun through 2045, and state disaster trust accounts are Phase II sections. The bill funds wind and solar support and the mitigation fund through fiscal year 2039; later years need a later law. Does not: take government equity in companies (Sec. 204(c) bars it).
 
 **Full text**
 
@@ -642,7 +655,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 3. BUDGETARY COMPLIANCE.**
 
-(a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2029.
+(a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2030.
 
 (b) BYRD RULE COMPLIANCE.—All provisions are designed to produce direct budgetary effects. Any provision determined by the Senate Parliamentarian to be extraneous under 2 U.S.C. §644 shall be severable from the remainder of the Act.
 
@@ -690,7 +703,9 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (e) RECAPTURE.—A recipient that fails to meet a milestone, or that ceases to operate a supported project or facility within [TBD] years, shall repay a proportional share of the support received, as specified in the award agreement.
 
-(f) APPROPRIATION.—$[TBD] for each of fiscal years [TBD] through 2055, to remain available until expended.
+(f) APPROPRIATION.—$[TBD] for each of fiscal years [TBD] through 2039, to remain available until expended.
+
+(g) LAST PAYMENT.—No payment shall be made under this section after September 30, 2039. Support for electricity generated, or milestones completed, after that date, for projects the construction of which begins on or before the date in subsection (c), shall be provided only by a later Act of Congress.
 
 #### TITLE II — DOMESTIC SEMICONDUCTOR AND BATTERY MANUFACTURING
 
@@ -798,13 +813,13 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 501. STATE REVOLVING FUND CONTINUATION.**
 
-(a) CAPITALIZATION.—There is appropriated, for each of fiscal years 2029 through 2038, $[TBD] for capitalization grants under section 601 of the Federal Water Pollution Control Act and $[TBD] for capitalization grants under section 1452 of the Safe Drinking Water Act.
+(a) CAPITALIZATION.—There is appropriated, for each of fiscal years 2030 through 2039, $[TBD] for capitalization grants under section 601 of the Federal Water Pollution Control Act and $[TBD] for capitalization grants under section 1452 of the Safe Drinking Water Act.
 
 (b) ADDITIONALITY.—Amounts under this section are in addition to, and shall not be reduced by, amounts designated for community projects in annual appropriations Acts.
 
-**SEC. 502. LEAD SERVICE LINE REPLACEMENT.** There is appropriated $[TBD] for each of fiscal years 2029 through [TBD] to complete replacement of lead service lines, with priority for disadvantaged communities, to remain available until expended.
+**SEC. 502. LEAD SERVICE LINE REPLACEMENT.** There is appropriated $[TBD] for each of fiscal years 2030 through [TBD] to complete replacement of lead service lines, with priority for disadvantaged communities, to remain available until expended.
 
-**SEC. 503. EMERGING CONTAMINANTS.** There is appropriated $[TBD] for each of fiscal years 2029 through 2033 for grants to address emerging contaminants in drinking water and wastewater systems.
+**SEC. 503. EMERGING CONTAMINANTS.** There is appropriated $[TBD] for each of fiscal years 2030 through 2034 for grants to address emerging contaminants in drinking water and wastewater systems.
 
 #### TITLE VI — DISASTER RESILIENCE
 
@@ -812,7 +827,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) ESTABLISHMENT.—There is established in the Treasury a National Pre-Disaster Mitigation Fund, administered by the Administrator of the Federal Emergency Management Agency.
 
-(b) STATUTORY FUNDING.—There is appropriated to the Fund, for each fiscal year, an amount equal to [TBD] percent of the estimated aggregate amount of disaster assistance grants for the preceding fiscal year, which may not be transferred or rescinded except by Act of Congress.
+(b) STATUTORY FUNDING.—There is appropriated to the Fund, for each of fiscal years 2030 through 2039, an amount equal to [TBD] percent of the estimated aggregate amount of disaster assistance grants for the preceding fiscal year, which may not be transferred or rescinded except by Act of Congress. Amounts for later fiscal years shall be provided only by a later Act of Congress.
 
 (c) USES.—Grants from the Fund shall support projects that reduce risk from floods, wildfires, storms, extreme heat, and earthquakes, with priority for communities with high risk and limited capacity.
 
@@ -840,12 +855,14 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 - **Constitutional basis.** Spending and Commerce powers. Grants, loans, appropriations, and tax credits rest on settled authority; the questions are procedural [Source 271]. Title II's investment tax credits change Federal taxes, so the bill originates in the House (art. I, §7, cl. 1).
 - **Sec. 3 · Budget.** The Act's costs are not offset within it; Part VI shows how the agenda as a whole is paid for.
+- **Byrd rule — years after the window.** Under 2 U.S.C. §644(b)(1)(E), a provision that increases outlays in a year after the budget window is extraneous unless other provisions of the same title offset it in that year. Sec. 103 pays nothing after September 30, 2039 (Sec. 103(g)), and Sec. 601(b) appropriates only for fiscal years 2030 through 2039, the years the budget resolution for fiscal year 2030 covers; support for later years, including output from projects begun by the date in Sec. 103(c), needs a later Act, which Part VI's projection assumes. Amounts appropriated to the Sec. 601 Fund through fiscal year 2039 can still be spent after it: ask CBO to score the spend-out, and if outlays remain after fiscal year 2039, add a last-payment date to Sec. 601 as Sec. 103(g) does.
+- **Statutory PAYGO.** A provision keeping this Act's effects off the PAYGO scorecards may be extraneous here (2 U.S.C. §644(b)(1)(A)); carry it in a separate law, as in 2017 (Pub. L. 115-96, sec. 5002), so no automatic cut to Medicare and other programs follows.
 - **Sec. 102(c)–(d) · Domestic-content and wage conditions.** These are the most exposed provisions in the bill: conditions on grants that read as labor and trade policy. Prepared fallback ladder: (1) keep them as terms and conditions of the 102(e) appropriation; (2) if struck, convert them into bonus-credit conditions on the energy credits then in force — the form of the 2022 domestic-content and prevailing-wage bonus credits, which survived because meeting the condition changes tax liability; (3) if Sec. 102 is struck as a whole, the appropriation and loan authority stand alone under existing Department of Energy authority and the standards are applied as award terms. Have the step-two credit language drafted before introduction, and seek a ruling on (d) specifically. Sec. 103 incorporates the same conditions and carries the same exposure. Its payment and recapture terms in (d) and (e) operate as terms of each award, like Sec. 205.
-- **Sec. 201 · Semiconductors.** The CHIPS Act (Pub. L. 117-167) was enacted outside reconciliation because its program architecture would not survive the Byrd rule. Draft Sec. 201 as supplemental funding to the existing CHIPS incentives program (15 U.S.C. §4652) rather than a parallel program, and coordinate the investment credit in 201(b) with the §48D and §45X credits so support is not duplicated. The foreign-adversary cross-reference in (d) uses the Department of Commerce list (15 C.F.R. 791.4); confirm it against the export-control and foreign-entity definitions in force at introduction.
+- **Sec. 201 · Semiconductors.** The CHIPS Act (Pub. L. 117-167) was enacted outside reconciliation because its program architecture would not survive the Byrd rule. Draft Sec. 201 as supplemental funding to the existing CHIPS incentives program (15 U.S.C. §4652) rather than a parallel program, and coordinate the investment credit in 201(b) with the §48D and §45X credits so support is not duplicated. The foreign-adversary cross-reference in (d) uses the Department of Commerce list (15 C.F.R. 791.4); confirm it against the export-control and foreign-entity definitions in force at introduction. The investment tax credits in 201(b) must be written into the Internal Revenue Code, which is the Committee on Finance's; in reconciliation they sit in Finance's title, apart from the Commerce Department's grants.
 - **Sec. 205 · Milestones and recapture.** Recapture operates as a term of each award; specify the formula and secure it in the award agreement so it is enforceable as a contract.
-- **Sec. 401 · Inspectors.** The structure that survived in 2025 is a direct appropriation to agency staffing under existing hiring authority (5 U.S.C. §3301 et seq.); new inspectorate bodies were the risk. The 401(c) assessments and targets operate as terms of the (d) appropriation; if struck, the appropriation continues and OMB sets the targets administratively. Ask CBO to score enforcement revenue as an offset.
-- **Titles III, V, and VI.** Airport, Postal Service, water, and mitigation provisions are direct appropriations to existing programs. Keep the Postal Regulatory Commission's plan approval in 302(c) as a condition on the appropriation. Sec. 602 changes disaster-declaration procedure under the Stafford Act and is policy-heavy; as a Phase II amendment it belongs in regular order.
-- **Packaging with Bill 1.** If the IIC Act rides with the COLT Act, submit the two to the Parliamentarian as one package; interactions between them can change the Byrd analysis.
+- **Sec. 401 · Inspectors.** The structure that survived in 2025 is a direct appropriation to agency staffing under existing hiring authority (5 U.S.C. §3301 et seq.); new inspectorate bodies were the risk. The 401(c) assessments and targets operate as terms of the (d) appropriation; if struck, the appropriation continues and OMB sets the targets administratively. Ask CBO to score enforcement revenue as an offset. The six named agencies fall to five Senate committees (Environment and Public Works for the EPA; Health, Education, Labor, and Pensions for the FDA and OSHA; Banking, Housing, and Urban Affairs for the SEC; Agriculture, Nutrition, and Forestry for the CFTC; Commerce, Science, and Transportation for the FTC), so in reconciliation each committee reports its own agencies' share of (d) in its own title, or the section moves to ordinary order.
+- **Titles III, V, and VI.** Airport, Postal Service, water, and mitigation provisions are direct appropriations to existing programs. Keep the Postal Regulatory Commission's plan approval in 302(c) as a condition on the appropriation. Sec. 602 changes disaster-declaration procedure under the Stafford Act and is policy-heavy; as a Phase II amendment it belongs in regular order. Sec. 502 leaves its last fiscal year open: in reconciliation, set it no later than the last fiscal year the budget resolution covers; a later year is extraneous unless offset in the same title (2 U.S.C. §644(b)(1)(E)).
+- **Packaging with Bill 1.** The IIC Act moves in one reconciliation bill with the COLT Act and Title II of the ECFA, under the budget resolution for fiscal year 2030 (Part IX); submit them to the Parliamentarian as one package, since interactions between them can change the Byrd analysis.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149). Cited regulations were checked against the current eCFR text (December 2026).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the Departments of Energy, Commerce, and Transportation, and the Congressional Budget Office before introduction.
 
@@ -1279,7 +1296,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 -----
 
 ### Bill 16 · ECFA
-**Economic Cycle Fairness Act of 2029** · Split — Title I standalone; Title II may ride Bill 1 reconciliation · Year 1–2
+**Economic Cycle Fairness Act of 2029** · Split — Title I standalone; Title II rides in the Phase I reconciliation bill · Title II Months 1–18; Title I Year 1–2
 
 - I · Wage and benefit floor indexing + independent Wage Advisory Commission — P7
 - II · Automatic countercyclical stabilization (multi-indicator trigger; includes housing protection) — P8
@@ -1318,7 +1335,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (b) PURPOSE.—The purposes of this Act are to keep the wage floor and benefit thresholds from eroding automatically, and to deliver recession relief by formula rather than by discretionary negotiation.
 
-**SEC. 3. BUDGETARY COMPLIANCE.** Title II is designed for consideration under section 310 of the Congressional Budget Act of 1974. Provisions of this Act without a direct budgetary effect shall be enacted through regular order.
+**SEC. 3. BUDGETARY COMPLIANCE.** Title II is designed for consideration under section 310 of the Congressional Budget Act of 1974, pursuant to the concurrent resolution on the budget for fiscal year 2030. Provisions of this Act without a direct budgetary effect shall be enacted through regular order.
 
 #### TITLE I — WAGE AND BENEFIT FLOOR INDEXING
 
@@ -1382,7 +1399,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 -----
 
 ### Bill 13 · WFA
-**Workforce Fairness Act of 2031** · Split — Title II reconciliation; others standalone · Phase I titles Months 12–30; Phase II titles Year 4–7
+**Workforce Fairness Act of 2031** · Split — Title II in the second reconciliation bill, with BWDS and FSW; others standalone · Phase I titles Months 12–30; Phase II titles Year 4–7
 
 - I · Workplace representation fairness (lead: first-contract arbitration) — P92
 - II · Paid family & medical leave insurance — P93
@@ -1423,7 +1440,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (b) PURPOSE.—The purposes of this Act are to ensure that workers can reach a first contract after choosing representation, can care for family and recover from illness without losing their jobs, and can change jobs freely.
 
-**SEC. 3. BUDGETARY COMPLIANCE.** Title II is designed for consideration under section 310 of the Congressional Budget Act of 1974. Job-protection and anti-retaliation provisions related to title II are set out in title V and shall be enacted through regular order.
+**SEC. 3. BUDGETARY COMPLIANCE.** Title II is designed for consideration under section 310 of the Congressional Budget Act of 1974, pursuant to the concurrent resolution on the budget for fiscal year 2032. Job-protection and anti-retaliation provisions related to title II are set out in title V and shall be enacted through regular order.
 
 #### TITLE I — WORKPLACE REPRESENTATION FAIRNESS
 
@@ -1504,6 +1521,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 - **Title III · Sick leave.** Commerce Clause, as for the FMLA, with stronger State law preserved (Sec. 303). Damages suits against States as employers need a valid basis to abrogate sovereign immunity; the FMLA's self-care provision lacked one (Coleman v. Court of Appeals of Maryland, 2012), so limit private damages actions against States accordingly.
 - **Title IV · Noncompetes.** The FTC's 2024 rule was set aside in court, so statute is the durable route; Congress's power over employment terms in commerce is not in doubt. Sec. 403 makes existing agreements unenforceable; retroactive economic legislation by Congress is reviewed for a rational basis (Pension Benefit Guaranty Corp. v. R.A. Gray & Co., 1984).
 - **Sec. 203 · Self-financing rate.** Setting a tax rate by formula, with a certifying official and a statutory ceiling, is a permissible delegation of the taxing power when Congress supplies an intelligible principle (Skinner v. Mid-America Pipeline Co., 1989); the ceiling in (b) is what keeps the delegation within bounds, so do not drop it. The rate mechanism makes the program self-financing as written, which CBO will score as roughly deficit-neutral over the window. The contribution is a payroll tax and therefore Byrd-compliant; the reporting duty in (e) is incidental and severable.
+- **Sec. 203 · Social Security bar.** Reconciliation may not carry recommendations on the old-age, survivors, and disability insurance program (2 U.S.C. 641(g); 644(b)(1)(F)). Draft the contribution as a new section of the Code rather than an amendment to the text of sections 3101(a) and 3111(a), and credit it only to the Paid Family and Medical Leave Trust Fund.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the Department of Labor, the Social Security Administration, the National Labor Relations Board, and the Congressional Budget Office before introduction.
 
@@ -2441,13 +2459,13 @@ Paragraph (3) does not apply to a project requiring review under a State or Fede
 -----
 
 ### Bill 5 · BWDS Act
-**Billionaire Wealth Gains & Digital Services Tax Act of 2032** · A — Second Reconciliation Window (paired with FSW) · Opens Phase II — before or with Bill 4
+**Billionaire Wealth Gains & Digital Services Tax Act of 2032** · A — Second Reconciliation Window (one bill with FSW) · Opens Phase II — with Bill 4
 
 - I · Digital services levy — P5 (DST)
 - II · Billionaire income tax (mark-to-market / deemed realization) with aggregation and anti-splitting — P5
 - III · Close wealth accumulation loopholes — P4
 - IV · Debt-equity tax parity — P11
-- VI · General revenue for the series: full tax on foreign income, investment income tax on business income, high-income surtax with a balancing rate
+- VI · General revenue for the series: full tax on foreign income, investment income tax on business income, high-income surtax with a balancing rate — P114
 
 *Depends on:* Phase I coalition; international coordination. *Attack:* Capital flight; punishing success. *Fallback:* Capital-income reform and offshore closures without the billionaire income tax; if the balancing rule is struck, the Title VI surtax follows its fixed schedule: 2% through 2034, 3% for 2035–2037 and 4% from 2038 (Sec. 604(e)); if a year's determination is missed, the rate rises half a point, up to 4% (Sec. 604(b)).
 
@@ -2501,7 +2519,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 3. BUDGETARY COMPLIANCE.**
 
-(a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2033.
+(a) RECONCILIATION.—The provisions of this Act are enacted pursuant to reconciliation instructions in the concurrent resolution on the budget for fiscal year 2032.
 
 (b) DIRECT REVENUE EFFECT.—Title I (digital services levy) is a direct revenue-raising provision; Title II (billionaire income tax) operates as Subtitle A income tax amendments; Title III (offshore enforcement and capital income) is revenue-positive through FATCA expansion, the grantor trust and carried interest rules of sections 302 and 303, and sections 305 through 309, which tax the capital gains and dividends of high-income taxpayers at ordinary rates, tax the gain on appreciated property transferred by gift or at death, and amend the estate, gift and generation-skipping transfer tax rules; Title IV (debt-equity tax parity) raises revenue by restoring the stricter limit on business interest deductions; and Title VI (general revenue for the series) raises revenue under sections 601 through 603, and each adjustment of the surtax rate under section 604 changes revenue. These provisions carry direct budgetary effect and are reconciliation-eligible. Section 606 requires a report and has no budgetary effect of its own; it is severable under subsection (c).
 
@@ -2535,7 +2553,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (e) UNIFORM APPLICATION.—The levy under subsection (a) shall be applied uniformly to all covered entities meeting the thresholds in subsection (b), without regard to viewpoint, content, or speaker identity of any digital service.
 
-(f) REVENUE DEDICATION.—Revenues collected under this section are dedicated, in shares of [TBD] percent and [TBD] percent, respectively, to contributions to children's investment accounts under title V of the Family Stability and Workforce Investment Act of 2031 and to a Federal Healthcare Transition Reserve, which is established in the Treasury by this subsection and whose balance shall be transferred to the Federal Healthcare Fund upon its establishment under section 301 of the Universal Coverage Transition Act.
+(f) REVENUE DEDICATION.—Revenues collected under this section are dedicated, in a share of [TBD] percent, to contributions to children's investment accounts under title V of Public Law ___ (the Family Stability and Workforce Investment Act of 2031).
 
 #### TITLE II — BILLIONAIRE INCOME TAX (MARK-TO-MARKET AND DEEMED REALIZATION)
 
@@ -2785,7 +2803,7 @@ Subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by ins
 
 "(a) IN GENERAL.—In the case of an individual, estate or trust, there is imposed, in addition to any other tax, a tax equal to the applicable percentage of so much of the adjusted gross income of the taxpayer (in the case of an estate or trust, as defined in section 67(e)) as exceeds $600,000 in the case of a joint return or a surviving spouse, and $300,000 in any other case.
 
-"(b) APPLICABLE PERCENTAGE.—2 percent, as adjusted under section 604 of the Billionaire Wealth Gains and Digital Services Tax Act of 2032.
+"(b) APPLICABLE PERCENTAGE.—2 percent, as adjusted under section 604 of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032).
 
 "(c) INFLATION ADJUSTMENT.—For taxable years beginning after December 31, 2033, each dollar amount in subsection (a) is increased by that amount multiplied by the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which the taxable year begins, determined by substituting 'calendar year 2032' for 'calendar year 2016' in subparagraph (A)(ii) thereof, and rounded to the nearest multiple of $1,000.
 
@@ -2801,7 +2819,7 @@ This section applies to taxable years beginning after December 31, 2032.
 
 (c) PUBLICATION.—The Secretary of the Treasury shall publish the applicable percentage for each calendar year not later than October 1 of the preceding year.
 
-(d) COVERED ACTS.—The covered Acts are the Cost of Living Reduction and Tax Simplification Act of 2029, the Infrastructure and Industrial Capacity Act of 2029, the Economic Cycle Fairness Act of 2029, the Accountability and Elections Act of 2030, the Workforce Fairness Act of 2031, the Family Stability and Workforce Investment Act of 2031, the Housing and Community Investment Act of 2031, the Second Chance and Public Safety Act of 2031, the Public Option Healthcare Expansion Act of 2032, the National Firearm Standards Act of 2032, the Tribal Sovereignty and Trust Responsibility Act, the Public Health Integrity Act, the Emerging Reproductive Technology Protection and Oversight Act, the Education Functions Restoration and Oversight Act, and this Act. Title II of the Workforce Fairness Act of 2031 and its contribution, which finance each other, are excluded.
+(d) COVERED ACTS.—The covered Acts are Public Law ___ (the Cost of Living Reduction and Tax Simplification Act of 2029), Public Law ___ (the Infrastructure and Industrial Capacity Act of 2029), Public Law ___ (the Economic Cycle Fairness Act of 2029), Public Law ___ (the Accountability and Elections Act of 2030), Public Law ___ (the Workforce Fairness Act of 2031), Public Law ___ (the Family Stability and Workforce Investment Act of 2031), Public Law ___ (the Housing and Community Investment Act of 2031), Public Law ___ (the Second Chance and Public Safety Act of 2031), Public Law ___ (the Public Option Healthcare Expansion Act of 2032), Public Law ___ (the National Firearm Standards Act of 2032), Public Law ___ (the Tribal Sovereignty and Trust Responsibility Act), Public Law ___ (the Public Health Integrity Act), Public Law ___ (the Emerging Reproductive Technology Protection and Oversight Act), Public Law ___ (the Education Functions Restoration and Oversight Act), and this Act. Title II of Public Law ___ (the Workforce Fairness Act of 2031) and its contribution, which finance each other, are excluded. An Act of the series enacted under another title or in another year is a covered Act if it carries out a program of an Act listed in this subsection.
 
 (e) FALLBACK SCHEDULE.—If subsection (a) or (b) is held invalid, the applicable percentage is 2 percent for taxable years beginning before January 1, 2035, 3 percent for taxable years beginning after December 31, 2034, and before January 1, 2038, and 4 percent for taxable years beginning after December 31, 2037.
 
@@ -2831,24 +2849,26 @@ This section applies to taxable years beginning after December 31, 2032.
 - **Secs. 603–604 · Surtax and balancing rate.** The rate changes by a rule written in the law, on a fact OMB determines from its own estimates, taking CBO's into account, which leaves the executive no choice of rate once the balance is determined; publishing each determination with an explanation of any difference from CBO's estimates is the check. CBO's estimates inform the determination but do not bind it, since a binding role for a legislative-branch agency in carrying out the law would raise the problem in Bowsher v. Synar (1986); the FSW Act's notes say the same. The tariff cases upheld rates contingent on a determined fact (Field v. Clark, 1892; J.W. Hampton, 1928). If the rule is struck, Sec. 604(e)'s fixed schedule applies. Every step changes revenue, so the section has a direct budgetary effect for the Byrd rule, and it lowers deficits in the out-years.
 - **Sec. 606 · Report.** It has no budgetary effect of its own, so the Parliamentarian may find it extraneous. It is severable under Sec. 3(c), and can move to a standalone bill.
 - **Byrd rule.** Titles I through IV and VI have a direct revenue effect; Title V and Sec. 606 do not, and are severable under Sec. 3(c). Keep any behavioral mandate on platforms out of the reconciliation vehicle [Source 271].
+- **Cross-references to other Acts.** The Senate struck the short titles of the 2017 and 2022 reconciliation laws under the Byrd rule, and the 2025 law was enacted without one, so each Act would be cited by its Public Law number. Write every cross-reference to another bill of the series by Public Law number, with the short title in parentheses.
+- **Sec. 301(b) · Committee.** Sec. 301(b) sends disclosures to FinCEN under 31 U.S.C. 5336, which the Committee on Banking, Housing, and Urban Affairs oversees; in reconciliation it must be reported by that committee or moved to ordinary order.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the Department of Justice Office of Legal Counsel, the Treasury Office of Tax Policy, the Joint Committee on Taxation, and the Senate Finance Committee before introduction.
 
 -----
 
 ### Bill 4 · FSW Act
-**Family Stability & Workforce Investment Act of 2031** · A — Second Reconciliation Window (paired with BWDS) · Year 4–6
+**Family Stability & Workforce Investment Act of 2031** · A — Second Reconciliation Window (one bill with BWDS) · Year 4–6
 
 - I · Childcare expansion toward near-universality — P15 (Phase II stage)
 - II · Reduce tuition & expand adult education — P54
 - III · Earned income support expansion
-- IV · Corporate training investment — P56
+- IV · [Reserved]
 - V · Children's investment accounts (progressive top-up) — P16
 - VI · Military workforce transition to infrastructure — P74
 
-*Depends on:* COLT childcare constituency; BWDS revenue in the same window. *Attack:* More spending; dependency. *Fallback:* Targeted credits if full expansion fails.
+*Depends on:* COLT childcare constituency; BWDS revenue in the same bill. *Attack:* More spending; dependency. *Fallback:* Targeted credits if full expansion fails.
 
-**What this bill does.** Expands the COLT childcare credit toward near-universal eligibility once licensed capacity has grown, with a pay floor for childcare workers; links unemployment benefits to free training; expands the EITC; adds an employer training credit; deposits progressive contributions into children's investment accounts; and creates a voluntary National Infrastructure Corps for separating service members. Does not: create a government-run childcare system — families choose licensed providers.
+**What this bill does.** Expands the COLT childcare credit toward near-universal eligibility once licensed capacity has grown, with a pay floor for childcare workers; links unemployment benefits to free training; expands the EITC; deposits progressive contributions into children's investment accounts; and creates a voluntary National Infrastructure Corps for separating service members. Does not: create a government-run childcare system — families choose licensed providers.
 
 **Full text**
 
@@ -2858,7 +2878,7 @@ This section applies to taxable years beginning after December 31, 2032.
 
 *H. R. ____*
 
-To expand access to affordable childcare and workforce development programs; to reform and expand the earned income tax credit; to incentivize corporate investment in employee training; and for other purposes.
+To expand access to affordable childcare and workforce development programs; to reform and expand the earned income tax credit; and for other purposes.
 
 **A BILL**
 
@@ -2876,17 +2896,13 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (3) The Earned Income Tax Credit, while effective, fails to cover all workers who would benefit from its expansion, particularly workers without qualifying children.
 
-(4) Corporate investment in employee training lags peer nations where employer healthcare burden is lower, suggesting a crowd-out effect on training investment.
-
 (b) PURPOSE.—The purposes of this Act are to—
 
 (1) expand the Childcare Affordability Credit established under the COLT Act of 2029 toward near-universal coverage of working families;
 
-(2) establish a training-linked unemployment compensation framework, implemented through existing Federal workforce-development programs, to provide free vocational training, community college, behavioral health, and reemployment services to individuals receiving unemployment compensation;
+(2) establish a training-linked unemployment compensation framework, implemented through existing Federal workforce-development programs, to provide free vocational training, community college, behavioral health, and reemployment services to individuals receiving unemployment compensation; and
 
-(3) reform and expand the Earned Income Tax Credit to cover more workers, including those without qualifying children and self-employed workers; and
-
-(4) establish an Employer Training Investment Tax Credit to incentivize corporate investment in employee training and skills development.
+(3) reform and expand the Earned Income Tax Credit to cover more workers, including those without qualifying children and self-employed workers.
 
 **SEC. 3. BUDGETARY COMPLIANCE.**
 
@@ -2904,7 +2920,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (a) COVERED PROGRAMS.—This section applies to the expansion of the childcare affordability credit under title I and to contributions to children's investment accounts under title V (the "covered programs").
 
-(b) LIMIT.—For each fiscal year, the projected cost of the covered programs shall not exceed the receipts that the Secretary of the Treasury certifies, on the basis of the preceding fiscal year, as collected under titles I through III of the Billionaire Wealth Gains and Digital Services Tax Act of 2032, together with amounts distributed to children's investment accounts under section 7 of the AIPE Act. The Secretary shall publish each certification together with the most recent estimate of those receipts by the Congressional Budget Office.
+(b) LIMIT.—For each fiscal year, the projected cost of the covered programs shall not exceed the receipts that the Secretary of the Treasury certifies, on the basis of the preceding fiscal year, as collected under titles I through III of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032), together with amounts distributed to children's investment accounts under section 7 of Public Law ___ (the American Innovation and Public Equity Act). The Secretary shall publish each certification together with the most recent estimate of those receipts by the Congressional Budget Office.
 
 (c) STAGED PHASE-IN.—When certified receipts are less than the projected cost of the covered programs, the Secretary shall—
 
@@ -2988,33 +3004,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 
 (f) EFFECTIVE DATE.—Amendments made by this section shall apply to taxable years beginning after December 31, 2031.
 
-#### TITLE IV — CORPORATE TRAINING INVESTMENT
-
-**SEC. 401. EMPLOYER TRAINING INVESTMENT TAX CREDIT.**
-
-(a) IN GENERAL.—Subpart D of part IV of subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by adding a new section establishing an Employer Training Investment Tax Credit equal to [TBD] percent of qualifying training expenditures.
-
-(b) PER-EMPLOYEE CAP.—The credit allowed under this section shall not exceed $[TBD] per employee per taxable year.
-
-(c) QUALIFYING TRAINING EXPENDITURES.—For purposes of this section, qualifying training expenditures shall be limited to amounts paid for—
-
-(1) accredited education at an institution participating in Title IV programs under the Higher Education Act;
-
-(2) employer-operated training programs registered with the Department of Labor;
-
-(3) on-the-job training programs registered with the Department of Labor;
-
-(4) Registered Apprenticeship programs under 29 U.S.C. §50; and
-
-(5) services related to qualifying training, including assessment, certification, and placement.
-
-(d) WORKER-COMPENSATION ELIGIBILITY THRESHOLD.—Training expenditures shall qualify under subsection (c) only if directed at employees with annual compensation, as determined under section 3401, not exceeding [TBD] percent of the median annual compensation for the employer's industry, as determined annually by the Bureau of Labor Statistics.
-
-(e) REFUNDABILITY.—The credit allowed under this section shall be treated as a refundable credit under subpart C of part IV of subchapter A of chapter 1.
-
-(f) COORDINATION WITH OTHER CREDITS.—Amounts qualifying as expenditures under section 41 (research credit) or section 51 (work opportunity credit) shall not also qualify under this section.
-
-(g) COVERAGE CONDITION.—Training expenditures qualify under subsection (c) only for an employee whose health coverage is provided through the Federal Healthcare Fund established under the Universal Coverage Transition Act (Bill 9 of this legislative sequence).
+#### TITLE IV — [RESERVED]
 
 #### TITLE V — CHILDREN'S INVESTMENT ACCOUNTS
 
@@ -3048,7 +3038,7 @@ and shall resume the phase-in as soon as certified receipts permit.
 
 **SEC. 701. IMPLEMENTATION TIMELINE.**
 
-(a) YEAR 1 (2032).—COLT Act §36C amendments effective; Sec 201 supplemental appropriations distributed to State workforce development boards; Title III EITC expansion effective; Title IV employer training credit in force, with first claims accepted for employees covered by the Federal Healthcare Fund once that Fund begins coverage under the Universal Coverage Transition Act (Sec. 401(g)).
+(a) YEAR 1 (2032).—COLT Act §36C amendments effective; Sec 201 supplemental appropriations distributed to State workforce development boards; Title III EITC expansion effective.
 
 (b) YEAR 3 (2034).—Childcare expansion enrollment milestone review; workforce training pipeline at full operational capacity; CBO interim report on workforce participation gains and revenue offsets.
 
@@ -3066,22 +3056,21 @@ and shall resume the phase-in as soon as certified receipts permit.
 
 (2) Sec 201 training-linked unemployment benefits participation data, including program-by-program enrollment under existing WIOA/Perkins V/Apprenticeship/Job Corps accounts;
 
-(3) EITC claims, including childless-worker expansion uptake and self-employment claims;
+(3) EITC claims, including childless-worker expansion uptake and self-employment claims; and
 
-(4) Employer Training Investment Tax Credit claims and qualifying expenditure data, including worker-compensation threshold compliance; and
-
-(5) CBO-validated workforce participation and revenue offset metrics.
+(4) CBO-validated workforce participation and revenue offset metrics.
 
 **Notes for counsel**
 
-- **Constitutional basis.** Taxing and Spending Powers. As with the COLT Act, the questions are procedural [Source 271]. Its credits (Secs. 101, 301 and 401) change the tax code, which the House treats as raising revenue even where taxes fall [Source 1195], so the bill originates in the House (art. I, §7, cl. 1).
-- **Sec. 201 · Training-linked benefits — highest Byrd risk in the series.** The 2025 strike of Workforce Pell grants for unaccredited providers is the controlling precedent: new eligibility architecture outweighed a large budget effect [Source 271]. Sec. 201(b) is the built-in safeguard — services run through existing WIOA, Perkins V, apprenticeship, Job Corps, and reemployment accounts, and the Secretary may not create new eligibility or performance rules. Prepared fallback: (1) if the "shall offer" language in (a) is read as a new mandate, restate it as a higher Federal share of existing administrative grants for States that offer the services; (2) if (a) and (b) are struck, the (c) appropriation stands alone and the services are set through existing program guidance. Seek an advisory ruling on (a) and have the restated language ready.
+- **Constitutional basis.** Taxing and Spending Powers. As with the COLT Act, the questions are procedural [Source 271]. Its credits (Secs. 101 and 301) change the tax code, which the House treats as raising revenue even where taxes fall [Source 1195], so the bill originates in the House (art. I, §7, cl. 1).
+- **Sec. 201 · Training-linked benefits — highest Byrd risk in the series.** The 2025 reconciliation law is the controlling precedent: it enacted Workforce Pell grants for short programs only at eligible institutions, built into the existing Pell program (Public Law 119-21, sec. 83002) [Source 271], and no record was found of a ruling on a version open to other providers. Sec. 201(b) is the built-in safeguard — services run through existing WIOA, Perkins V, apprenticeship, Job Corps, and reemployment accounts, and the Secretary may not create new eligibility or performance rules. Prepared fallback: (1) if the "shall offer" language in (a) is read as a new mandate, restate it as a higher Federal share of existing administrative grants for States that offer the services; (2) if (a) and (b) are struck, the (c) appropriation stands alone and the services are set through existing program guidance. Seek an advisory ruling on (a) and have the restated language ready.
 - **Sec. 201(d) · Extended weeks.** State that the additional weeks are federally financed; otherwise they fall on State trust funds as an unclear grant condition (Pennhurst).
 - **Sec. 101(e) · Childcare worker pay floor.** A wage condition on grants is the structure most likely to be struck as policy outweighing budget; it resembles the minimum-wage increase struck in 2021. Prepared fallback: make the pay standard a priority criterion for awards, or move it to standalone legislation.
 - **Sec. 101(f) · Capacity check.** State the certification standard objectively so the Secretary's role is ministerial.
-- **Secs. 301 and 401 · Credits.** The EITC changes and the employer credit are direct revenue provisions. The compensation threshold in Sec. 401(d) is a condition on claiming a credit — the structure that survives — and should not be converted into a mandatory allocation rule on employers; if it is challenged, the parameter can move to Treasury regulations under the credit. Because of the Sec. 401(g) coverage condition, the employer credit takes its first claims only when the Federal Healthcare Fund begins coverage under the UCT Act; CBO should score it from that date.
-- **Titles V and VI.** Children's account contributions build on the accounts created by the 2025 reconciliation law (§530A) and are direct spending. The National Infrastructure Corps is a new program and likely belongs in regular order or a supplement to existing transition programs.
+- **Sec. 301 · Credit.** The EITC changes are direct revenue provisions.
+- **Titles V and VI.** Children's account contributions build on the accounts created by the 2025 reconciliation law (§530A) and are direct spending. The National Infrastructure Corps is a new program and likely belongs in regular order or a supplement to existing transition programs. Sec. 601(e) leaves its last fiscal year open: in reconciliation, set it no later than the last fiscal year the budget resolution covers; a later year is extraneous unless offset in the same title (2 U.S.C. §644(b)(1)(E)).
 - **Sec. 4(b) · COLT coordination.** Verify the codified section numbers of the COLT Act as enacted before introduction, and have the two bills' phase-outs scored together (Sec. 702).
+- **Cross-references to other Acts.** The Senate struck the short titles of the 2017 and 2022 reconciliation laws under the Byrd rule, and the 2025 law was enacted without one, so each Act would be cited by its Public Law number. Write every cross-reference to another bill of the series by Public Law number, with the short title in parentheses.
 - **Sec. 5 · Revenue-linked phase-in.** Making a benefit's growth contingent on an executive finding of fact is long-settled contingent legislation (Field v. Clark, 1892; J.W. Hampton, Jr., & Co. v. United States, 1928). The certifying officer must be in the executive branch; CBO may be consulted but cannot be given a binding role (Bowsher v. Synar, 1986). CBO will score the covered programs at the lesser of their cost and the projected receipts, which holds them to their dedicated revenue (Sec. 5(e)). The floor in (d) avoids taking away a credit once claimed. The Act's costs are not offset within it: Titles I and V are held to revenue raised under the BWDS Act and the AIPE Act's distributions to children's accounts (Sec. 5(b)), and the rest, the EITC expansion among them, is paid from general revenue; Part VI shows how the agenda as a whole is paid for.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, Treasury, the Department of Labor, the Department of Health and Human Services, the Joint Committee on Taxation, and the Congressional Budget Office before introduction.
@@ -3448,6 +3437,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 (d) CBO ACTUARIAL REVIEW.—The Director of the Congressional Budget Office shall conduct an independent actuarial review of the Public Option not less frequently than every three years and shall submit such review to Congress.
 
 (e) PROGRAM CONTINUITY ASSESSMENT.—The annual report shall include an assessment of program continuity, including any operational risks to sustained Public Option availability for current enrollees.
+
+**SEC. 504. COVERED ACT.** This Act is a covered Act for purposes of section 604 of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032).
 
 **Notes for counsel**
 
@@ -4525,6 +4516,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (d) THREE-YEAR PROGRAM REVIEW.—Not later than three years after the operational date established under section 501(b), and every three years thereafter, the Attorney General shall transmit to Congress a comprehensive program review covering the operation of this Act, including any structural recommendations for amendment.
 
+**SEC. 504. COVERED ACT.** This Act is a covered Act for purposes of section 604 of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032).
+
 **Notes for counsel**
 
 - **Constitutional basis.** Commerce Clause; the Second Amendment governs. Sec. 3(d) invokes the Taxing Power for any fee (Sonzinsky v. United States, 1937) [Source 229], but the bill charges none, so the Commerce Clause is its only basis (see NFA status below). With the BWDS Act, this carries the highest constitutional risk in the series. Department of Justice Office of Legal Counsel review is required before introduction. Because the bill raises no revenue, it may start in either House; if the Sec. 3(e)(1) fallback were rebuilt to apply chapter 53's taxes to the covered classes, the bill would have to start in the House (art. I, §7, cl. 1).
@@ -4688,7 +4681,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (b) DISTRIBUTION PERCENTAGES.—
 
-(1) [TBD]% to the Federal Healthcare Fund established under section 301 of the Universal Coverage Transition Act (Bill 9 of this sequence), or, before that Fund is established, to the Federal Healthcare Transition Reserve established under section 101(f) of the BWDS Act;
+(1) [TBD]% to the Federal Healthcare Fund established under section 301 of the Universal Coverage Transition Act (Bill 9 of this sequence), or, before that Fund is established, held in the American Public Innovation Fund and paid, with its earnings, to the Federal Healthcare Fund when that Fund is established;
 
 (2) [TBD]% to the Federal Old-Age and Survivors Insurance Trust Fund and the Federal Disability Insurance Trust Fund; and
 
@@ -4815,10 +4808,11 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 - I–III · Universal coverage: anyone eligible may join from the commencement date, with the move from job-based plans phased by age band; the Public Option as the Fund's plan, the payer order, and financing; Federal Healthcare Fund — P19
 - IV · Implementation, readiness reports, and end-state review
+- V · Corporate training investment — P56
 
 *Depends on:* Congress takes up the Act once the public option has an operating record, and sets the commencement date in it; annual readiness reports test minimum operating conditions, and an unmet condition, or a missing report, opens a fast-track vote on a later date. *Attack:* Government takeover. *Fallback:* Permanent hybrid system.
 
-**What this bill does.** Opens a Federal Healthcare Fund on a date Congress sets in the Act. From that date every eligible person without other coverage is covered, enrolled on application or when they receive care, and anyone with other coverage may join. The move from job-based plans phases in by age band, children and young adults first: until a worker's band opens, the worker pays no share of the contribution while keeping a job plan, and an employer whose worker moves to the Fund early pays it part of the premium it saves. The Public Option becomes the Fund's plan, and any provider that takes Medicare must take Fund patients. Coverage follows medical necessity and includes vision, hearing, and routine and medically necessary dental care, with care for appearance alone excluded and independent clinical review of disputes; there are no premiums, and cost-sharing is capped as a share of household income. The Act sets which program pays first: employer and private plans, TRICARE, and the VA before the Fund; the Fund before Medicaid, CHIP, and the Indian Health Service, with States paying part of what they no longer spend. It is financed by a healthcare contribution on all wages and self-employment income, paid whether or not a person keeps another plan, as Medicare's hospital insurance tax is, with the worker's share returned to households up to 150% of the poverty line and tapering off above it, and by general revenue. If general revenue would carry more than a set share of the Fund's outlays, a surtax on large corporations' profits above a routine return rises a step as each age band opens, and stops once the Fund is covered. AIPE returns, BWDS revenue, and a military reallocation carried out in appropriations Acts with an annual readiness certification from the Secretary of Defense build its reserve and never carry the guarantee. A financing warning brings a vote if general revenue passes a set share of the Fund's outlays. Annual readiness reports test five minimum operating conditions; if one is unmet, or no report is sent, a joint resolution setting a later date gets expedited votes in both Houses. After full rollout, Congress chooses between a permanent hybrid and single payer. Voluntary: people and employers keep existing plans unless they choose to move. Does not: compel anyone to leave private coverage; its fallback is a permanent hybrid system.
+**What this bill does.** Opens a Federal Healthcare Fund on a date Congress sets in the Act. From that date every eligible person without other coverage is covered, enrolled on application or when they receive care, and anyone with other coverage may join. The move from job-based plans phases in by age band, children and young adults first: until a worker's band opens, the worker pays no share of the contribution while keeping a job plan, and an employer whose worker moves to the Fund early pays it part of the premium it saves. The Public Option becomes the Fund's plan, and any provider that takes Medicare must take Fund patients. Coverage follows medical necessity and includes vision, hearing, and routine and medically necessary dental care, with care for appearance alone excluded and independent clinical review of disputes; there are no premiums, and cost-sharing is capped as a share of household income. The Act sets which program pays first: employer and private plans, TRICARE, and the VA before the Fund; the Fund before Medicaid, CHIP, and the Indian Health Service, with States paying part of what they no longer spend. It is financed by a healthcare contribution on all wages and self-employment income, paid whether or not a person keeps another plan, as Medicare's hospital insurance tax is, with the worker's share returned to households up to 150% of the poverty line and tapering off above it, and by general revenue. If general revenue would carry more than a set share of the Fund's outlays, a surtax on large corporations' profits above a routine return rises a step as each age band opens, and stops once the Fund is covered. AIPE returns, BWDS revenue, and a military reallocation carried out in appropriations Acts with an annual readiness certification from the Secretary of Defense build its reserve and never carry the guarantee. A financing warning brings a vote if general revenue passes a set share of the Fund's outlays. Annual readiness reports test five minimum operating conditions; if one is unmet, or no report is sent, a joint resolution setting a later date gets expedited votes in both Houses. After full rollout, Congress chooses between a permanent hybrid and single payer. Voluntary: people and employers keep existing plans unless they choose to move. An employer training credit for workers the Fund covers (Title V) takes its first claims on the date the Fund opens. Does not: compel anyone to leave private coverage; its fallback is a permanent hybrid system.
 
 **Full text**
 
@@ -5048,7 +5042,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (1) returns from the American Public Innovation Fund established under the AIPE Act (Bill 10 of this legislative sequence), in the share that Act provides;
 
-(2) revenues from the BWDS Act (Bill 5 of this legislative sequence) dedicated to the Fund, including the balance of the Federal Healthcare Transition Reserve under section 101(f) of that Act;
+(2) an amount equal to [TBD] percent of the receipts under section 101 of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032) for each fiscal year, including, on the date of enactment of this Act, that share of those receipts for each earlier fiscal year after fiscal year 2032, and any other revenues from that Act that a law dedicates to the Fund;
 
 (3) amounts reallocated from the Department of Defense base budget under section 302; and
 
@@ -5236,6 +5230,38 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 (c) CHOICE BY CONGRESS.—The choice between the end states is reserved to Congress by law. Until Congress acts, the permanent hybrid system continues.
 
+#### TITLE V — CORPORATE TRAINING INVESTMENT
+
+**SEC. 501. EMPLOYER TRAINING INVESTMENT TAX CREDIT.**
+
+(a) IN GENERAL.—Subpart D of part IV of subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by adding a new section establishing an Employer Training Investment Tax Credit equal to [TBD] percent of qualifying training expenditures.
+
+(b) PER-EMPLOYEE CAP.—The credit allowed under this section shall not exceed $[TBD] per employee per taxable year.
+
+(c) QUALIFYING TRAINING EXPENDITURES.—For purposes of this section, qualifying training expenditures shall be limited to amounts paid for—
+
+(1) accredited education at an institution participating in Title IV programs under the Higher Education Act;
+
+(2) employer-operated training programs registered with the Department of Labor;
+
+(3) on-the-job training programs registered with the Department of Labor;
+
+(4) Registered Apprenticeship programs under 29 U.S.C. §50; and
+
+(5) services related to qualifying training, including assessment, certification, and placement.
+
+(d) WORKER-COMPENSATION ELIGIBILITY THRESHOLD.—Training expenditures shall qualify under subsection (c) only if directed at employees with annual compensation, as determined under section 3401, not exceeding [TBD] percent of the median annual compensation for the employer's industry, as determined annually by the Bureau of Labor Statistics.
+
+(e) REFUNDABILITY.—The credit allowed under this section shall be treated as a refundable credit under subpart C of part IV of subchapter A of chapter 1.
+
+(f) COORDINATION WITH OTHER CREDITS.—Amounts qualifying as expenditures under section 41 (research credit) or section 51 (work opportunity credit) shall not also qualify under this section.
+
+(g) EFFECTIVE DATE.—Amendments made by this section shall apply to amounts paid or incurred on or after the commencement date.
+
+(h) REPORTING.—The Secretary of the Treasury shall report annually to Congress on claims of the credit and qualifying expenditures, including compliance with subsection (d).
+
+(i) COVERED EMPLOYEES.—Training expenditures qualify under subsection (c) only for an employee whose health coverage is provided through the Federal Healthcare Fund.
+
 **Notes for counsel**
 
 - **Status.** Phase III. Coverage begins on the date in Sec. 101(a). The year is left for the committee of jurisdiction to set, with the Public Option's results and a fresh CBO estimate in hand; once enacted, readiness reports cannot delay it on their own; a report that finds a minimum operating condition unmet, or no report at all, opens fast-track consideration of a later date (Sec. 401(d)).
@@ -5256,6 +5282,7 @@ Be it enacted by the Senate and House of Representatives of the United States of
 - **Sec. 401 · Readiness reports.** Reports to Congress take the place of a certification gate; with no certification there is no legislative-veto problem under INS v. Chadha (1983). Congress keeps the power to move the date by law, and Sec. 401(d) guarantees it a prompt vote when a report finds one of the Sec. 401(c) conditions unmet. The procedure follows the Senate procedure of the Congressional Review Act (5 U.S.C. §802), applied in both Houses; the joint resolution goes to the President like any bill, so it guarantees a vote, not an outcome, and either House may change the procedure under its rulemaking power. No finding is needed for coverage to begin, so a later administration cannot stall the start by withholding one. Sec. 401(d)(1)(B) opens the same vote if no report is sent in the 12 months before the report deadline, so withholding a report cannot block it either; the date still changes only by law (Sec. 401(e)). Sec. 401(a)(5) adds a 30-year projection under high-cost as well as intermediate assumptions, assuming Congress never responds to a financing warning, so the downside is on the record before the date arrives.
 - **Sec. 201(c) · Appearance alone.** Follows Medicare's statutory exclusion of cosmetic surgery, with its exceptions for accidental injury and malformed body members [Source 965].
 - **Sec. 201(f) · Vision, hearing, and dental care.** Medicare excludes eyeglasses and eye examinations for prescribing them, hearing aids and examinations for them, and most dental care (42 U.S.C. 1395y(a)(7) and (12)); the Fund covers them. Dental care covers routine care and medically necessary treatment; care for appearance alone is excluded, as for all care (Sec. 201(c)). The Medicare participation condition (Sec. 202(a)) does not reach dentists without Medicare agreements, so payment rates decide their participation; the readiness reports should test vision, hearing, and dental networks with the rest.
+- **Sec. 501 · Training credit.** The employer credit is a direct revenue provision. The compensation threshold in Sec. 501(d) is a condition on claiming a credit — the structure that survives — and should not be converted into a mandatory allocation rule on employers; if it is challenged, the parameter can move to Treasury regulations under the credit. Under Sec. 501(g) and (i), the credit takes its first claims on the commencement date, and only for employees the Fund covers; CBO should score it from that date.
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).
 - **Open items.** Every [TBD] amount, rate, threshold, cross-reference, and effective date requires resolution by the Office of Legislative Counsel, the HHS Office of General Counsel, the CMS Office of the Actuary, the Department of Defense Office of General Counsel, the Department of Justice Office of Legal Counsel, the Joint Committee on Taxation, and the Congressional Budget Office; operative thresholds are deliberately left to be set closer to introduction. Several are policy choices for the sponsors and Congress rather than drafting details: the commencement year, the contribution rates, transition provider rates, cost-sharing limits, the reserve target and warning threshold, employer transition payments, the State maintenance-of-effort share, and the Sec. 401(d) time limits. Eligibility follows the Marketplace standard; widening it is also a policy choice.
 
@@ -5609,6 +5636,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **SEC. 6. OVERSIGHT.** The Comptroller General shall report to Congress annually on the administration of Federal education programs, including any program administered outside the Department, with measures of timeliness, accuracy, and service to students.
 
+**SEC. 7. COVERED ACT.** This Act is a covered Act for purposes of section 604 of Public Law ___ (the Billionaire Wealth Gains and Digital Services Tax Act of 2032).
+
 **Notes for counsel**
 
 - **Constitutional basis.** Congress's power to create departments and assign their functions. Statutory functions may be moved only by statute, and the default restoration in Sec. 4(b) operates by law rather than by a one-House vote. Check pending litigation over the 2025–2026 transfers before introduction.
@@ -5651,7 +5680,8 @@ Be it enacted by the Senate and House of Representatives of the United States of
 
 **Notes for counsel**
 
-- **Procedure.** Section 310(g) of the Congressional Budget Act bars changes to Social Security in reconciliation, so this is a standalone bill needing 60 votes.
+- **Procedure.** Section 310(g) of the Congressional Budget Act bars changes to Social Security in reconciliation, so this is a standalone bill needing 60 votes. It is introduced in 2029, so that three years remain before the retirement trust fund runs short in late 2032 [Source 808].
+- **If it stalls.** Under current law the retirement trust fund can then pay only about 78% of scheduled benefits [Source 808]. The stopgap is a temporary reallocation of payroll tax between the Federal Old-Age and Survivors Insurance Trust Fund and the Federal Disability Insurance Trust Fund, as in 1994 (Pub. L. 103-387) and 2015 (Pub. L. 114-74, sec. 833); it cannot carry benefits past the combined funds' projected depletion in 2034 [Source 808], and as an ordinary bill it also needs 60 votes. Have its text drafted with this Act's.
 - **Sec. 4.** Written with no benefit credit for earnings taxed only by this section, matching the Chief Actuary's estimate that it closes 57% of the long-range deficit; with benefit credit the estimate is about 55% [Source 810].
 - **Sec. 7.** Set a fixed effective year rather than one tied to a projection, and confirm with the Chief Actuary that it precedes the projected depletion date [Source 808]. The 57% estimate assumes the tax applies from 2027; a later start closes somewhat less, so obtain the estimate for the chosen year [Source 950].
 - **Citations checked.** Every citation in this bill to the United States Code, to a section of an existing Act or to a Public Law was checked against the official Code (Office of the Law Revision Counsel, release point 119-149).

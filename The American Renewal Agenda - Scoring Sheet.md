@@ -4,7 +4,7 @@
 
 Every score in the agenda, with the reason for it and the sources behind it. The method is Part X of the agenda: five measures, each scored 1–5 against written anchors. **Case strength** = (2 × E + T + L) ÷ 2, from the evidence that a proposal works (E, counted twice), the path from here (T) and legal durability (L). **Agenda fit** = R + W, from reach (R) and who gains (W), the agenda's own value. The two scores are read side by side and never added together. Bands: **Strong**, 8 or more; **Solid**, 7 to under 8; **Mixed**, 5.5 to under 7; **Weak**, below 5.5. Proposals one band apart are read as tied.
 
-**Case strength: 22 Strong · 38 Solid · 42 Mixed · 9 Weak. Agenda fit: 38 Strong · 23 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
+**Case strength: 22 Strong · 38 Solid · 43 Mixed · 9 Weak. Agenda fit: 38 Strong · 24 Solid · 26 Mixed · 24 Weak.** P44 is scored once its text is drafted.
 
 Source numbers refer to the register in Part XI of the agenda; the Source Reference Guide records the check of each one. A reference to a Part of the agenda or to a bill's notes for counsel points to the agenda's own analysis there. "Design" means the score follows from what the proposal does, as Part V describes it, rather than from a source.
 
@@ -208,6 +208,21 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V
 |Who gains (W)|4|Serves workers without college degrees, mostly lower and middle incomes.|design|
 
 **Ten-year effect in Part VI:** National dual apprenticeship pipeline (COLT Act Title V): costs $9 billion.
+
+### P114 · General Revenue for the Series
+
+**Case strength 6.5 · Mixed** · **Agenda fit 7 · Solid**  
+Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title VI
+
+|Measure|Score|Why|Sources|
+|---|---|---|---|
+|Evidence it works (E)|3|JCT has estimated all three taxes in CBO's December 2026 options (Tier A, in one setting), each separately against current law: $467.6 billion from foreign income, $342.2 billion from business income and $455.4 billion from a 2% surtax over 2027–2036. But the balancing rule takes the surtax to rates JCT did not estimate, where people respond more, and the agenda cites no record of results for a tax rate set each year by a rule written in the law.|1283, Part VI|
+|Path from here (T)|3|A tax change in the Phase II reconciliation window that existing agencies can run: the IRS administers the taxes Secs. 601 and 602 change, and OMB makes the yearly determination the surtax's rate follows. But it is a party-line tax increase with no bipartisan record or enacted precedent, against organized opposition, as with P4 and P5 in the same bill.|Part IV, Part VII|
+|Legal durability (L)|4|Income taxes on settled ground (Moore upheld taxing U.S. shareholders on a foreign corporation's undistributed income); the rate follows a written rule on a fact OMB determines, with a fixed schedule if the rule is struck; Part VII rates the taxes' Byrd exposure low, and the notes for counsel flag treaty, credit and S corporation coordination.|203, Part VII, BWDS Act notes for counsel|
+|Reach (R)|3|About $1.2 trillion of general revenue over ten years (central estimate), the agenda's largest source of general revenue. Its effect on households is indirect: without it the agenda would add $1.9 trillion rather than $0.5 trillion over ten years.|Part VI|
+|Who gains (W)|4|Paid on incomes above $300,000 ($600,000 for couples), by business owners above the investment income tax's thresholds, and by U.S. corporations with foreign income; the receipts go to the general fund toward the bills' net cost, not to programs targeted below the median.|Part VI, design|
+
+**Ten-year effect in Part VI:** Foreign income of domestic corporations at the full rate (BWDS Act Sec. 601): raises $360 billion; Net investment income tax on active business income (BWDS Act Sec. 602): raises $273 billion; Surtax on high incomes, at the balancing rate (BWDS Act Secs. 603–604): raises $563 billion.
 
 ## Healthcare & Social Programs
 
@@ -841,7 +856,7 @@ Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title V
 ### P56 · Shift Corporate Role from Healthcare to Training
 
 **Case strength 5.5 · Mixed** · **Agenda fit 6 · Mixed**  
-Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title IV
+Phase II · Build · **Vehicle:** Bill 9 UCT Act, Title V
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|

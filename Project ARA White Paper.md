@@ -6,7 +6,7 @@
 
 ## Abstract
 
-This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 112 proposals in 14 policy areas (all but one scored and sourced), 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 687 sources it cites, each checked against the claim it supports. It runs to 299 pages and is free for anyone to use.
+This paper describes Project ARA and what it shows. The American Renewal Agenda is a complete governing plan for the United States. Its December 2026 edition holds 113 proposals in 14 policy areas (all but one scored and sourced), 16 draft bills and six standalone measures, model texts for every executive action, a thirty-year implementation sequence, a fiscal model anyone can rerun, a constitutional and procedural review of every bill, and a register of the 687 sources it cites, each checked against the claim it supports. It runs to 305 pages and is free for anyone to use.
 
 It was produced by one private citizen with no institutional affiliation, no staff and no funding, working with consumer AI systems.
 
@@ -38,7 +38,7 @@ That list became *The American Renewal Agenda*. Its December 2026 edition contai
 | Component | What it contains |
 | --- | --- |
 | Argument and principles | Three pillars (healthcare, education, and infrastructure, which includes housing), three principles, six commitments each with a stated limit, and five diagnostic arguments |
-| Policy framework | 112 proposals in 14 policy areas; all but one carry two published scores, case strength and agenda fit, with the reason and sources for each |
+| Policy framework | 113 proposals in 14 policy areas; all but one carry two published scores, case strength and agenda fit, with the reason and sources for each |
 | Core Agenda | 12 first-term priorities built from 22 proposals, each with evidence of support across party lines |
 | Implementation sequence | A phase before taking office, then three phases over thirty years, with a Day-1 cabinet briefing, dependency gates and a plan for the current Congress |
 | Executive actions | Model texts for the 23 proposals that can start by executive action, plus three companion texts |
@@ -123,7 +123,7 @@ A plan produced this way can be built to be used differently from an institution
 
 **Free, with no gatekeeper.** Anyone can use, share or adapt the agenda. A candidate can run on it without permission, a fee, an endorsement process or any relationship with an organization. Attribution is welcome but not required. The only thing asked of someone who runs on it is honesty about what they adopted: run on what the agenda says, and say openly where you disagree.
 
-**Adoptable in parts, described precisely.** Few people will adopt 112 proposals at once, so the agenda defines four levels: the full framework, including the revenue that pays for it; the twelve-priority Core Agenda; one pillar with its financing; or individual proposals. A candidate who takes the spending without the financing has adopted proposals, not the framework, and the agenda says so.
+**Adoptable in parts, described precisely.** Few people will adopt 113 proposals at once, so the agenda defines four levels: the full framework, including the revenue that pays for it; the twelve-priority Core Agenda; one pillar with its financing; or individual proposals. A candidate who takes the spending without the financing has adopted proposals, not the framework, and the agenda says so.
 
 **Cross-partisan by construction.** The agenda is written for anyone who wants government to work for the people it serves, of any party or none. Core priorities were chosen partly because they already have support across party lines: a ban on congressional stock trading, free tax filing, junk-fee limits, first-contract mediation that passed the House with Republican votes. Rules that limit power, such as expiring emergency declarations, are written to bind every president equally. Where the agenda's language read as partisan, it was rewritten in structural terms.
 
