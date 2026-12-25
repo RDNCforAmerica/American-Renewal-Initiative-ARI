@@ -1,8 +1,6 @@
 # The American Renewal Agenda — Implementation Guide
 
-*December 2026 edition*
-
-The American Renewal Agenda is a governing plan for the United States: 116 proposals, 16 draft bills and 6 standalone measures. The Reform Democrats of the New Commonwealth wrote it, and the American Renewal Initiative publishes it for anyone to adopt. The agenda says what should be done and in what order. This guide says who would do it.
+The American Renewal Agenda is a governing plan for the United States: 115 proposals, 16 draft bills and 6 standalone measures. The Reform Democrats of the New Commonwealth wrote it, and the American Renewal Initiative publishes it for anyone to adopt. The agenda says what should be done and in what order. This guide says who would do it.
 
 For each proposal it gives the offices that act, the law they act under where one is cited, what States and tribal governments do, when the work starts, the test of when it is done, the dates on the way, and how anyone could tell whether it worked.
 
@@ -15,7 +13,7 @@ Most entries say what the agenda says, and the place named beside each one holds
 - **† Follows from the text.** Drawn from the text or the law it relies on: the office that an existing law puts in charge, for example, or the last date a bill sets.
 - **‡ Added here.** Not in the agenda; it fills a gap the agenda leaves. Most often it is a way to measure a proposal that Part IV gives no target. The step of consulting tribal governments before a text goes forward carries this mark too, except where the agenda itself requires it.
 
-Of the 2,044 entries in section 3, 1,311 carry no mark, 530 carry † and 203 carry ‡.
+Of the 2,045 entries in section 3, 1,311 carry no mark, 532 carry † and 202 carry ‡.
 
 ## Words used here
 
@@ -50,7 +48,7 @@ Of the 2,044 entries in section 3, 1,311 carry no mark, 530 carry † and 203 ca
 | TSTR Act | 15 | Tribal Sovereignty & Trust Responsibility Act (a draft for consultation with tribal nations) |
 | ECFA | 16 | Economic Cycle Fairness Act |
 
-S-1 to S-6 are the standalone measures, and E-1 to E-26 the executive texts.
+S-1 to S-6 are the standalone measures, and E-1 to E-25 the executive texts.
 
 ## What this guide is not
 
@@ -59,13 +57,13 @@ S-1 to S-6 are the standalone measures, and E-1 to E-26 the executive texts.
 - **No lawyer has reviewed it.** The bills are drafts, and each needs review by the Office of Legislative Counsel before it is introduced. The executive texts are models for planning, and no government counsel has reviewed them.
 - **Most dates have no calendar day yet.** Most of a bill's deadlines count from the day it becomes law, and some are fixed to a year the bill names. The first 180 days count from a day that is known: January 20, 2029, when the next President's term begins.
 
-Like the agenda, this guide was made with AI assistance (Part XII). Its data can be downloaded with the agenda, in the set of files called the Build Kit (`implementation/public.json`), with the agenda's own words beside every place it names.
+As with the agenda, AI did most of the research and drafting of this guide, and one human author set the direction and made every policy choice (Part XII). Its data can be downloaded with the agenda, in the set of files called the Build Kit (`implementation/public.json`), with the agenda's own words beside every place it names.
 
 ## Contents
 
 1. [The first 180 days](#1--the-first-180-days): what the executive texts commit to, day by day, and the steps in Congress.
 2. [The offices, and what each carries](#2--the-offices-and-what-each-carries): who leads what.
-3. [Each proposal](#3--each-proposal), by policy area (numbered P1 to P117; there is no P83): [Economy & Tax Reform](#economy--tax-reform), [Healthcare & Social Programs](#healthcare--social-programs), [Democracy & Electoral Reform](#democracy--electoral-reform), [Legal & Governance](#legal--governance), [Education](#education), [Infrastructure & Energy](#infrastructure--energy), [Military & Defense](#military--defense), [Agriculture & Environment](#agriculture--environment), [Foreign Affairs & Immigration](#foreign-affairs--immigration), [Workforce Fairness & Security](#workforce-fairness--security), [Second Chance & Public Safety](#second-chance--public-safety), [Housing & Land Use](#housing--land-use), [Fair Dealing & Marketplace Transparency](#fair-dealing--marketplace-transparency), [Tribal Sovereignty & Trust Responsibility](#tribal-sovereignty--trust-responsibility).
+3. [Each proposal](#3--each-proposal), by policy area, numbered in this order: [Economy & Tax Reform](#economy--tax-reform), [Healthcare & Social Programs](#healthcare--social-programs), [Democracy & Electoral Reform](#democracy--electoral-reform), [Legal & Governance](#legal--governance), [Education](#education), [Infrastructure & Energy](#infrastructure--energy), [Military & Defense](#military--defense), [Agriculture & Environment](#agriculture--environment), [Foreign Affairs & Immigration](#foreign-affairs--immigration), [Workforce Fairness & Security](#workforce-fairness--security), [Second Chance & Public Safety](#second-chance--public-safety), [Housing & Land Use](#housing--land-use), [Fair Dealing & Marketplace Transparency](#fair-dealing--marketplace-transparency), [Tribal Sovereignty & Trust Responsibility](#tribal-sovereignty--trust-responsibility).
 4. [Sources this guide adds](#4--sources-this-guide-adds), for facts the agenda's own register does not hold.
 
 ## 1 · The first 180 days
@@ -78,29 +76,29 @@ This table gives the duties that have no date. Those that have one are in the ta
 
 |Text|What it does|Who issues it|Proposal|
 |---|---|---|---|
-|**E-1** · Executive Order|**Restoring Alliances and Strategic Development Investment.** Executive order signed. It directs the Millennium Challenge Corporation to present a longer list of planned compacts, its grant agreements with partner countries; the Development Finance Corporation to favor investments that reduce partners' dependence on strategic competitors; and the Secretary of State to send Congress a proposed statutory charter for development assistance.|The President|[P89](#p89)|
-|**E-2** · Secretarial Directive (Secretary of Defense)|**Pentagon Audit Accountability.** Directive issued. Audit remediation becomes a critical element in the performance plans of senior executives and general and flag officers who have financial-management responsibility; no measure may reduce funding for operational readiness.|Secretary of Defense|[P72](#p72)|
-|**E-3** · Presidential Memorandum|**War Powers Compliance.** Memorandum signed. The Administration commits to seek specific statutory authorization before introducing armed forces into hostilities (except in response to an attack, or the imminent threat of one, on the United States, its territories or its armed forces), to file every War Powers report on time, to give classified briefings to congressional leaders of both parties, and to ask Congress each year to reauthorize any ongoing deployment involving hostilities.|The President|[P71](#p71)|
-|**E-4** · Executive Order|**National Cyber Defense and Response.** Executive order signed. The Secretary of Defense and the Director of the National Security Agency expand defensive support to civilian infrastructure under existing authorities; the Administration supports long-term reauthorization of the Cybersecurity Information Sharing Act of 2015.|The President|[P69](#p69)|
-|**E-5** · Presidential Memorandum|**Allied Critical Minerals Cooperation.** Memorandum signed. The Secretary of State negotiates joint agreements with allied producer nations to mine and process critical minerals and to buy the output; the Secretary of Defense uses Defense Production Act Title III authority to support processing capacity and reviews stockpile targets; the Development Finance Corporation favors allied projects that meet a responsible-mining standard. No dates are set.|The President|[P65](#p65)|
-|**E-6** · Executive Order|**Bipartisan Oversight of Detention Facilities.** Executive order signed. The Secretary of Homeland Security ensures Members of Congress may visit any immigration detention facility without notice, sets up a Detention Oversight Advisory Board, with equal membership designated in consultation with the leaders of both parties in each House, that is authorized to make rotating, unannounced inspections and publish what it finds, and writes enforceable detention standards into every contract and agreement; the Department's Inspector General is asked to publish inspection results on a regular schedule. No dates are set.|The President|[P40](#p40)|
-|**E-7** · Proposed Rules of the House and Senate, transmitted with a presidential message|**Shutdown Accountability (Proposed Rules).** Proposed shutdown-accountability rules sent to the House and Senate with a presidential message: model rules keeping each chamber in session during a lapse in appropriations, and a statutory escrow of Members' pay for a future Congress. Each chamber decides whether to adopt the rules; the escrow takes an Act of Congress.|The President|[P27](#p27)|
-|**E-8** · Secretarial Directive (Secretary of Health and Human Services)|**Restoring Public Health Capacity.** Directive issued. The Director of the National Institutes of Health reviews grant terminations and indirect-cost policies since January 2025 and reinstates awards ended without scientific or legal justification; no Vaccines for Children funds are withheld on criteria outside the statute; the immunization advisory committee meets the standards of the Public Health Integrity Act pending its enactment.|Secretary of Health and Human Services|[P14](#p14)|
-|**E-9** · Executive Order|**Planning the Separation of Food and Drug Regulation.** Executive order signed. It sets up an FDA (Food and Drug Administration) Reorganization Task Force, chaired by the Secretary of Health and Human Services, to compare three ways of separating food and drug regulation and recommend one; meanwhile the Secretary raises the standing of food safety leadership and adopts risk-based review of food additives and contaminants.|The President|[P84](#p84)|
+|**E-1** · Executive Order|**Restoring Alliances and Strategic Development Investment.** Executive order signed. It directs the Millennium Challenge Corporation to present a longer list of planned compacts, its grant agreements with partner countries; the Development Finance Corporation to favor investments that reduce partners' dependence on strategic competitors; and the Secretary of State to send Congress a proposed statutory charter for development assistance.|The President|[P89](#diplomacy-and-investment)|
+|**E-2** · Secretarial Directive (Secretary of Defense)|**Pentagon Audit Accountability.** Directive issued. Audit remediation becomes a critical element in the performance plans of senior executives and general and flag officers who have financial-management responsibility; no measure may reduce funding for operational readiness.|Secretary of Defense|[P72](#pentagon-audit)|
+|**E-3** · Presidential Memorandum|**War Powers Compliance.** Memorandum signed. The Administration commits to seek specific statutory authorization before introducing armed forces into hostilities (except in response to an attack, or the imminent threat of one, on the United States, its territories or its armed forces), to file every War Powers report on time, to give classified briefings to congressional leaders of both parties, and to ask Congress each year to reauthorize any ongoing deployment involving hostilities.|The President|[P71](#war-powers)|
+|**E-4** · Executive Order|**National Cyber Defense and Response.** Executive order signed. The Secretary of Defense and the Director of the National Security Agency expand defensive support to civilian infrastructure under existing authorities; the Administration supports long-term reauthorization of the Cybersecurity Information Sharing Act of 2015.|The President|[P69](#cyber-defense)|
+|**E-5** · Presidential Memorandum|**Allied Critical Minerals Cooperation.** Memorandum signed. The Secretary of State negotiates joint agreements with allied producer nations to mine and process critical minerals and to buy the output; the Secretary of Defense uses Defense Production Act Title III authority to support processing capacity and reviews stockpile targets; the Development Finance Corporation favors allied projects that meet a responsible-mining standard. No dates are set.|The President|[P65](#cooperative-mining)|
+|**E-6** · Executive Order|**Bipartisan Oversight of Detention Facilities.** Executive order signed. The Secretary of Homeland Security ensures Members of Congress may visit any immigration detention facility without notice, sets up a Detention Oversight Advisory Board, with equal membership designated in consultation with the leaders of both parties in each House, that is authorized to make rotating, unannounced inspections and publish what it finds, and writes enforceable detention standards into every contract and agreement; the Department's Inspector General is asked to publish inspection results on a regular schedule. No dates are set.|The President|[P41](#detention-oversight)|
+|**E-7** · Proposed Rules of the House and Senate, transmitted with a presidential message|**Shutdown Accountability (Proposed Rules).** Proposed shutdown-accountability rules sent to the House and Senate with a presidential message: model rules keeping each chamber in session during a lapse in appropriations, and a statutory escrow of Members' pay for a future Congress. Each chamber decides whether to adopt the rules; the escrow takes an Act of Congress.|The President|[P28](#shutdown-accountability)|
+|**E-8** · Secretarial Directive (Secretary of Health and Human Services)|**Restoring Public Health Capacity.** Directive issued. The Director of the National Institutes of Health reviews grant terminations and indirect-cost policies since January 2025 and reinstates awards ended without scientific or legal justification; no Vaccines for Children funds are withheld on criteria outside the statute; the immunization advisory committee meets the standards of the Public Health Integrity Act pending its enactment.|Secretary of Health and Human Services|[P16](#public-health-infrastructure)|
+|**E-9** · Executive Order|**Planning the Separation of Food and Drug Regulation.** Executive order signed. It sets up an FDA (Food and Drug Administration) Reorganization Task Force, chaired by the Secretary of Health and Human Services, to compare three ways of separating food and drug regulation and recommend one; meanwhile the Secretary raises the standing of food safety leadership and adopts risk-based review of food additives and contaminants.|The President|[P84](#fda-and-food-safety)|
 
 ### Due on a counted day
 
 |By|What is due|Who|Text|Proposal|
 |---|---|---|---|---|
-|**March 21, 2029** (60 days)|The Secretary of State reviews each withdrawal from an international organization since January 2025 and recommends whether rejoining serves the national interest.|Secretary of State|E-1|[P89](#p89)|
-|**March 21, 2029** (60 days)|The Secretary of Homeland Security presents a plan to restore the operational staffing of the Cybersecurity and Infrastructure Security Agency and to give priority to protecting critical infrastructure operators with limited security resources.|Secretary of Homeland Security|E-4|[P69](#p69)|
-|**March 21, 2029** (60 days)|The Director of the Centers for Disease Control and Prevention restores State, local, tribal and territorial public health grants to their full appropriated levels, where appropriations remain available. (Where funds have lapsed or been rescinded, the Secretary of Health and Human Services asks Congress for a supplemental appropriation; the directive sets no date for that.)|Director of the Centers for Disease Control and Prevention; Secretary of Health and Human Services|E-8|[P14](#p14)|
-|**April 20, 2029** (90 days)|The Secretary of State convenes consultations with treaty allies on shared security and economic priorities.|Secretary of State|E-1|[P89](#p89)|
-|**April 20, 2029** (90 days)|Each military department and defense agency submits a remediation plan for every material weakness in its latest audit, with milestones and accountable officials.|Each military department and defense agency|E-2|[P72](#p72)|
-|**April 20, 2029** (90 days)|The Attorney General and the Secretary of Defense send Congress proposed legislation to repeal or sunset outdated authorizations for the use of military force and to require annual reauthorization.|Attorney General; Secretary of Defense|E-3|[P71](#p71)|
-|**April 20, 2029** (90 days)|The National Security Advisor establishes a response framework for state-sponsored cyberattacks, with graduated options below the use of force.|National Security Advisor|E-4|[P69](#p69)|
-|**May 20, 2029** (120 days)|The Secretary of State reports to the President (and each year after).|Secretary of State|E-1|[P89](#p89)|
-|**July 19, 2029** (180 days)|The FDA (Food and Drug Administration) Reorganization Task Force reports, recommends one of the three ways of separating food and drug regulation, and sends proposed legislation, after identifying which steps existing authority allows and which need Congress.|FDA Reorganization Task Force (chaired by the Secretary of Health and Human Services)|E-9|[P84](#p84)|
+|**March 21, 2029** (60 days)|The Secretary of State reviews each withdrawal from an international organization, convention or treaty since January 2025 and recommends whether rejoining serves the national interest.|Secretary of State|E-1|[P89](#diplomacy-and-investment)|
+|**March 21, 2029** (60 days)|The Secretary of Homeland Security presents a plan to restore the operational staffing of the Cybersecurity and Infrastructure Security Agency and to give priority to protecting critical infrastructure operators with limited security resources.|Secretary of Homeland Security|E-4|[P69](#cyber-defense)|
+|**March 21, 2029** (60 days)|The Director of the Centers for Disease Control and Prevention restores State, local, tribal and territorial public health grants to their full appropriated levels, where appropriations remain available. (Where funds have lapsed or been rescinded, the Secretary of Health and Human Services asks Congress for a supplemental appropriation; the directive sets no date for that.)|Director of the Centers for Disease Control and Prevention; Secretary of Health and Human Services|E-8|[P16](#public-health-infrastructure)|
+|**April 20, 2029** (90 days)|The Secretary of State convenes consultations with treaty allies on shared security and economic priorities.|Secretary of State|E-1|[P89](#diplomacy-and-investment)|
+|**April 20, 2029** (90 days)|Each military department and defense agency submits a remediation plan for every material weakness in its latest audit, with milestones and accountable officials.|Each military department and defense agency|E-2|[P72](#pentagon-audit)|
+|**April 20, 2029** (90 days)|The Attorney General and the Secretary of Defense send Congress proposed legislation to repeal or sunset outdated authorizations for the use of military force and to require annual reauthorization.|Attorney General; Secretary of Defense|E-3|[P71](#war-powers)|
+|**April 20, 2029** (90 days)|The National Security Advisor establishes a response framework for state-sponsored cyberattacks, with graduated options below the use of force.|National Security Advisor|E-4|[P69](#cyber-defense)|
+|**May 20, 2029** (120 days)|The Secretary of State reports to the President (and each year after).|Secretary of State|E-1|[P89](#diplomacy-and-investment)|
+|**July 19, 2029** (180 days)|The FDA (Food and Drug Administration) Reorganization Task Force reports, recommends one of the three ways of separating food and drug regulation, and sends proposed legislation, after identifying which steps existing authority allows and which need Congress.|FDA Reorganization Task Force (chaired by the Secretary of Health and Human Services)|E-9|[P84](#fda-and-food-safety)|
 
 ### Issued in Months 1–6
 
@@ -108,43 +106,43 @@ The agenda gives these texts no day. Each is due by July 19, 2029, the last day 
 
 |Text|What it does|Who issues it|Proposal|
 |---|---|---|---|
-|**E-10** · Administrator's Directive (Environmental Protection Agency)|**Tightening Hazardous-Waste Export Controls and Building Domestic Recycling.** Directive issued. The Administrator enforces notice-and-consent rules for hazardous waste exports, proposes rules to strengthen tracking and verification, and gives priority among recycling grants to projects that add domestic processing capacity.|Administrator of the Environmental Protection Agency|[P3](#p3)|
-|**E-11** · Secretarial Directive (Secretary of Commerce, through NOAA)|**Shoreline and Fishery Protection.** Directive issued. The National Oceanic and Atmospheric Administration (NOAA) gives priority to enforcing rebuilding plans for overfished stocks, expands coastal resilience and shoreline grants, and, to the extent the Deep Seabed Hard Mineral Resources Act allows, issues no new licenses or permits for deep-seabed mining until a programmatic environmental impact statement is done and published.|Secretary of Commerce, through NOAA|[P63](#p63)|
-|**E-12** · Secretarial Directive (Secretary of Commerce, through NOAA)|**Marine Protection and Sustainable Aquaculture.** Directive issued. The National Oceanic and Atmospheric Administration (NOAA) completes the designation of aquaculture opportunity areas, sets permitting timelines for aquaculture that meets environmental standards, and expands management and monitoring of marine protected areas. The pause on deep-seabed mining in E-11 applies.|Secretary of Commerce, through NOAA|[P78](#p78)|
-|**E-13** · Secretarial Directive (Secretary of Agriculture)|**Domestic Food Security Reserve.** Directive issued. The Secretary sets up a domestic supply monitoring system with shortage indicators and a Domestic Food Security Reserve held through the Commodity Credit Corporation, uses the purchases allowed by Section 32 of a 1935 law to steady perishable supply and direct the food to assistance programs, and reports to Congress on the reserve's target size and cost.|Secretary of Agriculture|[P77](#p77)|
-|**E-14** · Secretarial Directive (Secretary of Agriculture, with the Secretary of Energy)|**Restoring Agricultural Electrification Grants.** Directive issued. The Secretary of Agriculture proposes rules rescinding the October 2026 restrictions on Rural Energy for America grants and reopens application windows; the Secretary of Energy provides technical assistance for electrifying farm equipment and processing.|Secretary of Agriculture, with the Secretary of Energy|[P79](#p79)|
-|**E-15** · Secretarial Directive (Secretary of Labor, with the Secretary of Agriculture)|**Farm Labor Enforcement.** Directive issued. The Wage and Hour Division opens a national agricultural enforcement initiative on child labor, wage theft, housing and transport safety; protections against retaliation are strengthened; the Secretary of Agriculture shares program information to target enforcement; serious violators are referred for debarment from Federal contracts and the H-2A program for temporary farm workers.|Secretary of Labor, with the Secretary of Agriculture|[P80](#p80)|
-|**E-16** · Secretarial Directive (Secretary of Defense)|**Reducing Military Contractor Dependence.** Directive issued. Functions that are inherently governmental, or closely associated with such functions, or that civilian employees can do at lower cost by the comparison the law requires, are brought in-house on a published schedule; the Under Secretary of Defense for Acquisition and Sustainment limits pass-through arrangements that add cost without value.|Secretary of Defense|[P73](#p73)|
-|**E-17** · Presidential Memorandum|**Selective and Streamlined Immigration.** Memorandum signed. The Secretary of Homeland Security proposes rules weighting employment-based selection toward skills and wages and streamlines naturalization, with access to fee waivers; asylum and refugee protections are administered under law and treaty with enough adjudication capacity; Homeland Security and Labor strengthen employers' accountability for unlawful employment.|The President|[P90](#p90)|
-|**E-18** · Presidential Memorandum|**Drug Policy Review and Harm Reduction.** Memorandum signed. The Secretary of Health and Human Services completes a scientific and medical evaluation of marijuana's further scheduling and of other substances with therapeutic promise, expands access to overdose-reversal medication, and supports drug-checking tools and research; the Attorney General acts on the recommendations by rulemaking; the Secretary of the Treasury reports on the framework adult-use legalization would need.|The President|[P18](#p18)|
+|**E-10** · Administrator's Directive (Environmental Protection Agency)|**Tightening Hazardous-Waste Export Controls and Building Domestic Recycling.** Directive issued. The Administrator enforces notice-and-consent rules for hazardous waste exports, proposes rules to strengthen tracking and verification, and gives priority among recycling grants to projects that add domestic processing capacity.|Administrator of the Environmental Protection Agency|[P3](#hazardous-waste-exports)|
+|**E-11** · Secretarial Directive (Secretary of Commerce, through NOAA)|**Shoreline and Fishery Protection.** Directive issued. The National Oceanic and Atmospheric Administration (NOAA) gives priority to enforcing rebuilding plans for overfished stocks, expands coastal resilience and shoreline grants, and, to the extent the Deep Seabed Hard Mineral Resources Act allows, issues no new licenses or permits for deep-seabed mining until a programmatic environmental impact statement is done and published.|Secretary of Commerce, through NOAA|[P76](#shorelines-and-fisheries)|
+|**E-12** · Secretarial Directive (Secretary of Commerce, through NOAA)|**Marine Protection and Sustainable Aquaculture.** Directive issued. The National Oceanic and Atmospheric Administration (NOAA) completes the designation of aquaculture opportunity areas; sets permitting timelines for aquaculture that meets environmental standards, with the agencies that issue the permits, chiefly the Army Corps of Engineers and the Environmental Protection Agency; and expands management and monitoring of marine protected areas. The pause on deep-seabed mining in E-11 applies.|Secretary of Commerce, through NOAA|[P79](#marine-life-and-aquaculture)|
+|**E-13** · Secretarial Directive (Secretary of Agriculture)|**Domestic Food Security Reserve.** Directive issued. The Secretary sets up a domestic supply monitoring system with shortage indicators and a Domestic Food Security Reserve held through the Commodity Credit Corporation, uses the purchases allowed by Section 32 of a 1935 law to steady perishable supply and direct the food to assistance programs, and reports to Congress on the reserve's target size and cost.|Secretary of Agriculture|[P78](#food-reserve)|
+|**E-14** · Secretarial Directive (Secretary of Agriculture, with the Secretary of Energy)|**Keeping Agricultural Electrification Grants Open.** Directive issued. The Secretary of Agriculture runs the Rural Energy for America grants as Congress amended them in December 2026 and keeps application windows open; the Secretary of Energy provides technical assistance for electrifying farm equipment and processing.|Secretary of Agriculture, with the Secretary of Energy|[P80](#farm-electrification)|
+|**E-15** · Secretarial Directive (Secretary of Labor, with the Secretary of Agriculture)|**Farm Labor Enforcement.** Directive issued. The Wage and Hour Division opens a national agricultural enforcement initiative on child labor, wage theft, housing and transport safety; protections against retaliation are strengthened; the Secretary of Agriculture shares program information to target enforcement; serious violators are referred for debarment from Federal contracts and the H-2A program for temporary farm workers.|Secretary of Labor, with the Secretary of Agriculture|[P81](#farm-labor)|
+|**E-16** · Secretarial Directive (Secretary of Defense)|**Reducing Military Contractor Dependence.** Directive issued. Functions that are inherently governmental, or closely associated with such functions, or that civilian employees can do at lower cost by the comparison the law requires, are brought in-house on a published schedule; the Under Secretary of Defense for Acquisition and Sustainment limits pass-through arrangements that add cost without value.|Secretary of Defense|[P73](#military-contractors)|
+|**E-17** · Presidential Memorandum|**Selective and Streamlined Immigration.** Memorandum signed. The Secretary of Homeland Security proposes rules weighting employment-based selection toward skills and wages and streamlines naturalization, with access to fee waivers; asylum and refugee protections are administered under law and treaty with enough adjudication capacity; Homeland Security and Labor strengthen employers' accountability for unlawful employment.|The President|[P90](#immigration)|
+|**E-18** · Presidential Memorandum|**Drug Policy Review and Harm Reduction.** Memorandum signed. The Secretary of Health and Human Services completes a scientific and medical evaluation of marijuana's further scheduling and of other substances with therapeutic promise, expands access to overdose-reversal medication, and supports drug-checking tools and research; the Attorney General acts on the recommendations by rulemaking; the Secretary of the Treasury reports on the framework adult-use legalization would need.|The President|[P20](#drug-rescheduling)|
 
-Tribal governments are consulted before four texts are issued: E-10, on who receives the recycling grants; E-11, on the coastal grants, fish-stock rebuilding and the pause on deep-seabed mining; E-12, on the aquaculture areas, marine protected areas and the same pause; and E-13, on the food assistance programs that receive its purchases. ‡ [P3](#p3), [P63](#p63), [P77](#p77), [P78](#p78).
+Tribal governments are consulted before four texts are issued: E-10, on who receives the recycling grants; E-11, on the coastal grants, fish-stock rebuilding and the pause on deep-seabed mining; E-12, on the aquaculture areas, marine protected areas and the same pause; and E-13, on the food assistance programs that receive its purchases. ‡ [P3](#hazardous-waste-exports), [P76](#shorelines-and-fisheries), [P78](#food-reserve), [P79](#marine-life-and-aquaculture).
 
 ### Counted from the day a text is issued, or repeated
 
 |When|What is due|Who|Proposal|
 |---|---|---|---|
-|Every quarter from the issue of E-2|The Under Secretary of Defense (Comptroller) publishes a public scorecard of remediation progress by component.|Under Secretary of Defense (Comptroller)|[P72](#p72)|
-|Every half-year from the issue of E-2|The Department's Inspector General is asked to report on the accuracy of components' self-reporting.|Inspector General of the Department of Defense|[P72](#p72)|
-|Within 120 days of the issue of E-16 (between May 20, 2029 and November 16, 2029)|Each defense component reviews its inventory of contracted services and identifies the functions to bring in-house.|Each component of the Department of Defense|[P73](#p73)|
-|Every quarter from the issue of E-16|Procurement-fraud referrals to the Department of Justice are tracked and reported.|Department of Defense|[P73](#p73)|
-|Within 90 days of the issue of E-17 (between April 20, 2029 and October 17, 2029)|The Secretary of Homeland Security presents a plan to reduce application backlogs and publishes processing-time targets for each benefit category.|Secretary of Homeland Security|[P90](#p90)|
+|Every quarter from the issue of E-2|The Under Secretary of Defense (Comptroller) publishes a public scorecard of remediation progress by component.|Under Secretary of Defense (Comptroller)|[P72](#pentagon-audit)|
+|Every half-year from the issue of E-2|The Department's Inspector General is asked to report on the accuracy of components' self-reporting.|Inspector General of the Department of Defense|[P72](#pentagon-audit)|
+|Within 120 days of the issue of E-16 (between May 20, 2029 and November 16, 2029)|Each defense component reviews its inventory of contracted services and identifies the functions to bring in-house.|Each component of the Department of Defense|[P73](#military-contractors)|
+|Every quarter from the issue of E-16|Procurement-fraud referrals to the Department of Justice are tracked and reported.|Department of Defense|[P73](#military-contractors)|
+|Within 90 days of the issue of E-17 (between April 20, 2029 and October 17, 2029)|The Secretary of Homeland Security presents a plan to reduce application backlogs and publishes processing-time targets for each benefit category.|Secretary of Homeland Security|[P90](#immigration)|
 
 ### In Congress
 
-Most proposals are carried by bills. The agenda fixes no day for any of these steps. The Phase I reconciliation bill carries 19 proposals: [P1](#p1), [P8](#p8), [P10](#p10), [P12](#p12), [P13](#p13), [P15](#p15), [P19](#p19), [P23](#p23), [P24](#p24), [P28](#p28), [P58](#p58), [P61](#p61), [P62](#p62), [P64](#p64), [P66](#p66), [P67](#p67), [P82](#p82), [P87](#p87), [P115](#p115).
+Most proposals are carried by bills. The agenda fixes no day for any of these steps. The Phase I reconciliation bill carries 19 proposals: [P1](#irs-direct-file), [P8](#automatic-stabilizers), [P10](#innovation-incentives), [P12](#industrial-commons), [P13](#apprenticeships), [P15](#corporate-tax-rate), [P17](#childcare), [P21](#universal-healthcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P64](#strategic-technology), [P66](#airports-and-air-traffic-control), [P67](#postal-service), [P83](#climate-preparedness), [P87](#water-infrastructure).
 
 |When|Step|Who|Proposals|Where|
 |---|---|---|---|---|
 |Before the reconciliation bill is considered|The budget resolution for fiscal year 2030 is adopted with reconciliation instructions, with room made for the bill under the Senate's own pay-as-you-go rule. The agenda's Phase I reconciliation bill cannot move without it; the agenda gives no date. †|Congress|The same 19|COLT Act, Sec. 3; Part VII, "The Senate's Rules: Reconciliation Exposure"|
-|Before introduction|Tribal governments are consulted on the parts of the Phase I reconciliation bill that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P8](#p8), [P12](#p12), [P15](#p15), [P23](#p23), [P24](#p24), [P28](#p28), [P58](#p58), [P66](#p66), [P82](#p82), [P87](#p87)|Part II, "When Goals Conflict"|
-|Before introduction|Before the Phase I reconciliation bill is introduced, Senate Budget Committee staff write on which provisions the Byrd rule could strike (a "Byrd letter"), and an advisory ruling is sought on each provision at risk. That rule lets any senator strike what does not belong in a budget bill. The Congressional Budget Office (CBO) and the Joint Committee on Taxation (JCT) estimate the bill's effects, including the years after the ten-year budget period, and every number and date the text leaves open is set. The bill's three parts (the COLT Act, the IIC Act and Title II of the ECFA) go to the Senate Parliamentarian as one package.|Senate Budget Committee staff; Senate Parliamentarian; Congressional Budget Office; Joint Committee on Taxation; Office of Legislative Counsel|The same 19|COLT Act, notes for counsel; IIC Act, notes for counsel|
+|Before introduction|Tribal governments are consulted on the parts of the Phase I reconciliation bill that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P8](#automatic-stabilizers), [P12](#industrial-commons), [P17](#childcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P66](#airports-and-air-traffic-control), [P83](#climate-preparedness), [P87](#water-infrastructure)|Part II, "When Goals Conflict"|
+|Before introduction|Before the Phase I reconciliation bill is introduced, Senate Budget Committee staff write on which provisions the Byrd rule could strike (a "Byrd letter"), and an advisory ruling is sought on each provision at risk. Under that rule any senator may object to what does not belong in a budget bill, and it falls unless 60 senators waive the rule. The Congressional Budget Office (CBO) and the Joint Committee on Taxation (JCT) estimate the bill's effects, including the years after the ten-year budget period, and every number and date the text leaves open is set. The bill's three parts (the COLT Act, the IIC Act and Title II of the ECFA) go to the Senate Parliamentarian as one package.|Senate Budget Committee staff; Senate Parliamentarian; Congressional Budget Office; Joint Committee on Taxation; Office of Legislative Counsel|The same 19|COLT Act, notes for counsel; IIC Act, notes for counsel|
 |From Month 1|The Phase I reconciliation bill can be introduced from Month 1: the COLT Act, the IIC Act and Title II of the ECFA, moving as one bill. Its summary cards in Part IX give Months 1–18, which cover its introduction and the start of its programs; the agenda has it enacted in 2029, so that the programs start in fiscal year 2030, and gives no date for introduction or passage.|Congress|The same 19|COLT Act, summary card; IIC Act, summary card; ECFA, summary card; Part IV, "The Three Phases"; Part IX, "How the Bills Hold Together"|
-|Before introduction|Before ACFM Act Part A is introduced: an opinion of the Office of Legal Counsel on the rules for the President's and Vice President's finances (Sec. 204).|Office of Legal Counsel, Department of Justice|[P39](#p39)|ACFM Act — Part A, notes for counsel|
-|Before introduction|Tribal governments are consulted on the parts of ACFM Act Part A that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P86](#p86), [P110](#p110)|Part II, "When Goals Conflict"|
-|From Month 6|ACFM Act Part A can be introduced from Month 6, which begins June 20, 2029: a standalone bill, introduced in the Senate, that needs 60 votes there and follows the COLT and IIC Acts.|Congress|[P2](#p2), [P9](#p9), [P37](#p37), [P38](#p38), [P39](#p39), [P53](#p53), [P81](#p81), [P86](#p86), [P106](#p106), [P107](#p107), [P109](#p109), [P110](#p110)|ACFM Act — Part A, summary card|
+|Before introduction|Before ACFM Act Part A is introduced: an opinion of the Office of Legal Counsel on the rules for the President's and Vice President's finances (Sec. 204).|Office of Legal Counsel, Department of Justice|[P40](#presidential-finances)|ACFM Act — Part A, notes for counsel|
+|Before introduction|Tribal governments are consulted on the parts of ACFM Act Part A that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P86](#water-utilities), [P112](#lending-protection)|Part II, "When Goals Conflict"|
+|From Month 6|ACFM Act Part A can be introduced from Month 6, which begins June 20, 2029: a standalone bill, introduced in the Senate, that needs 60 votes there and follows the COLT and IIC Acts.|Congress|[P2](#antitrust-enforcement), [P9](#cannabis-banking), [P38](#congressional-stock-trading), [P39](#standards-for-officials), [P40](#presidential-finances), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection)|ACFM Act — Part A, summary card|
 |After the reconciliation bill is enacted|A separate law keeps the reconciliation bill's cost off the pay-as-you-go scorecards, so that no automatic cut follows. The agenda seeks it in the first funding law after the bill; as an ordinary bill it needs 60 votes in the Senate.|Congress|The same 19|Part VII, "The Senate's Rules: Reconciliation Exposure"|
-|In 2029|S-6, the Social Security Protection Act, is introduced in 2029, so that three years remain before the retirement trust fund runs short in late 2032. The agenda gives no month.|Congress|[P21](#p21)|S-6 (Social Security Protection Act), notes for counsel; Part IV, "The Three Phases"|
+|In 2029|S-6, the Social Security Protection Act, is introduced in 2029, so that three years remain before the retirement trust fund runs short in late 2032. The agenda gives no month.|Congress|[P22](#social-security)|S-6 (Social Security Protection Act), notes for counsel; Part IV, "The Three Phases"|
 
 ### Dates existing law sets
 
@@ -161,7 +159,7 @@ These are not the agenda's commitments. They are the dates the law already fixes
 ### Not counted in the first 180 days
 
 - **The deadlines the bills set.** They count from the day each bill becomes law, and stand in each proposal's own dates below.
-- **Eight executive texts held for later phases.** The agenda gives them no date. Phase II opens with the second reconciliation bill, planned for 2031 to 2032, and Phase III once the preconditions in Part IV are met. For Phase II: E-19, Phasing Out Private Prisons ([P17](#p17)); E-20, Patent Reform Within Existing Authority ([P45](#p45)); E-21, Space Exploration and Defense Capabilities ([P70](#p70)); E-22, Multilateral Peacekeeping ([P75](#p75)); E-23, Nuclear Risk Reduction Through Allied Mediation ([P91](#p91)). For Phase III: E-24, High-Performing Education Systems ([P57](#p57)); E-25, National High-Speed Rail Planning ([P68](#p68)); E-26, Protecting Bodily Autonomy Under Existing Law ([P20](#p20)). Four can be issued sooner, the first 180 days included: the part of E-19 on private prison contracts, E-24, E-25 and E-26.
+- **Seven executive texts held for later phases.** The agenda gives them no date. Phase II opens with the second reconciliation bill, planned for 2031 to 2032, and Phase III once the preconditions in Part IV are met. For Phase II: E-19, Phasing Out Private Prisons ([P19](#private-prisons)); E-20, Patent Reform Within Existing Authority ([P46](#patent-law)); E-21, Space Exploration and Defense Capabilities ([P70](#nasa-and-space-defense)); E-22, Multilateral Peacekeeping ([P75](#peacekeeping)); E-23, Nuclear Risk Reduction, Direct and Through Go-Betweens ([P91](#nuclear-risk-reduction)). For Phase III: E-24, High-Performing Education Systems ([P58](#high-performing-schools)); E-25, National High-Speed Rail Planning ([P68](#high-speed-rail)). Three can be issued sooner, the first 180 days included: the part of E-19 on private prison contracts, E-24 and E-25.
 
 ## 2 · The offices, and what each carries
 
@@ -173,245 +171,244 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 
 |Leads|Through|
 |---|---|
-|[P2](#p2) · Antitrust Enforcement & Corporate Accountability|Antitrust Division of the Department of Justice|
-|[P17](#p17) · Non-Profit Prison System|Attorney General|
-|[P25](#p25) · Address Gerrymandering|Attorney General|
-|[P29](#p29) · Fraud & Foreign Interference Enforcement Act|Department of Justice|
-|[P30](#p30) · National Firearm Standards Framework (Two-Track)|Attorney General|
-|[P31](#p31) · Voter Choice & Majority Support Act|Attorney General|
-|[P46](#p46) · Repeal / Reform Citizens United|Attorney General|
-|[P47](#p47) · Supreme Court Reform|Attorney General|
-|[P50](#p50) · DOJ Prosecutorial Integrity & Transparency Act|Attorney General and Deputy Attorney General †|
-|[P81](#p81) · Break Up Agricultural Monopolies|Attorney General †|
-|[P96](#p96) · Fresh Start & Workforce Reentry Act|Attorney General|
-|[P97](#p97) · Expand First Step Act Nationwide|Bureau of Prisons; Attorney General †|
-|[P98](#p98) · Recidivism Reduction & Correctional Standards Act|Attorney General|
-|[P99](#p99) · Pretrial Risk-Based Release Act|Attorney General †|
-|[P100](#p100) · National Public Safety & Officer Standards Act|Attorney General|
-|[P113](#p113) · MMIW Jurisdictional Restoration & Cold Case Office|Attorney General|
+|[P2](#antitrust-enforcement) · Antitrust Enforcement & Corporate Accountability|Antitrust Division of the Department of Justice|
+|[P19](#private-prisons) · Phasing Out Private Prisons|Attorney General|
+|[P26](#gerrymandering) · Address Gerrymandering|Attorney General|
+|[P30](#foreign-interference) · Foreign Interference Enforcement Act|Department of Justice|
+|[P31](#firearm-standards) · National Firearm Standards Framework (Two-Track)|Attorney General|
+|[P32](#voter-choice) · Voter Choice & Majority Support Act|Attorney General|
+|[P47](#citizens-united) · Repeal / Reform Citizens United|Attorney General|
+|[P48](#supreme-court-reform) · Supreme Court Reform|Attorney General|
+|[P51](#prosecutorial-integrity) · DOJ Prosecutorial Integrity & Transparency Act|Attorney General and Deputy Attorney General †|
+|[P82](#agricultural-antitrust) · Stronger Antitrust Enforcement in Agriculture|Attorney General †|
+|[P97](#fresh-start-and-reentry) · Fresh Start & Workforce Reentry Act|Attorney General|
+|[P98](#first-step-act) · First Step Act Funding & Grants for States|Bureau of Prisons; Attorney General †|
+|[P99](#recidivism-and-corrections) · Recidivism Reduction & Correctional Standards Act|Attorney General|
+|[P100](#pretrial-release) · Pretrial Risk-Based Release Act|Attorney General †|
+|[P101](#officer-standards) · National Public Safety & Officer Standards Act|Attorney General|
+|[P115](#mmiw-cold-cases) · MMIW Jurisdictional Restoration & Cold Case Office|Attorney General|
 
-**Also has a part in:** [P1](#p1), [P5](#p5), [P6](#p6), [P9](#p9), [P18](#p18), [P20](#p20), [P33](#p33), [P36](#p36), [P37](#p37), [P38](#p38), [P39](#p39), [P42](#p42), [P51](#p51), [P53](#p53), [P55](#p55), [P71](#p71), [P73](#p73), [P86](#p86), [P106](#p106), [P107](#p107), [P109](#p109), [P110](#p110), [P111](#p111), [P112](#p112).
+**Also has a part in:** [P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P6](#ai-wealth-fund), [P9](#cannabis-banking), [P20](#drug-rescheduling), [P34](#national-popular-vote), [P37](#data-rights), [P38](#congressional-stock-trading), [P39](#standards-for-officials), [P40](#presidential-finances), [P43](#advertising-laws), [P52](#insurrection-act), [P54](#right-to-repair), [P56](#protecting-minors-online), [P71](#war-powers), [P73](#military-contractors), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection), [P113](#indian-health-service), [P114](#indian-boarding-schools).
 
 ### Department of the Treasury
 
 |Leads|Through|
 |---|---|
-|[P1](#p1) · IRS Reform, Statutory Direct File & Pre-Filled Returns|Secretary of the Treasury|
-|[P4](#p4) · Close Wealth Accumulation Loopholes|Secretary of the Treasury|
-|[P5](#p5) · Billionaire Income Tax & Digital Services Levy|Secretary of the Treasury|
-|[P6](#p6) · US Sovereign AI & Autonomous Systems Wealth Fund|Secretary of the Treasury|
-|[P8](#p8) · Automatic Countercyclical Stabilization Act|Secretary of the Treasury|
-|[P11](#p11) · Debt-Equity Tax Parity Act|Secretary of the Treasury †|
-|[P15](#p15) · Affordable, Available Childcare|Secretary of the Treasury †|
-|[P16](#p16) · Universal Basic Investment for Children (Trump Account Progressive Top-Up)|Secretary of the Treasury|
-|[P19](#p19) · Universal Government-Funded Healthcare|Secretary of the Treasury|
-|[P21](#p21) · Social Security Modernization|Secretary of the Treasury (Internal Revenue Service) †|
-|[P28](#p28) · Local News Sustainability & Media Ownership Act|Secretary of the Treasury (Internal Revenue Service) †|
-|[P56](#p56) · Shift Corporate Role from Healthcare to Training|Secretary of the Treasury †|
-|[P114](#p114) · General Revenue for the Series|Secretary of the Treasury|
-|[P115](#p115) · Raise the Corporate Tax Rate to 23%|Secretary of the Treasury (Internal Revenue Service) †|
-|[P116](#p116) · Expand the EITC for Workers Without Children|Secretary of the Treasury †|
+|[P1](#irs-direct-file) · IRS Reform, Statutory Direct File & Pre-Filled Returns|Secretary of the Treasury|
+|[P4](#wealth-loopholes) · Close Wealth Accumulation Loopholes|Secretary of the Treasury|
+|[P5](#billionaire-tax-and-digital-levy) · Billionaire Income Tax & Digital Services Levy|Secretary of the Treasury|
+|[P6](#ai-wealth-fund) · US Sovereign AI & Autonomous Systems Wealth Fund|Secretary of the Treasury|
+|[P8](#automatic-stabilizers) · Automatic Countercyclical Stabilization Act|Secretary of the Treasury|
+|[P11](#debt-equity-tax-parity) · Debt-Equity Tax Parity Act|Secretary of the Treasury †|
+|[P14](#general-revenue) · General Revenue for the Series|Secretary of the Treasury|
+|[P15](#corporate-tax-rate) · Raise the Corporate Tax Rate to 23%|Secretary of the Treasury (Internal Revenue Service) †|
+|[P17](#childcare) · Affordable, Available Childcare|Secretary of the Treasury †|
+|[P18](#childrens-investment-accounts) · Children's Investment Accounts (Trump Account Progressive Top-Up)|Secretary of the Treasury|
+|[P21](#universal-healthcare) · Universal Government-Funded Healthcare|Secretary of the Treasury|
+|[P22](#social-security) · Social Security Modernization|Secretary of the Treasury (Internal Revenue Service) †|
+|[P29](#local-news) · Local News Sustainability Act|Secretary of the Treasury (Internal Revenue Service) †|
+|[P57](#employer-training) · Shift Corporate Role from Healthcare to Training|Secretary of the Treasury †|
+|[P96](#eitc-without-children) · Expand the EITC for Workers Without Children|Secretary of the Treasury †|
 
-**Also has a part in:** [P13](#p13), [P18](#p18), [P24](#p24), [P30](#p30), [P36](#p36), [P39](#p39), [P41](#p41), [P54](#p54), [P61](#p61), [P64](#p64), [P76](#p76), [P93](#p93), [P117](#p117).
+**Also has a part in:** [P13](#apprenticeships), [P20](#drug-rescheduling), [P25](#ground-ambulance-billing), [P31](#firearm-standards), [P37](#data-rights), [P40](#presidential-finances), [P42](#residential-ownership), [P55](#job-training-and-adult-education), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P77](#farm-water-and-foreign-land), [P93](#paid-family-leave), [P107](#affordable-housing-construction).
 
 ### Department of Health and Human Services
 
 |Leads|Through|
 |---|---|
-|[P14](#p14) · Restore Public Health Infrastructure & Biomedical Accountability|Secretary of Health and Human Services|
-|[P15](#p15) · Affordable, Available Childcare|Secretary of Health and Human Services|
-|[P18](#p18) · Drug Rescheduling & Harm Reduction|Secretary of Health and Human Services (Phase I †)|
-|[P19](#p19) · Universal Government-Funded Healthcare|Secretary of Health and Human Services|
-|[P22](#p22) · Emerging Reproductive Technology Protection & Oversight Act|Secretary of Health and Human Services|
-|[P23](#p23) · Rural Health Access Stabilization Act|Administrator of the Centers for Medicare & Medicaid Services †|
-|[P24](#p24) · Ground Ambulance Billing Protection & EMS Stabilization Act|Secretary of Health and Human Services|
-|[P84](#p84) · FDA Split & Reform|Secretary of Health and Human Services|
-|[P111](#p111) · IHS Mandatory Funding & Trust Fund Act|Secretary of Health and Human Services|
+|[P16](#public-health-infrastructure) · Restore Public Health Infrastructure & Biomedical Accountability|Secretary of Health and Human Services|
+|[P17](#childcare) · Affordable, Available Childcare|Secretary of Health and Human Services|
+|[P20](#drug-rescheduling) · Drug Rescheduling & Harm Reduction|Secretary of Health and Human Services †|
+|[P21](#universal-healthcare) · Universal Government-Funded Healthcare|Secretary of Health and Human Services|
+|[P23](#emerging-reproductive-technology) · Emerging Reproductive Technology Protection & Oversight Act|Secretary of Health and Human Services|
+|[P24](#rural-health) · Rural Health Access Stabilization Act|Administrator of the Centers for Medicare & Medicaid Services †|
+|[P25](#ground-ambulance-billing) · Ground Ambulance Billing Protection & EMS Stabilization Act|Secretary of Health and Human Services †|
+|[P84](#fda-and-food-safety) · FDA Reorganization & Food Safety Reform|Secretary of Health and Human Services|
+|[P113](#indian-health-service) · IHS Mandatory Funding & Trust Fund Act|Secretary of Health and Human Services|
 
-**Also has a part in:** [P8](#p8), [P20](#p20), [P36](#p36), [P42](#p42), [P45](#p45), [P53](#p53), [P54](#p54), [P62](#p62), [P112](#p112), [P113](#p113), [P116](#p116).
+**Also has a part in:** [P8](#automatic-stabilizers), [P37](#data-rights), [P43](#advertising-laws), [P46](#patent-law), [P54](#right-to-repair), [P55](#job-training-and-adult-education), [P63](#federal-inspectors), [P96](#eitc-without-children), [P114](#indian-boarding-schools), [P115](#mmiw-cold-cases).
 
 ### Department of Labor
 
 |Leads|Through|
 |---|---|
-|[P7](#p7) · Universal Benefit & Wage Floor Indexing Act|Secretary of Labor (Wage and Hour Division) †|
-|[P8](#p8) · Automatic Countercyclical Stabilization Act|Commissioner of Labor Statistics; Secretary of Labor|
-|[P13](#p13) · National Dual Apprenticeship Pipeline Act|Secretary of Labor|
-|[P54](#p54) · Reduce Tuition & Expand Adult Education|Secretary of Labor †|
-|[P74](#p74) · Strategic Military Workforce Pivot to Infrastructure|Secretary of Labor|
-|[P80](#p80) · Address Farm Labor Abuses|Secretary of Labor|
-|[P94](#p94) · Federal Paid Sick Leave Standard|Secretary of Labor †|
-|[P95](#p95) · Worker Mobility & Fair Competition Act|Secretary of Labor †|
-|[P96](#p96) · Fresh Start & Workforce Reentry Act|Secretary of Labor|
+|[P7](#wage-and-benefit-indexing) · Universal Benefit & Wage Floor Indexing Act|Secretary of Labor (Wage and Hour Division) †|
+|[P8](#automatic-stabilizers) · Automatic Countercyclical Stabilization Act|Commissioner of Labor Statistics; Secretary of Labor|
+|[P13](#apprenticeships) · National Dual Apprenticeship Pipeline Act|Secretary of Labor|
+|[P55](#job-training-and-adult-education) · Free Job Training & Adult Education|Secretary of Labor †|
+|[P74](#military-workforce) · Strategic Military Workforce Pivot to Infrastructure|Secretary of Labor|
+|[P81](#farm-labor) · Address Farm Labor Abuses|Secretary of Labor|
+|[P94](#paid-sick-leave) · Federal Paid Sick Leave Standard|Secretary of Labor †|
+|[P95](#worker-mobility) · Worker Mobility & Fair Competition Act|Secretary of Labor †|
+|[P97](#fresh-start-and-reentry) · Fresh Start & Workforce Reentry Act|Secretary of Labor|
 
-**Also has a part in:** [P15](#p15), [P19](#p19), [P24](#p24), [P56](#p56), [P61](#p61), [P62](#p62), [P90](#p90), [P92](#p92), [P93](#p93), [P116](#p116), [P117](#p117).
+**Also has a part in:** [P17](#childcare), [P21](#universal-healthcare), [P25](#ground-ambulance-billing), [P57](#employer-training), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P90](#immigration), [P92](#workplace-representation), [P93](#paid-family-leave), [P96](#eitc-without-children), [P107](#affordable-housing-construction).
 
 ### Department of Commerce
 
 |Leads|Through|
 |---|---|
-|[P10](#p10) · Disruptive Technology Incentive Mechanism Design Act|Secretary of Commerce †|
-|[P12](#p12) · Industrial Commons Preservation Act|Secretary of Commerce|
-|[P45](#p45) · Patent Law Reform|Secretary of Commerce|
-|[P63](#p63) · Shoreline & Fishery Protection|Administrator of the National Oceanic and Atmospheric Administration|
-|[P64](#p64) · Strategic Domestic Technology Investment|Secretary of Commerce|
-|[P78](#p78) · Protect Marine Life & Expand Aquaculture|Administrator of the National Oceanic and Atmospheric Administration|
+|[P10](#innovation-incentives) · Disruptive Technology Incentive Mechanism Design Act|Secretary of Commerce †|
+|[P12](#industrial-commons) · Industrial Commons Preservation Act|Secretary of Commerce|
+|[P46](#patent-law) · Patent Law Reform|Secretary of Commerce|
+|[P64](#strategic-technology) · Strategic Domestic Technology Investment|Secretary of Commerce|
+|[P76](#shorelines-and-fisheries) · Shoreline & Fishery Protection|Administrator of the National Oceanic and Atmospheric Administration|
+|[P79](#marine-life-and-aquaculture) · Protect Marine Life & Expand Aquaculture|Administrator of the National Oceanic and Atmospheric Administration|
 
-**Also has a part in:** [P6](#p6), [P13](#p13).
+**Also has a part in:** [P6](#ai-wealth-fund), [P13](#apprenticeships).
 
 ### Federal Trade Commission
 
 |Leads|Through|
 |---|---|
-|[P36](#p36) · Citizen Data Ownership Laws|Federal Trade Commission|
-|[P42](#p42) · Stricter Advertising Laws|Federal Trade Commission|
-|[P53](#p53) · Federal Right to Repair Act|Federal Trade Commission †|
-|[P55](#p55) · Digital Minor Protection Standards (Three-Tier)|Federal Trade Commission|
-|[P106](#p106) · All-In Pricing & Fee Transparency Act|Federal Trade Commission †|
+|[P37](#data-rights) · Citizen Data Rights Laws|Federal Trade Commission|
+|[P43](#advertising-laws) · Stricter Advertising Laws|Federal Trade Commission|
+|[P54](#right-to-repair) · Federal Right to Repair Act|Federal Trade Commission †|
+|[P56](#protecting-minors-online) · Digital Minor Protection Standards (Three-Tier)|Federal Trade Commission|
+|[P108](#all-in-pricing) · All-In Pricing & Fee Transparency Act|Federal Trade Commission †|
 
-**Also has a part in:** [P2](#p2), [P6](#p6), [P59](#p59), [P62](#p62), [P95](#p95), [P108](#p108), [P109](#p109).
+**Also has a part in:** [P2](#antitrust-enforcement), [P6](#ai-wealth-fund), [P60](#education-network-security), [P63](#federal-inspectors), [P95](#worker-mobility), [P110](#underbanked-access), [P111](#medical-debt).
 
 ### Department of Homeland Security
 
 |Leads|Through|
 |---|---|
-|[P40](#p40) · Bipartisan Oversight of Detention Facilities|Secretary of Homeland Security|
-|[P69](#p69) · Expand Cyberwarfare Defenses|Secretary of Homeland Security †|
-|[P82](#p82) · National Climate Preparedness Corps|Administrator of the Federal Emergency Management Agency|
-|[P88](#p88) · State Disaster Relief Trust Accounts (Pre-Allocated, Formula-Based Drawdown Act)|Administrator of the Federal Emergency Management Agency †|
-|[P90](#p90) · Selective & Streamlined Immigration Policy|Secretary of Homeland Security|
+|[P41](#detention-oversight) · Bipartisan Oversight of Detention Facilities|Secretary of Homeland Security|
+|[P69](#cyber-defense) · Expand Cyberwarfare Defenses|Secretary of Homeland Security †|
+|[P83](#climate-preparedness) · National Climate Preparedness Fund & Standards|Administrator of the Federal Emergency Management Agency|
+|[P88](#state-disaster-accounts) · State Disaster Relief Trust Accounts|Administrator of the Federal Emergency Management Agency †|
+|[P90](#immigration) · Selective & Streamlined Immigration Policy|Secretary of Homeland Security|
 
-**Also has a part in:** [P17](#p17), [P61](#p61).
+**Also has a part in:** [P19](#private-prisons), [P62](#clean-power-and-grid).
 
 ### Department of Housing and Urban Development
 
 |Leads|Through|
 |---|---|
-|[P8](#p8) · Automatic Countercyclical Stabilization Act|Secretary of Housing and Urban Development|
-|[P41](#p41) · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)|Secretary of Housing and Urban Development|
-|[P104](#p104) · NEPA Categorical Exclusion for Infill Housing|Secretary of Housing and Urban Development|
-|[P105](#p105) · Modular & Manufactured Housing Code Harmonization|Secretary of Housing and Urban Development|
-|[P117](#p117) · Affordable Housing Construction|Secretary of Housing and Urban Development|
+|[P8](#automatic-stabilizers) · Automatic Countercyclical Stabilization Act|Secretary of Housing and Urban Development|
+|[P42](#residential-ownership) · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)|Secretary of Housing and Urban Development|
+|[P105](#infill-housing-review) · NEPA Exemption for Small Infill Housing|Secretary of Housing and Urban Development|
+|[P106](#modular-and-manufactured-housing) · Modular & Manufactured Housing Code Harmonization|Secretary of Housing and Urban Development|
+|[P107](#affordable-housing-construction) · Affordable Housing Construction|Secretary of Housing and Urban Development|
 
-**Also has a part in:** [P76](#p76), [P85](#p85), [P101](#p101), [P102](#p102), [P103](#p103).
+**Also has a part in:** [P77](#farm-water-and-foreign-land), [P85](#data-centers), [P102](#baseline-zoning), [P103](#permitting-deadlines), [P104](#duplexes-and-triplexes).
 
 ### Department of Transportation
 
 |Leads|Through|
 |---|---|
-|[P66](#p66) · Modernize Airports & Air Traffic Control|Secretary of Transportation|
-|[P68](#p68) · National High-Speed Rail Network|Secretary of Transportation|
-|[P101](#p101) · National Baseline Zoning Standard|Secretary of Transportation|
-|[P102](#p102) · Federal Permitting Shot Clock|Secretary of Transportation|
-|[P103](#p103) · End Single-Family-Only Zoning Nationwide|Secretary of Transportation|
+|[P66](#airports-and-air-traffic-control) · Modernize Airports & Air Traffic Control|Secretary of Transportation|
+|[P68](#high-speed-rail) · National High-Speed Rail Planning|Secretary of Transportation|
+|[P102](#baseline-zoning) · Baseline Zoning Standard Through Grants|Secretary of Transportation|
+|[P103](#permitting-deadlines) · Permitting Shot Clock Through Grants|Secretary of Transportation|
+|[P104](#duplexes-and-triplexes) · Legalize Duplexes and Triplexes Through Grants|Secretary of Transportation|
 
-**Also has a part in:** [P74](#p74).
-
-### The President
-
-|Leads|Through|
-|---|---|
-|[P20](#p20) · Bodily Autonomy Legal Framework|The President|
-|[P39](#p39) · Full Financial Transparency for Presidents|The President †|
-|[P51](#p51) · Insurrection Act Reform Act|The President|
-|[P71](#p71) · Reinforce War Powers Act|The President|
-
-**Also has a part in:** [P6](#p6), [P7](#p7), [P17](#p17), [P18](#p18), [P19](#p19), [P27](#p27), [P40](#p40), [P47](#p47), [P48](#p48), [P49](#p49), [P50](#p50), [P52](#p52), [P65](#p65), [P69](#p69), [P70](#p70), [P75](#p75), [P84](#p84), [P89](#p89), [P90](#p90), [P91](#p91).
+**Also has a part in:** [P74](#military-workforce).
 
 ### Department of State
 
 |Leads|Through|
 |---|---|
-|[P65](#p65) · Cooperative Mining with Allied Nations|Secretary of State|
-|[P75](#p75) · Multilateral Peacekeeping Coalition|Secretary of State †|
-|[P89](#p89) · Diplomatic Restoration & Strategic Investment|Secretary of State|
-|[P91](#p91) · Nuclear Diplomacy via Allied Mediation|Secretary of State|
+|[P65](#cooperative-mining) · Cooperative Mining with Allied Nations|Secretary of State|
+|[P75](#peacekeeping) · Multilateral Peacekeeping|Secretary of State †|
+|[P89](#diplomacy-and-investment) · Diplomatic Restoration & Strategic Investment|Secretary of State|
+|[P91](#nuclear-risk-reduction) · Nuclear Risk Reduction, Direct and Through Go-Betweens|Secretary of State|
 
-**Also has a part in:** [P64](#p64).
+**Also has a part in:** [P64](#strategic-technology).
+
+### The President
+
+|Leads|Through|
+|---|---|
+|[P40](#presidential-finances) · Financial Transparency for Presidents|The President †|
+|[P52](#insurrection-act) · Insurrection Act Reform Act|The President|
+|[P71](#war-powers) · Reinforce War Powers Act|The President|
+
+**Also has a part in:** [P6](#ai-wealth-fund), [P7](#wage-and-benefit-indexing), [P19](#private-prisons), [P20](#drug-rescheduling), [P21](#universal-healthcare), [P28](#shutdown-accountability), [P41](#detention-oversight), [P48](#supreme-court-reform), [P49](#emergency-powers), [P50](#inspectors-general), [P51](#prosecutorial-integrity), [P53](#judicial-nominations-and-ethics), [P65](#cooperative-mining), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P75](#peacekeeping), [P84](#fda-and-food-safety), [P89](#diplomacy-and-investment), [P90](#immigration), [P91](#nuclear-risk-reduction).
 
 ### Department of Defense
 
 |Leads|Through|
 |---|---|
-|[P30](#p30) · National Firearm Standards Framework (Two-Track)|Secretary of Defense|
-|[P72](#p72) · Pentagon Budget Audit Accountability|Secretary of Defense; each military department and defense agency|
-|[P73](#p73) · Reduce Military Contractor Dependence|Secretary of Defense; each component|
+|[P31](#firearm-standards) · National Firearm Standards Framework (Two-Track)|Secretary of Defense|
+|[P72](#pentagon-audit) · Pentagon Budget Audit Accountability|Secretary of Defense; each military department and defense agency|
+|[P73](#military-contractors) · Reduce Military Contractor Dependence|Secretary of Defense; each component|
 
-**Also has a part in:** [P19](#p19), [P51](#p51), [P61](#p61), [P64](#p64), [P65](#p65), [P69](#p69), [P70](#p70), [P71](#p71), [P74](#p74), [P75](#p75), [P110](#p110).
+**Also has a part in:** [P21](#universal-healthcare), [P52](#insurrection-act), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P65](#cooperative-mining), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P74](#military-workforce), [P75](#peacekeeping), [P79](#marine-life-and-aquaculture), [P112](#lending-protection).
 
 ### Department of Education
 
 |Leads|Through|
 |---|---|
-|[P57](#p57) · Adopt High-Performing Education Systems Model|Secretary of Education|
-|[P58](#p58) · Federal Teacher Minimum Salary & Protection Act|Secretary of Education †|
-|[P60](#p60) · Education Functions Restoration & Oversight Act|Secretary of Education|
+|[P58](#high-performing-schools) · Adopt High-Performing Education Systems Model|Secretary of Education|
+|[P59](#teacher-pay) · Teacher Minimum Salary Grants & Protection Act|Secretary of Education †|
+|[P61](#education-functions) · Education Functions Restoration & Oversight Act|Secretary of Education|
 
-**Also has a part in:** [P13](#p13), [P54](#p54), [P59](#p59).
+**Also has a part in:** [P13](#apprenticeships), [P55](#job-training-and-adult-education), [P60](#education-network-security).
 
 ### Tribal governments
 
 |Leads|Through|
 |---|---|
-|[P111](#p111) · IHS Mandatory Funding & Trust Fund Act|Tribal governments|
-|[P112](#p112) · Truth and Healing Commission on Indian Boarding School Policies|Tribal governments|
-|[P113](#p113) · MMIW Jurisdictional Restoration & Cold Case Office|Tribal governments|
+|[P113](#indian-health-service) · IHS Mandatory Funding & Trust Fund Act|Tribal governments|
+|[P114](#indian-boarding-schools) · Truth and Healing Commission on Indian Boarding School Policies|Tribal governments|
+|[P115](#mmiw-cold-cases) · MMIW Jurisdictional Restoration & Cold Case Office|Tribal governments|
 
-**Also has a part in:** [P14](#p14), [P19](#p19), [P68](#p68), [P117](#p117).
+**Also has a part in:** [P16](#public-health-infrastructure), [P21](#universal-healthcare), [P68](#high-speed-rail), [P107](#affordable-housing-construction).
 
 ### Department of Energy
 
 |Leads|Through|
 |---|---|
-|[P61](#p61) · Clean Firm Power, Grid & Energy Investment|Secretary of Energy|
-|[P64](#p64) · Strategic Domestic Technology Investment|Secretary of Energy|
-|[P85](#p85) · Data Center Water & Energy Transparency Standard|Administrator of the Energy Information Administration|
+|[P62](#clean-power-and-grid) · Clean Firm Power, Grid & Energy Investment|Secretary of Energy|
+|[P64](#strategic-technology) · Strategic Domestic Technology Investment|Secretary of Energy|
+|[P85](#data-centers) · Data Center Water & Energy Transparency Standard|Administrator of the Energy Information Administration|
 
-**Also has a part in:** [P10](#p10), [P68](#p68), [P79](#p79).
+**Also has a part in:** [P10](#innovation-incentives), [P68](#high-speed-rail), [P80](#farm-electrification).
 
 ### Environmental Protection Agency
 
 |Leads|Through|
 |---|---|
-|[P3](#p3) · Tighten Waste Export Controls|Administrator of the Environmental Protection Agency|
-|[P86](#p86) · Water Utility Anti-Monopoly & Ratepayer Protection Act|Administrator of the Environmental Protection Agency †|
-|[P87](#p87) · Water Infrastructure Modernization Fund|Administrator of the Environmental Protection Agency †|
+|[P3](#hazardous-waste-exports) · Tighten Hazardous-Waste Export Controls|Administrator of the Environmental Protection Agency|
+|[P86](#water-utilities) · Water Utility Anti-Monopoly & Ratepayer Protection Act|Administrator of the Environmental Protection Agency †|
+|[P87](#water-infrastructure) · Water Infrastructure Modernization|Administrator of the Environmental Protection Agency †|
 
-**Also has a part in:** [P62](#p62).
+**Also has a part in:** [P63](#federal-inspectors), [P79](#marine-life-and-aquaculture).
 
 ### Federal courts
 
 |Leads|Through|
 |---|---|
-|[P43](#p43) · Age & Term Limits for Officials|Judges of the courts of appeals and district courts †|
-|[P107](#p107) · Court Access Restoration Act|The courts, Federal and State †|
+|[P44](#term-limits-for-judges) · Term Limits for Federal Judges; Age Limits as a Goal|Judges of the courts of appeals and district courts †|
+|[P109](#court-access) · Court Access Restoration Act|The courts, Federal and State †|
 
-**Also has a part in:** [P2](#p2), [P19](#p19), [P25](#p25), [P33](#p33), [P36](#p36), [P42](#p42), [P48](#p48), [P49](#p49), [P51](#p51), [P52](#p52), [P55](#p55), [P92](#p92), [P96](#p96), [P99](#p99).
+**Also has a part in:** [P2](#antitrust-enforcement), [P21](#universal-healthcare), [P26](#gerrymandering), [P34](#national-popular-vote), [P37](#data-rights), [P43](#advertising-laws), [P49](#emergency-powers), [P50](#inspectors-general), [P52](#insurrection-act), [P53](#judicial-nominations-and-ethics), [P56](#protecting-minors-online), [P92](#workplace-representation), [P97](#fresh-start-and-reentry), [P100](#pretrial-release).
 
 ### Department of Agriculture
 
 |Leads|Through|
 |---|---|
-|[P77](#p77) · Domestic Food Security Reserve|Secretary of Agriculture|
-|[P79](#p79) · Subsidize Agricultural Electrification|Secretary of Agriculture|
+|[P78](#food-reserve) · Domestic Food Security Reserve|Secretary of Agriculture|
+|[P80](#farm-electrification) · Subsidize Agricultural Electrification|Secretary of Agriculture|
 
-**Also has a part in:** [P76](#p76), [P80](#p80), [P81](#p81).
+**Also has a part in:** [P77](#farm-water-and-foreign-land), [P81](#farm-labor), [P82](#agricultural-antitrust).
 
 ### Senate
 
 |Leads|Through|
 |---|---|
-|[P27](#p27) · Shutdown Accountability for Congress|Senate|
-|[P32](#p32) · Senate Deliberation & Accountability Standard|Senate|
+|[P28](#shutdown-accountability) · Shutdown Accountability for Congress|Senate|
+|[P33](#senate-deliberation) · Senate Deliberation & Accountability Standard|Senate|
 
-**Also has a part in:** [P47](#p47), [P91](#p91).
+**Also has a part in:** [P48](#supreme-court-reform), [P91](#nuclear-risk-reduction).
 
 ### Social Security Administration
 
 |Leads|Through|
 |---|---|
-|[P21](#p21) · Social Security Modernization|Commissioner of Social Security (Social Security Administration) †|
-|[P93](#p93) · National Paid Family & Medical Leave Standard|Social Security Administration|
+|[P22](#social-security) · Social Security Modernization|Commissioner of Social Security (Social Security Administration) †|
+|[P93](#paid-family-leave) · National Paid Family & Medical Leave Standard|Social Security Administration|
 
 ### United States Postal Service
 
@@ -419,31 +416,31 @@ Headed by the Postmaster General.
 
 |Leads|Through|
 |---|---|
-|[P67](#p67) · Electrify & Modernize USPS|Postmaster General|
-|[P108](#p108) · Underbanked Access Pilot Program|Postmaster General|
+|[P67](#postal-service) · Electrify & Modernize USPS|Postmaster General|
+|[P110](#underbanked-access) · Underbanked Access Pilot Program|Postmaster General|
 
 ### Consumer Financial Protection Bureau
 
 |Leads|Through|
 |---|---|
-|[P109](#p109) · Medical Debt Fairness & Credit Accuracy Act|Consumer Financial Protection Bureau †|
-|[P110](#p110) · Servicemember-Standard Lending Protection Act|Consumer Financial Protection Bureau † and ‡|
+|[P111](#medical-debt) · Medical Debt Fairness & Credit Accuracy Act|Consumer Financial Protection Bureau †|
+|[P112](#lending-protection) · Servicemember-Standard Lending Protection Act|Consumer Financial Protection Bureau † and ‡|
 
 ### Congress
 
 |Leads|Through|
 |---|---|
-|[P33](#p33) · National Popular Vote Compact — Federal Backstop|Congress|
+|[P34](#national-popular-vote) · National Popular Vote Compact — Federal Backstop|Congress|
 
-**Also has a part in:** [P4](#p4), [P5](#p5), [P6](#p6), [P7](#p7), [P18](#p18), [P19](#p19), [P20](#p20), [P25](#p25), [P26](#p26), [P27](#p27), [P29](#p29), [P30](#p30), [P34](#p34), [P40](#p40), [P45](#p45), [P46](#p46), [P48](#p48), [P51](#p51), [P54](#p54), [P56](#p56), [P60](#p60), [P68](#p68), [P69](#p69), [P70](#p70), [P71](#p71), [P72](#p72), [P75](#p75), [P77](#p77), [P84](#p84), [P89](#p89), [P90](#p90), [P91](#p91), [P93](#p93), [P114](#p114), [P116](#p116).
+**Also has a part in:** [P4](#wealth-loopholes), [P5](#billionaire-tax-and-digital-levy), [P6](#ai-wealth-fund), [P7](#wage-and-benefit-indexing), [P14](#general-revenue), [P20](#drug-rescheduling), [P21](#universal-healthcare), [P26](#gerrymandering), [P27](#voting-holiday), [P28](#shutdown-accountability), [P30](#foreign-interference), [P31](#firearm-standards), [P35](#small-donors), [P41](#detention-oversight), [P46](#patent-law), [P47](#citizens-united), [P49](#emergency-powers), [P52](#insurrection-act), [P55](#job-training-and-adult-education), [P57](#employer-training), [P61](#education-functions), [P68](#high-speed-rail), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P72](#pentagon-audit), [P75](#peacekeeping), [P78](#food-reserve), [P84](#fda-and-food-safety), [P89](#diplomacy-and-investment), [P90](#immigration), [P91](#nuclear-risk-reduction), [P93](#paid-family-leave), [P96](#eitc-without-children).
 
 ### State governments
 
 |Leads|Through|
 |---|---|
-|[P35](#p35) · Voter Roll Accuracy & Registration Modernization Act|State governments (their election officials)|
+|[P36](#voter-rolls-and-registration) · Voter Roll Accuracy & Registration Modernization Act|State governments (their election officials)|
 
-**Also has a part in:** [P8](#p8), [P14](#p14), [P15](#p15), [P17](#p17), [P18](#p18), [P19](#p19), [P22](#p22), [P23](#p23), [P24](#p24), [P25](#p25), [P28](#p28), [P30](#p30), [P31](#p31), [P33](#p33), [P41](#p41), [P46](#p46), [P51](#p51), [P54](#p54), [P57](#p57), [P58](#p58), [P68](#p68), [P86](#p86), [P87](#p87), [P88](#p88), [P93](#p93), [P96](#p96), [P97](#p97), [P98](#p98), [P99](#p99), [P100](#p100), [P117](#p117).
+**Also has a part in:** [P8](#automatic-stabilizers), [P16](#public-health-infrastructure), [P17](#childcare), [P19](#private-prisons), [P20](#drug-rescheduling), [P21](#universal-healthcare), [P23](#emerging-reproductive-technology), [P24](#rural-health), [P25](#ground-ambulance-billing), [P26](#gerrymandering), [P29](#local-news), [P31](#firearm-standards), [P32](#voter-choice), [P34](#national-popular-vote), [P42](#residential-ownership), [P47](#citizens-united), [P52](#insurrection-act), [P55](#job-training-and-adult-education), [P58](#high-performing-schools), [P59](#teacher-pay), [P68](#high-speed-rail), [P86](#water-utilities), [P87](#water-infrastructure), [P88](#state-disaster-accounts), [P93](#paid-family-leave), [P97](#fresh-start-and-reentry), [P98](#first-step-act), [P99](#recidivism-and-corrections), [P100](#pretrial-release), [P101](#officer-standards), [P107](#affordable-housing-construction).
 
 ### Government Accountability Office
 
@@ -451,81 +448,81 @@ Headed by the Comptroller General.
 
 |Leads|Through|
 |---|---|
-|[P48](#p48) · Emergency Powers, Power of the Purse & Rescission Reform Act|Comptroller General (Government Accountability Office) †|
+|[P49](#emergency-powers) · Emergency Powers, Power of the Purse & Rescission Reform Act|Comptroller General (Government Accountability Office) †|
 
-**Also has a part in:** [P6](#p6), [P19](#p19), [P30](#p30), [P36](#p36), [P41](#p41), [P42](#p42), [P55](#p55), [P60](#p60), [P76](#p76), [P85](#p85), [P101](#p101), [P102](#p102), [P103](#p103), [P104](#p104), [P105](#p105), [P117](#p117).
+**Also has a part in:** [P6](#ai-wealth-fund), [P21](#universal-healthcare), [P31](#firearm-standards), [P37](#data-rights), [P42](#residential-ownership), [P43](#advertising-laws), [P56](#protecting-minors-online), [P61](#education-functions), [P77](#farm-water-and-foreign-land), [P85](#data-centers), [P102](#baseline-zoning), [P103](#permitting-deadlines), [P104](#duplexes-and-triplexes), [P105](#infill-housing-review), [P106](#modular-and-manufactured-housing), [P107](#affordable-housing-construction).
 
 ### Office of Government Ethics
 
 |Leads|Through|
 |---|---|
-|[P38](#p38) · Higher Standards & Accountability for Officials|Office of Government Ethics|
+|[P39](#standards-for-officials) · Higher Standards & Accountability for Officials|Office of Government Ethics|
 
-**Also has a part in:** [P2](#p2), [P9](#p9), [P31](#p31), [P33](#p33), [P37](#p37), [P39](#p39), [P46](#p46), [P47](#p47), [P53](#p53), [P81](#p81), [P86](#p86), [P106](#p106), [P107](#p107), [P109](#p109), [P110](#p110).
+**Also has a part in:** [P2](#antitrust-enforcement), [P9](#cannabis-banking), [P32](#voter-choice), [P34](#national-popular-vote), [P38](#congressional-stock-trading), [P40](#presidential-finances), [P47](#citizens-united), [P48](#supreme-court-reform), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection).
 
 ### Committee on Ethics of the House of Representatives
 
 |Leads|Through|
 |---|---|
-|[P37](#p37) · Ban Congressional Insider Trading|Committee on Ethics of the House of Representatives|
+|[P38](#congressional-stock-trading) · Ban Stock Trading by Members of Congress|Committee on Ethics of the House of Representatives|
 
-**Also has a part in:** [P2](#p2), [P9](#p9), [P38](#p38), [P39](#p39), [P53](#p53), [P81](#p81), [P86](#p86), [P106](#p106), [P107](#p107), [P109](#p109), [P110](#p110).
+**Also has a part in:** [P2](#antitrust-enforcement), [P9](#cannabis-banking), [P39](#standards-for-officials), [P40](#presidential-finances), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection).
 
 ### Select Committee on Ethics of the Senate
 
 |Leads|Through|
 |---|---|
-|[P37](#p37) · Ban Congressional Insider Trading|Select Committee on Ethics of the Senate|
+|[P38](#congressional-stock-trading) · Ban Stock Trading by Members of Congress|Select Committee on Ethics of the Senate|
 
-**Also has a part in:** [P2](#p2), [P9](#p9), [P38](#p38), [P39](#p39), [P53](#p53), [P81](#p81), [P86](#p86), [P106](#p106), [P107](#p107), [P109](#p109), [P110](#p110).
+**Also has a part in:** [P2](#antitrust-enforcement), [P9](#cannabis-banking), [P39](#standards-for-officials), [P40](#presidential-finances), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection).
 
 ### Election Assistance Commission
 
 |Leads|Through|
 |---|---|
-|[P25](#p25) · Address Gerrymandering|Election Assistance Commission|
+|[P26](#gerrymandering) · Address Gerrymandering|Election Assistance Commission|
 
-**Also has a part in:** [P31](#p31), [P33](#p33), [P35](#p35), [P46](#p46), [P47](#p47).
+**Also has a part in:** [P32](#voter-choice), [P34](#national-popular-vote), [P36](#voter-rolls-and-registration), [P47](#citizens-united), [P48](#supreme-court-reform).
 
 ### Federal Election Commission
 
 |Leads|Through|
 |---|---|
-|[P34](#p34) · Small-Donor Empowerment & Anti-Corruption Act|Federal Election Commission|
+|[P35](#small-donors) · Small-Donor Empowerment & Anti-Corruption Act|Federal Election Commission|
 
-**Also has a part in:** [P25](#p25), [P31](#p31), [P33](#p33), [P46](#p46), [P47](#p47).
+**Also has a part in:** [P26](#gerrymandering), [P32](#voter-choice), [P34](#national-popular-vote), [P47](#citizens-united), [P48](#supreme-court-reform).
 
 ### Office of Management and Budget
 
 |Leads|Through|
 |---|---|
-|[P70](#p70) · Expand NASA & Space Force|Director of the Office of Management and Budget †|
+|[P70](#nasa-and-space-defense) · Long-Term Plan for NASA & Space Defense|Director of the Office of Management and Budget †|
 
-**Also has a part in:** [P7](#p7), [P48](#p48), [P62](#p62), [P75](#p75), [P114](#p114).
+**Also has a part in:** [P7](#wage-and-benefit-indexing), [P14](#general-revenue), [P49](#emergency-powers), [P63](#federal-inspectors), [P75](#peacekeeping).
 
 ### Department of the Interior
 
 |Leads|Through|
 |---|---|
-|[P76](#p76) · Water Rights & Foreign Ownership Ban|Secretary of the Interior †|
+|[P77](#farm-water-and-foreign-land) · Farm Water Registry & Foreign Adversary Land Ban|Secretary of the Interior †|
 
-**Also has a part in:** [P85](#p85), [P117](#p117).
+**Also has a part in:** [P85](#data-centers), [P107](#affordable-housing-construction).
 
 ### Federal Communications Commission
 
 |Leads|Through|
 |---|---|
-|[P59](#p59) · Modernized CIPA & Education Network Security Act|Federal Communications Commission|
+|[P60](#education-network-security) · Modernized CIPA & Education Network Security Act|Federal Communications Commission|
 
-**Also has a part in:** [P28](#p28), [P106](#p106).
+**Also has a part in:** [P29](#local-news), [P108](#all-in-pricing).
 
 ### Office of Personnel Management
 
 |Leads|Through|
 |---|---|
-|[P26](#p26) · National Voting Holiday|Office of Personnel Management|
+|[P27](#voting-holiday) · National Voting Holiday|Office of Personnel Management|
 
-**Also has a part in:** [P19](#p19), [P62](#p62).
+**Also has a part in:** [P21](#universal-healthcare), [P63](#federal-inspectors).
 
 ### The Federal banking agencies
 
@@ -533,35 +530,35 @@ These are the Office of the Comptroller of the Currency, the Federal Reserve Boa
 
 |Leads|Through|
 |---|---|
-|[P9](#p9) · SAFE Banking Act Adoption|The Federal banking agencies †|
+|[P9](#cannabis-banking) · SAFE Banking Act Adoption|The Federal banking agencies †|
 
-**Also has a part in:** [P106](#p106), [P110](#p110).
+**Also has a part in:** [P108](#all-in-pricing), [P112](#lending-protection).
 
 ### Heads of Federal agencies and independent regulatory commissions
 
 |Leads|Through|
 |---|---|
-|[P62](#p62) · Restore & Expand Federal Inspectors|Heads of the covered agencies: the six that the IIC Act names (Sec. 401) and any the Office of Management and Budget adds|
+|[P63](#federal-inspectors) · Restore & Expand Federal Inspectors|Heads of the covered agencies: the six that the IIC Act names (Sec. 401) and any the Office of Management and Budget adds|
 
-**Also has a part in:** [P38](#p38).
+**Also has a part in:** [P39](#standards-for-officials).
 
 ### Council of the Inspectors General on Integrity and Efficiency
 
 |Leads|Through|
 |---|---|
-|[P49](#p49) · Inspector General Independence & Whistleblower Protection Act|Council of the Inspectors General on Integrity and Efficiency †|
+|[P50](#inspectors-general) · Inspector General Independence & Whistleblower Protection Act|Council of the Inspectors General on Integrity and Efficiency †|
 
 ### Federal Mediation and Conciliation Service
 
 |Leads|Through|
 |---|---|
-|[P92](#p92) · Workplace Representation Fairness Act|Federal Mediation and Conciliation Service|
+|[P92](#workplace-representation) · Workplace Representation Fairness Act|Federal Mediation and Conciliation Service|
 
 ### House of Representatives
 
 |Leads|Through|
 |---|---|
-|[P27](#p27) · Shutdown Accountability for Congress|House of Representatives|
+|[P28](#shutdown-accountability) · Shutdown Accountability for Congress|House of Representatives|
 
 ### Judicial nominating commissions (new)
 
@@ -569,63 +566,63 @@ New bodies, created by ACFM Act Part B, Sec. 702.
 
 |Leads|Through|
 |---|---|
-|[P52](#p52) · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act|Merit-based nominating commissions, one in each judicial circuit|
+|[P53](#judicial-nominations-and-ethics) · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act|Merit-based nominating commissions, one in each judicial circuit|
 
 ### No office named
 
 |Leads|Through|
 |---|---|
-|[P44](#p44) · AI Safety & Rights Framework|People, not AI: the agenda reserves the writing of this bill for human policymakers|
+|[P45](#ai-safety-and-rights) · AI Safety & Rights Framework|People, not AI: the agenda reserves the writing of this bill for human policymakers|
 
 ### Truth and Healing Commission on Indian Boarding School Policies (new)
 
 |Leads|Through|
 |---|---|
-|[P112](#p112) · Truth and Healing Commission on Indian Boarding School Policies|Truth and Healing Commission on Indian Boarding School Policies|
+|[P114](#indian-boarding-schools) · Truth and Healing Commission on Indian Boarding School Policies|Truth and Healing Commission on Indian Boarding School Policies|
 
 ### Other Federal offices, and new bodies, that lead no proposal
 
 |Office|Has a part in|
 |---|---|
-|Congressional Budget Office|[P1](#p1), [P4](#p4), [P5](#p5), [P15](#p15), [P16](#p16), [P19](#p19), [P21](#p21), [P54](#p54), [P56](#p56), [P74](#p74), [P114](#p114), [P116](#p116)|
-|Independent Oversight Board (new)|[P1](#p1), [P13](#p13), [P15](#p15), [P19](#p19), [P23](#p23), [P24](#p24), [P28](#p28), [P58](#p58), [P115](#p115)|
-|Joint Committee on Taxation|[P1](#p1), [P5](#p5), [P11](#p11), [P114](#p114), [P115](#p115), [P116](#p116)|
-|Senate Committee on Finance|[P1](#p1), [P5](#p5), [P15](#p15)|
-|Senate Parliamentarian|[P24](#p24), [P32](#p32), [P61](#p61)|
-|Supreme Court of the United States|[P46](#p46), [P47](#p47), [P52](#p52)|
-|Tribal Advisory Council on Trust Responsibility (new)|[P111](#p111), [P112](#p112), [P113](#p113)|
-|Committees on the Judiciary of the House and the Senate|[P30](#p30), [P50](#p50)|
-|House Committee on Ways and Means|[P1](#p1), [P15](#p15)|
-|House and Senate Committees on Appropriations|[P14](#p14), [P48](#p48)|
-|Offices that keep financial disclosure reports|[P37](#p37), [P38](#p38)|
-|Securities and Exchange Commission|[P6](#p6), [P62](#p62)|
-|U.S. International Development Finance Corporation|[P65](#p65), [P89](#p89)|
-|Agencies that run Federal means-tested programs|[P7](#p7)|
-|Board of Directors of the American Public Innovation Fund (new)|[P6](#p6)|
-|Board of the Indian Health Facilities and Workforce Trust Fund (new)|[P111](#p111)|
-|Commodity Futures Trading Commission|[P62](#p62)|
-|Counsel to the President|[P50](#p50)|
-|Department of Veterans Affairs|[P19](#p19)|
-|Every Federal agency|[P48](#p48)|
-|Federal Deposit Insurance Corporation|[P108](#p108)|
-|Federal Energy Regulatory Commission|[P61](#p61)|
-|First-contract arbitration panels (new)|[P92](#p92)|
-|Independent Calibration Panel (new)|[P6](#p6)|
-|Inspector General of the American Public Innovation Fund (new)|[P6](#p6)|
-|Inspectors General of Federal agencies|[P49](#p49)|
-|Medicare Payment Advisory Commission|[P19](#p19)|
-|Millennium Challenge Corporation|[P89](#p89)|
-|National Aeronautics and Space Administration|[P70](#p70)|
-|National Labor Relations Board|[P92](#p92)|
-|National Science Foundation|[P6](#p6)|
-|National Security Advisor|[P69](#p69)|
-|Nuclear Regulatory Commission|[P61](#p61)|
-|Physician to the President|[P39](#p39)|
-|Postal Regulatory Commission|[P67](#p67)|
-|Senate Committee on Health, Education, Labor, and Pensions; House Committee on Energy and Commerce|[P14](#p14)|
-|Social Security Board of Trustees|[P21](#p21)|
-|The Vice President|[P39](#p39)|
-|Wage Advisory Commission (new)|[P7](#p7)|
+|Congressional Budget Office|[P1](#irs-direct-file), [P4](#wealth-loopholes), [P5](#billionaire-tax-and-digital-levy), [P14](#general-revenue), [P17](#childcare), [P18](#childrens-investment-accounts), [P21](#universal-healthcare), [P22](#social-security), [P55](#job-training-and-adult-education), [P57](#employer-training), [P74](#military-workforce), [P96](#eitc-without-children)|
+|Independent Oversight Board (new)|[P1](#irs-direct-file), [P13](#apprenticeships), [P15](#corporate-tax-rate), [P17](#childcare), [P21](#universal-healthcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay)|
+|Joint Committee on Taxation|[P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P11](#debt-equity-tax-parity), [P14](#general-revenue), [P15](#corporate-tax-rate), [P96](#eitc-without-children)|
+|Senate Committee on Finance|[P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P17](#childcare)|
+|Senate Parliamentarian|[P25](#ground-ambulance-billing), [P33](#senate-deliberation), [P62](#clean-power-and-grid)|
+|Supreme Court of the United States|[P47](#citizens-united), [P48](#supreme-court-reform), [P53](#judicial-nominations-and-ethics)|
+|Tribal Advisory Council on Trust Responsibility (new)|[P113](#indian-health-service), [P114](#indian-boarding-schools), [P115](#mmiw-cold-cases)|
+|Committees on the Judiciary of the House and the Senate|[P31](#firearm-standards), [P51](#prosecutorial-integrity)|
+|House Committee on Ways and Means|[P1](#irs-direct-file), [P17](#childcare)|
+|House and Senate Committees on Appropriations|[P16](#public-health-infrastructure), [P49](#emergency-powers)|
+|Offices that keep financial disclosure reports|[P38](#congressional-stock-trading), [P39](#standards-for-officials)|
+|Securities and Exchange Commission|[P6](#ai-wealth-fund), [P63](#federal-inspectors)|
+|U.S. International Development Finance Corporation|[P65](#cooperative-mining), [P89](#diplomacy-and-investment)|
+|Agencies that run Federal means-tested programs|[P7](#wage-and-benefit-indexing)|
+|Board of Directors of the American Public Innovation Fund (new)|[P6](#ai-wealth-fund)|
+|Board of the Indian Health Facilities and Workforce Trust Fund (new)|[P113](#indian-health-service)|
+|Commodity Futures Trading Commission|[P63](#federal-inspectors)|
+|Counsel to the President|[P51](#prosecutorial-integrity)|
+|Department of Veterans Affairs|[P21](#universal-healthcare)|
+|Every Federal agency|[P49](#emergency-powers)|
+|Federal Deposit Insurance Corporation|[P110](#underbanked-access)|
+|Federal Energy Regulatory Commission|[P62](#clean-power-and-grid)|
+|First-contract arbitration panels (new)|[P92](#workplace-representation)|
+|Independent Calibration Panel (new)|[P6](#ai-wealth-fund)|
+|Inspector General of the American Public Innovation Fund (new)|[P6](#ai-wealth-fund)|
+|Inspectors General of Federal agencies|[P50](#inspectors-general)|
+|Medicare Payment Advisory Commission|[P21](#universal-healthcare)|
+|Millennium Challenge Corporation|[P89](#diplomacy-and-investment)|
+|National Aeronautics and Space Administration|[P70](#nasa-and-space-defense)|
+|National Labor Relations Board|[P92](#workplace-representation)|
+|National Science Foundation|[P6](#ai-wealth-fund)|
+|National Security Advisor|[P69](#cyber-defense)|
+|Nuclear Regulatory Commission|[P62](#clean-power-and-grid)|
+|Physician to the President|[P40](#presidential-finances)|
+|Postal Regulatory Commission|[P67](#postal-service)|
+|Senate Committee on Health, Education, Labor, and Pensions; House Committee on Energy and Commerce|[P16](#public-health-infrastructure)|
+|Social Security Board of Trustees|[P22](#social-security)|
+|The Vice President|[P40](#presidential-finances)|
+|Wage Advisory Commission (new)|[P7](#wage-and-benefit-indexing)|
 |Senate Committee on the Budget|The Phase I reconciliation bill ([section 1](#1--the-first-180-days))|
 |Office of Legislative Counsel|The Phase I reconciliation bill ([section 1](#1--the-first-180-days))|
 
@@ -635,26 +632,26 @@ New bodies, created by ACFM Act Part B, Sec. 702.
 
 |Who|Has a part in|
 |---|---|
-|State attorneys general|[P19](#p19), [P36](#p36), [P41](#p41), [P42](#p42), [P53](#p53), [P55](#p55), [P95](#p95), [P109](#p109), [P110](#p110)|
-|Employers|[P19](#p19), [P56](#p56), [P92](#p92), [P93](#p93), [P94](#p94), [P95](#p95)|
-|Local governments|[P14](#p14), [P86](#p86), [P101](#p101), [P102](#p102), [P103](#p103), [P117](#p117)|
-|Companies the DRDO Act covers|[P36](#p36), [P42](#p42), [P55](#p55)|
-|Online platforms|[P5](#p5), [P29](#p29)|
-|Consumers|[P110](#p110)|
-|Employers and businesses that use pre-dispute arbitration agreements|[P107](#p107)|
-|Health care providers and suppliers that take Medicare|[P19](#p19)|
-|Housing developers, nonprofit and for-profit|[P117](#p117)|
-|Law enforcement agencies that receive community-policing grants|[P100](#p100)|
-|Licensed legislative counsel|[P44](#p44)|
-|Local utilities|[P102](#p102)|
-|Manufacturers of digital electronics, farm equipment and medical devices|[P53](#p53)|
-|National Tribal Budget Formulation Workgroup|[P111](#p111)|
-|Operators of large data centers|[P85](#p85)|
-|Private health insurers|[P19](#p19)|
-|Schools and libraries that receive universal service support|[P59](#p59)|
-|State workforce development boards|[P54](#p54)|
-|Territorial governments|[P14](#p14)|
-|Trustees of children's investment accounts|[P16](#p16)|
+|State attorneys general|[P21](#universal-healthcare), [P37](#data-rights), [P42](#residential-ownership), [P43](#advertising-laws), [P54](#right-to-repair), [P56](#protecting-minors-online), [P95](#worker-mobility), [P111](#medical-debt), [P112](#lending-protection)|
+|Employers|[P21](#universal-healthcare), [P57](#employer-training), [P92](#workplace-representation), [P93](#paid-family-leave), [P94](#paid-sick-leave), [P95](#worker-mobility)|
+|Local governments|[P16](#public-health-infrastructure), [P86](#water-utilities), [P102](#baseline-zoning), [P103](#permitting-deadlines), [P104](#duplexes-and-triplexes), [P107](#affordable-housing-construction)|
+|Companies the DRDO Act covers|[P37](#data-rights), [P43](#advertising-laws), [P56](#protecting-minors-online)|
+|Online platforms|[P5](#billionaire-tax-and-digital-levy), [P30](#foreign-interference)|
+|Consumers|[P112](#lending-protection)|
+|Employers and businesses that use pre-dispute arbitration agreements|[P109](#court-access)|
+|Health care providers and suppliers that take Medicare|[P21](#universal-healthcare)|
+|Housing developers, nonprofit and for-profit|[P107](#affordable-housing-construction)|
+|Law enforcement agencies that receive community-policing grants|[P101](#officer-standards)|
+|Licensed legislative counsel|[P45](#ai-safety-and-rights)|
+|Local utilities|[P103](#permitting-deadlines)|
+|Manufacturers of digital electronics, farm equipment and medical devices|[P54](#right-to-repair)|
+|National Tribal Budget Formulation Workgroup|[P113](#indian-health-service)|
+|Operators of large data centers|[P85](#data-centers)|
+|Private health insurers|[P21](#universal-healthcare)|
+|Schools and libraries that receive universal service support|[P60](#education-network-security)|
+|State workforce development boards|[P55](#job-training-and-adult-education)|
+|Territorial governments|[P16](#public-health-infrastructure)|
+|Trustees of children's investment accounts|[P18](#childrens-investment-accounts)|
 
 ## 3 · Each proposal
 
@@ -664,34 +661,34 @@ The kinds of State role are these. **Federal only:** no State has to act. **Cond
 
 ### Economy & Tax Reform
 
-#### <a id="p1"></a>P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns
+#### <a id="irs-direct-file"></a>P1 · IRS Reform, Statutory Direct File & Pre-Filled Returns
 
-*Pre-calculate citizen tax liability; end the need to pay a private company to meet a basic filing obligation.*
+*Pre-fill simple tax returns from records the IRS already has; end the need to pay a private company to meet a basic filing obligation.*
 
 Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of the Treasury|Leads|Sets up the pre-filled return program and operates Direct File; sets up the oversight board; reports each year to the tax committees.|Secs. 101, 102, 702 and 703|
-|Internal Revenue Service|Takes part|Runs Direct File and the pre-filled returns; hires for and carries out the high-income enforcement the appropriation pays for, within the limit that protects taxpayers below $400,000.|Secs. 102 and 103|
+|Internal Revenue Service|Takes part|Runs Direct File and the pre-filled returns; hires for and carries out the enforcement the appropriation pays for, aimed at incomes over $400,000, complex partnerships and offshore accounts, without raising audit rates below $400,000 above their fiscal 2022 level.|Secs. 102 and 103; summary card|
 |Independent Oversight Board (a new body)|Oversees|Monitors pre-fill accuracy and taxpayer satisfaction and the enforcement limit of Sec. 103(c); reports each year to Congress.|Sec. 702|
 |House Committee on Ways and Means; Senate Committee on Finance|Oversees|Receive the Secretary's report within 90 days after each fiscal year: revenue recovered, compliance cost savings.|Sec. 703|
-|Congressional Budget Office|Estimates|Estimates the revenue the enforcement funding brings in, which the bill counts against the cost of Titles I and II.|Sec. 301; notes for counsel|
+|Congressional Budget Office|Estimates|Gives, beside its official estimate, a separate figure for the revenue the enforcement funding brings in, which the bill asks to count against the cost of Titles I and II.|Sec. 301; notes for counsel|
 |Department of Justice|Takes part|Drafts, with Treasury, the officer-liability rule that Sec. 104(b) reserves.|notes for counsel|
 |Joint Committee on Taxation|Estimates|Estimates, with Treasury, the penalty changes of Sec. 104(a).|notes for counsel|
 
-- **States:** Federal only. No State acts. Part IV's two-year target is free filing "in every state", so in practice the service must also work for filers who owe a State return; the text does not say how. † *(summary card; Part IV, "Free, pre-filled tax filing")*
+- **States:** Federal only. No State acts. Part IV's two-year target is Direct File open to every individual filer "in every state", so in practice the service must also work for filers who owe a State return; the text does not say how. † *(summary card; Part IV, "Free, pre-filled tax filing")*
 - **Tribal governments:** Not named in the text. † *(Title I)*
 - **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Fiscal year 2030: appropriations begin. 2030: the voluntary pre-filled pilot and enforcement hiring begin. The bill gives no date for Direct File itself to reopen. *(Part IV, "The Three Phases"; Secs. 103 and 701)*
-- **Done when:** Pre-filled returns are the default and enforcement is at full operation (2032); five years after the title takes effect, pre-filled returns are offered to at least half of individual filers and net enforcement revenue is at or above CBO's central estimate. † *(Sec. 701; Part IV, "Free, pre-filled tax filing"; Part IV, "Revenue first")*
+- **Done when:** Pre-filled returns are the default for every eligible filer, from taxable year 2032, and enforcement is at full operation (2032); five years after the title takes effect, net enforcement revenue is at or above CBO's central estimate. † *(Sec. 701; Part IV, "Free, pre-filled tax filing"; Part IV, "Enforcement revenue")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2030|Launch the voluntary pre-filled return pilot; begin enforcement hiring|Department of the Treasury; Internal Revenue Service|Sec. 701|
+|In 2030|Launch the voluntary pre-filled return pilot, for taxable year 2030; begin enforcement hiring|Department of the Treasury; Internal Revenue Service|Sec. 701|
 |On January 1, 2030|The penalty changes apply to taxable years beginning after December 31, 2029|Internal Revenue Service †|Sec. 104|
-|For taxable years beginning after December 31, 2031|Pre-filled returns become the default; for taxable years 2030 and 2031 they are voluntary|Department of the Treasury; Internal Revenue Service|Sec. 101|
+|For taxable years beginning after December 31, 2031|Pre-filled returns become the default for eligible filers, who may opt out; for taxable years 2030 and 2031 they are voluntary|Department of the Treasury; Internal Revenue Service|Sec. 101; summary card|
 |In 2032|Enforcement at full operation|Department of the Treasury; Internal Revenue Service|Sec. 701|
 |In 2034|The Secretary reports on options to widen pre-filled returns|Department of the Treasury|Sec. 701|
 |Every fiscal year, within 90 days after it ends|Annual report to the Committee on Ways and Means and the Committee on Finance|Department of the Treasury|Sec. 703|
@@ -702,8 +699,8 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I · Months 1–18
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Free, pre-filled tax filing|No federal free filing option (Direct File discontinued in 2025)|Free filing available in every state for simple returns|Pre-filled returns offered to at least half of individual filers|IRS Data Book|Part IV, "Free, pre-filled tax filing"|
-|Revenue first|Enforcement funding rescinded and IRS workforce reduced since 2025|Enforcement collections on pace with CBO's estimate|Net enforcement revenue at or above CBO's central estimate|Treasury; CBO|Part IV, "Revenue first"|
+|Free, pre-filled tax filing|No filing tool run by the IRS (Direct File was suspended in 2025); Free File, through private companies, took about 2.7 million returns that year|IRS Direct File open, free, to every individual filer in every state (Sec. 102)|Pre-filled returns the default for every eligible filer (Sec. 101)|IRS Data Book|Part IV, "Free, pre-filled tax filing"|
+|Enforcement revenue|Enforcement funding rescinded and IRS workforce reduced since 2025|Enforcement collections on pace with CBO's estimate|Net enforcement revenue at or above CBO's central estimate|Treasury; CBO|Part IV, "Enforcement revenue"|
 
 **The law**
 
@@ -711,15 +708,15 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I · Months 1–18
 |---|---|---|---|
 |26 U.S.C. 7530A|New section 7530A of the Internal Revenue Code: pre-filled returns.|adds it|Sec. 101|
 |26 U.S.C. 7530B|New section 7530B of the Internal Revenue Code: the Direct File program.|adds it|Sec. 102|
-|26 U.S.C. 6662(d)|The Internal Revenue Code: the substantial-understatement penalty, raised for high-income taxpayers with repeated violations.|amends it|Sec. 104|
+|26 U.S.C. 6662(a) and (d)|The Internal Revenue Code: the substantial-understatement penalty, raised for high-income taxpayers with repeated violations.|amends it|Sec. 104|
 |26 U.S.C. 6041; 26 U.S.C. 6051|The Internal Revenue Code: the information returns that fill in a return before the taxpayer sees it.|relies on it|Sec. 101|
 |31 U.S.C. 321; 26 U.S.C. 7801|The Treasury's existing authority, under title 31 and the Internal Revenue Code, to run Direct File if the Senate strikes the permanence terms.|relies on it|notes for counsel|
 |26 U.S.C. 6672|The Internal Revenue Code: the model for the officer-liability rule Sec. 104(b) reserves.|refers to it|notes for counsel|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p2"></a>P2 · Antitrust Enforcement & Corporate Accountability
+#### <a id="antitrust-enforcement"></a>P2 · Antitrust Enforcement & Corporate Accountability
 
-*Extend antitrust law to duopolies and captured markets; escalating criminal consequences for repeat violations.*
+*Extend antitrust law to duopolies and presume harm from mergers in highly concentrated markets; escalating criminal consequences for repeat violations.*
 
 Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Titles III and V · Months 6–18
 
@@ -756,10 +753,10 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Titles III and V · Mo
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |15 U.S.C. 18|The merger provision of the Clayton Act, for which the section sets a presumption. †|relies on it|Sec. 501|
-|15 U.S.C. 2|The monopolization provision of the Sherman Act. The section adds that a firm, or two together, holding more than a set share of a market violate it when they shut out rivals without a procompetitive justification. Market share alone is not a violation. †|amends it|Sec. 501; summary card|
+|15 U.S.C. 2|The monopolization provision of the Sherman Act, which carries criminal penalties. The section adds that a firm, or two together, holding more than a set share of a market violate it when they shut out rivals without a procompetitive justification; it does not say whether that is for civil cases only. Market share alone is not a violation. †|amends it|Sec. 501; summary card; notes for counsel|
 |ACFM Act Part A, title III|The bill's own graduated liability for executives, which applies to repeat violations of this title.|refers to it|Sec. 503|
 
-#### <a id="p3"></a>P3 · Tighten Waste Export Controls
+#### <a id="hazardous-waste-exports"></a>P3 · Tighten Hazardous-Waste Export Controls
 
 *Enforce and tighten the consent rule that already governs hazardous-waste exports, including hazardous plastic waste, and give domestic processing capacity priority in recycling grants.*
 
@@ -786,19 +783,19 @@ Phase I · Build · **Vehicle:** Executive (EPA rulemaking) · Month 1–6
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Hazardous waste shipped abroad each year, and whether the stronger rules on tracking and checking it are in force (E-10) ‡|Consent rule in force since 1986; exporters report to EPA each year, and their shipping papers have gone into its electronic system since December 2025; exports of non-hazardous plastic scrap are not covered|Tracking and verification rules proposed|Final rules in force; projects that add domestic processing given priority in any further recycling grants Congress funds|Exporters' yearly reports to EPA (42 U.S.C. 6938(g)) and EPA's electronic manifest system|Part V; E-10, Sec. 2|
+|Hazardous waste shipped abroad each year, and whether the stronger rules on tracking and checking it are in force (E-10) ‡|Consent rule in force since 1986; exporters report to EPA each year, and their shipping papers have gone into its electronic system since December 2025; the vast majority of plastic scrap is not regulated as hazardous, so it is not covered|Tracking and verification rules proposed|Final rules in force; projects that add domestic processing given priority in any further recycling grants Congress funds|Exporters' yearly reports to EPA (42 U.S.C. 6938(g)) and EPA's electronic manifest system|Part V; E-10, Sec. 2|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|42 U.S.C. 6938|The Resource Conservation and Recovery Act, the export section: no hazardous-waste export without the receiving country's consent. †|relies on it|E-10, Authority|
+|42 U.S.C. 6938|The Resource Conservation and Recovery Act, the export section: no hazardous-waste export without the receiving country's consent or an agreement with it. †|relies on it|E-10, Authority; Part V|
 |33 U.S.C. 4282|The grants section of the Save Our Seas 2.0 Act, whose grants to States support post-consumer materials management, including municipal recycling programs. ‡|relies on it|E-10, Authority|
 |Infrastructure Investment and Jobs Act|Named for the money it provided for the recycling grants. An appropriation is not a section of the Code, so no section is given. †|relies on it|E-10, Authority|
 
-#### <a id="p4"></a>P4 · Close Wealth Accumulation Loopholes
+#### <a id="wealth-loopholes"></a>P4 · Close Wealth Accumulation Loopholes
 
-*Eliminate offshore accounts, shell corporations, and investment-account loopholes that enable indefinite tax-deferred wealth accumulation; tax capital gains as ordinary income above $1 million of taxable income, gains at death above a $5 million exclusion, and gains on gifts once a person's lifetime gifts pass $1 million.*
+*Bring billionaires' offshore accounts and Americans' foreign shell companies into view, with penalties for hiding them on purpose, and close trust and valuation gaps that let wealth pass untaxed; tax capital gains as ordinary income above $1 million of taxable income, gains at death above a $5 million exclusion, and gains on gifts once a person's lifetime gifts pass $1 million.*
 
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, with the FSW Act (Year 3–6)
 
@@ -812,14 +809,14 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, 
 
 - **States:** Federal only. † *(Sec. 305)*
 - **Tribal governments:** The title changes Federal taxes; it names no tribal government and directs no grant. † *(Sec. 301)*
-- **Starts:** Secs. 305 through 309 apply after December 31, 2032 (tax year 2033), and Sec. 501 puts them and the wider offshore reporting in effect in the Act's Year 1 (2033). Secs. 301 to 304 state no date of their own. Part VI counts the revenue from fiscal year 2033. *(Part III; Secs. 305, 306, 309 and 501; Part VI, "P4 · Close wealth-accumulation loopholes")*
-- **Done when:** The wider offshore reporting and Secs. 305 to 309 are in effect (2033), long-held trust property reaches the first date on which its gain is taxed (December 31, 2033), and the Act's Year 5 review is done (2037). Part IV has no target for it. The title eliminates no account and no corporation; a bar on either is not yet drafted. † *(Secs. 306 and 501; Part V)*
+- **Starts:** Secs. 305 through 309 apply after December 31, 2032 (tax year 2033), and Sec. 501 puts them and the wider reporting of billionaires' foreign accounts in effect in the Act's Year 1 (2033). Secs. 301 to 304 state no date of their own, and the timeline gives none for the ownership reports of Sec. 301(b) or for Secs. 302 to 304. Part VI counts the revenue from fiscal year 2033. *(Part III; Secs. 305, 306, 309 and 501; Part VI, "P4 · Close wealth-accumulation loopholes"; notes for counsel; Part V)*
+- **Done when:** The wider reporting of billionaires' foreign accounts and Secs. 305 to 309 are in effect (2033), long-held property of trusts, partnerships and other noncorporate entities reaches the first date on which its gain is taxed (December 31, 2033), and the Act's Year 5 review is done (2037). Part IV has no target for it. The title eliminates no account and no corporation; a bar on either is not yet drafted. † *(Secs. 306 and 501; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2033|The wider offshore reporting and Secs. 305 through 309 are in effect|Department of the Treasury; Internal Revenue Service †|Sec. 501|
+|In 2033|The wider reporting of billionaires' foreign accounts and Secs. 305 through 309 are in effect|Department of the Treasury; Internal Revenue Service †|Sec. 501; Part V|
 |For taxable years beginning after December 31, 2032|Capital gains and dividends are taxed at ordinary rates above $1 million of taxable income|Department of the Treasury; Internal Revenue Service †|Sec. 305|
 |For gifts made, and decedents dying, after December 31, 2032|Transfers at death are treated as sales, with the first $5 million of gain left out, and so are gifts once a person's lifetime gifts pass $1 million; transfers to a spouse or a charity are not|Department of the Treasury; Internal Revenue Service|Sec. 306|
 |On December 31, 2033|First date on which gain is taxed on property that a trust, partnership or other noncorporate entity held on January 1, 1944, with no taxable event since|Department of the Treasury; Internal Revenue Service|Sec. 306|
@@ -839,7 +836,7 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |26 U.S.C. 1471|Chapter 4 of the tax code (the Foreign Account Tax Compliance Act), which opens at this section: its reporting thresholds are lowered for people whose net wealth is above $1 billion.|amends it|Secs. 201 and 301|
-|31 U.S.C. 5336|The beneficial-ownership reporting law, under whose "existing" authority the section sends disclosures on foreign entities to FinCEN.|relies on it|Sec. 301|
+|31 U.S.C. 5336|The beneficial-ownership reporting law, under whose "existing" authority the section sends disclosures on foreign entities to FinCEN. That law reaches a foreign company only if it is registered to do business in the United States; the note for counsel says to amend it or place the duty elsewhere.|relies on it|Sec. 301; notes for counsel|
 |31 U.S.C. 5314|The foreign bank account report, one of the regimes enforcement is coordinated with.|refers to it|Sec. 301|
 |26 U.S.C. 671|The Internal Revenue Code, the grantor trust rules (sections 671 through 679): a transfer to or from a grantor trust becomes a transfer for income and gift tax.|amends it|Sec. 302|
 |26 U.S.C. 2702|The Internal Revenue Code, grantor retained annuity trusts: a minimum term of 10 years and a minimum remainder value.|amends it|Sec. 302|
@@ -850,7 +847,7 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, 
 |26 U.S.C. 2503|The Internal Revenue Code, the annual gift exclusion: the present-interest test is replaced by a $50,000 yearly limit per donor on a new category of transfers.|amends it|Sec. 309|
 |26 U.S.C. 6166|The Internal Revenue Code: the existing extension of time to pay estate tax, which the note for counsel asks the new payment plan and deferral to be coordinated with.|refers to it|notes for counsel|
 
-#### <a id="p5"></a>P5 · Billionaire Income Tax & Digital Services Levy
+#### <a id="billionaire-tax-and-digital-levy"></a>P5 · Billionaire Income Tax & Digital Services Levy
 
 *Tax billionaires' investment gains as income each year, as wages already are, with a deferral charge and tax at death for assets without a market price; a targeted levy on large digital services platforms.*
 
@@ -863,15 +860,15 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title II (billionaire income 
 |Office of Legal Counsel, Department of Justice|Takes part|Coordinates with Treasury on the Act's constitutional defense; reviews the bill, title by title, before introduction.|Sec. 503; notes for counsel|
 |Senate Committee on Finance|Takes part|Its constitutional counsel joins the defense protocols; Treasury coordinates with the Committee on a legislative response to an adverse ruling.|Sec. 503|
 |Large digital platforms|Takes part|Pay the levy on digital services revenue from United States users, once above both thresholds.|Sec. 101|
-|Joint Committee on Taxation|Estimates|Scored the design Part VI's figures rest on; one of the offices that would settle the amounts and dates the bill leaves open.|Part VI, "P5 · Billionaire income tax"; notes for counsel|
+|Joint Committee on Taxation|Estimates|Gave a preliminary estimate for a similar Senate bill, which Part VI draws on; one of the offices that would settle the amounts and dates the bill leaves open.|Part VI, "P5 · Billionaire income tax"; notes for counsel|
 |Congressional Budget Office|Estimates|Reports in 2035 on revenue capture, compliance and the state of litigation.|Sec. 501|
 |Congress|Oversees|Receives Treasury's yearly report on the Act.|Sec. 502|
 
 - **States:** Federal only. † *(Sec. 201)*
 - **Tribal governments:** The title changes Federal taxes; it names no tribal government and directs no grant. † *(Sec. 101)*
-- **Starts:** Titles I and II state no effective date. Sec. 501 puts the levy in effect, and Treasury's rules for the fallback published, in the Act's Year 1 (2033), and the first Title II compliance cycle complete in Year 3 (2035). Part VI counts both taxes from fiscal year 2033. *(Part III; Sec. 501; Part VI, "P5 · Billionaire income tax"; summary card)*
+- **Starts:** Titles I and II state no effective date. Sec. 501 puts the levy in effect, and Treasury's rules for the fallback published, in the Act's Year 1 (2033). Of the income tax itself it says only that the first compliance cycle is complete in Year 3 (2035), so no section says when that tax starts. Part VI counts both taxes from fiscal year 2033. *(Part III; Sec. 501; Part VI, "P5 · Billionaire income tax"; summary card; notes for counsel)*
   - Waits on: The revenue counts toward programs only once enacted and in force, and the Treasury keeps a prepared fallback ready if a court narrows it. Certified by the Secretary of the Treasury. *(Part IV, "Wealth-tax revenue as a funding source"; Part IV, "Implementation Readiness", P5)*
-- **Done when:** The first compliance cycle of the income tax is complete, which Sec. 501 puts in the Act's Year 3 (2035), and the Year 5 review is done (2037). Part V expects five to eight years. Part IV has no target for it. † *(Sec. 501; Part V)*
+- **Done when:** The first compliance cycle of the income tax is complete, which Sec. 501 puts in the Act's Year 3 (2035), and the Year 5 review is done (2037). Part IV has no target for it. † *(Sec. 501; Part V)*
 
 **Dates**
 
@@ -897,16 +894,16 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title II (billionaire income 
 |26 U.S.C. 446|The Internal Revenue Code: the general rule for methods of accounting, which the section anchors the yearly inclusion to. The title amends no section of the tax code.|relies on it|Sec. 201|
 |26 U.S.C. 475|The Internal Revenue Code: mark-to-market for dealers in securities, one of three existing rules the section calls its parallels.|refers to it|Sec. 201|
 |26 U.S.C. 1256|The Internal Revenue Code: mark-to-market for regulated futures and like contracts.|refers to it|Sec. 201|
-|26 U.S.C. 1296|The Internal Revenue Code: the mark-to-market election for stock of passive foreign investment companies.|refers to it|Sec. 201|
+|26 U.S.C. 1296|The Internal Revenue Code: the mark-to-market election for marketable stock in passive foreign investment companies.|refers to it|Sec. 201|
 |26 U.S.C. 1291|The Internal Revenue Code: the interest charge on deferred tax from passive foreign investment companies, a parallel for the deferral charge.|refers to it|Sec. 202|
 |26 U.S.C. 453A|The Internal Revenue Code: the interest charge on installment sales, the second parallel for the deferral charge.|refers to it|Sec. 202|
 |26 U.S.C. 877A|The Internal Revenue Code: deemed sale on expatriation, the parallel for realization at death; expatriation is also a realization event for the deferral charge.|refers to it|Sec. 203|
 |U.S. Const., Amend. XVI|The income tax power the title rests on.|relies on it|Sec. 204|
 |U.S. Const., Art. I, §9, cl. 4|The rule that direct taxes be apportioned, which the title says it does not come under.|refers to it|Sec. 204|
 
-#### <a id="p6"></a>P6 · US Sovereign AI & Autonomous Systems Wealth Fund
+#### <a id="ai-wealth-fund"></a>P6 · US Sovereign AI & Autonomous Systems Wealth Fund
 
-*Federally managed wealth fund capitalized through AI/autonomous systems licensing, taxation, and equity stakes.*
+*A public fund built from fees for training AI on federal data, a levy on large AI companies, stakes that willing companies sell it, and start-up money from Congress; returns go to healthcare, Social Security and children's accounts.*
 
 Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · Year 6–12
 
@@ -914,13 +911,13 @@ Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · Year 6–12
 |---|---|---|---|
 |Secretary of the Treasury|Leads|Chairs the Board; carries out the Act on its schedule with Commerce, the Science Foundation and the Panel; appoints the Panel, in consultation with the Comptroller General; keeps the tax-based fallback ready and may elect it before any judgment.|Secs. 4, 8, 9 and 10|
 |Board of Directors of the American Public Innovation Fund (the Fund; a new body)|Takes part|Governs the Fund: sets the licensing fee schedule within the Panel's parameters, publishes the regulations for Secs. 4 to 7, reports to Congress and the public each year, and publishes the investment policy before it takes effect.|Secs. 4, 6, 10, 12 and 13|
-|Independent Calibration Panel (a new body)|Oversees|Sets, reviews and adjusts every numerical parameter the bill leaves open; nothing takes effect until it has issued findings; selects the independent valuation agent. It does not sunset.|Secs. 5 and 9|
-|Secretary of Commerce|Takes part|Sits on the Board and joins the schedule and the coordination among agencies.|Secs. 4 and 10|
+|Independent Calibration Panel (a new body)|Oversees|Sets, reviews and adjusts the numbers Sec. 9 reserves for it, among them the levy's rate and threshold and the shares of the returns, and for the licensing fees the limits within which the Board sets them; nothing else takes effect until it has issued findings; selects the independent valuation agent. It does not sunset.|Secs. 5, 6 and 9|
+|Secretary of Commerce|Takes part|Sits on the Board and joins the schedule and the coordination among agencies.|Secs. 4, 10 and 11|
 |Director of the National Science Foundation|Takes part|Sits on the Board and joins the schedule.|Secs. 4 and 10|
 |The President|Takes part|Appoints the other Board members and the Fund's Inspector General, with Senate confirmation; gives Congress written reasons 30 days before removing a member.|Sec. 4|
 |Federal Trade Commission|Takes part|Advises on what the Fund's stakes mean for market concentration.|Sec. 5|
-|Securities and Exchange Commission|Takes part|Reviews the equity structures (no-action review).|Sec. 11|
-|Internal Revenue Service|Takes part|Carries out the revenue levy and the tax-based fallback.|Sec. 11|
+|Securities and Exchange Commission|Takes part|Joins the coordination among agencies, which is to give particular attention to its no-action review of the equity structures.|Sec. 11|
+|Internal Revenue Service|Takes part|Carries out the revenue levy and the tax-based fallback; the Act states no way to collect the levy, and no penalty.|Sec. 11; notes for counsel|
 |Office of Legal Counsel, Department of Justice|Takes part|Joins the coordination among agencies.|Sec. 11|
 |Inspector General of the Fund (a new office)|Oversees|Audits each year that taking part, or not, brings no advantage in regulation, enforcement or procurement.|Secs. 4 and 5|
 |Comptroller General (Government Accountability Office)|Oversees|Audits the Fund each year and reports to Congress and the public; is consulted on the Panel's members.|Secs. 9 and 13|
@@ -928,7 +925,7 @@ Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · Year 6–12
 
 - **States:** Federal only. † *(Sec. 4)*
 - **Tribal governments:** The Act names no tribal government and directs no grant; its distributions go to the Federal Healthcare Fund, the Social Security trust funds and children's accounts. † *(Secs. 4 and 7)*
-- **Starts:** No date. The text does not say which Congress would take it up, and its schedule runs in four intervals from enactment, each a number of months left open: the Panel is convened, issues findings, the Board publishes regulations, and the co-investment program opens. Nothing takes effect before the Panel's findings. The bill's summary card gives Year 6–12. *(Part III; summary card; Sec. 10)*
+- **Starts:** No date. The bill's own disclosure requires an adversarial review before the bill is introduced, which no one is named to arrange. The text does not say which Congress would take it up, and its schedule runs in four intervals from enactment, each a number of months left open: the Panel is convened, issues findings, the Board publishes regulations, and the co-investment program opens. Nothing else takes effect before the Panel's findings. The bill's summary card gives Year 6–12. *(Part III; summary card; Sec. 10; notes for counsel)*
   - Waits on: Rates and thresholds are set by an Independent Calibration Panel with limits on industry ties, and distributions come only from realized returns. Certified by the Panel. *(Part IV, "AIPE Fund distributions"; Part IV, "Implementation Readiness", P6; Sec. 9)*
 - **Done when:** No date is set. The Panel has issued its findings, the Board's regulations are published, the co-investment program is open and the Fund is distributing returns each year. Every interval is left open, and Part IV has no target for it. † *(Secs. 7 and 10)*
 
@@ -965,9 +962,9 @@ Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · Year 6–12
 |Administrative Procedure Act|The rulemaking law the fee schedules are issued under; the bill names the Act without a section.|relies on it|Sec. 6|
 |U.S. Const., Art. II, §2, cl. 2|The Appointments Clause, which the Act says its officers are appointed under; the note for counsel says Panel members are likely officers.|refers to it|Sec. 3; notes for counsel|
 
-#### <a id="p7"></a>P7 · Universal Benefit & Wage Floor Indexing Act
+#### <a id="wage-and-benefit-indexing"></a>P7 · Universal Benefit & Wage Floor Indexing Act
 
-*Index the minimum wage to median hourly earnings, and benefit-eligibility thresholds and program income caps to the CPI, automatically.*
+*Raise the federal minimum wage to a level Congress sets, then index it to median hourly earnings, and benefit-eligibility thresholds and program income caps to the CPI, automatically.*
 
 Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I · Year 1–2
 
@@ -981,7 +978,7 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I · Year 1–2
 |The agencies that run Federal means-tested programs|Takes part|Apply the yearly adjustment in each program they run, from the list the Office of Management and Budget publishes. †|Sec. 103|
 |Congress|Oversees|Sets the starting wage in the bill; votes on each Commission recommendation under expedited procedures.|Secs. 101 and 102|
 
-- **States:** Sets a national floor. States with higher minimum wages keep them. Sec. 103 also changes thresholds in means-tested programs that States administer, and the text does not say how they are told or paid for the change. † *(Sec. 2)*
+- **States:** Sets a national floor. States with higher minimum wages keep them (29 U.S.C. 218). Sec. 103 also changes thresholds in means-tested programs that States administer, and the text does not say how they are told or paid for the change. † *(Secs. 101 and 103)*
 - **Tribal governments:** Not named in the text. † *(Title I)*
 - **Starts:** Introduced as a standalone title; the bill's summary card gives it Year 1–2 (2030 to 2031). The start date and the starting wage are left open in the text; Part VI counts the cost from fiscal year 2030. Benefit thresholds are indexed from the first fiscal year after enactment. *(summary card; Secs. 101 and 103; Part VI, "P7 · Wage floor indexing")*
 - **Done when:** The wage is indexed every year and Congress has voted on the Commission's first recommendation (the target Part IV sets for five years after the title takes effect). † *(Part IV, "Federal minimum wage")*
@@ -1009,29 +1006,29 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I · Year 1–2
 |29 U.S.C. 204|The Fair Labor Standards Act: the Wage and Hour Division's existing authority to administer it. †|relies on it|Sec. 101|
 |29 U.S.C. 218|The Fair Labor Standards Act's rule that a higher State or local minimum wage still applies. The bill leaves it unchanged. ‡|does not name it|Sec. 101|
 
-#### <a id="p8"></a>P8 · Automatic Countercyclical Stabilization Act
+#### <a id="automatic-stabilizers"></a>P8 · Automatic Countercyclical Stabilization Act
 
-*Codified Sahm Rule direct payments.*
+*Direct payments and other recession aid that start by formula when the Sahm Rule's signal and a second indicator agree.*
 
 Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Commissioner of Labor Statistics|Leads|Certifies the trigger, a statistical finding no officer may delay or override: the rise in unemployment must be confirmed by falling payroll employment, or by a second indicator the Bureau names by rule. Reports each year on the trigger indicators.|Secs. 201 and 302|
-|Secretary of the Treasury|Leads|Pays households by formula once the trigger is certified; keeps the payment system ready and tests it every year.|Secs. 202 and 301|
+|Secretary of the Treasury|Leads|Pays households by formula once the trigger is certified (no section says when the payments end); keeps the payment system ready and tests it every year.|Secs. 202 and 301; notes for counsel|
 |Internal Revenue Service|Takes part|Would deliver the household payments, as it has delivered earlier ones. †|Scoring Sheet, P8, "the path from here"|
-|Secretary of Labor|Leads|Keeps the unemployment payment systems ready and tests them every year; oversees the added weeks of benefits; reports within 90 days after any activation.|Secs. 301 and 302|
+|Secretary of Labor|Leads|Keeps the unemployment payment systems ready and tests them every year; reports within 90 days after any activation. No section tells this Secretary, or anyone else, to pay out the added weeks of benefits.|Secs. 301 and 302; notes for counsel|
 |Secretary of Housing and Urban Development|Leads|Sends emergency rental and foreclosure funds to States and localities by formula each quarter the assistance is active.|Sec. 204|
 |Secretary of Health and Human Services (Centers for Medicare & Medicaid Services)|Takes part|Pays the higher Medicaid matching rate, which a State receives only while it keeps its eligibility standards. The bill's sections leave this Secretary out; its note for counsel asks that the Secretary be added to the yearly readiness tests and to the report after an activation.|notes for counsel; Sec. 203|
-|State unemployment insurance and Medicaid agencies; States and localities for housing aid|Takes part|Pay the added weeks of unemployment benefits, keep Medicaid eligibility standards in place to draw the higher match, and distribute the housing funds.|Secs. 203 and 204|
+|State unemployment insurance and Medicaid agencies; States and localities for housing aid|Takes part|Keep Medicaid eligibility standards in place to draw the higher match, and distribute the housing funds. The added weeks of unemployment benefits are payable in every State, but the text does not say how a State takes part.|Secs. 203 and 204; notes for counsel|
 
 - **States:** Federal only. Three of the title's four kinds of help run through States. † *(Sec. 202)*
-  - Not stated: Added weeks of unemployment benefits, "payable in all States" and paid for by the Federal Government (Sec. 203(1)). The text does not say how a State takes part. A State cannot be ordered to run a Federal program, so in practice each would have to agree to pay the benefits. † *(notes for counsel)*
+  - Not stated: Added weeks of unemployment benefits, "payable in all States" and paid for by the Federal Government (Sec. 203(1)). No section tells anyone to pay them out or says how a State takes part. A State cannot be ordered to run a Federal program, so in practice each would have to agree to pay the benefits. † *(notes for counsel)*
   - Conditional funding: Higher Medicaid matching rate, if the State keeps its eligibility standards (Sec. 203(2)). *(Sec. 203; notes for counsel)*
   - Conditional funding: Emergency rental assistance and foreclosure mitigation. Formula funds a State may decline; the text sets no terms. † *(Sec. 204)*
 - **Tribal governments:** The housing funds go to "States and localities" and the added benefits and matching rate to "States"; tribal governments are not named as recipients. † *(Sec. 204)*
   - Consult tribal governments before the bill is introduced, on how the housing funds and the added benefits, which go to States and localities, reach tribal communities. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill, whose programs take effect in fiscal year 2030; the title gives no effective date of its own. It pays nothing until the trigger is certified: unemployment up half a point on a three-month average, confirmed by a second indicator. *(Part IV, "The Three Phases"; summary card; Sec. 201)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill, whose programs take effect in fiscal year 2030; the title gives no effective date of its own. It pays nothing until the trigger is certified: unemployment up half a point on a three-month average, confirmed by a second indicator. No section appropriates the money for the payments. *(Part IV, "The Three Phases"; summary card; Sec. 201; notes for counsel)*
 - **Done when:** The trigger is law, the payment systems have been tested, and, five years after the title takes effect, the yearly tests show payments can reach households within the statutory window. † *(Part IV, "Recession readiness")*
 
 **Dates**
@@ -1041,14 +1038,14 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II · Months 1–18
 |Every year|Treasury and Labor test the payment systems|Department of the Treasury; Department of Labor|Sec. 301|
 |Every year|Report to Congress on the trigger indicators|Bureau of Labor Statistics|Sec. 302|
 |Within 90 days of activation|Treasury, Labor and HUD report on assistance delivered|Department of the Treasury; Department of Labor; Department of Housing and Urban Development|Sec. 302|
-|Within a number of days of activation, left open in the text|Payments delivered after activation|Department of the Treasury; Department of Labor|Sec. 301|
+|Within a number of days of activation, left open in the text|Payment systems able to deliver the household payments, the added unemployment benefits and the State aid|Department of the Treasury; Department of Labor|Sec. 301|
 |Over a number of quarters, left open in the text, once unemployment is back within half a point of its earlier low|The added weeks of benefits, the higher Medicaid match and the housing funds phase down|Department of Labor; Centers for Medicare & Medicaid Services; Department of Housing and Urban Development †|Sec. 205|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Recession readiness|No automatic federal response|Trigger certified by statute; payment systems tested|Annual tests show payments can reach households within the statutory window|Treasury and Labor readiness reports|Part IV, "Recession readiness"|
+|Recession readiness|No automatic relief payments; extended unemployment benefits start by formula|Trigger in law; payment systems tested|Annual tests show payments can reach households within the statutory window|Treasury and Labor yearly system tests (Sec. 301; a public report of them is still to be drafted)|Part IV, "Recession readiness"|
 
 **The law**
 
@@ -1058,9 +1055,9 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II · Months 1–18
 |42 U.S.C. 1396d(b)|The Social Security Act: the definition of the Federal medical assistance percentage, the share of a State's Medicaid costs that the Federal Government pays. Sec. 203(2) raises that share once the recession trigger is met and does not amend this section. ‡|does not name it|notes for counsel|
 |26 U.S.C. 6428; 26 U.S.C. 6428A; 26 U.S.C. 6428B|The Internal Revenue Code, the three recovery rebates of 2020 and 2021, paid through the tax system: the nearest models for the household payments. ‡|does not name it|Sec. 202|
 
-#### <a id="p9"></a>P9 · SAFE Banking Act Adoption
+#### <a id="cannabis-banking"></a>P9 · SAFE Banking Act Adoption
 
-*Cannabis banking access.*
+*Let banks serve cannabis businesses that operate legally under State or tribal law, without penalties from federal bank regulators.*
 
 Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VII · Months 6–18
 
@@ -1093,9 +1090,9 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VII · Months 6�
 |---|---|---|---|
 |Secure and Fair Enforcement Banking Act (a bill, as introduced)|A bill, not a law: the section takes the rest of its text from it by reference, and does not say which Congress's version it means.|refers to it|Sec. 701|
 
-#### <a id="p10"></a>P10 · Disruptive Technology Incentive Mechanism Design Act
+#### <a id="innovation-incentives"></a>P10 · Disruptive Technology Incentive Mechanism Design Act
 
-*Advance market commitments, milestone payments, prizes, and other pay-for-results tools in one federal framework, paid only when results are delivered.*
+*Prizes, advance market commitments and milestone payments, paid only when results are delivered; one framework for all agencies is still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 
@@ -1107,7 +1104,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 - **States:** Federal only. † *(Sec. 203)*
 - **Tribal governments:** The section names no tribal government. Its payments go to whoever delivers the specified result. † *(Sec. 203)*
 - **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Money for fiscal years 2030 through 2037, available until spent. *(Part IV, "The Three Phases"; Sec. 203)*
-- **Done when:** Prizes and commitments are paid only on independently verified results. The section dates nothing, and Part IV has no target for it. One framework across agencies is not yet drafted. † *(Sec. 203; Part V)*
+- **Done when:** Prizes and commitments are paid only on independently verified results; the section does not say who verifies them. It dates nothing, and Part IV has no target for it. One framework across agencies is not yet drafted. † *(Sec. 203; Part V; notes for counsel)*
 
 **Dates**
 
@@ -1128,7 +1125,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 |15 U.S.C. 3719|The Stevenson-Wydler Technology Innovation Act: the existing authority for Federal prize competitions, under which the prizes are awarded. †|relies on it|Sec. 203|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p11"></a>P11 · Debt-Equity Tax Parity Act
+#### <a id="debt-equity-tax-parity"></a>P11 · Debt-Equity Tax Parity Act
 
 *Reduce the tax code's bias toward debt by restoring the tighter limit on business interest deductions.*
 
@@ -1154,7 +1151,7 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title IV · Opens Phase II, w
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Revenue from the restored limit; corporate debt compared with equity; investment and hiring at small firms with high interest costs ‡|—|—|—|For debt and equity, the Federal Reserve's Financial Accounts of the United States (every quarter); Sec. 502's yearly report has no line for Title IV|Part V|
+|Revenue from the restored limit; corporate debt compared with equity; investment at the firms the limit reaches ‡|—|—|—|For debt and equity, the Federal Reserve's Financial Accounts of the United States (every quarter); Sec. 502's yearly report has no line for Title IV|Part V|
 
 **The law**
 
@@ -1164,9 +1161,9 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title IV · Opens Phase II, w
 |26 U.S.C. 163(j)|The Internal Revenue Code: the small-business exemption in paragraph (3), which the title leaves unchanged.|refers to it|Sec. 402|
 |26 U.S.C. 448(c)|The Internal Revenue Code: the gross receipts test the exemption turns on.|refers to it|Sec. 402|
 
-#### <a id="p12"></a>P12 · Industrial Commons Preservation Act
+#### <a id="industrial-commons"></a>P12 · Industrial Commons Preservation Act
 
-*Weights R&D incentives toward domestic co-location of manufacturing and research.*
+*Grants that keep regional supplier networks, tooling and skilled workers in place; a research incentive for keeping factories and labs close together is still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 
@@ -1198,9 +1195,9 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 |---|---|---|---|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill. The section amends no existing law and cites none.|refers to it|Sec. 3|
 
-#### <a id="p13"></a>P13 · National Dual Apprenticeship Pipeline Act
+#### <a id="apprenticeships"></a>P13 · National Dual Apprenticeship Pipeline Act
 
-*German-model apprenticeships run through production employers.*
+*Apprenticeships on the German model: paid work in manufacturing, construction, energy, health care and other fields together with classes, with grants to set them up and a tax credit for employers.*
 
 Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 
@@ -1237,9 +1234,9 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 |Internal Revenue Code of 1986, subpart D of part IV of subchapter A of chapter 1|The business credits of the tax code, to which the section adds an employer credit for apprentices' wages. The new credit has no section number yet.|amends it|Sec. 501|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p114"></a>P114 · General Revenue for the Series
+#### <a id="general-revenue"></a>P14 · General Revenue for the Series
 
-*Raise general revenue toward the net cost of the agenda's bills from three taxes: U.S. corporations' foreign income taxed at the full corporate rate; the 3.8% investment income tax extended to the business income of high earners that now escapes both it and payroll taxes; and a surtax on adjusted gross income above $300,000 ($600,000 for couples) whose rate starts at 2% and moves half a point a year, between 2% and 4%, as the bills it covers add to deficits before interest or run a clear surplus. If a gap remains at the 4% cap, Treasury must report options to close it.*
+*Three taxes toward the net cost of the agenda's bills, apart from universal coverage and Social Security: U.S. corporations' foreign income taxed at the full corporate rate, the 3.8% investment income tax extended to high earners' business income that now escapes both it and payroll taxes, and a surtax on income above $300,000 ($600,000 for couples) that moves between 2% and 4% with what those bills add to the deficit.*
 
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title VI · Opens Phase II, with the FSW Act (Year 3–6)
 
@@ -1290,7 +1287,7 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title VI · Opens Phase II, w
 |26 U.S.C. 1A|New section 1A of the Internal Revenue Code: the surtax on adjusted gross income above $600,000 for joint returns and $300,000 for others.|adds it|Sec. 603|
 |26 U.S.C. 1(f)(3)|The Internal Revenue Code: the cost-of-living adjustment that indexes the surtax's lines after 2033.|refers to it|Sec. 603|
 
-#### <a id="p115"></a>P115 · Raise the Corporate Tax Rate to 23%
+#### <a id="corporate-tax-rate"></a>P15 · Raise the Corporate Tax Rate to 23%
 
 *Raise the corporate income tax rate from 21% to 23% for tax years beginning after 2029, still well below the 35% top rate in force before 2018. The revenue is scored against the cost of the COLT Act's childcare title and its workforce and teacher title.*
 
@@ -1330,25 +1327,25 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Sec. 304 · Months 1–18
 
 ### Healthcare & Social Programs
 
-#### <a id="p14"></a>P14 · Restore Public Health Infrastructure & Biomedical Accountability
+#### <a id="public-health-infrastructure"></a>P16 · Restore Public Health Infrastructure & Biomedical Accountability
 
-*Restore ACIP statutory independence; return CDC/NIH funding to an inflation-adjusted 2019 baseline; rebuild public health infrastructure.*
+*Put the rules of the vaccine advisory committee (ACIP) into law; authorize CDC and NIH funding at no less than its 2019 level after inflation; offer grants to rebuild the public health workforce.*
 
 Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agenda gives no date for the bill
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Health and Human Services|Leads|Issues the directive; asks Congress for supplemental money where funds have lapsed or been rescinded; holds the advisory committee to the bill's standards before it is law.|E-8; E-8, Sec. 2|
-|Director of the Centers for Disease Control and Prevention|Takes part|Restores State, local, tribal and territorial public health grants to their full appropriated levels within 60 days.|E-8, Sec. 2; S-3, Sec. 4|
+|Director of the Centers for Disease Control and Prevention|Takes part|Restores State, local, tribal and territorial public health grants to their full appropriated levels within 60 days, where appropriations remain available.|E-8, Sec. 2; S-3, Sec. 4|
 |Director of the National Institutes of Health|Takes part|Reviews grant terminations and indirect-cost policies adopted since January 2025 and reinstates awards ended without scientific or legal justification.|E-8, Sec. 2|
-|Advisory Committee on Immunization Practices|Takes part|The committee whose membership, conflict rules, evidence standard and protection from removal the bill sets; a change to the immunization schedule takes effect only on its recommendation.|Sec. 3|
+|Advisory Committee on Immunization Practices|Takes part|The committee whose membership, conflict rules, evidence standard and protection from removal the bill sets; a change to the immunization schedule takes effect only on its recommendation. The bill does not say who appoints its members.|Sec. 3; notes for counsel|
 |Senate Committee on Health, Education, Labor, and Pensions; House Committee on Energy and Commerce|Oversees|Receive the written reasons when a member of the Advisory Committee on Immunization Practices is removed before the end of a term.|Sec. 3|
-|State health departments; Local health departments; Tribal health departments; Territorial health departments|Takes part|Receive the restored grants and the workforce grants.|S-3, Sec. 6; E-8, Sec. 2|
+|State health departments; Local health departments; Tribal health departments; Territorial health departments|Takes part|Receive the restored grants and, if Congress funds them, the workforce grants the bill authorizes; the bill names no office to make those.|S-3, Sec. 6; E-8, Sec. 2; notes for counsel|
 |House and Senate Committees on Appropriations|Oversees|Provide the money: the bill authorizes and does not appropriate.|notes for counsel|
 
 - **States:** Federal only. The committee's rules and the funding levels are Federal. The grants below are the exception. † *(Sec. 3)*
   - Conditional funding: S-3 Sec. 6: public health workforce grants. Grants that a health department may decline; the section sets no terms. † *(Sec. 6)*
-  - Conditional funding: E-8 Sec. 2(a): existing public health grants restored. Restores grants already made under existing programs. † *(E-8, Sec. 2)*
+  - Conditional funding: E-8 Sec. 2(a): existing public health grants restored. Restores grants already made under existing programs, where appropriations remain available. † *(E-8, Sec. 2)*
   - Federal only: S-3 Sec. 5 and E-8 Sec. 2(c): Vaccines for Children funds. A limit on the Federal Government: it may add no condition of its own to a program States take part in. † *(Sec. 5)*
 - **Tribal governments:** Tribal health departments are named, beside State, local and territorial ones, as recipients of the restored grants and of the workforce grants. *(S-3, Sec. 6; E-8, Sec. 2)*
 - **Starts:** The directive is issued on Day 1, January 20, 2029. The bill does not say which Congress would take it up or which fiscal years it covers, and the agenda gives no date for its introduction. † *(E-8; S-3, Sec. 4; Part V; Part IV, "The Three Phases"; Twentieth Amendment)*
@@ -1365,7 +1362,7 @@ Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agend
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|CDC and NIH funding against the fiscal year 2019 level after inflation; public health grants and research awards restored (E-8) ‡|NIH: $47.5 billion in fiscal year 2026, about $3.6 billion below its 2019 level after inflation (Part VI). For CDC, Part VI gives only the cost of restoring its programs and vaccines, about $0.5 to 2.5 billion a year, and no funding level; the agenda gives no count of the grants or awards cut since January 2025|Grants restored to their full appropriated levels where money remains available; terminated awards reviewed, and those ended without justification reinstated; no Vaccines for Children funds withheld on grounds the law does not list|CDC and NIH funding at or above the 2019 level after inflation, as far as Congress appropriates it; the advisory committee's standards written into law by S-3|The yearly appropriations Acts|E-8, Secs. 2 and 3|
+|CDC and NIH funding against the fiscal year 2019 level after inflation; public health grants and research awards restored (E-8) ‡|NIH: $47.5 billion in fiscal year 2026, about $3.6 billion below its 2019 level after inflation by consumer prices, or about $1.1 billion by the research price index the Congressional Research Service uses. CDC: about $0.3 billion a year below its 2019 level after inflation (Part VI). The agenda gives no funding level for CDC, and no count of the grants or awards cut since January 2025|Grants restored to their full appropriated levels where money remains available; terminated awards reviewed, and those ended without justification reinstated; no Vaccines for Children funds withheld on grounds the law does not list|CDC and NIH funding at or above the 2019 level after inflation, as far as Congress appropriates it; the advisory committee's standards written into law by S-3|The yearly appropriations Acts|E-8, Secs. 2 and 3; Part V; Part VI, "P16 · Public health infrastructure"|
 
 **The law**
 
@@ -1376,9 +1373,9 @@ Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agend
 |42 U.S.C. 1396s(e)|The Social Security Act, where existing law names the committee: the Vaccines for Children section uses the list the committee establishes. †|refers to it|Sec. 2|
 |42 U.S.C. 217a|The Public Health Service Act: the Secretary's general authority over advisory committees, under which the committee is constituted today; the bill sets its membership by statute without amending any section by name. ‡|does not name it|Sec. 3|
 
-#### <a id="p15"></a>P15 · Affordable, Available Childcare
+#### <a id="childcare"></a>P17 · Affordable, Available Childcare
 
-*Childcare made affordable through a refundable federal credit reaching households up to 300% of the poverty line, with provider supply grants that raise capacity and workforce pay; Nordic public systems are the long-run model.*
+*Childcare made affordable through a refundable federal credit, planned to reach households up to about 300% of the poverty line, with provider supply grants that raise capacity and workforce pay; public systems like the Nordic ones are a long-run goal, not yet drafted.*
 
 Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Phase I stage · Months 1–18; then Phase II: Bill 4 FSW Act, Title I — Phase II stage · Year 3–6
 
@@ -1394,7 +1391,7 @@ Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Ph
 |Independent Oversight Board (a new body)|Oversees|Phase I: Monitors credit delivery and what the provider grants produce.|COLT Act, Sec. 702|
 |House Committee on Ways and Means; Senate Committee on Finance|Oversees|Phase I: Receive the yearly report on families receiving the credit, the average benefit and where supply grants went.|COLT Act, Sec. 703|
 |Secretary of Labor|Takes part|Phase II: Joins Treasury and HHS in the yearly report on the FSW Act; its own work there is the training title, not childcare.|FSW Act, Sec. 703|
-|State childcare licensing and lead agencies|Takes part|Phase I: License the providers whose care the credit can pay for; receive the supply grants if they are drafted as block-grant funding. †|COLT Act, Sec. 201; Part VI, "Childcare credit, first stage"|
+|State childcare licensing and lead agencies|Takes part|Phase I: License the providers whose care the credit can pay for; receive the supply grants if they are drafted as block-grant funding. †|COLT Act, Sec. 201; COLT Act, notes for counsel|
 
 - **States:** Federal only. The credit is federal, but two things depend on States: only care by a provider a State has licensed counts, and in Phase II the wider credit takes effect in each State only after HHS certifies that the State's capacity has grown, or on a later date HHS sets so that demand does not outrun supply. † *(COLT Act, Sec. 201; COLT Act, summary card; FSW Act, Sec. 101)*
   - Conditional funding: Provider supply grants (COLT Sec. 202; FSW Sec. 101(d)). † *(COLT Act, Sec. 202; COLT Act, notes for counsel)*
@@ -1402,9 +1399,9 @@ Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Ph
   - Conditional funding: Pay floor for childcare workers, a condition on supply grants (FSW Sec. 101(e)). *(FSW Act, Sec. 101)*
 - **Tribal governments:** Whether tribal childcare programs share in the supply grants depends on how Sec. 202 is drafted; the text does not say. † *(COLT Act, Title II)*
   - Consult tribal governments before the bill is introduced, on how the provider supply grants reach tribal childcare programs. ‡
-- **Starts:** Phase I: Enacted in 2029. 2030: credit enrollment opens and the first provider supply grants go out. 2031: the full credit. *(Part IV, "The Three Phases"; COLT Act, Secs. 202 and 701)* Phase II: Taxable years beginning after December 31, 2031 (fiscal year 2033 in Part VI), in each State once its capacity is certified, and only as fast as the dedicated revenue allows. *(FSW Act, Sec. 101; Part IV, "The Three Phases")*
-  - Waits on: Phase II: Licensed childcare capacity has grown by a set percentage since the COLT Act; provider grants carry a worker pay floor. Certified by the Secretary of HHS. *(Part IV, "Near-universal childcare credit"; FSW Act, Sec. 5)*
-- **Done when:** Phase I: The full credit is in effect (2031) and, five years after the title takes effect, no eligible family pays more than 7% of income for childcare after the credit. † *(COLT Act, Sec. 701; Part IV, "Childcare cost")* Phase II: The wider eligibility is in effect in every State (each certified under Sec. 101(f)) and the revenue-linked phase-in of Sec. 5 is complete. † *(FSW Act, Secs. 5 and 101)*
+- **Starts:** Phase I: Enacted in 2029. 2030: credit enrollment opens and the first provider supply grants go out. 2031: the full credit. *(Part IV, "The Three Phases"; COLT Act, Secs. 202 and 701)* Phase II: Taxable years beginning after December 31, 2031 (fiscal year 2033 in Part VI), in each State once its capacity is certified or on a later date the Secretary of HHS sets, and only as fast as the dedicated revenue allows. *(FSW Act, Sec. 101; Part IV, "The Three Phases")*
+  - Waits on: Phase II: In each State, licensed childcare capacity has grown by a set percentage since the COLT Act, or the Secretary of HHS sets a later date; provider grants carry a worker pay floor. Certified by the Secretary of HHS. *(Part IV, "Near-universal childcare credit"; FSW Act, Sec. 5)*
+- **Done when:** Phase I: The full credit is in effect (2031) and, five years after the title takes effect, no family below the credit's phase-out pays more than 7% of income for licensed care, up to the bill's limit per child. † *(COLT Act, Sec. 701; Part IV, "Childcare cost")* Phase II: The wider eligibility is in effect in every State, by certification or on the later date the Secretary of HHS sets (Sec. 101(f)), and the revenue-linked phase-in of Sec. 5 is complete. † *(FSW Act, Secs. 5 and 101)*
 
 **Dates**
 
@@ -1413,7 +1410,7 @@ Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Ph
 |In 2030|Phase I: Open credit enrollment; launch the first round of provider supply grants|Internal Revenue Service; Department of Health and Human Services|COLT Act, Sec. 701|
 |In 2031|Phase I: Full childcare credit|Internal Revenue Service|COLT Act, Sec. 701|
 |Every fiscal year, within 90 days after it ends|Phase I: Annual report: families receiving the credit, the average benefit, and where supply grants went|Department of the Treasury|COLT Act, Sec. 703|
-|For taxable years beginning after December 31, 2031, in each State once its capacity is certified|Phase II: The wider credit applies|Internal Revenue Service †|FSW Act, Sec. 101|
+|For taxable years beginning after December 31, 2031, in each State once its capacity is certified or on a later date the Secretary of HHS sets|Phase II: The wider credit applies|Internal Revenue Service †|FSW Act, Sec. 101|
 |Within 90 days of enactment|Phase II: Treasury certifies that the FSW amendments are coordinated with the IRS's implementation of the COLT Act|Department of the Treasury|FSW Act, Sec. 702|
 |In 2035|Phase II: Enrollment milestone review of the childcare expansion|Not named in the text|FSW Act, Sec. 701|
 |Every fiscal year, within 90 days after it ends|Phase II: Joint annual report by Treasury, Labor and HHS|Department of the Treasury; Department of Labor; Department of Health and Human Services|FSW Act, Sec. 703|
@@ -1424,20 +1421,20 @@ Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Ph
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Childcare cost for eligible families|8.9%–16.0% of median family income for full-day care for one child (2022)|Credit operating for all eligible filers|No eligible family pays more than 7% of income after the credit|DOL National Database of Childcare Prices; IRS credit data|Part IV, "Childcare cost"|
+|Childcare cost for eligible families|8.9%–16.0% of median family income for full-day care for one child (2022)|Credit operating for all eligible filers|No family below the credit's phase-out pays more than 7% of income for licensed care, up to the bill's limit per child|DOL National Database of Childcare Prices; IRS credit data|Part IV, "Childcare cost"|
 |Licensed childcare capacity, by State, against its level when the COLT Act is enacted ‡|—|Each State's licensed capacity at enactment published|Each State's growth since enactment published beside the percentage FSW Sec. 101(f) sets|The bill names no measure of capacity; HHS now collects the number of licensed providers in each State|FSW Act, Sec. 101|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 36C|Phase I: New section 36C of the Internal Revenue Code: the refundable childcare affordability credit.|adds it|COLT Act, Sec. 201|
+|26 U.S.C. 36C|Phase I: New section 36C of the Internal Revenue Code: the refundable childcare affordability credit. The note for counsel says the section still needs its amending clause, an effective date, the amendment that lets a refundable credit be paid (31 U.S.C. 1324) and payment in advance, month by month.|adds it|COLT Act, Sec. 201; COLT Act, notes for counsel|
 |26 U.S.C. 21|Phase I: The Internal Revenue Code: the existing credit for dependent-care expenses, which the new credit must be coordinated with.|refers to it|COLT Act, notes for counsel|
 |42 U.S.C. 9858|Phase I: The Child Care and Development Block Grant, the existing program the note for counsel advises the supply grants be added to.|relies on it|COLT Act, notes for counsel|
 |26 U.S.C. 36C|Phase II: The childcare credit in the Internal Revenue Code: the Phase II stage sets the income limit at 300% of the poverty line, with a new phase-out range that ends at an amount left open, and raises the per-child cap.|amends it|FSW Act, Sec. 101|
 |42 U.S.C. 9902(2)|Phase II: The Community Services Block Grant Act: the poverty line the wider eligibility is measured against.|refers to it|FSW Act, Sec. 101|
 
-#### <a id="p16"></a>P16 · Universal Basic Investment for Children (Trump Account Progressive Top-Up)
+#### <a id="childrens-investment-accounts"></a>P18 · Children's Investment Accounts (Trump Account Progressive Top-Up)
 
 *Annual progressive contributions to the investment account of every child in a low- or middle-income household from age 1 to 16, invested in index funds or Treasury securities and available at 18.*
 
@@ -1452,7 +1449,8 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title V · Year 3–6
 
 - **States:** Federal only. Contributions go from the Treasury to children's accounts. The automatic enrollment relies on "birth registration", which States keep, and the title does not say how those records reach the Secretary. † *(Sec. 502)*
 - **Tribal governments:** The title names no tribal government and directs no grant: its money goes to children's accounts. † *(Sec. 501)*
-- **Starts:** No date in the title: Title V states no effective date, and Sec. 701's timeline has no line for it. Part VI counts the contributions from fiscal year 2033, and Sec. 5 lets them grow only as fast as the dedicated revenue. *(Part III; Part VI, "P16"; Sec. 5; summary card)*
+- **Starts:** No date in the title: Title V states no effective date and appropriates no money for the contributions, and Sec. 701's timeline has no line for it. Part VI counts them from fiscal year 2033, and Sec. 5 lets them grow only as fast as the dedicated revenue. *(Part III; Part VI, "P18"; Sec. 5; summary card; notes for counsel)*
+  - Waits on: Phase II revenue: the contributions and the wider childcare credit together may cost no more than the revenue dedicated to them (FSW Sec. 5). Certified each year by the Secretary of the Treasury. *(Part IV, "Implementation Readiness", P18; Sec. 5)*
 - **Done when:** Every eligible child from age 1 through 16 receives the yearly contribution, with the phase-in of Sec. 5 complete. The title dates nothing, and Part IV has no target for it. † *(Secs. 5 and 501)*
 
 **Dates**
@@ -1474,18 +1472,18 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title V · Year 3–6
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 530A|The Internal Revenue Code: the children's accounts created by the 2025 reconciliation law, which receive the contributions. The title relies on the section and does not amend it.|relies on it|Sec. 501; notes for counsel|
+|26 U.S.C. 530A|The Internal Revenue Code: the children's accounts created by the 2025 reconciliation law, which receive the contributions. The title relies on the section and does not amend it. The note for counsel says three amendments are needed: to allow the Treasury securities, to say whether these contributions are exempt from the section's $5,000 yearly limit, and to fit the title's cap on fees to the section's own.|relies on it|Sec. 501; notes for counsel|
 
-#### <a id="p17"></a>P17 · Non-Profit Prison System
+#### <a id="private-prisons"></a>P19 · Phasing Out Private Prisons
 
-*Eliminate private prisons; nonprofit management of all facilities; expand mental and behavioral health programs.*
+*Let Federal contracts for private criminal detention expire, and plan for less private immigration detention; favor States that choose public or nonprofit prisons and expand behavioral health care.*
 
 Phase II · Build · **Vehicle:** Executive (DOJ + state incentives) · Held until conditions exist (Phase II)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Attorney General|Leads|Does not renew contracts with privately operated criminal detention facilities and moves the people held there to public or nonprofit management on a published schedule; gives priority in grants to States that do the same and expand mental and behavioral health programs.|E-19, Sec. 2|
-|U.S. Marshals Service|Takes part|Holds the contracts left to end: about 6,700 people a day in private facilities in fiscal year 2025. The Bureau of Prisons has held no one in a privately operated prison since December 2022. The order names only the Attorney General. †|Part V; E-19, Sec. 2|
+|U.S. Marshals Service|Takes part|Holds the Federal criminal contracts left to end: about 6,700 people a day in private facilities in fiscal year 2025. The Bureau of Prisons has held no one in private prisons since December 2022. The order names only the Attorney General. †|Part V; E-19, Sec. 2|
 |Secretary of Homeland Security|Takes part|Presents a transition plan for immigration detention that reduces reliance on private operators while keeping capacity and standards.|E-19, Sec. 2|
 |State corrections agencies|Takes part|May adopt public or nonprofit management and expand health programs, with priority in Federal grants if they do.|E-19, Sec. 2|
 |The President|Takes part|Signs the order.|E-19|
@@ -1494,8 +1492,8 @@ Phase II · Build · **Vehicle:** Executive (DOJ + state incentives) · Held unt
   - Conditional funding: Priority in grants for States (Sec. 2(c)). The order does not say which grants. *(E-19, Sec. 2)*
 - **Tribal governments:** The order names no tribal government. Its grant priority is for "States"; tribal detention facilities are not mentioned. † *(E-19, Sec. 2)*
   - Consult tribal governments before the text is issued, on the grant priority, which names States only. ‡
-- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Its first directive, on Federal criminal-detention contracts, can be issued sooner: it rests on authority the executive already has. Part V expects the full transition to take five to ten years. *(Part III; E-19; Part IV, "The Day-1 Cadence"; Part V; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. The private contracts for Federal criminal detention have expired without renewal and the people held are in public or nonprofit facilities; Part V expects five to ten years. Part IV has no target for it. Ending every private contract, and nonprofit management of all facilities, are not yet drafted. † *(E-19, Sec. 2; Part V)*
+- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Its first directive, on Federal criminal-detention contracts, can be issued sooner: it rests on authority the executive already has. Part V estimates that the full transition would take 5 to 10 years. *(Part III; E-19; Part IV, "The Day-1 Cadence"; Part V; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
+- **Done when:** No date is set. The private contracts for Federal criminal detention have expired without renewal and the people held are in public or nonprofit facilities; Part V estimates that the full transition would take 5 to 10 years. Part IV has no target for it. Ending every private contract, and nonprofit management of all facilities, are not yet drafted. † *(E-19, Sec. 2; Part V)*
 
 **Dates**
 
@@ -1515,11 +1513,11 @@ Phase II · Build · **Vehicle:** Executive (DOJ + state incentives) · Held unt
 |---|---|---|---|
 |Procurement authorities of the Department of Justice and the Department of Homeland Security|The power to make, renew and end contracts; the order names no statute.|relies on it|E-19, Authority|
 
-#### <a id="p18"></a>P18 · Drug Rescheduling & Harm Reduction
+#### <a id="drug-rescheduling"></a>P20 · Drug Rescheduling & Harm Reduction
 
-*Regulated recreational/social drug schedule; enforce quality testing, taxation, and safe delivery research.*
+*License, test and tax sales to adults, starting with cannabis; widen access to naloxone, drug checking and research.*
 
-Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) · Month 1–6; then Phase II: Bill 14 SCPS Act, Title VI · Phase II; the bill's summary card dates only the bill's Phase I titles
+Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) · Month 1–6; then Phase II: Bill 14 SCPS Act, Title VI — regulated adult market and tax · Phase II; the bill's summary card dates only the bill's Phase I titles
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -1529,7 +1527,7 @@ Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) 
 |Secretary of the Treasury|Takes part|Phase I: Reports on the regulatory and tax framework that adult-use legalization would require.|E-18, Sec. 2|
 |The President|Takes part|Phase I: Signs the memorandum.|E-18|
 |Congress|Oversees|Phase I: Adult-use legalization is for Congress.|E-18, Sec. 2|
-|Secretary of Health and Human Services|Leads|Phase II: Sets up, with the Secretary of the Treasury, the Federal framework for licensed sale to adults aged 21 and over, cannabis first; may add a substance by rule after a public health review; funds drug checking, overdose prevention and research; reports each year.|Secs. 601, 602, 605 and 702|
+|Secretary of Health and Human Services|Leads|Phase II: Sets up, with the Secretary of the Treasury, the Federal framework for licensed sale to adults aged 21 and over, cannabis first; the title does not say who issues the licenses. Reports each year. "The Secretary" of Secs. 602 and 605, read here as this one, may add a substance by rule after a public health review, and funds drug checking, overdose prevention and research. †|Secs. 601, 602, 605 and 702; notes for counsel|
 |Secretary of the Treasury|Takes part|Phase II: Sets up the framework with the Secretary of Health and Human Services. The title taxes the first sale by a licensed producer and does not say who collects the tax.|Secs. 601 and 604|
 |State governments|Takes part|Phase II: Choose whether to permit sales; shipment into a State that prohibits them stays unlawful.|Sec. 603|
 |Congress|Oversees|Phase II: May disapprove a rule that adds a substance; the title does not say how.|Sec. 602|
@@ -1539,7 +1537,7 @@ Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) 
 - **Tribal governments:** Neither text names a tribal government. Sec. 605 of the SCPS Act has the Secretary fund drug checking, overdose prevention and research and names no recipient. Sec. 603 leaves the choice to permit sales to States; it does not say what governs sales on tribal lands. † *(E-18, Sec. 2; SCPS Act, Secs. 603 and 605)*
   - Consult tribal governments before the bill is introduced, on the harm-reduction money, which names no recipient, and on sales on tribal lands, which the title does not mention. ‡
 - **Starts:** Phase I: Issued in Months 1–6 of the term; the agenda gives no day. The statute follows in Phase II. *(E-18; Part IV, "The Day-1 Cadence")* Phase II: A Phase II title of its bill; the bill's summary card dates only the bill's Phase I titles (Year 2–3). The title takes effect on a date the text leaves open. *(Title VI; Sec. 701; summary card)*
-- **Done when:** Phase I: Scheduling decisions are made by formal rulemaking on the Secretary's evaluation; five years after the memorandum is issued, drug overdose deaths are at or below 50,000 a year. † *(E-18, Sec. 3; Part IV, "Drug overdose deaths")* Phase II: No date is set but the effective date, which is left open. The framework is in place and cannabis is sold under license in the States that permit it; the tax is collected and its set share goes to treatment and prevention; the harm-reduction money is paid out. Part IV has no target for it. † *(Secs. 601 and 701)*
+- **Done when:** Phase I: Scheduling decisions are made by formal rulemaking on the Secretary's evaluation; five years after the memorandum is issued, drug overdose deaths are at or below 50,000 a year. † *(E-18, Sec. 3; Part IV, "Drug overdose deaths")* Phase II: No date is set but the effective date, which is left open. The framework is in place and cannabis is sold under license in the States that permit it; the tax is collected and its set share goes to treatment and prevention; the harm-reduction money is paid out. As drafted, the title does not amend the Controlled Substances Act, so a license under it would not lift the Federal ban. Part IV has no target for it. † *(Secs. 601, 603, 604, 605 and 701; Part V)*
 
 **Dates**
 
@@ -1565,11 +1563,11 @@ Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) 
 |21 U.S.C. 841|The ban on distributing a controlled substance except as the Controlled Substances Act authorizes, which Title VI does not amend.|refers to it|notes for counsel|
 |5 U.S.C. 802|The Congressional Review Act's joint resolution of disapproval, which the note for counsel offers in place of a disapproval that does not go to the President.|refers to it|notes for counsel|
 
-#### <a id="p19"></a>P19 · Universal Government-Funded Healthcare
+#### <a id="universal-healthcare"></a>P21 · Universal Government-Funded Healthcare
 
-*Universal public coverage of medically necessary care, including vision, hearing, and dental care, from a date Congress sets in the Act: anyone eligible may join from that date, and the move from job-based plans phases in by age band, children and young adults first; built on the public option and Medicare's provider network, and existing private and employer plans may continue; funded by a healthcare contribution on all wages, as with Medicare's hospital tax, with the worker's share waived for workers on Medicare and returned to low-income households, and by general revenue, with a corporate surtax that rises only if the Fund needs it, and new revenue and a certified military budget reallocation building its reserve.*
+*Universal public coverage of medically necessary care, with vision, hearing and dental care, from a date Congress sets. It builds on the public option and Medicare's network. Anyone eligible may join from that date, and private plans may continue. A healthcare contribution on all wages, general revenue and, if needed, a corporate surtax pay for it. Low-income households get the worker's share back, workers on Medicare pay none, and workers who keep their employer's plan start to pay by age group, those under 26 first.*
 
-Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title IV — bridge · Months 1–18; then Phase II: Bill 6 POHE Act (public option: rural and small-business pools first; statutory expansion trigger) · Year 3–7; then Phase III: Bill 9 UCT Act (universal coverage, open from its start date) · Year 15–30
+Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title IV — bridge · Months 1–18; then Phase II: Bill 6 POHE Act (public option: health-shortage areas, counties with few insurers and small businesses first; statutory expansion trigger) · Year 3–7; then Phase III: Bill 9 UCT Act (universal coverage, open from its start date) · Year 15–30
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -1588,7 +1586,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Secretary of Labor|Takes part|Phase II: Works with the Secretary of Health and Human Services on claims under the pension and benefits law (ERISA) and on moves from job-based plans.|POHE Act, Sec. 502|
 |Health Resources and Services Administration|Takes part|Phase II: Works with the Secretary of Health and Human Services on loan repayment for clinicians who serve the plan's members in shortage areas.|POHE Act, Sec. 302|
 |Director of the Office of Personnel Management|Takes part|Phase II: Shares what the Federal employees' health program has learned.|POHE Act, Sec. 502|
-|State governments|Takes part|Phase II: May open the plan to all their residents by State law; a State that runs its own Marketplace may carry the plan and may receive a grant for the work.|POHE Act, Secs. 102, 203 and 303|
+|State governments|Takes part|Phase II: May open the plan, by State law, to every resident who can use the Marketplace; a State that runs its own Marketplace may carry the plan and may receive a grant for the work.|POHE Act, Secs. 102, 203 and 303|
 |State attorneys general|Takes part|Phase II: May bring their own suits to enforce the consumer protections.|POHE Act, Sec. 204|
 |Private health insurers|Takes part|Phase II: May take part in the plan's markets under its standards for benefits, networks and consumer protection, and must publish their premium rates.|POHE Act, Sec. 201|
 |United States district courts|Takes part|Phase II: Hear suits by the Secretary, by State attorneys general, and by a person denied coverage.|POHE Act, Sec. 204|
@@ -1604,7 +1602,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Indian Health Service|Takes part|Phase III: Pays last, after the Fund; may take part as a provider, at no less than Medicaid's rates.|UCT Act, Sec. 102|
 |Indian tribes, tribal organizations and urban Indian organizations|Takes part|Phase III: Are consulted before the commencement date; may take part as providers; pay last, after the Fund.|UCT Act, Sec. 102|
 |State governments|Takes part|Phase III: Pay the Fund each month a share, left open in the text, of their own (non-Federal) part of what their Medicaid and CHIP programs no longer spend.|UCT Act, Sec. 102|
-|Employers|Takes part|Phase III: Pay their share of the contribution; pay the Fund part of the premium saved when a worker moves to it before the worker's age band opens; may move all their employees at once, and not some.|UCT Act, Secs. 101 and 303|
+|Employers|Takes part|Phase III: Pay their share of the contribution; pay the Fund part of the premium saved when a worker moves to it before the worker's age band opens; may move all their eligible employees at once, and not some. An employer that ends its plan, or cuts its part of the cost by more than a set share, pays for every worker whose band has not opened.|UCT Act, Secs. 101 and 303|
 |Providers and suppliers that take Medicare|Takes part|Phase III: Must take the Fund's patients on the same terms as Medicare's, accept its payment in full, and bill no balance.|UCT Act, Sec. 202|
 |Office of Personnel Management|Takes part|Phase III: Works with the Secretary of Health and Human Services on the staff the Fund will need.|UCT Act, Sec. 402|
 |Congressional Budget Office|Estimates|Phase III: Makes the cost estimate Congress is to have in hand when it sets the date; estimates the Fund's first-year outlays; makes the financing determination if a yearly report is not sent.|UCT Act, Secs. 304 and 401; UCT Act, notes for counsel|
@@ -1614,14 +1612,14 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 - **States:** Differs by stage. Phase I offers money that a State may take or decline. Phase II leaves each State to choose. In Phase III every State in Medicaid or CHIP pays the Fund each month. States that run their own Marketplaces also reprice when the Phase I credits return, before open enrollment. † *(COLT Act, Sec. 401; UCT Act, Sec. 102)*
   - Conditional funding: Higher Medicaid and CHIP matching rate for automated renewals (Sec. 402). New money on a new condition; a State that declines keeps what it has. *(COLT Act, Sec. 402)*
   - Federal only: Medicare payment changes (Secs. 405–406). † *(COLT Act, Sec. 406)*
-  - Voluntary: Phase II: a State may open the public option to all its residents, and may carry it on its own Marketplace (POHE Secs. 102(a)(4) and 203(b)). *(POHE Act, Secs. 102 and 203)*
+  - Voluntary: Phase II: a State may open the public option to every resident who can use the Marketplace, and may carry it on its own Marketplace (POHE Secs. 102(a)(4) and 203(b)). *(POHE Act, Secs. 102 and 203)*
   - Conditional funding: Phase II: grants to States that run their own Marketplaces (POHE Sec. 303(b)). *(POHE Act, Sec. 303)*
   - A term of taking part: Phase III: every State in Medicaid or CHIP pays the Fund each month a share, left open in the text, of its own part of what those programs no longer spend, as a term of taking part in the two programs (UCT Secs. 2(b) and 102(e)). *(UCT Act, Secs. 2 and 102)*
 - **Tribal governments:** The UCT Act (Phase III) requires consultation, with its record published, before the commencement date; lets tribal programs take part as providers; keeps them payers of last resort; and charges Indians no cost-sharing for care these programs furnish or refer them for (Sec. 102(b)(5) and (f)). The POHE Act (Phase II) does not mention tribal governments or Indian health programs, and its Marketplace grants go to States only. The Phase I coverage provisions (COLT Act, Title IV) name neither. *(UCT Act, Sec. 102; POHE Act, Sec. 303)*
   - Consult tribal governments before the POHE Act is introduced, on the Marketplace grants, which go to States only, and on the place of Indian health programs, which the Act does not mention. ‡
-- **Starts:** Phase I: Enacted in 2029. The bill leaves open the first plan year of the restored premium credits; Part VI counts them from January 2030. The Medicare Advantage adjustment is 7% for 2030; payment for outpatient services at the physician-office rate starts January 1, 2030, at half the reduction. The quarter in which the Medicaid match starts is left open. Part IV lists the two Medicare payment changes among the measures that could move in the 120th Congress, before 2029. *(Part IV, "The Three Phases"; Part VI, "P19 · Coverage bridge"; COLT Act, Secs. 401, 402, 405 and 406; Part VI, "The Ledger"; Part IV, "Before January 2029: The 120th Congress")* Phase II: Introduced in the House in 2032; its programs phase in through Year 7 (2036). The plan is to be open for enrollment within a number of months of enactment that the text leaves open; ten of the Act's provisions run from an "effective date" that its timeline does not set. Part VI counts savings from fiscal year 2033. *(POHE Act, Sec. 501; POHE Act, summary card; Part VI, "P19 · Public option savings (POHE Act)"; POHE Act, notes for counsel)* Phase III: January 1 of a year the Act leaves for Congress to set. From that date anyone eligible without coverage is covered and anyone eligible with other coverage may join. Eligible means a resident who is a citizen, a national or lawfully present, and who is not on Medicare. The move from job-based plans phases in by age band over nine years. The bill's summary card gives Year 15–30, and Part IV says it can come sooner. *(UCT Act, Sec. 101; UCT Act, summary card; Part IV, "When the Sequence Adapts")*
-  - Waits on: Phase III: Before Congress sets the date, the public option must have an operating record and the Act a cost estimate, which it does not have yet. Once the Act is law, nothing: coverage begins on the date in it; yearly readiness reports test five minimum operating conditions, and an unmet condition or a missing report opens a fast-track vote on a later date. *(Part IV, "Universal coverage (UCT Act)"; UCT Act, summary card; Part VI, "Long-Run Commitments Outside the Ten-Year Window"; UCT Act, notes for counsel)*
-- **Done when:** Phase I: The restored credits are in effect for a full plan year, both Medicare changes are at their full level (2031), and, five years after the title takes effect, the uninsured rate is at or below 7.0%. † *(COLT Act, Sec. 405; Part IV, "Uninsured rate")* Phase II: The plan is on offer in every area the Act opens it to; its start-up period has ended, within five years of the effective date, and its start-up loan is repaid, within fifteen; premiums, credits and reinsurance cover its costs. Part IV has no target for it. † *(POHE Act, Sec. 103)* Phase III: The last age band has opened, in the ninth year of coverage, and within two years more Congress has the report comparing a permanent hybrid, with private and employer plans beside the Fund, and a single payer. Until Congress chooses, the hybrid continues. Part IV has no target for it. † *(UCT Act, Secs. 101 and 404)*
+- **Starts:** Phase I: Enacted in 2029. The bill leaves open the first plan year of the restored premium credits; Part VI counts them from January 2030. The Medicare Advantage adjustment is 7% for 2030; payment for outpatient services at the physician-office rate starts January 1, 2030, at half the reduction. The quarter in which the Medicaid match starts is left open. Part IV lists the two Medicare payment changes among the measures that could move in the 120th Congress, before 2029. *(Part IV, "The Three Phases"; Part VI, "P21 · Coverage bridge"; COLT Act, Secs. 401, 402, 405 and 406; Part VI, "The Ledger"; Part IV, "Before January 2029: The 120th Congress")* Phase II: Introduced in the House in 2032; its programs phase in through Year 7 (2036). The plan is to be open for enrollment within a number of months of enactment that the text leaves open; ten of the Act's provisions run from an "effective date" that its timeline does not set. Part VI counts savings from fiscal year 2033. *(POHE Act, Sec. 501; POHE Act, summary card; Part VI, "P21 · Public option savings (POHE Act)"; POHE Act, notes for counsel)* Phase III: January 1 of a year the Act leaves for Congress to set. From that date anyone eligible without coverage is covered and anyone eligible with other coverage may join. Eligible means a resident who is a citizen, a national or lawfully present, and who is not on Medicare. The move from job-based plans phases in by age band over nine years. The bill's summary card gives Year 15–30, and Part IV says it can come sooner. *(UCT Act, Sec. 101; UCT Act, summary card; Part IV, "When the Sequence Adapts")*
+  - Waits on: Phase III: Before Congress sets the date, the public option must have an operating record and the Act a cost estimate, which it does not have yet. Once the Act is law, nothing: coverage begins on the date in it; yearly readiness reports test five minimum operating conditions, and a report sent by a set deadline that finds one unmet, or a missing report, opens a fast-track vote on a later date. *(Part IV, "Universal coverage (UCT Act)"; UCT Act, summary card; Part VI, "Long-Run Commitments Outside the Ten-Year Window"; UCT Act, notes for counsel)*
+- **Done when:** Phase I: The restored credits are in effect for a full plan year, both Medicare changes are at their full level (2031), and, five years after the title takes effect, the uninsured rate is at or below 7.0%, a target that needs more than Title IV. † *(COLT Act, Sec. 405; Part IV, "Uninsured rate")* Phase II: The plan is on offer in every area the Act opens it to; its start-up period has ended, within five years of the effective date, and its start-up loan is repaid, within fifteen; premiums, credits and reinsurance cover its costs. Part IV has no target for it. † *(POHE Act, Sec. 103)* Phase III: The last age band has opened, in the ninth year of coverage, and within two years more Congress has the report comparing a permanent hybrid, with private and employer plans beside the Fund, and a single payer. Until Congress chooses, the hybrid continues. Part IV has no target for it. † *(UCT Act, Secs. 101 and 404)*
 
 **Dates**
 
@@ -1651,7 +1649,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Within a number of months of enactment, left open in the text|Phase III: Review of how comparable countries' systems work|Department of Health and Human Services|UCT Act, Sec. 402|
 |Within a number of months of enactment, left open in the text|Phase III: Regulations proposed, then made final|Department of Health and Human Services|UCT Act, Sec. 402|
 |Before the commencement date|Phase III: Consultation with tribal governments complete and its record published|Department of Health and Human Services; Tribal governments|UCT Act, Sec. 102|
-|Every two years, from the first year of coverage to the ninth|Phase III: Age bands open. First year: people under 26, and people 55 to 64 without a job-based plan. Third: ages 45 to 54, and people 55 to 64 with a job-based plan. Fifth: ages 35 to 44. Seventh: ages 26 to 34. Ninth: everyone else who is eligible. A band does not limit who may join, which anyone eligible may do from the first day. Until a person's band opens, an employer whose worker moves to the Fund pays it part of the premium saved, and a worker who keeps a job plan pays no share of the contribution; after it opens, that worker pays the contribution as well as the premium. The contribution reaches its full rates in the ninth year|Department of Health and Human Services; Department of the Treasury|UCT Act, Secs. 101 and 303|
+|Every two years, from the first year of coverage to the ninth|Phase III: Age bands open. First year: people under 26, and people 55 to 64 without a job-based plan. Third: ages 45 to 54, and people 55 to 64 with a job-based plan. Fifth: ages 35 to 44. Seventh: ages 26 to 34. Ninth: everyone else who is eligible. A band does not limit who may join, which anyone eligible may do from the first day. Until a person's band opens, an employer whose worker moves to the Fund pays it part of the premium saved, and a worker who keeps their own employer's plan pays no share of the contribution; after it opens, that worker pays the contribution as well as the premium. The contribution reaches its full rates in the ninth year|Department of Health and Human Services; Department of the Treasury|UCT Act, Secs. 101 and 303|
 |At least 60 days before each date an age band opens|Phase III: Determination whether the corporate surtax rises by a step|Chief Actuary of the Centers for Medicare & Medicaid Services|UCT Act, Sec. 305|
 |At least 90 days before the fiscal year it applies to|Phase III: Certification that a defense reallocation does not impair readiness|Department of Defense|UCT Act, Sec. 302|
 |Every month after the commencement date|Phase III: State contributions to the Fund|State governments|UCT Act, Sec. 102|
@@ -1663,7 +1661,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Uninsured rate, all ages|8.3% (28.0 million), 2025|At or below 8.0%|At or below 7.0%|CDC National Health Interview Survey|Part IV, "Uninsured rate"|
+|Uninsured rate, all ages|8.3% (28.0 million), 2025; CBO expects the 2025 law to add 10.0 million by 2034, which Title IV does not reverse (P21), so these targets need more than Title IV|At or below 8.0%|At or below 7.0%|CDC National Health Interview Survey|Part IV, "Uninsured rate"|
 |Public option: change in premiums where it is offered against where it is not, adjusted for differences in risk and population; enrollment; and the yearly finding of the Chief Actuary of the Centers for Medicare & Medicaid Services on whether it pays its own way ‡|None: the plan does not exist|—|—|The Secretary's yearly report (POHE Sec. 503), which carries the premium and enrollment data of Sec. 102(b) and the certification of Sec. 402|POHE Act, Sec. 102|
 |Fund: people enrolled, by age band and earlier coverage; the uninsured rate; the five operating conditions met; and the Government contribution as a share of outlays ‡|None: the Fund does not exist|—|—|The Secretary's yearly report (UCT Sec. 403); for the uninsured rate, CDC's National Health Interview Survey, as in Part IV|UCT Act, Sec. 403|
 
@@ -1671,15 +1669,15 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 36B(b)(3)(A)|Phase I: The Internal Revenue Code: the premium tax credit's applicable-percentage schedule, restored to its 2021–2025 form with no 400% limit and no end date of its own. Under the UCT Act the credits end the day the Fund opens (Sec. 102(d)(4)).|amends it|COLT Act, Sec. 401; UCT Act, Sec. 102|
+|26 U.S.C. 36B(b)(3)(A) and (c)(1)|Phase I: The Internal Revenue Code: the premium tax credit's applicable-percentage schedule and its income limit, restored to their 2021–2025 form, with no 400% limit and no end date. Under the UCT Act the credits end the day the Fund opens (Sec. 102(d)(4)).|amends it|COLT Act, Sec. 401; UCT Act, Sec. 102|
 |42 U.S.C. 1395w-23(a)(1)(C)(ii)|Phase I: The Social Security Act, the Medicare Advantage coding adjustment: not less than 7% for 2030 and 8% from 2031.|amends it|COLT Act, Sec. 405|
 |42 U.S.C. 1395l(t)|Phase I: The Social Security Act, outpatient payment: services commonly furnished in physicians' offices are paid at the office rate from January 1, 2030, half the reduction in 2030.|amends it|COLT Act, Sec. 406|
-|42 U.S.C. 1396b|Phase I: The Social Security Act, Medicaid's payment-to-States section, which sets the Federal share of the cost of State claims and information systems: 90 percent to build them and 75 percent to run them. Sec. 402(a) sets its own share for automatic renewal systems and does not amend this section. ‡|does not name it|COLT Act, Sec. 402|
+|42 U.S.C. 1396b|Phase I: The Social Security Act, Medicaid's payment-to-States section, which sets the Federal share of the cost of State claims and information systems: 90 percent to build them and 75 percent to run them. Sec. 402(a) sets its own share for automatic renewal systems and does not amend this section; the note for counsel says to amend it, and to set the new share above those two.|refers to it|COLT Act, Sec. 402; COLT Act, notes for counsel|
 |42 U.S.C. 18031(c)(6)|Phase I: The Affordable Care Act: the Secretary of HHS's authority to set annual open enrollment periods, which Sec. 401(c) depends on. ‡|does not name it|COLT Act, Sec. 401|
 |42 U.S.C. 18022|Phase II: The Affordable Care Act: the essential health benefits, which set the public plan's floor of coverage.|relies on it|POHE Act, Sec. 101|
 |42 U.S.C. 254e|Phase II: The Public Health Service Act: the designation of primary care shortage areas, where eligibility starts.|relies on it|POHE Act, Sec. 102|
 |26 U.S.C. 36B|Phase II: The Internal Revenue Code: the premium tax credit. The Act makes the public plan its benchmark and does not amend the section.|relies on it|POHE Act, Sec. 101|
-|29 U.S.C. 1132|Phase II: The enforcement section of the Employee Retirement Income Security Act (ERISA), which governs claims under a job plan and is set aside for claims under the public plan.|refers to it|POHE Act, Sec. 301|
+|29 U.S.C. 1132|Phase II: The enforcement section of the Employee Retirement Income Security Act (ERISA), which governs claims under most job plans and is set aside for claims under the public plan.|refers to it|POHE Act, Sec. 301; Part V|
 |42 U.S.C. 1395cc|Phase III: The Social Security Act: the Medicare provider agreement. Taking the Fund's patients becomes a condition of it.|relies on it|UCT Act, Sec. 202|
 |42 U.S.C. 1396u-5(c)|Phase III: The Social Security Act: the States' phased-down contribution to Medicare's drug benefit, the model for the State contribution and for its collection.|relies on it|UCT Act, Sec. 102|
 |10 U.S.C. 1079(i)(1)|Phase III: TRICARE's rule on other coverage, amended so that TRICARE pays before the Fund.|amends it|UCT Act, Sec. 102|
@@ -1692,52 +1690,13 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |26 U.S.C. 3121(a)|Phase III: The Internal Revenue Code: the definition of wages on which the healthcare contribution is laid, without the Social Security wage limit.|relies on it|UCT Act, Sec. 303|
 |26 U.S.C. 11|Phase III: The Internal Revenue Code: the corporate income tax, to which the surtax is added.|amends it|UCT Act, Sec. 305|
 |31 U.S.C. 1105(a)|Phase III: The date the President's budget is due, ahead of which the note for counsel asks that the defense certification be moved.|refers to it|UCT Act, notes for counsel|
-|42 C.F.R. 406.6(d)(4)|Phase III: Medicare's rule that entitlement to Part A can reach back up to six months for a person who applies late, which is why the note for counsel asks how a share already withheld is returned.|refers to it|UCT Act, notes for counsel|
+|42 C.F.R. 406.6(d)|Phase III: Medicare's rule that entitlement to Part A can reach back six months, or twelve with kidney failure, for a person who applies late, which is why the note for counsel asks how a share already withheld is returned.|refers to it|UCT Act, notes for counsel|
 
-#### <a id="p20"></a>P20 · Bodily Autonomy Legal Framework
+#### <a id="social-security"></a>P22 · Social Security Modernization
 
-*Federal bodily autonomy standard protecting abortion, contraception, gender-affirming care, and IVF from state compulsion.*
+*Apply the payroll tax to earnings above $250,000, which would close about 57% of the long-range gap if begun in 2027, somewhat less from the bill's later start, and keep full benefits payable for about two more decades while Congress completes the rest; add a special minimum benefit for long-career low earners; cut no current beneficiary's benefit. A later link with the children's investment accounts is still to be drafted.*
 
-Phase III · Long horizon · **Vehicle:** Legislation and constitutional amendment track (text to be drafted); executive pathway memorandum E-26 · Held until conditions exist (Phase III pathway); Part VIII says this text can be issued sooner. The standard itself is Phase III, and no text is drafted
-
-|Who|Part|What it does|Where|
-|---|---|---|---|
-|The President|Leads|Issues the memorandum.|E-26|
-|Attorney General|Takes part|Defends the Food and Drug Administration's authority over the approval and labeling of medications, including against State laws that conflict with Federal approval decisions; protects the right to travel between States to obtain lawful care.|E-26, Sec. 1|
-|Secretary of Health and Human Services|Takes part|Issues guidance on hospitals' duty to provide stabilizing care; ensures access to contraception through Federal programs; supports access to in vitro fertilization within existing authorities. No directive in the memorandum covers gender-affirming care, which the standard is meant to protect.|E-26, Sec. 1; Part V|
-|Congress|Oversees|Only legislation or a constitutional amendment can set the standard; no text of either is drafted.|E-26; Part VIII, "How to Read This Part"|
-
-- **States:** Federal only. That is so for the memorandum: no State acts under it, and the Attorney General is to defend Federal approval decisions in court against State laws that conflict with them. The standard has no text yet; the agenda describes it as protection "from state compulsion", which would bind States. † *(E-26, Sec. 1; Part V)*
-- **Tribal governments:** The text names no tribal government. † *(E-26, Sec. 1)*
-- **Starts:** The standard is Phase III and has no text. E-26 is one of eight texts that wait for a later phase, and one of the four that Part VIII says can be issued sooner, because it directs the use of existing law until the standard is in place. *(Part III; E-26; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part")*
-- **Done when:** The standard has no text, so nothing says when it is done. The memorandum sets no dates; it is carried out once the guidance on emergency care is issued, the litigation positions are taken, and the measures on contraception and in vitro fertilization are in place. The wider standard, in a statute or an amendment, is not yet drafted, and no directive covers gender-affirming care. † *(E-26, Secs. 1 and 2; Part V)*
-
-**Dates**
-
-|When|What|Who|Where|
-|---|---|---|---|
-|When Phase III opens, or sooner|Memorandum issued. The Attorney General defends the Food and Drug Administration's authority and the right to travel; the Secretary issues guidance on emergency care, ensures access to contraception through Federal programs and supports access to in vitro fertilization.|The President; Attorney General; Secretary of Health and Human Services|E-26; Part VIII, "How to Read This Part"|
-
-**How we would know**
-
-|Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
-|---|---|---|---|---|---|
-|Guidance on emergency care issued; the Food and Drug Administration's approvals of medicines, and travel between States for lawful care, defended; people served by Federal contraception programs; access to IVF supported ‡|The 2022 guidance on emergency care was withdrawn in June 2025; the Title X program served 2.8 million people in 2023|—|—|For contraception, the Title X program's yearly report (latest: 2023)|E-26, Sec. 1|
-
-**The law**
-
-|Law|What it is here|The text|Where|
-|---|---|---|---|
-|Federal Food, Drug, and Cosmetic Act|The drug-approval law; the memorandum names the Act and no section.|relies on it|E-26, Authority|
-|42 U.S.C. 1395dd|The Emergency Medical Treatment and Labor Act, on which the guidance for hospitals rests. ‡|relies on it|E-26, Authority|
-|Public Health Service Act, title X|The family-planning program; the memorandum names the title and no section.|relies on it|E-26, Authority|
-|The Constitution's protection of interstate travel|The right to travel between States; the memorandum names no clause.|relies on it|E-26, Authority|
-
-#### <a id="p21"></a>P21 · Social Security Modernization
-
-*Close 57% of the long-range gap by applying the payroll tax to earnings above $250,000, which keeps full benefits payable for about two more decades while Congress completes the rest; add a special minimum benefit for long-career low earners; protect every current beneficiary's benefit; later integrate with Universal Basic Investment.*
-
-Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date · Introduced in 2029; in force before late 2032; then Phase III: integration with Universal Basic Investment · No text is drafted
+Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date · Introduced in 2029; in force before late 2032; then Phase III: link with the children's investment accounts · No text is drafted
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -1751,7 +1710,7 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 - **Tribal governments:** Not named in the text. † *(Sec. 1)*
 - **Starts:** Phase I: Introduced in 2029. In force before the retirement trust fund is projected to run short in late 2032; the first taxable year is left open in the text. *(Part IV, "The Three Phases"; Sec. 7; notes for counsel)* Phase III: Nothing is drafted. *(Part III, "The Scored and Sourced Framework")*
   - Waits on: Phase I: The Chief Actuary's certification of the bill's effect, which must come before the bill takes effect. *(Part IV, "Social Security protection")*
-- **Done when:** Phase I: S-6 is in force before the projected late-2032 depletion, with the Chief Actuary's certification of its effect. The Chief Actuary puts the share of the long-range gap it closes at about 57% if the tax applies from 2027, and somewhat less if it starts later; the rest is left to later legislation. *(Part IV, "Social Security protection"; Sec. 6; notes for counsel)* Phase III: Not defined: no text exists for the Phase III stage. † *(Part V)*
+- **Done when:** Phase I: S-6 is in force before the projected late-2032 depletion, with the Chief Actuary's certification of its effect. The Chief Actuary puts the share of the long-range gap that the tax alone would close at about 57% if it begins in 2027; S-6 would start later and close somewhat less, and its minimum benefit would use part of the gain. The rest is left to later legislation. *(Part IV, "Social Security protection"; Sec. 6; notes for counsel; Part VI, "Social Security in Its Own Ledger")* Phase III: Not defined: no text exists for the Phase III stage. † *(Part V)*
 
 **Dates**
 
@@ -1760,13 +1719,14 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 |In 2029|Phase I: S-6 introduced|Congress|notes for counsel|
 |Before the bill's effective date|Phase I: Chief Actuary certifies the bill's effect on the long-range balance|Office of the Chief Actuary, Social Security Administration|Sec. 6|
 |Before late 2032|Phase I: S-6 in force|Congress; Social Security Administration; Department of the Treasury|Part IV, "Social Security protection"|
+|When S-6 is enacted|Phase I: The income tax lost to S-6's payroll tax is kept off the pay-as-you-go scorecards by law, so that no automatic cut follows|Congress|Part VII, "The Senate's Rules: Reconciliation Exposure"|
 |Every year|Phase I: Board of Trustees reports the remaining gap|Social Security Board of Trustees|Sec. 6|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid; more than half of the 75-year gap closed, as certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
+|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid; somewhat less than 57% of the 75-year gap closed, the share certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
 
 **The law**
 
@@ -1776,9 +1736,9 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 |42 U.S.C. 401|Phase I: The Social Security Act: the two trust funds the new revenue is credited to and may not leave. †|relies on it|Sec. 3|
 |2 U.S.C. 641(g)|Phase I: The Congressional Budget Act rule that reconciliation may not change Social Security, which is why this is a standalone bill.|refers to it|notes for counsel|
 
-#### <a id="p22"></a>P22 · Emerging Reproductive Technology Protection & Oversight Act
+#### <a id="emerging-reproductive-technology"></a>P23 · Emerging Reproductive Technology Protection & Oversight Act
 
-*Bars States from prohibiting IVF and other assisted reproduction; gamete bank licensing & family limits; donor-conceived person rights; artificial womb/ectogenesis FDA trial pathway + novel consent framework.*
+*Bars States from prohibiting IVF and other assisted reproduction; licenses gamete banks and limits how many families each may serve from one donor; gives donor-conceived adults donor information; opens an FDA trial path for artificial wombs, first for extremely premature infants.*
 
 Phase I · Build · **Vehicle:** Standalone S-1 · The agenda gives no date for the bill
 
@@ -1788,7 +1748,7 @@ Phase I · Build · **Vehicle:** Standalone S-1 · The agenda gives no date for 
 |Commissioner of Food and Drugs|Takes part|Sets up the clinical-trial pathway for devices that support gestation outside the body, beginning with extremely premature infants.|Sec. 6|
 |State governments|Takes part|May not prohibit or unreasonably restrict assisted reproduction, or its provision by a health care provider.|Sec. 3|
 
-- **States:** Overrides State law. A State keeps what regulation is consistent with "accepted standards of medical practice"; the section does not say who decides that. Sec. 6(c) says that the section on gestation outside the body affects no law on abortion; the note for counsel reads it as keeping abortion law outside the bill. † *(Secs. 3 and 6; notes for counsel)*
+- **States:** Overrides State law. A State keeps what regulation is consistent with "accepted standards of medical practice"; the section does not say who decides that. Sec. 6(c) says that the section on gestation outside the body affects no law on abortion; the note for counsel says that this rule covers that section only, and is to be extended if the whole Act is meant. † *(Secs. 3 and 6; notes for counsel)*
 - **Tribal governments:** The bill names no tribal government and directs no grant. † *(Sec. 3)*
 - **Starts:** The bill does not say which Congress would take it up, and the agenda gives no date for its introduction or for any duty in it. *(Part V; S-1 (Emerging Reproductive Technology Protection and Oversight Act))*
 - **Done when:** Gamete banks are licensed, the donor registry exists, the trial pathway is open, and the Secretary reports on all three each year. The bill dates none of them, and Part IV has no target for it. † *(Sec. 7)*
@@ -1812,7 +1772,7 @@ Phase I · Build · **Vehicle:** Standalone S-1 · The agenda gives no date for 
 |21 C.F.R. part 1271|The existing Federal rules for human cells and tissues, with which the note for counsel asks that the licensing be coordinated.|refers to it|notes for counsel|
 |U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|One of the two powers the note for counsel rests the Act on; the other is the Spending Clause. The bill amends no existing law and cites none.|relies on it|notes for counsel|
 
-#### <a id="p23"></a>P23 · Rural Health Access Stabilization Act
+#### <a id="rural-health"></a>P24 · Rural Health Access Stabilization Act
 
 *Permanent Rural Health Transformation funding, prioritizing hospitals at risk of closure, rural obstetric care, and the rural health workforce; rural hospitals exempt from site-neutral payment changes.*
 
@@ -1828,14 +1788,14 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title IV · Months 1–18
 - **States:** Conditional funding. Every one of the 50 States is in the program today. Current law took applications once, by December 31, 2025, and makes an approved State eligible for fiscal years 2026–2030 only, so the extension must say how States qualify afterward. † *(Sec. 403)*
 - **Tribal governments:** Under current law only the 50 States are eligible (42 U.S.C. 1397ee(h)(2)(D)), so tribal governments, the District of Columbia and the territories receive no allotment of their own. The bill does not change that. † *(Sec. 403)*
   - Consult tribal governments before the bill is introduced, on rural health funding, which current law limits to the 50 States. ‡
-- **Starts:** Enacted in 2029. The new appropriation begins in fiscal year 2031, the year after current funding ends; the rural exemption from site-neutral payment applies from January 1, 2030. *(Part IV, "The Three Phases"; Sec. 403; Part VI, "P23 · Rural Health Transformation Program")*
+- **Starts:** Enacted in 2029. The new appropriation begins in fiscal year 2031, the year after current funding ends; the rural exemption from site-neutral payment applies from January 1, 2030. *(Part IV, "The Three Phases"; Sec. 403; Part VI, "P24 · Rural Health Transformation Program")*
 - **Done when:** The permanent appropriation is law and the first allotments under it are made (fiscal year 2031); five years after the title takes effect, half as many rural hospitals are at risk of closing, with no further loss of rural obstetric units. † *(Sec. 403; Part IV, "Rural hospitals vulnerable")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In fiscal year 2031|First allotments under the permanent appropriation|Centers for Medicare & Medicaid Services; State governments|Sec. 403|
+|In fiscal year 2031|First allotments under the permanent appropriation|Centers for Medicare & Medicaid Services; State governments †|Sec. 403|
 |Every year|The oversight board reports to Congress on the Act's implementation|Independent Oversight Board|Sec. 702|
 
 **How we would know**
@@ -1853,41 +1813,41 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title IV · Months 1–18
 |42 U.S.C. 1395ww(d)(2)(D)|The Social Security Act: the definition of a rural area for the exemption from site-neutral payment. †|refers to it|Sec. 406|
 |42 U.S.C. 1395l(t)|The Social Security Act section on outpatient payment, in which the rural exemption sits.|amends it|Sec. 406|
 
-#### <a id="p24"></a>P24 · Ground Ambulance Billing Protection & EMS Stabilization Act
+#### <a id="ground-ambulance-billing"></a>P25 · Ground Ambulance Billing Protection & EMS Stabilization Act
 
-*Close the No Surprises Act carve-out.*
+*Protect insured patients from surprise bills for emergency ground ambulances, which the No Surprises Act left out, and fund emergency medical services in rural and underserved areas.*
 
 Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title IV · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Health and Human Services|Leads|Writes the rule setting a payment standard for out-of-network ground ambulance disputes; applies the billing protection to health plans under the Public Health Service Act.|Sec. 404|
+|Secretary of Health and Human Services|Leads|Writes the rule setting a payment standard for out-of-network ground ambulance disputes; applies the billing protection to health plans under the Public Health Service Act. †|Sec. 404|
 |Secretary of Labor (Employee Benefits Security Administration)|Takes part|Would apply the same protection to job-based plans under the pension and benefits law (ERISA), if the bill is changed to amend that law too, as its note for counsel asks. ‡|Sec. 404; notes for counsel|
 |Secretary of the Treasury (Internal Revenue Service)|Takes part|Would apply the same protection to group health plans under the tax code, if the bill is changed to amend that law too, as its note for counsel asks. ‡|Sec. 404; notes for counsel|
 |Health Resources and Services Administration (Department of Health and Human Services)|Takes part|Would award the EMS stabilization grants to States that designate emergency medical services an essential public service. The bill does not say who awards them. ‡|Sec. 404; notes for counsel|
 |State governments (EMS offices and legislatures)|Takes part|Designate emergency medical services an essential public service under State law to receive a grant; spend the grant on workforce retention and readiness costs.|Sec. 404|
-|Senate Parliamentarian|Oversees|Decides whether the billing protections may ride in reconciliation.|notes for counsel|
+|Senate Parliamentarian|Oversees|Advises whether the billing protections may ride in reconciliation; the note for counsel has them wait for that advice.|notes for counsel|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
 - **States:** Federal only. The text does not say how the Federal rule relates to State laws that already limit ground ambulance bills. † *(Sec. 404)*
   - Conditional funding: EMS stabilization grants, on condition of an essential-service designation (Sec. 404(c)–(d)). *(Sec. 404; notes for counsel)*
 - **Tribal governments:** The grants go to States; tribal emergency medical services are not named as recipients. † *(Sec. 404)*
   - Consult tribal governments before the bill is introduced, on the emergency medical services grants, which go to States. ‡
-- **Starts:** Enacted in 2029 if the Parliamentarian allows the billing protections in reconciliation; otherwise they move in standalone health legislation. The grant years are left open in the text; the ledger counts the grants from fiscal year 2030. *(Part IV, "The Three Phases"; notes for counsel; Part VI, "P24 · EMS stabilization grants"; Sec. 404)*
+- **Starts:** Enacted in 2029 if the Parliamentarian advises that the billing protections may ride in reconciliation; otherwise they move in standalone health legislation. The grant years are left open in the text; the ledger counts the grants from fiscal year 2030. *(Part IV, "The Three Phases"; notes for counsel; Part VI, "P25 · EMS stabilization grants"; Sec. 404)*
 - **Done when:** The billing protection is in force, the payment-standard rule is final, and the first EMS stabilization grants are awarded to States that have designated emergency medical services an essential public service. † *(Sec. 404)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|After enactment, with no deadline in the text|Rule setting the payment standard for ground ambulance disputes|Department of Health and Human Services|Sec. 404|
+|After enactment, with no deadline in the text|Rule setting the payment standard for ground ambulance disputes|Department of Health and Human Services †|Sec. 404|
 |Every year|The oversight board reports to Congress on the Act's implementation|Independent Oversight Board|Sec. 702|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Emergency ground ambulance rides billed above in-network cost-sharing ‡|In 2014–2017 claims from three large insurers, 85% of emergency ground ambulance rides were out of network and 28% were paid below the billed charge, which left the patient open to a further bill (report to Congress of the Federal Advisory Committee on Ground Ambulance and Patient Billing, August 2024)|Protection in force (the section gives no effective date)|No one with private health coverage billed above in-network cost-sharing for an emergency ground ambulance ride|The report of the Federal Advisory Committee on Ground Ambulance and Patient Billing (August 2024) is the starting point|Part V|
+|Emergency ground ambulance rides billed above in-network cost-sharing ‡|In 2014–2017 claims from three large insurers, 85% of emergency ground ambulance rides were out of network and 28% were paid below the billed charge, which left the patient open to a further bill (report to Congress of the Federal Advisory Committee on Ground Ambulance and Patient Billing, August 2024)|Protection in force (the section gives no effective date)|No one with private health coverage billed above in-network cost-sharing for an emergency ground ambulance ride; as drafted, the bill does not yet bar the ambulance company's own bill|The report of the Federal Advisory Committee on Ground Ambulance and Patient Billing (August 2024) is the starting point|Part V|
 
 **The law**
 
@@ -1896,18 +1856,19 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title IV · Months 1–18
 |42 U.S.C. 300gg-112|The Public Health Service Act: the air ambulance billing protection, extended to emergency ground ambulance services. †|amends it|Sec. 404|
 |42 U.S.C. 300gg-111(c)|The Public Health Service Act: the independent dispute resolution process, used for payment disputes with out-of-network ground ambulance providers. †|relies on it|Sec. 404|
 |29 U.S.C. 1185e; 29 U.S.C. 1185f; 26 U.S.C. 9816; 26 U.S.C. 9817|The same protections in the two other laws that govern job-based health plans, the Employee Retirement Income Security Act and the Internal Revenue Code. The note for counsel says to amend them too; Sec. 404 as drafted amends only the Public Health Service Act.|refers to it|notes for counsel|
+|42 U.S.C. 300gg-135|The Public Health Service Act: the rule that an air ambulance company may not bill the patient for more than the cost-sharing amount. Sec. 404 as drafted does not extend it to ground ambulances; the note for counsel says to.|refers to it|notes for counsel|
 
 ### Democracy & Electoral Reform
 
-#### <a id="p25"></a>P25 · Address Gerrymandering
+#### <a id="gerrymandering"></a>P26 · Address Gerrymandering
 
-*Federal districting standards for congressional elections; ranked-choice voting rules are set in P31.*
+*Federal districting standards for congressional elections; ranked-choice voting rules are set in P32.*
 
-Phase I → III · Build · **Vehicle:** Phase I: Bill 3B ACFM Act Part B, Title I · Year 1–3; then Phase III: Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (amendment track) · Year 10–20; operative only on ratification of an amendment
+Phase I → III · Build · **Vehicle:** Phase I: Bill 3B ACFM Act Part B, Title I · Year 1–3; then Phase III: Bill 11 DIR Act, Sec. 7(a) — state-legislative districts (once an amendment, still to be drafted, is ratified) · Year 10–20; operative only on ratification of an amendment
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Election Assistance Commission|Leads|Establishes the Federal standards that Sec. 101 refers to, and, by rule, the partisan-symmetry standard against which Sec. 102 measures a plan; reports to Congress each year. It acts only with the approval of three of its members; P35's entry says how many it has.|ACFM Act — Part B, Secs. 101, 102 and 802; DIR Act, notes for counsel|
+|Election Assistance Commission|Leads|Establishes the Federal standards that Sec. 101 refers to, and, by rule, the partisan-symmetry standard against which Sec. 102 measures a plan; reports to Congress each year. By the law that created it, it acts only with the approval of three of its members; the DIR Act's note for counsel asks whether that rule applies to that Act. P36's entry says how many it has.|ACFM Act — Part B, Secs. 101, 102 and 802; DIR Act, notes for counsel|
 |State governments (their independent redistricting commissions)|Takes part|Each State draws its congressional districts through an independent commission, to the Federal standards, and enacts one plan per census. In Phase III, if a redistricting amendment is drafted and ratified, each State also establishes an independent commission for its legislative districts.|ACFM Act — Part B, Secs. 101 and 103; DIR Act, Sec. 7|
 |Three-judge district courts; the Supreme Court|Takes part|Hear challenges to a plan, with direct appeal to the Supreme Court; a court may also order a new plan to remedy a violation.|ACFM Act — Part B, Secs. 103 and 104|
 |Congress|Takes part|Phase III: Would have to propose a redistricting amendment to the States, by two-thirds of each House. None is drafted; the article in Sec. 6 of the DIR Act concerns money in elections. †|DIR Act, Sec. 3; Part V; DIR Act, notes for counsel|
@@ -1916,7 +1877,7 @@ Phase I → III · Build · **Vehicle:** Phase I: Bill 3B ACFM Act Part B, Title
 
 - **States:** Required in Federal elections. Every State must use a commission and the Federal standards for its congressional map, and may enact one plan per census. State legislative districts belong to the Phase III stage: once a redistricting amendment, which is not yet drafted, is ratified, each State is to establish an independent commission for them (DIR Act, Sec. 7(a)). † *(ACFM Act — Part B, Secs. 101 and 103; DIR Act, Sec. 7; Part V)*
 - **Tribal governments:** The title names no tribal government and directs no grant. † *(ACFM Act — Part B, Sec. 102)*
-- **Starts:** Phase I: Introduced in 2030, after the recorded vote on its companion, Bill 3A (Part A); its programs phase in through Year 3 (2032). The title applies from the first regular Federal general election at least 12 months after enactment. *(ACFM Act — Part B, summary card; ACFM Act — Part B, Sec. 801)* Phase III: Operative only on ratification of a constitutional amendment, and no redistricting amendment is drafted: Sec. 7(a)(2) has each State establish an independent commission for its legislative districts once the article of Sec. 6, or a redistricting amendment, is ratified. The bill's summary card gives Year 10–20. *(DIR Act, summary card; DIR Act, Sec. 7; DIR Act, notes for counsel)*
+- **Starts:** Phase I: Introduced in 2030, after the recorded vote on its companion, Bill 3A (Part A); its programs phase in through Year 3 (2032). The title applies from the first regular Federal general election at least 12 months after enactment. *(ACFM Act — Part B, summary card; ACFM Act — Part B, Sec. 801)* Phase III: Operative only on ratification of a constitutional amendment, and no redistricting amendment is drafted: Sec. 7(a)(2) has each State establish an independent commission for its legislative districts once an amendment that gives Congress that power is ratified. The bill's summary card gives Year 10–20. *(DIR Act, summary card; DIR Act, Sec. 7; DIR Act, notes for counsel)*
 - **Done when:** Phase I: Every State's congressional plan from the 2040 census, and any plan from the 2030 census drawn once the title applies, is drawn by an independent commission to the Federal standards. The title sets no date for the standards. Part IV has no target for it. † *(ACFM Act — Part B, Secs. 103 and 801)* Phase III: Every State has an independent redistricting commission for its legislative districts, after an amendment is ratified. Nothing dates it, and Part IV has no target for it. State-legislative districts need a constitutional amendment, which is not yet drafted. † *(DIR Act, Sec. 7; Part V)*
 
 **Dates**
@@ -1925,7 +1886,7 @@ Phase I → III · Build · **Vehicle:** Phase I: Bill 3B ACFM Act Part B, Title
 |---|---|---|---|
 |At the first regular Federal general election at least 12 months after enactment|The title begins to apply|State governments|ACFM Act — Part B, Sec. 801|
 |Every year|The Election Assistance Commission reports to Congress on the title|Election Assistance Commission †|ACFM Act — Part B, Sec. 802|
-|Every year|Phase III: Yearly report to Congress, published, on State-legislative redistricting since Louisiana v. Callais, the Supreme Court's 2026 decision that narrowed the Voting Rights Act, with any State findings of intentional discrimination (the date in the year is left open)|Department of Justice; Federal Election Commission; Election Assistance Commission|DIR Act, Sec. 11|
+|Every year|Phase III: Yearly report to Congress, published, on State-legislative redistricting since Louisiana v. Callais, the Supreme Court's 2026 decision that narrowed the Voting Rights Act (the date in the year is left open)|Department of Justice; Federal Election Commission; Election Assistance Commission|DIR Act, Sec. 11|
 
 **How we would know**
 
@@ -1941,12 +1902,12 @@ Phase I → III · Build · **Vehicle:** Phase I: Bill 3B ACFM Act Part B, Title
 |28 U.S.C. 2284|The three-judge district court.|relies on it|ACFM Act — Part B, Sec. 104|
 |Voting Rights Act of 1965|The second of the four standards; the title names the Act and no section.|refers to it|ACFM Act — Part B, Sec. 102|
 |2 U.S.C. 2c|The existing Federal rule of single-member districts, which the note for counsel cites as precedent.|refers to it|ACFM Act — Part B, notes for counsel|
-|The ratified amendment, and section 1 of the Fourteenth Amendment|Phase III: The powers under which Congress may set Federal standards for State legislative districts, once a redistricting amendment is drafted and ratified.|relies on it|DIR Act, Sec. 7|
+|The ratified amendment, and section 5 of the Fourteenth Amendment|Phase III: The powers under which Congress may set Federal standards for State legislative districts, once a redistricting amendment is drafted and ratified.|relies on it|DIR Act, Sec. 7|
 |52 U.S.C. 20929|The Help America Vote Act, the limit on the Election Assistance Commission: it may issue no rule that imposes a requirement on a State, except as the voter-registration law permits. The note for counsel says that writing the partisan-symmetry measure into the Act would avoid the limit, and that any further standards the Commission sets under Sec. 101 need an express exception. †|refers to it|ACFM Act — Part B, notes for counsel|
 
-#### <a id="p26"></a>P26 · National Voting Holiday
+#### <a id="voting-holiday"></a>P27 · National Voting Holiday
 
-*Establish Election Day as a federal holiday; consolidate minor federal holidays to maintain work-schedule neutrality.*
+*Establish Election Day as a federal holiday; have the Office of Personnel Management recommend an existing federal holiday to consolidate.*
 
 Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title II · Year 1–3
 
@@ -1977,14 +1938,14 @@ Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title II · Year 1–3
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over Federal elections, on which Sec. 3(a) rests the title.|relies on it|Sec. 3|
+|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over the manner of congressional elections, on which Sec. 3(a) rests the title; for elections of the President it names the power to protect them that Burroughs v. United States (1934) recognized.|relies on it|Sec. 3|
 |5 U.S.C. 6103|The law that lists the legal public holidays. Sec. 203 declares Election Day a public holiday and does not add it to this list.|refers to it|Sec. 203; notes for counsel|
 
-#### <a id="p27"></a>P27 · Shutdown Accountability for Congress
+#### <a id="shutdown-accountability"></a>P28 · Shutdown Accountability for Congress
 
 *Hold congressional pay in escrow during shutdowns; require each chamber to meet every day but Sunday until appropriations are enacted.*
 
-Phase I · Build · **Vehicle:** Proposed House and Senate rules, E-7, for attendance; Bill 3B ACFM Act Part B, Title VII, for pay · The rules on Day 1; the bill introduced in 2030
+Phase I · Build · **Vehicle:** Proposed House and Senate rules, E-7, for daily sessions; Bill 3B ACFM Act Part B, Title VII, for pay · The rules on Day 1; the bill introduced in 2030
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -2021,9 +1982,9 @@ Phase I · Build · **Vehicle:** Proposed House and Senate rules, E-7, for atten
 |U.S. Const., Art. I, §6, cl. 1|Members' pay is set by law. The agenda proposes the escrow as a statute that binds both Houses; the Senate already holds Senators' pay by a resolution of its own (S. Res. 526).|refers to it|E-7, Authority; Part V|
 |ACFM Act Part B, Sec. 705|A new provision of law; the section amends no existing statute by name.|adds it|Sec. 705|
 
-#### <a id="p28"></a>P28 · Local News Sustainability & Media Ownership Act
+#### <a id="local-news"></a>P29 · Local News Sustainability Act
 
-*Restore public funding for local news; reinstate FCC ownership caps; mandatory local news production minimums; editorial independence from ownership.*
+*A tax credit for local news jobs and State grants for local reporting; as a second track, still to be drafted, FCC ownership caps, local news minimums and newsrooms independent of owners.*
 
 Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 
@@ -2031,7 +1992,7 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 |---|---|---|---|
 |Secretary of the Treasury (Internal Revenue Service)|Leads|Administers the credit for local news employment, which the section adds to the tax code without naming who runs it. †|Sec. 601|
 |State governments|Takes part|Receive the formula grants (the bill names no Federal office to make them), pass them on through an entity independent of the State's executive and legislature, and report each year on who received them.|Sec. 602; notes for counsel|
-|Federal Communications Commission|Takes part|Could reinstate the ownership caps by rulemaking under existing law. The caps and the production minimums are a secondary track and are not in this title.|Part V|
+|Federal Communications Commission|Takes part|Says it may still set ownership limits (2026). Its regular reviews may only loosen them (Zimmer Radio v. FCC, 2025), so new caps would take a separate rule or a law. The caps and the production minimums are a secondary track and are not in this title.|Part V|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
 - **States:** Federal only. The credit gives States nothing to do; the block grants do. † *(Sec. 601)*
@@ -2039,7 +2000,7 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 - **Tribal governments:** The block grants go to States; tribal governments are not named. † *(Sec. 602)*
   - Consult tribal governments before the bill is introduced, on the civic information block grants, which go to States. ‡
 - **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The fiscal years of the block grants are left open. *(Part IV, "The Three Phases"; Sec. 602)*
-- **Done when:** At or below 150 counties with no local news source, five years after the title takes effect. The title itself dates nothing. The ownership caps and the production minimums are a secondary track and are not in this title. † *(Part IV, "Local news coverage"; Part V)*
+- **Done when:** At or below 150 counties with no local news source, five years after the title takes effect. The title itself dates nothing. The ownership caps and the production minimums are a secondary track, still to be drafted, and are not in this title. † *(Part IV, "Local news coverage"; Part V)*
 
 **Dates**
 
@@ -2062,24 +2023,23 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 |Foreign Agents Registration Act|The registration law Sec. 601 uses as a test: an organization controlled by anyone required to register under it cannot claim the credit. The section names the Act and no section of it.|refers to it|Sec. 601|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p29"></a>P29 · Fraud & Foreign Interference Enforcement Act
+#### <a id="foreign-interference"></a>P30 · Foreign Interference Enforcement Act
 
-*Legal definitions and criminal penalties for coordinated domestic fraud and foreign-linked disinformation, narrowly scoped to protect lawful speech.*
+*A ban on campaigns of knowing election falsehoods run with a foreign government or principal, a task force set up by law, and a bar on official pressure on platforms over lawful speech.*
 
 Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the bill's text (Year 1–3), as a Phase II amendment; in effect on a date the text leaves open
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Department of Justice|Leads|Houses the new Foreign Influence Task Force. The section names no one to prosecute the offense it creates; its penalty, its definitions, the charter of the Task Force and any offense of coordinated domestic fraud are not yet drafted.|Sec. 704; Part V; notes for counsel|
+|Department of Justice|Leads|Houses the new Foreign Influence Task Force. The Department can already act under existing law against unregistered foreign agents and computer fraud; a new Attorney General could withdraw a February 2025 memo that limited criminal foreign-agent charges and enforce the foreign-agent, computer-fraud and election laws at once. The section names no one to prosecute the offense it creates; its penalty, its definitions, the charter of the Task Force and any offense of coordinated domestic fraud are not yet drafted.|Sec. 704; Part V; notes for counsel|
 |Foreign Influence Task Force|Takes part|The new Task Force. Each of its communications with a platform is logged and disclosed to Congress twice a year.|Sec. 704|
-|Federal Bureau of Investigation|Takes part|Enforces existing law on foreign agents, computer fraud and election interference with the Department; its own Foreign Influence Task Force was disbanded in 2025.|Part V|
 |Online platforms|Takes part|May not be asked, urged or coerced by any officer of the United States to remove or suppress the lawful speech of a United States person.|Sec. 704|
 |Congress|Oversees|Receives the log of the Task Force's communications with platforms twice a year.|Sec. 704|
 
 - **States:** Federal only. † *(Sec. 704)*
 - **Tribal governments:** The section names no tribal government and directs no grant. † *(Sec. 704)*
-- **Starts:** The section is part of the bill introduced in 2030, after the recorded vote on Bill 3A (Part A), but its title is marked for Phase II. It takes effect on a date the text leaves open. Part V says enforcement under existing law can begin at once. *(Part III; summary card; Title VII; Sec. 706)*
-- **Done when:** The offense is law, the Task Force exists under a charter, and its communications with platforms are logged and disclosed twice a year. The effective date is left open, and Part IV has no target for it. Part V expects three to five years for the full statutory and enforcement structure. The offense's penalty and its definitions, and any offense of coordinated domestic fraud, are not yet drafted. † *(Secs. 704 and 706; Part V)*
+- **Starts:** The section is part of the bill introduced in 2030, after the recorded vote on Bill 3A (Part A), but its title is marked for Phase II. It takes effect on a date the text leaves open. Part V says that a new Attorney General could withdraw a February 2025 memo that limited criminal foreign-agent charges and enforce the existing foreign-agent, computer-fraud and election laws at once. *(Part III; summary card; Title VII; Sec. 706; Part V)*
+- **Done when:** The offense is law, the Task Force exists under a charter, and its communications with platforms are logged and disclosed twice a year. The effective date is left open, and Part IV has no target for it. Part V expects full enforcement to take an estimated 3 to 5 years. The offense's penalty and its definitions, and any offense of coordinated domestic fraud, are not yet drafted. † *(Secs. 704 and 706; Part V)*
 
 **Dates**
 
@@ -2098,9 +2058,9 @@ Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the b
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|Foreign Agents Registration Act and the computer fraud statutes|The existing law under which Part V says enforcement can begin; Part V names it without a section, and Sec. 704 cites no law.|refers to it|Part V|
+|Foreign Agents Registration Act and the computer fraud statutes|The existing law under which Part V says the Justice Department can already act. A February 2025 memo limited criminal charges under the first to conduct like traditional espionage, though in September 2026 the Department warned that violators may face criminal liability. Part V names the law without a section, and Sec. 704 cites none.|refers to it|Part V|
 
-#### <a id="p30"></a>P30 · National Firearm Standards Framework (Two-Track)
+#### <a id="firearm-standards"></a>P31 · National Firearm Standards Framework (Two-Track)
 
 *Track A: existing state hunting and sporting licenses for manual-action long guns. Track B: a shall-issue Federal Civilian Ownership Certificate based on objective criteria.*
 
@@ -2109,38 +2069,38 @@ Phase II · Build · **Vehicle:** Bill 12 NFSA, Titles I–IV · Year 3–7
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Defense|Leads|Establishes the Certificate program with the Attorney General and the Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF); leads its delivery through military installations and State National Guard programs, free to participants; publishes the implementation and accessibility plans within 180 days; sets the training curriculum and the data standards.|Secs. 201, 203, 205, 501 and 502|
-|Attorney General|Leads|Leads, through ATF, the Certificate's standards, its administration and law-enforcement coordination; may add a firearm to the assault category by regulation, on a finding that it is functionally equivalent to one the Act names; sets up the buyback and its valuation method; keeps ready, on 30 days' notice, the fallback of Sec. 3(e): running the same sales under the National Firearms Act's registration system if a court strikes Title II or part of it; publishes notice within 30 days of a ruling; reports to Congress each year.|Secs. 3, 202, 302, 403, 502 and 503|
-|Director of the Bureau of Alcohol, Tobacco, Firearms and Explosives|Takes part|The office through which the Attorney General acts: verifies eligibility for a Certificate upgrade and receives the certifications of family transfers, recording no firearm.|Secs. 303 and 304|
+|Attorney General|Leads|Leads, through ATF, the Certificate's standards, its administration and law-enforcement coordination; may add a firearm to the assault category by regulation, on a finding that it is functionally equivalent to one the Act names; sets up the buyback and its valuation method; keeps ready, on at most 30 days' notice, what the Certificate program needs to continue if a court strikes or stays part of Title II (only that part is suspended, and no firearm is registered); publishes notice of what is suspended within 30 days of a ruling; reports to Congress each year.|Secs. 3, 202, 302, 403, 502 and 503|
+|Director of the Bureau of Alcohol, Tobacco, Firearms and Explosives|Takes part|The office through which the Attorney General acts: verifies eligibility for a Certificate upgrade, and receives the name, address and family tie that a relative who inherits or is given an assault-category firearm owned before the Act must report within 90 days. It records no firearm.|Secs. 303 and 304|
 |Chief of the National Guard Bureau|Takes part|Coordinates with the Secretary of Defense on cooperative arrangements with State Guards.|Sec. 502|
-|Secretary of the Treasury|Takes part|Coordinates with the Attorney General on fitting the Certificate to National Firearms Act registration, on any fee, and on the fallback.|Secs. 402 and 502|
+|Secretary of the Treasury|Takes part|Coordinates with the Attorney General on fitting the Certificate to National Firearms Act registration, on any fee, and on anything a court has suspended.|Secs. 402 and 502|
 |Office of Legal Counsel, Department of Justice|Takes part|Consults with the Attorney General on the constitutional posture of the regulations; reviews the bill before introduction.|Sec. 502; notes for counsel|
-|State licensing agencies and State National Guards|Takes part|Issue the hunting and sporting licenses Track A rests on, and may make their facilities available for certification by agreement. They keep the power to require more.|Secs. 101 and 203|
-|Committees on the Judiciary of the Senate and the House|Oversees|Receive the Attorney General's yearly report on litigation and the fallback's readiness; the Senate committee is consulted on a legislative response to an adverse ruling.|Sec. 403|
+|State licensing agencies and State National Guards|Takes part|Issue the hunting and sporting licenses Track A rests on. By cooperative arrangement, State National Guard training programs deliver certification, alongside programs at military installations. States keep the power to require more.|Secs. 101 and 203|
+|Committees on the Judiciary of the Senate and the House|Oversees|Receive the Attorney General's yearly report on litigation and on anything a court has suspended; the Senate committee is consulted on a legislative response to an adverse ruling.|Sec. 403|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the program's data and records for audits the committees request.|Sec. 503|
 |Congress|Oversees|Receives the yearly report and the three-year program review.|Sec. 503|
 
-- **States:** Federal only. No State has to act, and the Act sets no State law aside: a State may require more than the Certificate and may run its own licenses more strictly (Sec. 101(d)), and a hunter must follow the firearm laws of every State the firearm is carried to or through (Sec. 102(b)). Two parts of the Act lean on States without ordering them: Track A gives a State license a Federal effect, and certification may use State Guard facilities by agreement. † *(Secs. 101 and 102)*
-  - Voluntary: Track A: the effect of a State hunting or sporting license (Secs. 101–102). The State issues the license under its own law; the Act counts it only if no more than 10 years pass between background checks. *(Sec. 101)*
-  - Voluntary: Certification through State National Guard programs (Sec. 203). By cooperative arrangement; the note for counsel says State facilities may be used only by voluntary agreement, and any funding must stay within the limit on coercion. *(Sec. 203; notes for counsel)*
+- **States:** Federal only. No State has to act, and the Act sets no State law aside: a State may require more than the Certificate and may run its own licenses more strictly (Sec. 101(d)), and a hunter must follow the firearm laws of every State the firearm is carried to or through (Sec. 102(b)). Two parts of the Act lean on States without ordering them: Track A gives a State license a Federal effect, and State National Guard programs deliver certification by cooperative arrangement. † *(Secs. 101 and 102)*
+  - Voluntary: Track A: the effect of a State hunting or sporting license (Secs. 101–102). The State issues the license under its own law; the Act counts it only if no more than 10 years pass between background checks, and does not say who makes the check where a State issues hunting licenses without one. *(Sec. 101; notes for counsel)*
+  - Voluntary: Certification through State National Guard programs (Sec. 203). State National Guard training programs deliver certification by cooperative arrangement, alongside programs at military installations. The note for counsel says to keep those arrangements voluntary, and any funding must stay within the limit on coercion. *(Sec. 203; notes for counsel)*
 - **Tribal governments:** The Act names no tribal government. Track A gives its effect to a license "issued under State law"; it says nothing of a license a tribal government issues, or of hunting under treaty rights. † *(Sec. 101)*
   - Consult tribal governments before the bill is introduced, on Track A, which counts a State's hunting or sporting license and says nothing of licenses that tribal governments issue or of hunting under treaty rights. ‡
-- **Starts:** Introduced in the Senate in 2032; its programs phase in through Year 7 (2036). Titles I and III take effect on enactment. Title II is to be operational a number of months after enactment that the text leaves open, with an implementation plan and an accessibility plan within 180 days. Part VI counts the buyback from fiscal year 2033. *(Part III; Sec. 501; summary card; Part VI, "P30 · Voluntary firearm buyback")*
-- **Done when:** Title II is operational, a number of months after enactment that the text leaves open, with certification within a set distance of every county seat; the first three-year review follows. The text leaves open whether the Secretary of Defense or the Attorney General writes the Certificate's rules, and it names no offense, no penalty and no point at a sale where a Certificate is checked. Part V expects five to eight years to full compliance. Part IV has no target for it. † *(Secs. 501 and 503; Part V; notes for counsel)*
+- **Starts:** Introduced in the House in 2032; its programs phase in through Year 7 (2036). Titles I and III take effect on enactment. Title II is to be operational a number of months after enactment that the text leaves open, with an implementation plan and an accessibility plan within 180 days. Part VI counts the buyback from fiscal year 2033. *(Part III; Sec. 501; summary card; Part VI, "P31 · Voluntary firearm buyback"; notes for counsel)*
+- **Done when:** Title II is operational, a number of months after enactment that the text leaves open, with certification within a set distance of every county seat; the first three-year review follows. The text leaves open whether the Secretary of Defense or the Attorney General writes the Certificate's rules, and whether the general penalty of the chapter of title 18 that it joins is meant to apply; it names no offense, no penalty of its own and no point at a sale where a Certificate is checked. Part V expects that setting the program up across the country would take an estimated 5 to 8 years. Part IV has no target for it. † *(Secs. 501 and 503; Part V; notes for counsel)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|On the date of enactment|Track A takes effect, and so do the rules for assault-category firearms already owned. An owner may keep one with no Certificate, but may sell it only to the buyback or, after obtaining a Certificate, to another Certificate holder; it may also pass to close family (Secs. 301 to 304)|Department of Justice †|Secs. 302 and 501|
+|On the date of enactment|Track A takes effect, and so do the rules for assault-category firearms already owned. No one needs a Certificate to keep a gun already owned. An owner may pass an assault-category firearm to close family, but may sell it only to the buyback, while that is open, or, after obtaining a Certificate, to another Certificate holder (Secs. 301 to 304)|Department of Justice †|Secs. 302 and 501; notes for counsel; Part V|
 |Within 180 days of enactment|Implementation plan for the Certificate published|Department of Defense; Department of Justice|Sec. 501|
 |Within 180 days of enactment|Phased geographic accessibility plan published|Department of Defense|Secs. 203 and 501|
-|Within a number of months of enactment, left open in the text|The Certificate program is operational|Department of Defense; Department of Justice|Sec. 501|
+|Within a number of months of enactment, left open in the text|The Certificate program is operational; a Certificate is needed to buy, receive or import a handgun, a semiautomatic long gun or a weapon under the National Firearms Act, or to take one across a State line|Department of Defense; Department of Justice|Sec. 501; Part V|
 |Within a number of months of enactment, left open in the text|The buyback is operational|Department of Justice|Sec. 501|
 |Within a number of years of enactment, left open in the text|Certification within a set distance of every county seat (the distance and the years are left open)|Department of Defense|Sec. 203|
-|Within 90 days of a transfer within a family|The relative who receives an assault-category firearm owned before the Act certifies name, address and relationship to the Bureau of Alcohol, Tobacco, Firearms and Explosives, which records no firearm|The recipient|Sec. 304|
+|Within 90 days of a transfer within a family|The relative who inherits or is given an assault-category firearm owned before the Act certifies name, address and relationship to the Bureau of Alcohol, Tobacco, Firearms and Explosives, which records no firearm; the relative keeps the record of each firearm received|The recipient|Sec. 304|
 |Every 2 to 8 years, by tier|A Certificate is renewed, with a new background check and refresher training|Certificate holders|Sec. 204|
-|Within 30 days of a final judgment or stay affecting Title II|Notice in the Federal Register on whether the fallback is in use, with guidance to holders, applicants and dealers|Department of Justice|Sec. 403|
-|Every year|Report to the Judiciary Committees on litigation and the fallback's readiness|Department of Justice|Sec. 403|
+|Within 30 days of a final judgment or stay affecting Title II|Notice in the Federal Register of what is suspended, with guidance to holders, applicants and dealers|Department of Justice|Sec. 403|
+|Every year|Report to the Judiciary Committees on litigation and on anything a court has suspended|Department of Justice|Sec. 403|
 |Every year|Annual report to Congress on certificates, denials, the buyback and access|Department of Justice; Department of Defense|Sec. 503|
 |Within 30 days of each report's submission to Congress|The annual report is posted on the Justice Department's website|Department of Justice|Sec. 503|
 |Every three years, the first within three years of the operational date of Title II|Program review of the whole Act, with any recommended changes|Department of Justice|Sec. 503|
@@ -2155,16 +2115,16 @@ Phase II · Build · **Vehicle:** Bill 12 NFSA, Titles I–IV · Year 3–7
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|18 U.S.C. 921|Chapter 44 of title 18, the Federal firearms law, which opens at this section. The Act says Title II is "incorporated into" it and gives no amending text. †|relies on it|Sec. 3|
+|18 U.S.C. 921|Chapter 44 of title 18, the Federal firearms law, which opens at this section. The Act says Title II is "incorporated into" it and gives no amending text. That would bring in the chapter's general penalty for willful violations, up to five years in prison; the note for counsel asks whether that is meant. †|relies on it|Sec. 3; notes for counsel|
 |18 U.S.C. 922(g)|The list of people barred from possessing a firearm, which the background check tests against.|refers to it|Sec. 201|
-|18 U.S.C. 926(a)|The bar on a Federal firearms registry, which the Certificate database is drawn to stay outside.|refers to it|Sec. 205|
+|18 U.S.C. 926(a)|The bar on rules that set up a registration of firearms, firearms owners, or firearms transactions. The Act itself creates the list of certificate holders, which may not link to any firearm.|refers to it|Sec. 205; Part V|
 |18 U.S.C. 926A|The existing rule on carrying firearms between States, which Track A supplements.|refers to it|Sec. 102|
 |18 U.S.C. 922(o)|The bar on civilians acquiring machine guns made after May 19, 1986, left untouched.|refers to it|Sec. 402|
-|26 U.S.C. 5801|The National Firearms Act, chapter 53 of the tax code, which opens at this section. The Act leaves it in place, joins it to the Certificate's fifth tier and makes it the fallback for Title II. In August 2026 a Federal court held its rules for short-barreled rifles and shotguns, silencers and "any other weapons" beyond Congress's powers, and ATF stopped enforcing them on October 9, 2026; the note for counsel asks that the fallback and the fifth tier be reviewed. It adds that this system records individual firearms, which Sec. 205 otherwise forbids. †|relies on it|Secs. 3 and 402; Part V; notes for counsel|
+|26 U.S.C. 5801|The National Firearms Act, chapter 53 of the tax code, which opens at this section. The Act leaves it in place and gives the firearms it covers a Certificate tier of their own, the fifth. In August 2026 a Federal court held its rules for short-barreled rifles and shotguns, silencers and "any other weapons" beyond Congress's powers, and ATF stopped enforcing them on October 9, 2026; it still applies in full to machine guns and destructive devices. The note for counsel asks that the provisions that lean on it be reviewed, because the fifth tier assumes a registration system that is now partly unenforced. The National Firearms Act's own registry does identify firearms in that tier, and another note asks how this fits the bill's bar on linking a Certificate holder to a firearm. †|relies on it|Secs. 201 and 402; Part V; notes for counsel|
 |U.S. Const., Amend. II|The right the Act says it does not infringe, and the test its design answers to.|refers to it|Sec. 401|
 |U.S. Const., Art. I, §8, cl. 3|The commerce power, the Act's stated basis.|relies on it|Sec. 3|
 
-#### <a id="p31"></a>P31 · Voter Choice & Majority Support Act
+#### <a id="voter-choice"></a>P32 · Voter Choice & Majority Support Act
 
 *Ranked-choice voting for House and Senate elections, unless a State adopts an alternative the Election Assistance Commission certifies as achieving comparable results.*
 
@@ -2173,11 +2133,11 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 7(b) · Year 10�
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Attorney General|Leads|Implements the Act on its schedule, with three other offices, and reports to Congress each year. The work of the subsection itself falls to the Election Assistance Commission and the States.|Secs. 9 and 11|
-|Election Assistance Commission|Takes part|Publishes the standards for ranked-choice voting and for certifying alternatives, within a number of months of enactment the text leaves open; certifies a State's alternative system. It acts only with the approval of three of its members; P35's entry says how many it has.|Secs. 7 and 9; notes for counsel|
-|State governments|Takes part|Run House and Senate elections by ranked-choice voting, unless the Commission has certified the State's alternative.|Sec. 7|
-|Federal Election Commission; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
+|Election Assistance Commission|Takes part|Publishes the standards for ranked-choice voting and for certifying alternatives, within a number of months of enactment the text leaves open; certifies a State's alternative system. By the law that created it, it acts only with the approval of three of its members; the note for counsel asks whether that rule applies to this Act. P36's entry says how many it has.|Secs. 7 and 9; notes for counsel|
+|State governments|Takes part|Run House and Senate elections by ranked-choice voting, unless the Commission has certified the State's alternative; the section gives no remedy against a State that does not comply.|Sec. 7; notes for counsel|
+|Federal Election Commission; Civil Rights Division, Department of Justice; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
 
-- **States:** Required in Federal elections. Every State must use ranked-choice voting for House and Senate elections or have an alternative certified. About 20 States ban it now. Presidential elections are not covered: the manner of appointing electors belongs to State legislatures. † *(Secs. 3 and 7)*
+- **States:** Required in Federal elections. Every State must use ranked-choice voting for House and Senate elections or have an alternative certified. In 2026, 19 States banned it in all or some elections (NCSL). Presidential elections are not covered: the manner of appointing electors belongs to State legislatures. † *(Secs. 3 and 7)*
 - **Tribal governments:** The text names no tribal government. † *(Sec. 7)*
 - **Starts:** Phase III: the bill's summary card gives Year 10–20. The rule applies from the first regularly scheduled Federal general election at least 12 months after the Commission publishes its standards, which are due a number of months after enactment that the text leaves open. *(Part III; summary card; Part IV, "Years 15–30"; Sec. 9)*
 - **Done when:** Every House and Senate election is held by ranked-choice voting, or by an alternative the Commission has certified, from the first regular Federal general election at least 12 months after the standards. Part IV has no target for it. † *(Sec. 9)*
@@ -2194,7 +2154,7 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 7(b) · Year 10�
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|States holding House and Senate elections by ranked-choice voting, and States with a certified alternative ‡|Two States, Maine and Alaska, elect their House and Senate Members by ranked-choice voting; about 20 States ban it (2026)|—|—|The Attorney General's yearly report (Sec. 11)|Sec. 7|
+|States holding House and Senate elections by ranked-choice voting, and States with a certified alternative ‡|Two States, Maine and Alaska, elect their House and Senate Members by ranked-choice voting; 19 States ban it in all or some elections (2026)|—|—|The Attorney General's yearly report (Sec. 11)|Sec. 7|
 
 **The law**
 
@@ -2204,9 +2164,9 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 7(b) · Year 10�
 |52 U.S.C. 20929|The Help America Vote Act, the limit on the Election Assistance Commission: it may issue no rule that imposes a requirement on a State, except as the voter-registration law permits. The note for counsel asks for an express exception, or for rules set in the Act. †|refers to it|notes for counsel|
 |52 U.S.C. 20928|The Help America Vote Act: the rule that the Commission, which has four seats, acts only with the approval of three members. The note for counsel asks whether it applies to this Act. †|refers to it|notes for counsel|
 
-#### <a id="p32"></a>P32 · Senate Deliberation & Accountability Standard
+#### <a id="senate-deliberation"></a>P33 · Senate Deliberation & Accountability Standard
 
-*Talking filibuster; carve-outs for voting rights & appropriations.*
+*Senators who block a bill must hold the floor and keep debating; spending bills and bills that enforce the right to vote no longer need 60 votes to end debate.*
 
 Phase I · Build · **Vehicle:** Standalone S-2 · The agenda gives no date for the resolution
 
@@ -2240,19 +2200,19 @@ Phase I · Build · **Vehicle:** Standalone S-2 · The agenda gives no date for 
 |Standing Rules of the Senate, Rule XXII|The Senate's rule on ending debate.|amends it|Sec. 1|
 |U.S. Const., Art. I, §5, cl. 2|Each House's power to determine the rules of its proceedings.|relies on it|notes for counsel|
 
-#### <a id="p33"></a>P33 · National Popular Vote Compact — Federal Backstop
+#### <a id="national-popular-vote"></a>P34 · National Popular Vote Compact — Federal Backstop
 
-*Congressional consent to the interstate compact, effective once states holding a majority of electoral votes join, with expedited three-judge review of disputes.*
+*Congressional consent to the interstate compact, effective once states holding a majority of electoral votes join, with disputes heard by three judges and a direct appeal to the Supreme Court.*
 
 Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 7(c) · Year 10–20
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Congress|Leads|Gives its consent to the compact by enacting the subsection.|Sec. 7|
-|State governments|Takes part|Enact the compact; it takes effect, with Congress's consent, when States holding a majority of the electoral votes have done so. Part V counts 18 States and the District of Columbia, with 222 of the 270 votes needed.|Sec. 7; Part V|
+|State governments|Takes part|Enact the compact; it takes effect, with Congress's consent, when States holding a majority of the electoral votes have done so; the Act does not say who declares that the majority has been reached. Part V counts 18 States and the District of Columbia, with 222 of the 270 votes needed.|Sec. 7; Part V; notes for counsel|
 |Federal courts|Takes part|A district court of three judges hears any dispute about the compact's operation, with direct appeal to the Supreme Court. A timetable to expedite the review is not yet drafted.|Sec. 7; Part V|
 |Attorney General|Oversees|Implements the Act on its schedule and reports to Congress each year; the schedule has no step for this subsection.|Secs. 9 and 11|
-|Election Assistance Commission; Federal Election Commission; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
+|Election Assistance Commission; Federal Election Commission; Civil Rights Division, Department of Justice; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
 
 - **States:** Voluntary. Each State decides whether to join the compact. The consent takes effect when States holding a majority of the electoral votes have enacted it. † *(Sec. 7)*
 - **Tribal governments:** The text names no tribal government. † *(Sec. 7)*
@@ -2280,9 +2240,9 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 7(c) · Year 10�
 |28 U.S.C. 2284|The law on district courts of three judges, which are convened when an Act of Congress requires one. Sec. 7(c) does not cite it; the note for counsel asks that it do so.|relies on it|Sec. 7; notes for counsel|
 |28 U.S.C. 1253|The general law on direct appeals from three-judge courts, which covers orders granting or denying an injunction. The direct appeal of Sec. 7(c) is wider and rests on its own words.|refers to it|Sec. 7; notes for counsel|
 
-#### <a id="p34"></a>P34 · Small-Donor Empowerment & Anti-Corruption Act
+#### <a id="small-donors"></a>P35 · Small-Donor Empowerment & Anti-Corruption Act
 
-*Matching-funds, House/Senate.*
+*Public matching payments for small donations to House and Senate candidates who opt in and accept a contribution cap, paid for by a surcharge on the fines, penalties and settlements of corporations and of people convicted of corruption, not by general taxes.*
 
 Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title III · Year 1–3
 
@@ -2313,10 +2273,10 @@ Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title III · Year 1–
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over Federal elections, on which Sec. 3(a) rests the title.|relies on it|Sec. 3|
+|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over elections for the House and the Senate, on which Sec. 3(a) rests the title.|relies on it|Sec. 3|
 |No statute is amended|A new surcharge on fines, penalties and settlements paid to the United States by corporations and by persons convicted of corruption offenses, and a fund it finances.|adds it|Sec. 302|
 
-#### <a id="p35"></a>P35 · Voter Roll Accuracy & Registration Modernization Act
+#### <a id="voter-rolls-and-registration"></a>P36 · Voter Roll Accuracy & Registration Modernization Act
 
 *Automatic voter registration with roll-accuracy rules; States choose whether to require voter ID, and any State that does must provide free IDs and free documents.*
 
@@ -2349,23 +2309,23 @@ Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title II · Year 1–3
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|States that register eligible citizens automatically for Federal elections; names removed from the rolls, and why; and free identification where a State requires it ‡|More than 20 States already register eligible citizens automatically in some form (Part V); the agenda gives no count of States that offer free identification|Automatic registration in effect for the first covered election|Every State that requires identification has offered free cards for at least 12 months|The Election Assistance Commission's yearly report (Sec. 802) and its Election Administration and Voting Survey, every two years|Sec. 201|
+|States that register eligible citizens automatically for Federal elections; names removed from the rolls, and why; and free identification where a State requires it ‡|Twenty-four States and the District of Columbia have enacted automatic voter registration (Part V, 2026); the agenda gives no count of States that offer free identification|Automatic registration in effect for the first covered election|Every State that requires identification has offered free cards for at least 12 months|The Election Assistance Commission's yearly report (Sec. 802) and its Election Administration and Voting Survey, every two years|Sec. 201; Part V|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over the manner of Federal elections.|relies on it|notes for counsel|
+|U.S. Const., Art. I, §4, cl. 1 (the Elections Clause)|The power of Congress over the manner of elections for the House and the Senate. For elections of the President and Vice President, Sec. 3(a) rests the title on the power recognized in Burroughs v. United States (1934).|relies on it|notes for counsel; Sec. 3|
 |52 U.S.C. 20507|The National Voter Registration Act: the existing rule on notice before a registrant is removed for a change of residence. †|relies on it|Sec. 202|
-|National Firearm Standards Act (the agenda's own Bill 12)|A later bill of the agenda's own: its certificate is listed as acceptable identification, and its records are walled off from voter lists.|refers to it|Sec. 204|
+|National Firearm Standards Act (the agenda's own Bill 12)|A later bill of the agenda's own: its certificate is listed as acceptable identification, and its records are walled off from voter lists, both only once that bill is law. The rest of the firewall starts with this title: no record of which identification a voter shows, and no use of voter files to list gun owners.|refers to it|Sec. 204; Part V|
 
 ### Legal & Governance
 
-#### <a id="p36"></a>P36 · Citizen Data Ownership Laws
+#### <a id="data-rights"></a>P37 · Citizen Data Rights Laws
 
-*Data fiduciary standard: companies hold user data in trust, with duties of care, loyalty, and confidentiality, and users hold consent and portability rights.*
+*Rights over personal data, not ownership of it: larger companies hold it in trust, with duties of care, loyalty, and confidentiality, and users can give or withdraw consent, move or delete their data and, for some commercial uses, be paid.*
 
-Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
+Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Sec. 5 and Titles I–IV · Year 2–4
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -2376,7 +2336,7 @@ Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
 |Department of Health and Human Services|Takes part|Works with the Commission where the rules on sensitive health data meet the health privacy law.|Sec. 803|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the Commission's data and records for audits and reports that committees of Congress ask for.|Sec. 804|
 |United States district courts|Takes part|Hear suits by individuals: for willful violations in the first year after the rules take effect, and for any violation beginning two years after they do. The text leaves the year between under neither rule. Suits over compensation under Title IV have no such wait (Sec. 404(b)).|Secs. 303 and 404; notes for counsel|
-|Companies that hold personal data (the bill's "covered entities")|Takes part|Get meaningful consent before collecting personal data, honor requests to receive, move or delete it, give notice before a compensable use, and pay what the Commission's method sets.|Secs. 101, 201, 402 and 403|
+|Larger companies that hold or sell personal data (the bill's "covered entities")|Takes part|Get meaningful consent before collecting personal data, honor requests to receive, move or delete it, give notice before a compensable use, and pay what the Commission's method sets. A company with less than $25 million in yearly revenue is outside the Act.|Secs. 4, 101, 201, 402 and 403|
 
 - **States:** Sets a national floor. A State law that protects less gives way; one that protects as much or more stays. State attorneys general may enforce the Federal Act. † *(Sec. 304)*
 - **Tribal governments:** Secs. 3 to 5 and Titles I to IV name no tribal government and direct no grant. † *(Title I)*
@@ -2416,11 +2376,11 @@ Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
 |15 U.S.C. 45|The Federal Trade Commission Act: the ban on unfair or deceptive acts or practices, under which a violation is treated.|relies on it|Sec. 301|
 |5 U.S.C. 553|The Administrative Procedure Act: notice-and-comment rulemaking, by which the Commission writes its rules.|relies on it|Sec. 301|
 |17 U.S.C. 111; 17 U.S.C. 115|The compulsory copyright licenses that the section offers as its model for priced compensation.|refers to it|Sec. 403|
-|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|The power the note for counsel rests the Act on.|relies on it|notes for counsel|
+|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|The power the note for counsel rests these titles on; it gives Titles VI and VII other bases.|relies on it|notes for counsel|
 
-#### <a id="p37"></a>P37 · Ban Congressional Insider Trading
+#### <a id="congressional-stock-trading"></a>P38 · Ban Stock Trading by Members of Congress
 
-*Prohibit members of Congress from trading individual securities while in office; mandatory blind trusts; criminal penalties and disgorgement for violations.*
+*Prohibit members of Congress from trading individual securities while in office; mandatory blind trusts for holdings above a set amount; disgorgement and fines for violations, and criminal penalties for Members who knowingly break the ban.*
 
 Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Months 6–18
 
@@ -2434,8 +2394,8 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Months
 
 - **States:** Federal only. † *(Sec. 101)*
 - **Tribal governments:** Not named in the text. † *(Title I)*
-- **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment; Members in office at enactment have 270 days to set up blind trusts. The ban covers a Member's spouse, domestic partner and dependent children as well (Sec. 101(a)). Part IV lists Title I among the bills that could move in the 120th Congress, before 2029. *(summary card; Secs. 101 and 1301; Part IV, "Ban congressional stock trading")*
-- **Done when:** The ban is in force and every Member's covered holdings are divested or in a qualifying blind trust (270 days after enactment); five years after the title takes effect, Members make no individual stock trades and every violation is referred. † *(Sec. 1301; Part IV, "Congressional stock trading")*
+- **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment; Members in office at enactment have 270 days to move covered holdings above a set amount, left open in the text, into blind trusts; the Act does not say which holdings are covered. The ban covers a Member's spouse, domestic partner and dependent children as well (Sec. 101(a)). Part IV lists Title I among the bills that could move in the 120th Congress, before 2029. *(summary card; Secs. 101, 202 and 1301; Part IV, "Ban congressional stock trading"; notes for counsel)*
+- **Done when:** The ban is in force, and every Member's covered holdings above the set line are in a qualifying blind trust (270 days after enactment); five years after the title takes effect, Members make no individual stock trades and every violation is referred. † *(Sec. 1301; Part IV, "Congressional stock trading")*
 
 **Dates**
 
@@ -2444,20 +2404,20 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Months
 |Within 90 days of enactment|Ethics Committees publish procedures for adjudication, segregation of evidence and certification|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 1302|
 |Within 90 days of enactment|Office of Government Ethics publishes blind-trust and certification procedures|Office of Government Ethics|Sec. 1302|
 |180 days after enactment|The trading ban and the 5-business-day disclosure rule take effect|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate †|Sec. 1301|
-|270 days after enactment|Blind-trust requirement applies to Members and covered officials in office at enactment|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate; Office of Government Ethics|Sec. 1301|
+|270 days after enactment|Blind-trust requirement, for holdings above a set amount, applies to Members and covered officials in office at enactment|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate; Office of Government Ethics|Sec. 1301|
 |Within 30 days of the adjudication|Referral of each adjudicated violation to the Justice Department|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 102|
 |Every calendar year, within 60 days after it ends|Annual compliance certification by each Member and covered official|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate; Office of Government Ethics|Sec. 203|
 |Every fiscal year, within 90 days after it ends|Joint annual report to Congress|Department of Justice; Office of Government Ethics; Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 1303|
 |For 180 days after separation from service|The trading ban continues after a Member leaves office|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 101|
 |Within 48 hours of the adjudication|Each violation published on the chamber's website|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 102|
 |Within 5 business days of the transaction|Each reportable transaction disclosed, and posted within 1 business day of filing|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate. For the posting, not named in the text: the offices that receive the disclosures †|Sec. 201; notes for counsel|
-|Within 90 days of taking office|A new Member transfers covered holdings to a qualifying blind trust|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 202|
+|Within 90 days of taking office|A new Member moves covered holdings above a set amount into a qualifying blind trust|Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 202|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Congressional stock trading|Trading permitted, subject to disclosure|Ban in effect; full divestiture compliance|No individual stock trades by Members; every violation referred|House and Senate disclosure filings|Part IV, "Congressional stock trading"|
+|Congressional stock trading|Trading permitted, subject to disclosure|Ban in effect; holdings above the set line in blind trusts|No individual stock trades by Members; every violation referred|House and Senate disclosure filings|Part IV, "Congressional stock trading"|
 
 **The law**
 
@@ -2466,12 +2426,12 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Months
 |5 U.S.C. 13105(l)|The Ethics in Government Act, the periodic transaction report: from as much as 45 days after a trade to 5 business days.|amends it|Sec. 201|
 |15 U.S.C. 78c(a)(10)|The Securities Exchange Act: the definition of a security.|refers to it|Sec. 101|
 |18 U.S.C. 1001|The penalty for a knowingly false annual certification.|refers to it|Sec. 203|
-|18 U.S.C. 1348|The benchmark for the criminal penalty Sec. 102(c) leaves open.|refers to it|notes for counsel|
+|18 U.S.C. 1348|The benchmark for the prison term that Sec. 102(c) leaves open. That section's fine is a floor: not less than three times the profit, with no upper limit.|refers to it|notes for counsel|
 |U.S. Const., Art. I, §5, cl. 2|Each House's power to discipline its own Members, the footing for Ethics Committee enforcement.|relies on it|Sec. 102|
 
-#### <a id="p38"></a>P38 · Higher Standards & Accountability for Officials
+#### <a id="standards-for-officials"></a>P39 · Higher Standards & Accountability for Officials
 
-*One standard for senior officials in Congress and the executive branch: real-time disclosure, blind trusts, two-year revolving-door limits, and criminal penalties for trading on nonpublic information.*
+*One standard for senior officials in Congress and the executive branch: trades disclosed within five business days, blind trusts, two-year revolving-door limits, and criminal penalties for Members of Congress who knowingly break the ban on trading.*
 
 Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV · Months 6–18
 
@@ -2486,8 +2446,8 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV ·
 
 - **States:** Federal only. † *(Sec. 401)*
 - **Tribal governments:** Not named in the text. † *(Title IV)*
-- **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment; officials in office at enactment have 270 days to set up blind trusts. *(summary card; Sec. 1301)*
-- **Done when:** The rules are in force, officials in office at enactment have their blind trusts (270 days after enactment), and the first joint annual report has counted blind trusts and revolving-door violations. Part IV sets no target for this proposal. † *(Secs. 1301 and 1303)*
+- **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment; officials in office at enactment have 270 days to move covered holdings above a set amount, left open in the text, into blind trusts; the Act does not say which holdings are covered. *(summary card; Secs. 202 and 1301; notes for counsel)*
+- **Done when:** The rules are in force, officials in office at enactment have their holdings above the set amount in blind trusts (270 days after enactment), and the first joint annual report has counted blind trusts and revolving-door violations. Part IV sets no target for this proposal. † *(Secs. 202, 1301 and 1303)*
 
 **Dates**
 
@@ -2495,8 +2455,8 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV ·
 |---|---|---|---|
 |Within 90 days of enactment|Office of Government Ethics publishes procedures|Office of Government Ethics|Sec. 1302|
 |180 days after enactment|Disclosure, blind-trust and revolving-door rules take effect|Office of Government Ethics; Department of Justice †|Sec. 1301|
-|270 days after enactment|Blind-trust requirement applies to covered officials in office at enactment|Office of Government Ethics|Sec. 1301|
-|Within 90 days of taking office|A new official transfers covered holdings to a blind trust|Office of Government Ethics|Sec. 202|
+|270 days after enactment|Blind-trust requirement, for holdings above a set amount, applies to covered officials in office at enactment|Office of Government Ethics|Sec. 1301|
+|Within 90 days of taking office|A new official moves covered holdings above a set amount into a blind trust|Office of Government Ethics|Sec. 202|
 |Every fiscal year, within 90 days after it ends|Joint annual report to Congress|Department of Justice; Office of Government Ethics; Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Sec. 1303|
 |Within 5 business days of the transaction|Each reportable transaction disclosed by a covered senior official|Not named in the text; the offices that receive the disclosures, the Office of Government Ethics among them †|Sec. 201|
 |Every calendar year, within 60 days after it ends|Annual compliance certification by each covered senior official|Office of Government Ethics|Sec. 203|
@@ -2505,7 +2465,7 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV ·
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Covered senior officials in compliance: trades disclosed within 5 business days, holdings in certified blind trusts, cooling-off periods kept ‡|Disclosure allowed up to 45 days after a trade; one-year limits for most senior officials|All three rules in force; every covered official in office at enactment certified|Every covered official certified each year; every violation counted in the joint annual report|The joint annual report of the Justice Department, the Office of Government Ethics and the Ethics Committees (Sec. 1303)|Sec. 1303|
+|Covered senior officials in compliance: trades disclosed within 5 business days, holdings above the set amount in certified blind trusts, cooling-off periods kept ‡|Disclosure allowed up to 45 days after a trade; one-year limits for most senior officials|All three rules in force; every covered official in office at enactment certified|Every covered official certified each year; every violation counted in the joint annual report|The joint annual report of the Justice Department, the Office of Government Ethics and the Ethics Committees (Sec. 1303)|Sec. 1303|
 
 **The law**
 
@@ -2517,15 +2477,15 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II and IV ·
 |5 U.S.C. 13101(13)(A)|The Ethics in Government Act: the pay threshold that makes a congressional staff member senior.|refers to it|Sec. 201|
 |2 U.S.C. 1602|The Lobbying Disclosure Act: the definition of the compensated lobbying the restrictions reach.|refers to it|Sec. 401|
 
-#### <a id="p39"></a>P39 · Full Financial Transparency for Presidents
+#### <a id="presidential-finances"></a>P40 · Financial Transparency for Presidents
 
-*Real-time disclosure of the President's and Vice President's financial transactions, release of their tax returns within 15 days of filing, a blind-trust-or-full-disclosure rule for their holdings, and an annual public report on the President's fitness for office.*
+*Disclosure of the President's and Vice President's financial transactions within five business days, release of their tax returns within 15 days of filing, a blind-trust-or-full-disclosure rule for their holdings, and an annual public report on the President's fitness for office.*
 
-Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Months 6–18
+Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title II · Months 6–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|The President|Leads|Is bound by the section: discloses each reportable transaction within 5 business days, as Sec. 201 requires, and within 90 days of taking office either places covered holdings in a qualifying blind trust or publicly discloses each one, with its value and any matter before the executive branch in which it has a financial interest. †|Sec. 204|
+|The President|Leads|Is bound by the section: discloses each reportable transaction within 5 business days, as Sec. 201 requires, and within 90 days of taking office either places covered holdings above a set amount in a qualifying blind trust or publicly discloses each one, with its value and any matter before the executive branch in which it has a financial interest. The bill's trading ban and two-year limits do not cover the President or the Vice President. †|Sec. 204; Part V|
 |The Vice President|Takes part|Is bound on the same terms as the President, except for the fitness report.|Sec. 204|
 |Physician to the President|Takes part|Publishes each year a summary report on the President's fitness to discharge the powers and duties of the office.|Sec. 204|
 |Secretary of the Treasury (Internal Revenue Service)|Takes part|Holds the returns. The section says they "shall be made public" and does not say by whom. †|Sec. 204|
@@ -2566,11 +2526,11 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Titles I–II · Month
 |26 U.S.C. 6103|The Internal Revenue Code's rule on the confidentiality and disclosure of returns.|amends it|Sec. 204|
 |5 U.S.C. 13103|The Ethics in Government Act: the existing duty of the President to file financial disclosures, on which the section builds.|refers to it|notes for counsel|
 
-#### <a id="p40"></a>P40 · Bipartisan Oversight of Detention Facilities
+#### <a id="detention-oversight"></a>P41 · Bipartisan Oversight of Detention Facilities
 
 *A bipartisan board inspects immigration detention facilities unannounced and publishes its findings; Members of Congress may visit without notice; every detention contract carries enforceable standards.*
 
-Phase I · Build · **Vehicle:** Executive (executive order; statute to follow) · Day 1
+Phase I · Build · **Vehicle:** Executive (executive order; statute still to be drafted) · Day 1
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -2579,7 +2539,7 @@ Phase I · Build · **Vehicle:** Executive (executive order; statute to follow) 
 |Inspector General of the Department of Homeland Security|Oversees|Is asked to publish inspection results on a regular schedule.|E-6, Sec. 2|
 |U.S. Immigration and Customs Enforcement|Takes part|One of the components whose facilities, contracts and agreements the order reaches; the order names the Secretary and no component. †|Part V; E-6, Sec. 2|
 |U.S. Customs and Border Protection|Takes part|The other component whose facilities the order reaches: the Border Patrol, which Part V names, holds persons in immigration custody; the order names the Secretary and no component. †|Part V; E-6, Sec. 2|
-|Congress|Oversees|Its Members visit facilities; the leaders of both parties in each House are consulted on the board's members; a statute would make the visits and the board permanent.|E-6, Secs. 2 and 3|
+|Congress|Oversees|Its Members visit facilities; the leaders of both parties in each House are consulted on the board's members; a statute, still to be drafted, would make the visits and the board permanent.|E-6, Secs. 2 and 3; Part V|
 |The President|Takes part|Signs the order.|E-6|
 
 - **States:** Federal only. The order directs the Department. Its one reach beyond the Federal Government is through agreements. † *(E-6, Sec. 2)*
@@ -2598,7 +2558,7 @@ Phase I · Build · **Vehicle:** Executive (executive order; statute to follow) 
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Unannounced inspections made and findings published; deaths in immigration custody (E-6) ‡|Deaths in ICE custody rose from 3 in fiscal year 2022 to 38 in fiscal year 2026 (ICE's list, December 2026; Part V); the detention population reached about 73,000 in January 2026|Board seated and inspecting; every contract and agreement carries enforceable standards; Members of Congress admitted without notice|Inspection findings published on a regular schedule; the board and congressional access proposed to Congress as law, which the order says the Administration will support|The board's published findings; the Department's Inspector General; ICE's published list of deaths and its detention statistics|Part V; E-6, Sec. 2|
+|Unannounced inspections made and findings published; deaths in immigration custody (E-6) ‡|Deaths in ICE custody rose from 3 in fiscal year 2022 to 38 in fiscal year 2026 (ICE's list, December 2026; Part V); the daily number ICE held rose from 39,314 in January 2025 to 67,180 in July 2026 (GAO, 2026)|Board seated and inspecting; every contract and agreement carries enforceable standards; Members of Congress admitted without notice|Inspection findings published on a regular schedule; the board and congressional access proposed to Congress as law, which the order says the Administration will support|The board's published findings; the Department's Inspector General; ICE's published list of deaths and its detention statistics|Part V; E-6, Sec. 2|
 
 **The law**
 
@@ -2608,25 +2568,25 @@ Phase I · Build · **Vehicle:** Executive (executive order; statute to follow) 
 |8 U.S.C. 1103; 8 U.S.C. 1225; 8 U.S.C. 1226; 8 U.S.C. 1231|The Secretary's powers under the Immigration and Nationality Act, and the three main sections under which people are held in immigration custody: people treated as applying for admission (1225), people whose removal case is pending (1226), and people ordered removed (1231). ‡|relies on it|E-6, Authority|
 |Department of Homeland Security appropriations Acts (provision on congressional access)|The yearly provision that lets Members of Congress enter detention facilities. It is enacted in each year's appropriations Act and is not a section of the Code. In the Department of Homeland Security Appropriations Act, 2024, it is section 527 of division C of Pub. L. 118-47.|relies on it|E-6, Authority; Part V|
 
-#### <a id="p41"></a>P41 · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)
+#### <a id="residential-ownership"></a>P42 · Residential Ownership Fairness Act (Institutional & Foreign Acquisition)
 
-*Federal incentives for states that restrict large corporate owners from buying existing single-family homes or holding them vacant, with new construction and build-to-rent exempt; a model progressive tax on residential holdings beyond two homes; a national ownership registry.*
+*Federal incentives for states that restrict large corporate owners from buying existing single-family homes or holding them vacant, with new construction and build-to-rent exempt; a model progressive tax on residential holdings beyond two homes; a national registry of homes that companies buy.*
 
 Phase I · Core · **Vehicle:** Bill 8 HCI Act, Titles I and IV · Year 2–4
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Housing and Urban Development|Leads|Runs the grant preference for States with a qualifying law; decides within 90 days whether a State's law qualifies; builds the national ownership registry; publishes model State laws and helps States adopt them; keeps the preference small enough not to compel a State, the limit the Supreme Court set in NFIB v. Sebelius; reports each year.|Secs. 3, 101, 102, 401, 402, 406, 602 and 603|
-|Director of the Financial Crimes Enforcement Network|Takes part|Shares data with the registry from the beneficial ownership database and helps write the model disclosure law.|Secs. 102 and 405|
+|Secretary of Housing and Urban Development|Leads|Runs the grant preference for States with a qualifying law; decides within 90 days whether a State's law qualifies; builds the national registry of homes that companies buy; publishes model State laws and helps States adopt them; keeps the preference small enough not to compel a State, the limit the Supreme Court set in NFIB v. Sebelius; reports each year.|Secs. 3, 101, 102, 401, 402, 406, 602 and 603|
+|Director of the Financial Crimes Enforcement Network|Takes part|Shares data with the registry from the beneficial ownership database. Domestic companies have been exempt from reporting to it since 2025, so the registry is to collect what it lacks. Helps write the model disclosure law.|Secs. 2, 102 and 405|
 |Secretary of the Treasury|Takes part|Works on the model vacancy and property tax laws, and on the tax-policy effects when States adopt qualifying restrictions.|Secs. 406 and 602|
 |Committee on Foreign Investment in the United States|Takes part|Reviews and unwinds purchases of homes by foreign adversaries and the entities they control.|Sec. 104|
 |State attorneys general|Takes part|Certify their State's qualifying law to HUD; may sue in Federal court to enforce the registry's reporting rule.|Secs. 101 and 102|
-|State legislatures and governments|Takes part|Choose whether to enact a qualifying restriction, vacancy tax or progressive property tax; recertify that it stays in force.|Sec. 101|
+|State legislatures and governments|Takes part|Choose whether to enact a qualifying restriction, vacancy tax or progressive property tax; recertify that it stays in force. As written, a law qualifies only if it applies to homes bought later, which does not fit a limit on vacancy or a tax on homes already owned; the note for counsel asks that this be settled.|Sec. 101; notes for counsel|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
 - **States:** Conditional funding. A State that enacts a qualifying law gets a preference in two grant programs, the Community Development Block Grant and HOME. The bill says that every State's baseline funding is preserved; the note for counsel says that this holds only if the preference is drawn from money above each State's present share. The text leaves stronger State law in place. *(Sec. 3; notes for counsel)*
   - Voluntary: Model State laws and technical assistance (Title IV). *(Sec. 401)*
-  - Federal only: The national ownership registry. † *(Sec. 102)*
+  - Federal only: The national registry of homes that companies buy. † *(Sec. 102)*
   - Federal only: Bar on purchases by foreign adversaries. † *(Sec. 104)*
 - **Tribal governments:** Titles I and IV do not name them; Title III, on building homes, does. † *(Title I; Sec. 301)*
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). The grants are authorized for fiscal years 2031 through 2036, and Title I must be operating within a number of months of enactment that the text leaves open. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 101 and 601)*
@@ -2658,15 +2618,16 @@ Phase I · Core · **Vehicle:** Bill 8 HCI Act, Titles I and IV · Year 2–4
 |---|---|---|---|
 |31 U.S.C. 5336|The beneficial ownership reporting law the registry works within, where it applies.|relies on it|Sec. 102|
 |Pub. L. 119-101|The ROAD to Housing Act's limit on large investors, which this title is administered with.|relies on it|Sec. 103|
-|U.S. Const., Art. I, §8, cl. 1|The Spending Clause, with the limits of South Dakota v. Dole and NFIB v. Sebelius written into the text.|relies on it|Sec. 3|
+|U.S. Const., Art. I, §8, cl. 1|The Spending Clause, on which the grants rest, with the limits of South Dakota v. Dole and NFIB v. Sebelius written into the text.|relies on it|Sec. 3|
 |42 U.S.C. 5306; 42 U.S.C. 12747|The laws that divide Community Development Block Grant money and HOME housing money among States and localities. Sec. 101(c) gives qualifying States a preference in that money and amends neither law. ‡|does not name it|Sec. 101; notes for counsel|
 |50 U.S.C. 4565|The law on the Committee on Foreign Investment in the United States, which reviews foreign purchases for risks to national security. Today it does not cover the purchase of a single home, and the final power to block or undo a deal is the President's. Sec. 104 sets a different rule without amending this law. †|refers to it|Sec. 104; notes for counsel|
+|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|The power over interstate and foreign commerce, on which the bill rests the registry (Sec. 102) and the bar on foreign adversaries (Sec. 104).|relies on it|Sec. 3|
 
-#### <a id="p42"></a>P42 · Stricter Advertising Laws
+#### <a id="advertising-laws"></a>P43 · Stricter Advertising Laws
 
-*Truth-in-advertising standards modeled on Japanese law; strict limits on advertising targeting children under 16.*
+*Limits on ads targeted at minors from their data: barred under 13, off unless chosen from 13 through 17. Still to be drafted: truth-in-advertising standards modeled on Japanese law and limits on what may be advertised to children under 16.*
 
-Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
+Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles II and V · Year 2–4
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -2676,18 +2637,19 @@ Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
 |State attorneys general|Takes part|May sue to enforce the Act for their residents; the Commission coordinates with them on enforcement.|Secs. 304 and 802|
 |United States district courts|Takes part|Hear suits by individuals whose data was misused: at first only for willful violations, and for any violation beginning two years after the Commission's first rules take effect.|Sec. 303|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the Commission's data and records for audits and reports that committees of Congress ask for.|Sec. 804|
-|Companies the Act covers ("covered entities")|Takes part|May not use sensitive data for behavioral advertising, with one exception: where data is sensitive only because the user is 13 to 17, Title V lets that user opt in. Bring their existing consent flows into compliance with Title II.|Secs. 204 and 801|
+|Companies the Act covers ("covered entities")|Takes part|May not use sensitive data for behavioral advertising, with one exception: where data is sensitive only because the user is 13 to 17, Title V lets that user opt in, with notice, at 13 through 15, to a parent whose verified contact the platform has. Bring their existing consent flows into compliance with Title II.|Secs. 204 and 801; Part V|
 
 - **States:** Sets a national floor. A State law that protects less gives way; one that protects as much or more stays. State attorneys general may enforce the Federal Act. † *(Sec. 304)*
-- **Tribal governments:** Sec. 204 names no tribal government and directs no grant. † *(Sec. 204)*
-- **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). Title II, which holds Sec. 204 on sensitive data, takes effect on enactment; companies have a number of months, left open in the text, to bring existing consent flows into compliance. The 18 more months that Sec. 801(f) gives small companies run from a title's "operational date", which Title II does not have. *(summary card; Sec. 801; notes for counsel)*
-- **Done when:** The bar on advertising from sensitive data is in force and existing consent flows comply, by the date Sec. 801(b) sets, whose number of months is left open. The truth-in-advertising standards and the limits on what may be advertised to children, which the summary line promises, are not yet drafted, so nothing dates them. Part IV has no target for it. † *(Secs. 204 and 801; Part V)*
+- **Tribal governments:** Secs. 204 and 503 to 505 name no tribal government and direct no grant. † *(Secs. 204 and 503)*
+- **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). Title II, which holds Sec. 204 on sensitive data, takes effect on enactment; companies have a number of months, left open in the text, to bring existing consent flows into compliance. Title V, which holds the limits on ads to minors, has to be operating within a number of months of enactment, also left open. The 18 more months that Sec. 801(f) gives small companies run from a title's "operational date", which Title II does not have, and do not apply to Title V. *(summary card; Sec. 801; notes for counsel)*
+- **Done when:** The bar on advertising from sensitive data, a minor's included, is in force and existing consent flows comply, by the date Sec. 801(b) sets. Title V's limits on ads to minors are operating, by the date Sec. 801(e) sets. Both numbers of months are left open. The truth-in-advertising standards and the limits on what may be advertised to children are not yet drafted, so nothing dates them. Part IV has no target for it. † *(Secs. 204 and 801; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
 |Within a number of months of enactment, left open in the text|Existing consent flows brought into compliance with Title II, which holds Sec. 204|Companies the DRDO Act covers|Sec. 801|
+|Within a number of months of enactment, left open in the text|Title V, which holds the limits on ads to minors, operational|Federal Trade Commission; Companies the DRDO Act covers|Sec. 801|
 |Every year|Annual report to Congress on enforcement, rulemaking and compliance|Federal Trade Commission|Sec. 804|
 |Within 30 days of its submission to Congress|The annual report is posted publicly|Federal Trade Commission|Sec. 804|
 |Within 3 years of enactment|Comprehensive program review, then every three years|Federal Trade Commission|Sec. 804|
@@ -2705,9 +2667,9 @@ Phase I · Build · **Vehicle:** Bill 7 DRDO Act, Titles I–IV · Year 2–4
 |---|---|---|---|
 |15 U.S.C. 45|The Federal Trade Commission Act: the ban on unfair or deceptive acts or practices, through which the Commission enforces the bill.|relies on it|Sec. 301|
 
-#### <a id="p43"></a>P43 · Age & Term Limits for Officials
+#### <a id="term-limits-for-judges"></a>P44 · Term Limits for Federal Judges; Age Limits as a Goal
 
-*Maximum age caps for officials in all three branches, and 18-year active terms for lower federal judges; Supreme Court terms are set in P47.*
+*Eighteen-year active terms for future judges of the lower federal courts; maximum ages for officials in all three branches are a goal, not yet drafted. Supreme Court terms are set in P48.*
 
 Phase II → III · Build · **Vehicle:** Phase II: Bill 3B ACFM Act Part B, Title VII — statutory part · In the bill's text (Year 1–3), as a Phase II amendment; in effect on a date the text leaves open; then Phase III: Bill 11 DIR Act, Sec. 4 — Supreme Court part · Year 10–20
 
@@ -2717,8 +2679,8 @@ Phase II → III · Build · **Vehicle:** Phase II: Bill 3B ACFM Act Part B, Tit
 
 - **States:** Federal only. † *(ACFM Act — Part B, Sec. 703)*
 - **Tribal governments:** The section names no tribal government and directs no grant. † *(ACFM Act — Part B, Sec. 703)*
-- **Starts:** Phase II: The section is part of the bill introduced in 2030, after the recorded vote on Bill 3A (Part A), but its title is marked for Phase II. It takes effect on a date the text leaves open. It reaches only judges appointed after enactment. *(Part III; ACFM Act — Part B, summary card; ACFM Act — Part B, Title VII; ACFM Act — Part B, Sec. 706)* Phase III: The Supreme Court part is Sec. 4 of the DIR Act, which Part V gives to P47. The bill's summary card gives Year 10–20. *(DIR Act, summary card; Part V)*
-- **Done when:** Phase II: The first judges appointed after enactment reach 18 years of active service and take senior status. The title's effective date is left open, and Part IV has no target for it. Age caps are not yet drafted for any branch; for Members of Congress they would need a constitutional amendment. † *(ACFM Act — Part B, Secs. 703 and 706; Part V)* Phase III: As for P47: every Justice appointed after enactment, a Chief Justice included, serves an 18-year active term. Nothing dates it. † *(DIR Act, Sec. 4)*
+- **Starts:** Phase II: The section is part of the bill introduced in 2030, after the recorded vote on Bill 3A (Part A), but its title is marked for Phase II. It takes effect on a date the text leaves open. It reaches only judges appointed after enactment. *(Part III; ACFM Act — Part B, summary card; ACFM Act — Part B, Title VII; ACFM Act — Part B, Sec. 706)* Phase III: The Supreme Court part is Sec. 4 of the DIR Act, which Part V gives to P48. The bill's summary card gives Year 10–20. *(DIR Act, summary card; Part V)*
+- **Done when:** Phase II: The first judges appointed after enactment reach 18 years of active service and take senior status. The title's effective date is left open, and Part IV has no target for it. Age caps are not yet drafted for any branch; for Members of Congress and the President they would need a constitutional amendment, and for judges they would meet the 'good behaviour' clause. † *(ACFM Act — Part B, Secs. 703 and 706; Part V)* Phase III: As for P48: every Justice appointed after enactment, a Chief Justice included, serves an 18-year active term. Nothing dates it. † *(DIR Act, Sec. 4)*
 
 **Dates**
 
@@ -2740,9 +2702,9 @@ Phase II → III · Build · **Vehicle:** Phase II: Bill 3B ACFM Act Part B, Tit
 |28 U.S.C. 371|The senior-status statute, which the bill's note for counsel names as the section's model; the section itself does not amend or cite it.|refers to it|ACFM Act — Part B, notes for counsel|
 |28 U.S.C. 44; 28 U.S.C. 133|The law that fixes the number of circuit and district judges, court by court. The section opens no judgeship, and the note for counsel asks how the number is kept.|refers to it|ACFM Act — Part B, notes for counsel|
 
-#### <a id="p44"></a>P44 · AI Safety & Rights Framework
+#### <a id="ai-safety-and-rights"></a>P45 · AI Safety & Rights Framework
 
-*Laws governing AI safety standards, liability, and the legal status of AI systems and the companies that build and operate them. Includes human rights to AI access as a corollary commitment.*
+*Laws, still to be written by human drafters, on AI safety standards, liability, and the legal status of AI systems and the companies that build and operate them. Includes human rights to AI access as a corollary commitment.*
 
 Phase II · Build · **Vehicle:** Standalone S-4 · Phase II; the agenda gives no window
 
@@ -2766,9 +2728,9 @@ Phase II · Build · **Vehicle:** Standalone S-4 · Phase II; the agenda gives n
 
 There is no text.
 
-#### <a id="p45"></a>P45 · Patent Law Reform
+#### <a id="patent-law"></a>P46 · Patent Law Reform
 
-*Reduce effective patent exclusivity periods; clearer compulsory licensing pathways; address evergreening practices.*
+*Propose rules to curb patent thickets, review the patents listed for approved drugs, and publish when the government would use its march-in rights; laws on evergreening, shorter exclusivity and wider compulsory licensing are still to be drafted.*
 
 Phase II · Build · **Vehicle:** Executive (Commerce/USPTO rulemaking) · Held until conditions exist (Phase II)
 
@@ -2782,7 +2744,7 @@ Phase II · Build · **Vehicle:** Executive (Commerce/USPTO rulemaking) · Held 
 - **States:** Federal only. No State acts. † *(E-20, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. † *(E-20, Sec. 2)*
 - **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. *(Part III; E-20; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. The rules against patent thickets are final, the march-in framework is published and the legislation has been sent to Congress. Part IV has no target for it. The legislation on evergreening and exclusivity, and a wider compulsory-licensing pathway, are not yet drafted. † *(E-20, Secs. 2 and 3; Part V)*
+- **Done when:** No date is set. Rules against patent thickets are proposed and made final, the march-in framework is published and the legislation has been sent to Congress. Part IV has no target for it. The legislation on evergreening and exclusivity, and a wider compulsory-licensing pathway, are not yet drafted. † *(E-20, Secs. 2 and 3; Part V)*
 
 **Dates**
 
@@ -2802,28 +2764,27 @@ Phase II · Build · **Vehicle:** Executive (Commerce/USPTO rulemaking) · Held 
 |---|---|---|---|
 |35 U.S.C. 2(b)(2)|The Patent and Trademark Office's power to make rules for its proceedings.|relies on it|E-20, Authority|
 |35 U.S.C. 203|March-in rights on inventions made with Federal funding. The section gives the right to the Federal agency that funded the invention.|relies on it|E-20, Authority|
-|28 U.S.C. 1498|The law on use of a patented invention by or for the United States. The Authority line cites it; no directive of Sec. 2 uses it.|refers to it|E-20, Authority|
 
-#### <a id="p46"></a>P46 · Repeal / Reform Citizens United
+#### <a id="citizens-united"></a>P47 · Repeal / Reform Citizens United
 
-*Limit corporate money in politics via legislation or constitutional amendment; regulate lobbying.*
+*By statute, disclosure of campaign money and a bar on election money from companies that foreign nationals own or control; by constitutional amendment, power for Congress and the States to limit money in elections. Wider rules on lobbying are a goal, not yet drafted.*
 
 Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Secs. 5–6 (statutory and amendment tracks) · Year 10–20
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Attorney General|Leads|Implements the Act on its schedule, with three other offices; the Department publishes the status of ratification at least once a year; reports to Congress each year.|Secs. 9 and 11|
-|Federal Election Commission|Takes part|Publishes the first regulations, on disclosure and on the bar on foreign nationals, a number of months after enactment that the text leaves open, and begins enforcement a further number of months after them; publishes regulations on the limits of Sec. 5(a) when they become operative.|Sec. 9|
-|Congress|Takes part|Proposes to the States, by two-thirds of each House, a constitutional amendment (the article of Sec. 6) under which Congress and the States may regulate money in elections.|Sec. 6|
+|Federal Election Commission|Takes part|Publishes the first regulations, on disclosure and on the bar on foreign nationals, a number of months after enactment that the text leaves open, and begins enforcement a further number of months after them; publishes regulations on the limits of Sec. 5(a) when they become operative. The Act states no penalty and does not say by what means the Commission enforces Sec. 5.|Sec. 9; notes for counsel|
+|Congress|Takes part|Proposes to the States, by two-thirds of each House, a constitutional amendment (the article of Sec. 6) under which Congress and the States may regulate money in elections. Its clause on independent issue advocacy must still be defined, so that it does not shield corporations' spending.|Sec. 6; Part V|
 |State governments (their legislatures)|Takes part|Ratify the article, or not: it is valid when the legislatures of three-fourths of the States have ratified it, within seven years of its submission.|Sec. 6|
-|Supreme Court of the United States|Oversees|The limits on a donor's total contributions (Sec. 5(a)) operate only if the Court narrows Citizens United and McCutcheon.|Sec. 5|
-|Election Assistance Commission; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); these sections give them no task.|Sec. 10|
+|Supreme Court of the United States|Oversees|The limits on a donor's total contributions (Sec. 5(a)) operate only if the Court narrows Citizens United and McCutcheon; the Act does not say who decides that it has.|Sec. 5; notes for counsel|
+|Election Assistance Commission; Civil Rights Division, Department of Justice; Office of Legal Counsel, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); these sections give them no task.|Sec. 10|
 
 - **States:** Federal only. Sec. 5 gives States no duty, though Sec. 5(c) reaches State and local elections. The article of Sec. 6 gives States a power and needs their legislatures to ratify it. † *(Sec. 5)*
   - Voluntary: The proposed article: States may regulate money in State elections, and three-fourths of their legislatures must ratify it. *(Sec. 6)*
 - **Tribal governments:** The text names no tribal government. † *(Sec. 5)*
 - **Starts:** Phase III: the bill's summary card gives Year 10–20. The disclosure rules (Sec. 5(b)) and the bar on foreign money (Sec. 5(c)) are operative from enactment; the limits on a donor's total contributions (Sec. 5(a)) only if the Supreme Court narrows Citizens United and McCutcheon. The Federal Election Commission's regulations are due a number of months after enactment that the text leaves open. The article is valid when three-fourths of the State legislatures have ratified it, within seven years of its submission. *(Part III; summary card; Part IV, "Years 15–30"; Part IV, "The Three Phases"; Secs. 5 and 6)*
-- **Done when:** No date is set. On the statutory track, the Federal Election Commission's regulations are published and enforced. On the amendment track, the article is ratified by three-fourths of the State legislatures within seven years of its submission, or it lapses. Part IV has no target for it. The Act does not regulate lobbying: the limits on lobbying by former officials are in P38, and wider rules are not yet drafted. † *(Secs. 6 and 9; Part V)*
+- **Done when:** No date is set. On the statutory track, the Federal Election Commission's regulations are published and enforced. On the amendment track, the article is ratified by three-fourths of the State legislatures within seven years of its submission, or it lapses. Part IV has no target for it. The Act does not regulate lobbying: the limits on lobbying by former officials are in P39, and wider rules are not yet drafted. † *(Secs. 6 and 9; Part V)*
 
 **Dates**
 
@@ -2846,28 +2807,29 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Secs. 5–6 (statutor
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|52 U.S.C. 30121|The Federal Election Campaign Act: the existing bar on contributions and spending by foreign nationals, with which Sec. 5(c) says it is consistent. Sec. 5(c) does not amend it.|refers to it|Sec. 5|
+|52 U.S.C. 30121|The Federal Election Campaign Act: the existing bar on contributions and spending by foreign nationals. Sec. 5(c) restates it and extends it to entities that a foreign national or foreign government owns or controls. It does not amend the section.|refers to it|Sec. 5|
 |52 U.S.C. 30104|The Federal Election Campaign Act: the reports political committees already file, their donors included. The note for counsel asks that the disclosure rule amend this section and say who else must disclose.|refers to it|notes for counsel|
 
-#### <a id="p47"></a>P47 · Supreme Court Reform
+#### <a id="supreme-court-reform"></a>P48 · Supreme Court Reform
 
-*Eighteen-year active terms for future Justices through the senior-status model, so that every President makes appointments on the same regular schedule; sitting Justices unaffected.*
+*Eighteen-year active terms for future Supreme Court Justices, Chief Justices included, with senior status afterward and a successor as each term ends; sitting Justices are unaffected.*
 
 Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 4 · Year 10–20
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Attorney General|Leads|Implements the Act on its schedule, with three other offices; keeps litigation positions ready to defend the section; reports to Congress each year.|Secs. 9, 10 and 11|
-|Office of Legal Counsel, Department of Justice|Takes part|Gives an opinion on the Article III analysis that supports the section: before introduction, as the section's heading and Part IV require. Sec. 9 also sets one within a number of months of enactment that the text leaves open; the note for counsel asks whether the two are the same opinion.|Secs. 4 and 9; Part IV, "Implementation Readiness", P47; notes for counsel|
+|Office of Legal Counsel, Department of Justice|Takes part|Gives an opinion on the Article III analysis that supports the section: before introduction, as the section's heading and Part IV require. Sec. 9 also sets one within a number of months of enactment that the text leaves open; the note for counsel asks whether the two are the same opinion.|Secs. 4 and 9; Part IV, "Implementation Readiness", P48; notes for counsel|
 |The President|Takes part|Appoints a successor, with the Senate's consent, when a term under the section ends. The section also calls for a vacancy every two years, but the rule that would space the terms that way is not yet drafted.|Sec. 4; Part V; notes for counsel|
 |Senate|Takes part|Votes on each nominee: the section has a replacement confirmed within a number of months the text leaves open, and nothing follows if that time passes.|Sec. 4; notes for counsel|
 |Supreme Court of the United States|Takes part|A Justice appointed after enactment takes senior status after 18 years of active service: the Justice keeps the office and its pay, may sit on circuit courts, and no longer counts toward the nine seats. Sitting Justices are unaffected.|Sec. 4|
-|Federal Election Commission; Election Assistance Commission; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
+|Federal Election Commission; Election Assistance Commission; Civil Rights Division, Department of Justice; Office of Government Ethics|Oversees|Help coordinate the Act as a whole (Sec. 10); this section gives them no task.|Sec. 10|
 
 - **States:** Federal only. No State acts. † *(Sec. 4)*
 - **Tribal governments:** The text names no tribal government. † *(Sec. 4)*
 - **Starts:** Phase III: the bill's summary card gives Year 10–20, and Part IV takes up these reforms only once durable conditions exist. The Act states no effective date for the section, which reaches only Justices appointed after enactment. *(Part III; summary card; Part IV, "Years 15–30"; Part IV, "The Three Phases"; Sec. 4)*
-- **Done when:** No date is set. Every Justice appointed after enactment, a Chief Justice included, serves an 18-year active term; the section is in full effect only when the last sitting Justice has left active service. Part IV has no target for it. The rule that would space the terms, so that one ends every two years, is not yet drafted. † *(Sec. 4; Part V)*
+  - Waits on: An opinion of the Office of Legal Counsel on the Article III analysis, before the bill is introduced. *(Part IV, "Implementation Readiness", P48; Sec. 4)*
+- **Done when:** No date is set. Every Justice appointed after enactment, a Chief Justice included, serves an 18-year active term; the section is in full effect only when the last sitting Justice has left active service. Part IV has no target for it. The section calls for a vacancy every two years; the rule that would space the terms to bring that about is not yet drafted, and neither is the constitutional amendment that is the fallback if the courts strike the section down. † *(Sec. 4; Part V)*
 
 **Dates**
 
@@ -2888,21 +2850,21 @@ Phase III · Long horizon · **Vehicle:** Bill 11 DIR Act, Sec. 4 · Year 10–2
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |28 U.S.C. 294|The law on assigning retired Justices and judges to judicial duties, on which the senior-status model rests. The section does not amend it.|refers to it|Sec. 3|
-|28 U.S.C. 371|Retirement in senior status, the framework the section says it parallels. The section does not amend it.|refers to it|Sec. 3|
-|28 U.S.C. 1|The size of the Court: a Chief Justice and eight associate justices. Sec. 4(b) counts only Justices in regular active service toward it, and the bill disclaims any change to it.|refers to it|Sec. 4; summary card|
+|28 U.S.C. 371|Retirement in senior status, which a judge enters by choice: the framework the Act says its own structure builds on. The Act does not amend it.|refers to it|Sec. 3|
+|28 U.S.C. 1|The size of the Court: a Chief Justice and eight associate justices. Sec. 4(b) counts only Justices in regular active service toward it. The bill's summary card says that the bill adds no seats, and the note for counsel asks that the text say so.|refers to it|Sec. 4; summary card; notes for counsel|
 |28 U.S.C. 3|Who acts while the office of Chief Justice is vacant. The note for counsel says it covers the interval before a successor is appointed.|refers to it|notes for counsel|
 
-#### <a id="p48"></a>P48 · Emergency Powers, Power of the Purse & Rescission Reform Act
+#### <a id="emergency-powers"></a>P49 · Emergency Powers, Power of the Purse & Rescission Reform Act
 
-*National Emergencies Act reform + strengthened Impoundment Control Act enforcement.*
+*End a national emergency after 30 days unless Congress approves it, strengthen the law that keeps a President from holding back money Congress has voted, and give the cuts a President proposes a quick vote in Congress.*
 
 Phase I · Core · **Vehicle:** Bill 3B ACFM Act Part B, Title IV · Year 1–3
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Comptroller General (Government Accountability Office)|Leads|Receives every agency's quarterly report of withheld funds, may sue to release funds withheld unlawfully, and reports each year to Congress. †|Secs. 402 and 802|
-|Congress|Oversees|Approves or lets lapse each national emergency within 30 days, renews approved ones, and votes on each proposal by the President to cancel funds (a rescission); funds are released if either House does not pass it.|Secs. 401 and 403|
-|The President|Takes part|Declares national emergencies, which would end after 30 days unless Congress approves them; may propose rescissions under the new procedure, up to a yearly number the text leaves open; may not send a rescission message under existing law in the last days before funds expire (a number left open).|Secs. 401, 402 and 403|
+|Congress|Oversees|Votes in each House on every national emergency the President declares, within 30 days, and approves it or lets it end; decides whether to renew approved ones, and those already in force at their next yearly renewal date; and votes on each proposal by the President to cancel funds (a rescission). Funds are released if either House does not pass it.|Secs. 401 and 403|
+|The President|Takes part|Declares national emergencies, which would end after 30 days unless Congress approves them, and could no longer continue one from year to year by notice; may propose rescissions under the new procedure, up to a yearly number the text leaves open; may not send a rescission message under existing law in the last days before funds expire (a number left open).|Secs. 401, 402 and 403|
 |Every Federal agency|Takes part|Reports, within 10 days after each quarter, every footnote to an apportionment (the release of its money for a period), delay or condition that withholds funds.|Sec. 402|
 |House and Senate Committees on Appropriations|Oversees|Receive the quarterly reports of withheld funds.|Sec. 402|
 |Office of Management and Budget|Takes part|Makes the apportionments for the President, with the footnotes and conditions the agencies must report. The bill puts the report on the agencies; its note for counsel asks that this Office send a report of its own as well, built on the public postings the law already requires of it.|notes for counsel; Sec. 402|
@@ -2918,8 +2880,10 @@ Phase I · Core · **Vehicle:** Bill 3B ACFM Act Part B, Title IV · Year 1–3
 |When|What|Who|Where|
 |---|---|---|---|
 |A number of days after enactment, left open in the text|The title takes effect|Congress; The President †|Sec. 801|
+|Within 30 days of the declaration|Each House votes on whether to approve a declared national emergency|Congress|Sec. 401|
 |30 days after the declaration|A declared national emergency ends unless Congress approves it|Congress; The President|Sec. 401|
 |After a number of days, left open in the text (which does not say from when)|An approved emergency ends unless Congress renews it by joint resolution|Congress; The President|Sec. 401|
+|On its next yearly renewal date|A national emergency already in force when the title takes effect ends unless Congress renews it by joint resolution|Congress; The President|Sec. 401|
 |Every quarter, within 10 days after it ends|Every agency reports withheld budget authority|Every Federal agency|Sec. 402|
 |Within a number of days of continuous session after the transmittal, left open in the text|Each House votes on a proposed rescission|Congress|Sec. 403|
 |Every year|The Comptroller General reports on the title|Government Accountability Office †|Sec. 802|
@@ -2928,19 +2892,19 @@ Phase I · Core · **Vehicle:** Bill 3B ACFM Act Part B, Title IV · Year 1–3
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|National emergencies|Declarations continue until terminated|30-day expiry rule in effect|Every declaration lasting more than 30 days approved by Congress|Federal Register; congressional record|Part IV, "National emergencies"|
+|National emergencies|Renewed yearly by the President alone|30-day expiry rule in effect|Every declaration lasting more than 30 days approved by Congress|Federal Register; congressional record|Part IV, "National emergencies"|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|50 U.S.C. 1622|The National Emergencies Act section on how a national emergency ends. Today it continues until terminated; the bill would end it 30 days after it is declared unless Congress approves it by joint resolution. †|amends it|Secs. 2 and 401|
+|50 U.S.C. 1622|The National Emergencies Act section on how a national emergency ends. Today it ends after a year unless the President renews it by notice, as often as the President likes; the bill would strike that renewal and end an emergency 30 days after it is declared unless Congress approves it by joint resolution. One already in force would run to its next yearly renewal date, and end then unless Congress renews it. †|amends it|Secs. 2 and 401|
 |2 U.S.C. 687|The Impoundment Control Act: the Comptroller General's existing power to sue when funds are not made available.|relies on it|notes for counsel|
 |2 U.S.C. 683|The Impoundment Control Act's section on the messages a President sends Congress to propose canceling funds. Sec. 402(b) would bar such a message when the funds are close to expiring; it does not amend this section. ‡|refers to it|Sec. 402|
 
-#### <a id="p49"></a>P49 · Inspector General Independence & Whistleblower Protection Act
+#### <a id="inspectors-general"></a>P50 · Inspector General Independence & Whistleblower Protection Act
 
-*Thirty days' notice with case-specific reasons before an inspector general is removed, career acting succession, and stronger protection for whistleblowers.*
+*Thirty days' notice with case-specific reasons before an inspector general is removed, an acting successor from the same office, and stronger protection for whistleblowers.*
 
 Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title V · Year 1–3
 
@@ -2948,7 +2912,7 @@ Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title V · Year 1–3
 |---|---|---|---|
 |Council of the Inspectors General on Integrity and Efficiency|Leads|Receives the money to expand the capacity of inspector general offices, and reports to Congress each year on the title. †|Secs. 501 and 802|
 |Inspectors General|Takes part|Each one that receives money reports to Congress every year on fraud and waste found, funds recovered and referrals; in a vacancy the first assistant acts or, if there is none, the senior career employee whom the inspector general has designated in advance.|Secs. 501 and 503|
-|The President|Takes part|Gives both Houses written notice, with detailed and case-specific reasons, at least 30 days before removing or transferring an inspector general.|Sec. 502|
+|The President|Takes part|Gives both Houses written notice, with detailed and case-specific reasons, at least 30 days before removing or transferring an inspector general, who stays in pay and on duty until then unless misconduct is documented.|Secs. 502 and 504|
 |Federal district courts|Takes part|Hear a whistleblower's action when an agency has not acted within the number of days the text leaves open.|Sec. 505|
 
 - **States:** Federal only. † *(Sec. 502)*
@@ -2970,18 +2934,18 @@ Phase I · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title V · Year 1–3
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Inspectors general removed or transferred, and whether Congress had 30 days' written notice with reasons; posts left to an acting official; what the offices find and recover ‡|The notice rule, law since 2022, was broken in January 2025, when inspectors general were removed without it (Part V); the offices reported $65.6 billion in potential savings in fiscal year 2025|Protections in force; first yearly reports from offices that received money|No inspector general removed without 30 days' notice and reasons; each office reports fraud and waste found, funds recovered, and referrals and their outcomes, every year|The President's notices to Congress (Sec. 502); each inspector general's annual report (Sec. 501(c)); the yearly report of the Council of the Inspectors General|Sec. 501|
+|Inspectors general removed or transferred, and whether Congress had 30 days' written notice with reasons; posts left to an acting official; what the offices find and recover ‡|The notice rule, law since 2008, was broken in January 2025, when inspectors general were removed without it (Part V); the offices reported $65.6 billion in potential savings in fiscal year 2025|Protections in force; first yearly reports from offices that received money|No inspector general removed without 30 days' notice and reasons; each office reports fraud and waste found, funds recovered, and referrals and their outcomes, every year|The President's notices to Congress (Sec. 502); each inspector general's annual report (Sec. 501(c)); the yearly report of the Council of the Inspectors General|Sec. 501|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |5 U.S.C. 2302(b)(8)|The existing bar on reprisal against employees who disclose wrongdoing.|relies on it|Sec. 505|
-|5 U.S.C. 403|The Inspector General Act of 1978: the law that already requires 30 days' notice, with detailed and case-specific reasons, before the President removes an inspector general. Sec. 502 restates it without citing or amending it; the note for counsel says to amend this section instead.|refers to it|Sec. 502; Part V; notes for counsel|
+|5 U.S.C. 403|The Inspector General Act of 1978. It already requires 30 days' notice before the President removes or transfers an inspector general (since 2008), with detailed and case-specific reasons (since 2022), and lets only officials of inspector general offices act in a vacancy (since 2022). Sec. 502 restates the notice rule without citing it, and Sec. 503 is narrower than the rule on vacancies. The note for counsel says to amend this section instead.|refers to it|Sec. 502; Part V; notes for counsel|
 
-#### <a id="p50"></a>P50 · DOJ Prosecutorial Integrity & Transparency Act
+#### <a id="prosecutorial-integrity"></a>P51 · DOJ Prosecutorial Integrity & Transparency Act
 
-*Codify White House–DOJ contact restrictions into statute.*
+*Write limits on contacts between the White House and the Justice Department about specific cases into law, and have those contacts logged.*
 
 Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the bill's text (Year 1–3), as a Phase II amendment; in effect on a date the text leaves open
 
@@ -3009,23 +2973,23 @@ Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the b
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Contacts between the Executive Office of the President and the Department about specific cases, as logged and reported ‡|The limits are an internal policy that any Attorney General can rescind (Part V); the agenda names no duty in force today to log or report such contacts|—|Every such contact logged, and reported twice a year to the Department's Inspector General and the Committees on the Judiciary (the bill does not make the reports public)|The semiannual reports of Sec. 701|Sec. 701|
+|Contacts between the Executive Office of the President and the Department about specific cases, as logged and reported ‡|The limits rest on a 2021 memo that any Attorney General can replace (Part V); the agenda names no duty in force today to log or report such contacts|—|Every such contact logged, and reported twice a year to the Department's Inspector General and the Committees on the Judiciary (the bill does not make the reports public)|The semiannual reports of Sec. 701|Sec. 701|
 
 **The law**
 
 The section cites no existing law.
 
-#### <a id="p51"></a>P51 · Insurrection Act Reform Act
+#### <a id="insurrection-act"></a>P52 · Insurrection Act Reform Act
 
-*Narrow deployment criteria, bar habeas suspension/martial law/private militia deputization, require Congressional consultation.*
+*Narrow the criteria for deployment, make clear that the Insurrection Act gives no power to suspend habeas corpus, impose martial law or deputize private militias, and require consultation with Congress.*
 
 Phase I · Core · **Vehicle:** Bill 3B ACFM Act Part B, Title VI · Year 1–3
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|The President|Leads|May use the armed forces to suppress insurrection or enforce Federal law inside a State only at the request of its legislature or governor, or on a written determination, based on specific facts, that the State is unable or unwilling to protect the constitutional rights of persons within it and that civilian law enforcement is insufficient. Before acting on a determination, consults the leaders of both parties in Congress. Nothing in chapter 13 of title 10, the Insurrection Act, authorizes suspending habeas corpus, imposing martial law, or deputizing private militias or other non-Federal armed groups.|Secs. 601, 602 and 603|
+|The President|Leads|May use the armed forces to suppress insurrection or enforce Federal law inside a State only at the request of its legislature or governor, or on a written determination, based on specific facts. The determination must find one of two things: that the State is unable or unwilling to protect the constitutional rights of persons within it and civilian law enforcement is insufficient; or that rebellion against the authority of the United States makes it impracticable to enforce Federal law there by the ordinary course of judicial proceedings. Before acting on a determination, consults the leaders of both parties in Congress. Nothing in chapter 13 of title 10, the Insurrection Act, authorizes suspending habeas corpus, imposing martial law, or deputizing private militias or other non-Federal armed groups.|Secs. 601, 602 and 603|
 |Congress|Oversees|Its leaders of both parties are consulted before a deployment made on the President's own determination, or within 48 hours where an emergency makes that impracticable; any deployment ends after 7 days unless Congress approves it by joint resolution.|Sec. 602|
-|Department of Defense|Takes part|Carries out any deployment within the new conditions and prohibitions; is among the offices that settle what the bill leaves open, which for this title is only the day it takes effect. †|notes for counsel; Secs. 601 and 603|
+|Department of Defense|Takes part|Carries out any deployment within the new conditions and limits; is among the offices that settle what the bill leaves open, which for this title is only the day it takes effect. †|notes for counsel; Secs. 601 and 603|
 |Attorney General|Takes part|Would set out for the President the facts on whether civilian law enforcement can handle the situation, for the written determination the President must make. The bill does not say who prepares that document. ‡|Sec. 601; notes for counsel|
 |State legislatures and governors|Takes part|May request a deployment; the State may challenge in court a determination made without its request.|Secs. 601 and 604|
 |Federal courts|Oversees|Review the President's determination in a suit brought by a State or an affected person; the standard of review is still to be stated.|Sec. 604|
@@ -3053,12 +3017,12 @@ Phase I · Core · **Vehicle:** Bill 3B ACFM Act Part B, Title VI · Year 1–3
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|10 U.S.C. 251; 10 U.S.C. 252; 10 U.S.C. 253|The Insurrection Act's three grants of authority, narrowed to a State request or a written determination. †|amends it|Sec. 601|
+|10 U.S.C. 251; 10 U.S.C. 252; 10 U.S.C. 253|The Insurrection Act's three grants of authority, narrowed to a State request or a written determination on one of two grounds. †|amends it|Sec. 601|
 |10 U.S.C. 12406|The separate statute on calling the National Guard into Federal service, which the title does not amend.|refers to it|notes for counsel|
 
-#### <a id="p52"></a>P52 · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act
+#### <a id="judicial-nominations-and-ethics"></a>P53 · Judicial Nominating Commission & Supreme Court Ethics Enforcement Act
 
-*A merit-based commission to recommend federal judicial nominees, and an enforceable ethics code for the Supreme Court.*
+*Merit-based commissions in each circuit to recommend nominees for the district courts, and a binding ethics code for the Supreme Court; commissions for the higher courts are still to be drafted.*
 
 Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the bill's text (Year 1–3), as a Phase II amendment; in effect on a date the text leaves open
 
@@ -3084,15 +3048,15 @@ Phase II · Build · **Vehicle:** Bill 3B ACFM Act Part B, Title VII · In the b
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Circuits with a nominating commission at work; complaints under the Justices' code received and reviewed ‡|No commission. The Justices adopted a code of conduct in November 2023, but no one outside the Court receives or reviews complaints under it|—|A commission in every circuit; a panel reviewing complaints|None named|Sec. 702|
+|Circuits with a nominating commission at work; complaints under the Justices' code received and reviewed ‡|No commission set up by law; in 2012 senators in 19 States used advisory ones by choice (Part V). The Justices adopted a code of conduct in November 2023, but it has no formal enforcement (Part V)|—|A commission in every circuit; a panel reviewing complaints|None named|Sec. 702|
 
 **The law**
 
 The section cites no existing law.
 
-#### <a id="p53"></a>P53 · Federal Right to Repair Act
+#### <a id="right-to-repair"></a>P54 · Federal Right to Repair Act
 
-*Extend the auto-industry model to electronics, medical devices, agricultural equipment.*
+*Make manufacturers of electronics, farm equipment and medical devices offer owners and independent shops, on fair terms, the parts, tools, software and manuals to repair them.*
 
 Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VIII · Months 6–18
 
@@ -3120,7 +3084,7 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VIII · Months 6
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Repair documentation, parts and tools available to owners and independent repairers ‡|No Federal duty; 13 States had repair laws by July 2026, mostly for consumer electronics (Part V)|Duty in force; standards for medical devices issued, for which the section sets no date|Violations found and corrected, and jobs in independent repair, counted each year|Federal Trade Commission and State attorney general cases; for jobs, the Bureau of Labor Statistics' Quarterly Census of Employment and Wages|Sec. 801|
+|Repair documentation, parts and tools available to owners and independent repairers ‡|No Federal duty; as of July 2026 nine States had repair laws for electronics, four for powered wheelchairs and only Colorado for farm equipment. One tractor maker, Deere, must offer farmers and independent shops the same repair tools and software as its dealers for ten years, under a settlement with the Federal Trade Commission and five States (Part V)|Duty in force; standards for medical devices issued, for which the section sets no date|Violations found and corrected, and jobs in independent repair, counted each year|Federal Trade Commission and State attorney general cases; for jobs, the Bureau of Labor Statistics' Quarterly Census of Employment and Wages|Sec. 801|
 
 **The law**
 
@@ -3131,9 +3095,9 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VIII · Months 6
 
 ### Education
 
-#### <a id="p54"></a>P54 · Reduce Tuition & Expand Adult Education
+#### <a id="job-training-and-adult-education"></a>P55 · Free Job Training & Adult Education
 
-*Cap and reduce college tuition; tie unemployment benefits to free vocational or behavioral health enrollment.*
+*Offer people drawing unemployment benefits free job training and community college, and behavioral health services to those with documented barriers to work; a cap on college tuition is still to be drafted.*
 
 Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II · Year 3–6
 
@@ -3153,8 +3117,8 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II · Year 3–6
   - Not stated: Added weeks of benefits during training (Sec. 201(d)). The section does not say who pays for the added weeks; the note for counsel asks that they be stated as federally financed, or they fall on State trust funds. *(Sec. 201; notes for counsel)*
 - **Tribal governments:** The section names no tribal government. Its duty falls on States and its money goes to State workforce development boards. The workforce law has Native American programs of its own (29 U.S.C. 3221), which the section does not name. † *(Sec. 201)*
   - Consult tribal governments before the bill is introduced, on whether the training money, which goes to State workforce development boards, reaches tribal workforce programs. ‡
-- **Starts:** Appropriations run for fiscal years 2032 through 2037, and Sec. 701 has them distributed to State workforce development boards in the Act's Year 1 (2033). Part VI counts the cost from fiscal year 2032. The bill rides the second reconciliation bill, which Part IV has enacted by September 30, 2032. *(Part III; Secs. 201 and 701; Part VI, "P54 · Adult education"; Part IV, "The Three Phases")*
-- **Done when:** The training pipeline is at full operating capacity, which Sec. 701 puts in the Act's Year 3 (2035). The appropriations end with fiscal year 2037; Part VI assumes they continue. Part IV has no target for it. The tuition cap is not yet drafted. † *(Secs. 201 and 701; Part VI, "P54 · Adult education"; Part V)*
+- **Starts:** Appropriations run for fiscal years 2032 through 2037, and Sec. 701 has them distributed to State workforce development boards in the Act's Year 1 (2033). Part VI counts the cost from fiscal year 2032. The bill rides the second reconciliation bill, which Part IV has enacted by September 30, 2032; the duty on States to offer the services is at high risk there under the Byrd rule. *(Part III; Secs. 201 and 701; Part VI, "P55 · Adult education"; Part IV, "The Three Phases"; Part V)*
+- **Done when:** The training pipeline is at full operating capacity, which Sec. 701 puts in the Act's Year 3 (2035). The appropriations end with fiscal year 2037; Part VI assumes they continue. Part IV has no target for it. The tuition cap is not yet drafted. † *(Secs. 201 and 701; Part VI, "P55 · Adult education"; Part V)*
 
 **Dates**
 
@@ -3185,9 +3149,9 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II · Year 3–6
 |29 U.S.C. 3112|The Workforce Innovation and Opportunity Act: the State workforce plans the services are coordinated with.|refers to it|Sec. 201|
 |29 U.S.C. 3111|The Workforce Innovation and Opportunity Act: the State workforce development boards, which the section has administer the services. The law that creates them gives them the work of assisting the Governor.|relies on it|Sec. 201|
 
-#### <a id="p55"></a>P55 · Digital Minor Protection Standards (Three-Tier)
+#### <a id="protecting-minors-online"></a>P56 · Digital Minor Protection Standards (Three-Tier)
 
-*Platform-level accountability: no access under 13 without verified parental consent; chronological feeds by default for ages 13–15; protective defaults, changeable by the user, for ages 16–17.*
+*Platform-level accountability in three tiers: under 13, no personal data collected without a parent's verified consent, and no algorithmic feeds; from 13 through 17, chronological feeds by default, which the user can change, with notice at 13 through 15 to a parent whose verified contact the platform has.*
 
 Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title V · Year 2–4
 
@@ -3228,11 +3192,11 @@ Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title V · Year 2–4
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |15 U.S.C. 6501|The Children's Online Privacy Protection Act, whose rules for users under 13 the first tier adds to.|relies on it|Sec. 502|
-|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|The power the note for counsel rests the Act on.|relies on it|notes for counsel|
+|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|The power on which the note for counsel rests this title. The note rests Title VI's conditions on the Spending Clause and Title VII on the Postal Clause.|relies on it|notes for counsel|
 
-#### <a id="p56"></a>P56 · Shift Corporate Role from Healthcare to Training
+#### <a id="employer-training"></a>P57 · Shift Corporate Role from Healthcare to Training
 
-*A tax credit for employer-funded worker training, earned for each worker covered by the Federal Healthcare Fund, so that employers' role shifts from health benefits to skills as coverage arrives.*
+*A tax credit for employers who train workers whose health coverage has moved to the Federal Healthcare Fund; it changes nothing in employers' health benefits.*
 
 Phase III · Long horizon · **Vehicle:** Bill 9 UCT Act, Title V · Year 15–30
 
@@ -3242,12 +3206,12 @@ Phase III · Long horizon · **Vehicle:** Bill 9 UCT Act, Title V · Year 15–3
 |Bureau of Labor Statistics|Takes part|Determines each year the median annual compensation of each industry, against which an employee's pay is tested.|Sec. 501|
 |Department of Labor|Takes part|Registers the employer-run and on-the-job training programs, and the apprenticeships, whose costs qualify.|Sec. 501|
 |Employers|Takes part|Pay for the training and claim the credit, for employees the Fund covers.|Sec. 501|
-|Congressional Budget Office|Estimates|Is to score the credit from the commencement date; no estimate exists yet.|notes for counsel; Part VI, "P56 · Employer training credit"|
+|Congressional Budget Office|Estimates|Is to score the credit from the commencement date; no estimate exists yet.|notes for counsel; Part VI, "P57 · Employer training credit"|
 |Congress|Oversees|Receives Treasury's yearly report; sets the commencement date on which the credit depends.|Sec. 501; summary card|
 
 - **States:** Federal only. † *(Sec. 501)*
 - **Tribal governments:** The title names no tribal government and directs no grant. † *(Sec. 501)*
-- **Starts:** The credit covers training paid for on or after the commencement date, the day the Federal Healthcare Fund begins coverage: January 1 of a year the Act leaves for Congress to set. The bill's summary card gives Year 15–30, and Part VI says the first claims come after its ten-year window. *(Part III; Secs. 101 and 501; summary card; Part VI, "P56 · Employer training credit")*
+- **Starts:** The credit covers training paid for on or after the commencement date, the day the Federal Healthcare Fund begins coverage: January 1 of a year the Act leaves for Congress to set. The bill's summary card gives Year 15–30, and Part VI says the first claims come after its ten-year window. *(Part III; Secs. 101 and 501; summary card; Part VI, "P57 · Employer training credit")*
 - **Done when:** No date is set: the credit applies from the commencement date, which is left open, and has no end. Part IV has no target for it. † *(Secs. 101 and 501)*
 
 **Dates**
@@ -3276,9 +3240,9 @@ Phase III · Long horizon · **Vehicle:** Bill 9 UCT Act, Title V · Year 15–3
 |26 U.S.C. 51|The Internal Revenue Code, the work opportunity credit: spending that qualifies there does not also qualify here.|refers to it|Sec. 501|
 |Higher Education Act, title IV|The student-aid programs whose participating institutions count for accredited education; the bill names the Act without a section.|refers to it|Sec. 501|
 
-#### <a id="p57"></a>P57 · Adopt High-Performing Education Systems Model
+#### <a id="high-performing-schools"></a>P58 · Adopt High-Performing Education Systems Model
 
-*A voluntary State incentive program built on high-performing school systems: hands-on learning, less screen time under 16, and teacher professionalization.*
+*Voluntary guidance and competitive grants built on high-performing school systems: better-prepared teachers, early literacy, and less recreational screen use in the school day for students under 16.*
 
 Phase III · Long horizon · **Vehicle:** Executive (guidance on title II funds; two competitive grant programs) · Held until conditions exist (Phase III); Part VIII says this text can be issued sooner
 
@@ -3290,7 +3254,7 @@ Phase III · Long horizon · **Vehicle:** Executive (guidance on title II funds;
 - **States:** Conditional funding. The guidance binds no one. A State competes for the literacy grants on the terms the law sets, and no grant or priority turns on its adopting specific instruction. The directive does not carry hands-on learning, which the law does not let the Department make a condition of a grant; that choice stays with States and districts. † *(E-24, Sec. 2; Part V)*
 - **Tribal governments:** The directive names no tribal government, and its literacy grants go "to State educational agencies". The law behind them sets aside one half of 1 percent for schools the Bureau of Indian Education operates or funds (20 U.S.C. 6642(b)(2)), and lets the Bureau compete for the grants for developing teachers (20 U.S.C. 6672(f)(3)); the directive mentions neither. † *(E-24, Sec. 2)*
   - Consult tribal governments before the text is issued, on the literacy grants, which go to State educational agencies. ‡
-- **Starts:** E-24 is one of eight texts that wait for a later phase, and one of the four that Part VIII says can be issued sooner. It is marked Phase III, which opens once its preconditions are met, but its guidance and grant competitions rest on the education law as it stands. Part V gives the reason for the phase: teacher professionalization needs a pipeline of 15 to 20 years, and all fifty States would have to adopt the model. *(Part III; E-24; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; Part V)*
+- **Starts:** E-24 is one of seven texts that wait for a later phase, and one of the three that Part VIII says can be issued sooner. It is marked Phase III, which opens once its preconditions are met, but its guidance and grant competitions rest on the education law as it stands. Part V gives the reason for the phase: bringing teacher preparation to Finland's level would take 15 to 20 years by the agenda's own estimate, and no State has to join. *(Part III; E-24; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; Part V)*
 - **Done when:** No date is set. The guidance is published, the priority for residencies and mentoring is in the competitive grants for developing teachers, and the literacy grants to States are awarded. Part IV has no target for it. The directive does not carry hands-on learning, which the Department may not make a condition of a grant. † *(E-24, Sec. 2; Part V)*
 
 **Dates**
@@ -3316,22 +3280,22 @@ Phase III · Long horizon · **Vehicle:** Executive (guidance on title II funds;
 |20 U.S.C. 7906a|The Elementary and Secondary Education Act, the bar on Federal direction of what schools teach: no grant, and no priority for one, may turn on a State's adopting specific instruction. Directive (e) states it.|refers to it|E-24, Sec. 2|
 |20 U.S.C. 6692(a)|The Elementary and Secondary Education Act: the bar, in title II, on directing teacher standards, certification, licensing or evaluation. Directive (e) states it.|refers to it|E-24, Sec. 2|
 
-#### <a id="p58"></a>P58 · Federal Teacher Minimum Salary & Protection Act
+#### <a id="teacher-pay"></a>P59 · Teacher Minimum Salary Grants & Protection Act
 
-*$60K floor w/ COLA indexing, high-need district matching funds, classroom-management liability protection, violence-reporting standards, due-process protection against politically motivated termination.*
+*Grants to States that set a teacher salary floor ($60,000 proposed, raised yearly with the cost of living), with matching funds for high-need districts, on three conditions: classroom-management liability protection, violence-reporting standards, and due process against politically motivated termination.*
 
 Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Education|Leads|Defines the high-need local educational agencies that receive matching funds. It is the only Federal office the section names; the section does not say who makes the grants. †|Sec. 502|
-|State educational agencies|Takes part|Set and keep the minimum salary, raised each year with the cost of living, use the grants where districts cannot meet it, and maintain the three conditions: reporting of violence, protection from liability, and due process.|Sec. 502|
+|State educational agencies|Takes part|Where the State takes a grant: set and keep the minimum salary, raised each year with the cost of living; use the grants where districts cannot meet it; and maintain the three conditions: reporting of violence, protection from liability, and due process. No State has to take part.|Sec. 502|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
 - **States:** Conditional funding. A State that takes the grant sets the minimum salary and keeps three conditions. No State is required to take part, and curriculum, licensing and instruction stay with States and localities. *(Sec. 502)*
 - **Tribal governments:** The grants go to State educational agencies; tribal governments and the schools they run are not named. † *(Sec. 502)*
   - Consult tribal governments before the bill is introduced, on the teacher salary grants, which go to State educational agencies. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The fiscal years of the grants are left open. *(Part IV, "The Three Phases"; Sec. 502)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The fiscal years of the grants are left open. In that bill the three conditions on the grants are likely to be struck; the fallback is a bill of their own. *(Part IV, "The Three Phases"; Sec. 502; Part V)*
 - **Done when:** Every State that takes the grant maintains the minimum salary and the three conditions. The section dates nothing, and Part IV has no target for it. † *(Sec. 502)*
 
 **Dates**
@@ -3354,9 +3318,9 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 |Elementary and Secondary Education Act of 1965|The existing education accounts to which the note for counsel advises the grants be added; the section itself names no Act.|refers to it|notes for counsel|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p59"></a>P59 · Modernized CIPA & Education Network Security Act
+#### <a id="education-network-security"></a>P60 · Modernized CIPA & Education Network Security Act
 
-*Extends filtering law to explicitly cover social media/AI services, joint FCC-primary/DoE-coordinating technical standard-setting body, extends consistent protection to public libraries.*
+*Extends the filtering law to social media and AI services on federally supported school and library networks, with technical and cybersecurity standards set by the FCC in coordination with the Education Department.*
 
 Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title VI · Year 2–4
 
@@ -3365,7 +3329,7 @@ Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title VI · Year 2–4
 |Federal Communications Commission|Leads|Sets, with the Secretary of Education, the technical standards for network security and content filtering, by a joint process with public notice and comment.|Sec. 602|
 |Secretary of Education|Takes part|Coordinates with the Federal Communications Commission on the standards.|Sec. 602|
 |Schools and libraries that receive universal service support (the Federal program that helps pay for their internet service)|Takes part|Apply their internet safety policies to social media and generative artificial intelligence services on their networks, and meet the baseline cybersecurity standards.|Secs. 601 and 603|
-|Federal Trade Commission|Oversees|Lead agency for the Act as a whole, and author of its three-year review. Title VI gives this work to the Federal Communications Commission instead.|Secs. 803 and 804|
+|Federal Trade Commission|Oversees|Lead agency for the Act as a whole, and author of its three-year review. Title VI gives the standards to the Federal Communications Commission. Its Sec. 603 lets "the Commission" support cybersecurity services; by the Act's definitions that is the Federal Trade Commission, and the note for counsel asks that the one meant be named.|Secs. 4, 602, 603, 803 and 804; notes for counsel|
 
 - **States:** Conditional funding. The conditions fall on local schools and libraries that take the support, not on States as such. † *(Sec. 601)*
 - **Tribal governments:** The title names no tribal government. It binds the schools and libraries that take universal service support, whoever runs them. † *(Sec. 601)*
@@ -3390,7 +3354,7 @@ Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title VI · Year 2–4
 |---|---|---|---|
 |47 U.S.C. 254(h)|The Children's Internet Protection Act (CIPA): the conditions the universal service law puts on schools and libraries, whose internet safety policies the section extends.|amends it|Sec. 601|
 
-#### <a id="p60"></a>P60 · Education Functions Restoration & Oversight Act
+#### <a id="education-functions"></a>P61 · Education Functions Restoration & Oversight Act
 
 *Restore the Department of Education's statutory functions and congressional oversight of the programs moved to other agencies.*
 
@@ -3421,7 +3385,7 @@ Phase II · Build · **Vehicle:** Standalone S-5 · Phase II; the agenda gives n
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Programs run outside the Department under interagency agreements; timeliness, accuracy and service in Federal education programs ‡|At least 148 programs under 14 agreements (June 2026)|—|No program run outside the Department except under an Act of Congress|The Comptroller General's yearly report under Sec. 6|Secs. 2 and 6|
+|Programs run outside the Department under interagency agreements; timeliness, accuracy and service in Federal education programs ‡|14 agreements to move at least 148 programs to other agencies (June 2026)|—|No program run outside the Department except under an Act of Congress|The Comptroller General's yearly report under Sec. 6|Secs. 2 and 6|
 
 **The law**
 
@@ -3431,26 +3395,27 @@ Phase II · Build · **Vehicle:** Standalone S-5 · Phase II; the agenda gives n
 
 ### Infrastructure & Energy
 
-#### <a id="p61"></a>P61 · Clean Firm Power, Grid & Energy Investment
+#### <a id="clean-power-and-grid"></a>P62 · Clean Firm Power, Grid & Energy Investment
 
-*Major public investment in solar, wind, hydroelectric, and advanced nuclear, including thorium; infrastructure standards resilient to extreme weather.*
+*Public investment in advanced nuclear (including thorium), geothermal, long-duration storage, long-distance power lines and hydroelectric upgrades, then in wind and solar, which take most of the estimated cost; a grid hardened against cyberattack and extreme weather.*
 
 Phase I · Core · **Vehicle:** Phase I: Bill 2 IIC Act, Title I · Months 1–18; then Phase II: Bill 2 IIC Act, Sec. 103 (wind and solar support) · Enacted with the Act; support begins in a fiscal year the text leaves open
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Energy|Leads|Sets up and runs the Grid Modernization Investment Fund; makes grants, loans and loan guarantees for advanced nuclear, geothermal, long-duration storage, and interregional transmission with hydroelectric modernization, in that order of priority; in Phase II pays wind and solar support for delivered output and recaptures it when milestones are missed.|Secs. 101, 102 and 103|
+|Secretary of Energy|Leads|Sets up and runs the Grid Modernization Investment Fund; makes grants, loans and loan guarantees for advanced nuclear, geothermal, long-duration storage, and interregional transmission with hydroelectric modernization, in that order of priority; in Phase II pays wind and solar support, for power delivered or on verified construction and factory milestones, and takes back a share when a milestone is missed or a supported plant closes within a number of years the text leaves open.|Secs. 101, 102 and 103|
 |Department of Defense; Cybersecurity and Infrastructure Security Agency|Takes part|Work with the Energy Department so that grid funds address identified national security weaknesses.|Sec. 101|
 |Secretary of Labor|Takes part|Determines the prevailing wages supported projects must pay.|Sec. 102|
-|Federal Energy Regulatory Commission|Takes part|Regulates interstate transmission and the rules for connecting new plants to it; the Part IV target for this title is the time that connection takes. Title I gives the Commission no role, as the bill's note for counsel points out. †|notes for counsel; Part IV, "Time to connect new power"; Sec. 101|
+|Federal Energy Regulatory Commission|Takes part|Regulates interstate transmission and the rules for connecting new plants to it; the Part IV target for this title is the time that connection takes. Title I gives the Commission no role, as the bill's note for counsel points out, and a provision on connection and permitting is still to be drafted. †|notes for counsel; Part IV, "Time to connect new power"; Sec. 101|
 |Nuclear Regulatory Commission|Takes part|Licenses commercial reactors, the first item on the title's priority list. Title I gives the Commission no role, as the bill's note for counsel points out. †|notes for counsel; Sec. 102|
 |Secretary of the Treasury|Takes part|Phase II: Would work with the Energy Department so that no wind or solar project is paid twice, if any tax credit for them is still in effect in Phase II. The bill requires the coordination and does not name this Secretary, who administers the tax credits. ‡|Sec. 103|
-|Senate Parliamentarian|Oversees|Rules on whether the domestic-content and wage conditions may stay in a reconciliation bill.|notes for counsel|
+|Senate Parliamentarian|Oversees|Advises whether the domestic-content and wage conditions may stay in a reconciliation bill.|notes for counsel|
 
 - **States:** Federal only. The text is silent on the State side of the work: where a transmission line may be built is mostly decided State by State, with a Federal backstop for interstate lines (16 U.S.C. 824p). † *(Sec. 102)*
-- **Tribal governments:** Not named in the text. † *(Title I)*
-- **Starts:** Phase I: Enacted in 2029 in the Phase I reconciliation bill. Money for the grid fund and the firm-power grants is appropriated for fiscal years 2030 through 2037. The fund is operating in 2030. *(Part IV, "The Three Phases"; Secs. 101 and 701)* Phase II: A fiscal year the text leaves open; Part VI counts it from fiscal year 2033. No project begun after December 31, 2045 is supported, and the Act pays nothing after September 30, 2039. *(Sec. 103; Part VI, "P61 · Wind and solar support")*
-- **Done when:** Phase I: The 2034 program review is done and, five years after the title takes effect, the median time to connect new power to the grid is at or below 36 months. Funding runs through fiscal year 2037. The permitting provision is not yet drafted, and has to start from the permitting law of December 2026. † *(Sec. 701; Part IV, "Time to connect new power"; Part V)* Phase II: Under this Act no support is paid after September 30, 2039; anything later needs a later Act. *(Sec. 103)*
+- **Tribal governments:** The title names no tribal government. Sec. 102(a) directs grants, loans and loan guarantees and names no one to receive them. † *(Title I; Sec. 102)*
+  - Consult tribal governments before the bill is introduced, on who receives the grants, loans and loan guarantees of Sec. 102(a), which the section does not say. ‡
+- **Starts:** Phase I: Enacted in 2029 in the Phase I reconciliation bill. Money for the grid fund and the firm-power grants is appropriated for fiscal years 2030 through 2037. The fund is operating in 2030. *(Part IV, "The Three Phases"; Secs. 101 and 701)* Phase II: A fiscal year the text leaves open; Part VI counts it from fiscal year 2033. No project begun after December 31, 2045 is supported, and the Act pays nothing after September 30, 2039. *(Sec. 103; Part VI, "P62 · Wind and solar support")*
+- **Done when:** Phase I: The 2034 program review is done and, five years after the title takes effect, the median time to connect new power to the grid is at or below 36 months. Part IV counts for that on the title's money for lines and on an interconnection and permitting provision, which is still to be drafted and has to start from the permitting law of December 2026. Funding runs through fiscal year 2037. † *(Sec. 701; Part IV, "Time to connect new power"; Part V)* Phase II: Under this Act no support is paid after September 30, 2039; anything later needs a later Act. *(Sec. 103)*
 
 **Dates**
 
@@ -3473,13 +3438,13 @@ Phase I · Core · **Vehicle:** Phase I: Bill 2 IIC Act, Title I · Months 1–1
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |42 U.S.C. 16511|Title XVII of the Energy Policy Act of 2005 (42 U.S.C. 16511 and following): the Energy Department's loan guarantee authority, which the bill enlarges. †|relies on it|Sec. 102|
-|26 U.S.C. 45Y; 26 U.S.C. 48E|Phase II: The Internal Revenue Code: the clean electricity credits the Phase II support stands in for and must be coordinated with.|refers to it|Part VI, "P61 · Wind and solar support"|
+|26 U.S.C. 45Y; 26 U.S.C. 48E|Phase II: The Internal Revenue Code: the clean electricity credits the Phase II support stands in for and must be coordinated with.|refers to it|Part VI, "P62 · Wind and solar support"|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
-|16 U.S.C. 824; 16 U.S.C. 824p|The Federal Power Act. Under it the Federal Energy Regulatory Commission regulates interstate transmission (824) and, as Congress rewrote section 824p on December 3, 2026 (Public Law 119-155), is to permit a major interstate line that a State has denied or left undecided for a year, if the line meets the law's tests. Title I pays for lines and changes neither section.|refers to it|notes for counsel; Part V|
+|16 U.S.C. 824; 16 U.S.C. 824p|The Federal Power Act. Under it the Federal Energy Regulatory Commission regulates interstate transmission (824) and is to permit a major interstate line that a State has denied or left undecided for a year, if the line meets the law's tests (824p, as Public Law 119-155, signed December 3, 2026, rewrote it). Title I pays for lines and changes neither section.|refers to it|notes for counsel; Part V|
 
-#### <a id="p62"></a>P62 · Restore & Expand Federal Inspectors
+#### <a id="federal-inspectors"></a>P63 · Restore & Expand Federal Inspectors
 
-*Dramatically increase federal auditors and inspectors to restore corporate and governmental accountability.*
+*Hire more federal inspectors and auditors, so that agencies such as the EPA, FDA, OSHA and SEC can enforce the laws on the books.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title IV · Months 1–18
 
@@ -3487,7 +3452,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title IV · Months 1–18
 |---|---|---|---|
 |Heads of the covered agencies: the six that the IIC Act names (Sec. 401) and any the Office of Management and Budget adds|Leads|Each expands the workforce to the level its statutory enforcement duties need, sends Congress a capacity assessment, sets a five-year target and publishes a yearly report on enforcement.|Sec. 401|
 |Environmental Protection Agency; Food and Drug Administration; Occupational Safety and Health Administration; Securities and Exchange Commission; Commodity Futures Trading Commission; Federal Trade Commission|Takes part|The covered agencies above that Sec. 401 names.|Sec. 401|
-|Director of the Office of Management and Budget|Takes part|Names any further agency with a serious shortfall in enforcement capacity. If the reporting terms are struck in reconciliation, sets the targets administratively.|Sec. 401; notes for counsel|
+|Director of the Office of Management and Budget|Takes part|Names any further agency with a serious shortfall in enforcement capacity. If the assessments, targets and reports of Sec. 401(c) are struck in reconciliation, sets the targets administratively.|Sec. 401; notes for counsel|
 |Office of Personnel Management|Takes part|Its existing competitive-service hiring authorities are the ones the agencies hire under; the section gives it no new duty.|Sec. 401|
 
 - **States:** Federal only. † *(Sec. 401)*
@@ -3518,23 +3483,24 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title IV · Months 1–18
 |5 U.S.C. 3301|The civil service hiring authorities under which the agencies expand their workforce.|relies on it|Sec. 401|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p64"></a>P64 · Strategic Domestic Technology Investment
+#### <a id="strategic-technology"></a>P64 · Strategic Domestic Technology Investment
 
-*Substantially expand federal investment in domestic semiconductor fabrication and next-generation battery technology.*
+*New federal investment in domestic semiconductor fabrication and next-generation battery technology, paid by milestone.*
 
 Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Commerce|Leads|Runs the semiconductor program: grants for fabrication plants, workforce and research; sets production milestones in each award, pays on verified completion, recaptures on failure; reports each year on capacity added.|Secs. 201 and 205|
+|Secretary of Commerce|Leads|Runs the semiconductor program: grants for fabrication plants, workforce and research; sets production milestones in each award, pays on verified completion (Sec. 205 names no verifier), recaptures on failure; reports each year on capacity added.|Secs. 201 and 205; Part IV, "Semiconductor and battery awards"|
 |Secretary of Energy|Leads|Runs the battery program: manufacturing plants, materials processing, recycling and workforce training, on the same milestone and recapture terms; pursues agreements with allied nations on battery materials.|Secs. 202 and 205|
 |Secretary of Defense|Takes part|Works with the Commerce Department so that priority goes to the chip categories identified as critical weaknesses in the defense supply chain.|Sec. 201|
 |Secretary of the Treasury (Internal Revenue Service)|Takes part|Administers the investment tax credits of Sec. 201(b) once they are written into the tax code, coordinated with the existing manufacturing credits. †|notes for counsel|
 |Secretary of State|Takes part|Would have to be consulted before the Energy Department signs a binding agreement on battery materials with an allied nation (1 U.S.C. 112b), and could negotiate those agreements with it, as the agenda's memorandum on critical minerals (E-5) has this Secretary do. The bill gives them to the Secretary of Energy alone. ‡|IIC Act, Sec. 202; E-5, Sec. 2|
 
-- **States:** Federal only. † *(Sec. 201)*
-- **Tribal governments:** Not named in the text. † *(Title II)*
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Money is appropriated for fiscal years 2030 through 2037. The semiconductor program accepts applications in 2030. *(Part IV, "The Three Phases"; Secs. 201 and 701)*
+- **States:** Federal only. The title does not say who receives the semiconductor grants (Sec. 201(b)). † *(Sec. 201; notes for counsel)*
+- **Tribal governments:** The title names no tribal government. Sec. 201(b) directs grants for plants, training and research and names no one to receive them. † *(Title II; Sec. 201)*
+  - Consult tribal governments before the bill is introduced, on who receives the semiconductor grants, which the section does not say. ‡
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Money is appropriated for fiscal years 2030 through 2037. The semiconductor program accepts applications in 2030. As a new program it would probably not pass in that bill; the fallback, money through the existing CHIPS program, is still to be drafted. *(Part IV, "The Three Phases"; Secs. 201 and 701; Part V)*
 - **Done when:** The first supported semiconductor plants are operating (2032) and the 2034 program review is done. Funding runs through fiscal year 2037. Part IV has no target for it. † *(Sec. 701)*
 
 **Dates**
@@ -3550,18 +3516,18 @@ Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Domestic semiconductor and battery capacity added, and the share of each strategic supply chain sourced from the United States and its allies ‡|The United States held about 12% of the world's chipmaking capacity in 2020 (National Institute of Standards and Technology); the bill's finding has the same share and gives no year; no baseline is given for the share supplied by the United States and its allies, or for batteries|Program accepting applications (2030); first annual resilience report published|First supported plants operating (due in 2032, the bill's Year 3); capacity and share reported each year|The Secretary of Commerce's annual resilience report (IIC Sec. 205(d)); until it begins, the Federal Reserve's monthly index of U.S. semiconductor capacity (G.17)|Secs. 2 and 205|
+|Domestic semiconductor and battery capacity added, and the share of each strategic supply chain sourced from the United States and its allies ‡|The United States held about 12% of the world's chipmaking capacity in 2020 (National Institute of Standards and Technology); the bill's finding says about a tenth; no baseline is given for the share supplied by the United States and its allies, or for batteries|Program accepting applications (2030); first annual resilience report published|First supported plants operating (due in 2032, the bill's Year 3); capacity and share reported each year|The Secretary of Commerce's annual resilience report (IIC Sec. 205(d)); until it begins, the Federal Reserve's monthly index of U.S. semiconductor capacity (G.17)|Secs. 2 and 205|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |15 U.S.C. 4652|The CHIPS Act's semiconductor incentives program, to which the note for counsel advises that Sec. 201 be added instead of standing as a parallel program.|relies on it|notes for counsel|
-|26 U.S.C. 48D; 26 U.S.C. 45X|The Internal Revenue Code: the existing advanced manufacturing credits the new investment credit must not duplicate.|refers to it|notes for counsel|
+|26 U.S.C. 48D; 26 U.S.C. 45X|The Internal Revenue Code: the existing advanced manufacturing credits the new investment credit must not duplicate. The first of them (48D) is only for plants begun before 2027.|refers to it|notes for counsel|
 |15 C.F.R. 791.4|The Commerce Department's list of foreign adversaries, whose entities are not eligible.|refers to it|Sec. 201|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p65"></a>P65 · Cooperative Mining with Allied Nations
+#### <a id="cooperative-mining"></a>P65 · Cooperative Mining with Allied Nations
 
 *Joint mineral extraction agreements with allies to reduce adversary supply chain dependence.*
 
@@ -3589,7 +3555,7 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|U.S. reliance on imports of critical minerals, and on China for them; allied agreements concluded (E-5) ‡|China dominates processing of cobalt, lithium and rare earths (Part V), and is a major source for 14 of the 33 critical minerals for which the United States most depends on imports (U.S. Geological Survey, 2026)|Negotiations opened with allied producer nations; stockpile targets reviewed|Agreements and offtake contracts concluded; import reliance reported each year against the baseline; financed projects meet a recognized responsible-mining standard|U.S. Geological Survey, Mineral Commodity Summaries (yearly)|Part V; E-5, Sec. 2|
+|U.S. reliance on imports of critical minerals, and on China for them; allied agreements concluded (E-5) ‡|China is the top refiner of cobalt, lithium and rare earths (Part V), and is a major source for 14 of the 33 critical minerals for which the United States most depends on imports (U.S. Geological Survey, 2026)|Negotiations opened with allied producer nations; stockpile targets reviewed|Agreements and offtake contracts concluded; import reliance reported each year against the baseline; financing gives priority to projects that meet a recognized responsible-mining standard|U.S. Geological Survey, Mineral Commodity Summaries (yearly)|Part V; E-5, Sec. 2|
 
 **The law**
 
@@ -3598,10 +3564,11 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1
 |50 U.S.C. 4531 to 4535|Title III of the Defense Production Act, which the text names: Federal loans, guarantees and purchases that build up supplies needed for defense. †|relies on it|E-5, Authority|
 |50 U.S.C. 98b; 50 U.S.C. 98h–5|The Strategic and Critical Materials Stock Piling Act: the National Defense Stockpile and the report on its requirements, for the review of stockpile targets. ‡|relies on it|E-5, Authority|
 |22 U.S.C. 9612; 22 U.S.C. 9621|The BUILD Act of 2018: the Development Finance Corporation's power to lend, guarantee and invest abroad (9621), and the rules on which countries qualify (9612). Since December 2025 it may back critical-minerals projects in high-income countries, but for no more than a quarter of a project's cost and within an overall cap. ‡|relies on it|E-5, Authority|
+|U.S. Const., Art. II|The President's power over foreign relations, for the agreements with allied nations, which the executive can sign itself.|relies on it|E-5, Authority; Part V|
 
-#### <a id="p66"></a>P66 · Modernize Airports & Air Traffic Control
+#### <a id="airports-and-air-traffic-control"></a>P66 · Modernize Airports & Air Traffic Control
 
-*Capital investment in airports; hire and train more air traffic controllers; restructure TSA.*
+*Invest in airports, finish replacing the air traffic control system, and hire and train more controllers.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III · Months 1–18
 
@@ -3637,7 +3604,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III · Months 1–18
 |---|---|---|---|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill. The section amends no existing law and cites none.|refers to it|Sec. 3|
 
-#### <a id="p67"></a>P67 · Electrify & Modernize USPS
+#### <a id="postal-service"></a>P67 · Electrify & Modernize USPS
 
 *Convert USPS fleet to electric; prepare for next-generation delivery; restore operating budget.*
 
@@ -3665,7 +3632,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III · Months 1–18
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Share of the Postal Service's delivery fleet that is electric ‡|612 of the new custom electric trucks delivering mail in November 2025 (Part V); the Postal Service had also acquired 7,465 electric vans by June 2025 and was storing over 6,000 of them; the fleet has over 230,000 vehicles|Electrification plan submitted (2030, the bill's Year 1)|At or above the share the bill sets for 2032 (its Year 3), which the text leaves open|None named|Sec. 701; Part V|
+|Share of the Postal Service's delivery fleet that is electric ‡|By August 2026, 10,442 received of the 66,000 electric vehicles planned by 2028 (Part V); by June 2025 the Postal Service had acquired 7,465 electric vans and was storing over 6,000 of them; the fleet has over 230,000 vehicles|Electrification plan submitted (2030, the bill's Year 1)|At or above the share the bill sets for 2032 (its Year 3), which the text leaves open|None named|Sec. 701; Part V|
 
 **The law**
 
@@ -3673,38 +3640,38 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III · Months 1–18
 |---|---|---|---|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill. The section amends no existing law and cites none.|refers to it|Sec. 3|
 
-#### <a id="p68"></a>P68 · National High-Speed Rail Network
+#### <a id="high-speed-rail"></a>P68 · National High-Speed Rail Planning
 
-*Cross-continental HSR serving as backbone for new power grid and internet infrastructure corridors.*
+*Plan high-speed rail corridors between major cities, able to carry power lines and, in time, broadband as well.*
 
 Phase III · Long horizon · **Vehicle:** Executive (DOT planning directive; construction requires a Phase III authorization) · Held until conditions exist (Phase III); Part VIII says this text can be issued sooner
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Transportation|Leads|Issues the directive; coordinates with the Secretary of Energy on co-locating transmission lines within rail rights-of-way; reports on the authorization and financing a national network would require.|E-25; E-25, Sec. 2|
-|Administrator of the Federal Railroad Administration|Takes part|Identifies priority high-speed corridors that connect major metropolitan areas and advances them through corridor development.|E-25, Sec. 2|
+|Administrator of the Federal Railroad Administration|Takes part|Invites proposals for high-speed corridors that connect major metropolitan areas, gives them priority as far as the program's selection criteria allow, and advances those selected through corridor development.|E-25, Sec. 2|
 |Secretary of Energy|Takes part|Works with the Secretary of Transportation on co-locating transmission lines within rail rights-of-way.|E-25, Sec. 2|
 |States, regional bodies, Amtrak and other public entities|Takes part|May submit corridor proposals to the program the directive uses. The directive does not mention them. †|E-25, Authority|
 |Federally recognized Indian Tribes|Takes part|May submit corridor proposals, as the program's law provides. The directive does not mention them. †|E-25, Authority|
-|Congress|Oversees|Only Congress can authorize construction; no bill in Part IX carries that authorization.|E-25, Sec. 3; Part VIII, "How to Read This Part"|
+|Congress|Oversees|Must authorize construction by law; no bill in Part IX carries that authorization. A new rail line also needs prior authorization from the federal Surface Transportation Board, as Part V says.|E-25, Sec. 3; Part VIII, "How to Read This Part"; Part V|
 
 - **States:** Voluntary. The directive speaks only to Federal officers. The program it rests on works by proposals: States, groups of States, regional bodies and others may submit one, and the Secretary selects among them (49 U.S.C. 25101(a) and (b)). † *(E-25, Sec. 2)*
 - **Tribal governments:** The directive names no tribal government. Its corridors would cross land and water, where treaty rights are in play. The law behind the program names federally recognized Indian Tribes among those who may propose a corridor (49 U.S.C. 25101(b)). † *(E-25, Sec. 2; Part V; Part II, "When Goals Conflict")*
   - Consult tribal governments before the directive is issued, on corridors that would cross land and water where treaty rights are in play, and on their own standing to propose corridors. ‡
-- **Starts:** E-25 is one of eight texts that wait for a later phase, and one of the four that Part VIII says can be issued sooner. It is marked Phase III, which opens once its preconditions are met, but its corridor plans and environmental reviews rest on the Federal Railroad Administration's existing program and are prerequisites to the Phase III authorization. Construction waits for that authorization. *(Part III; E-25; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; E-25, Sec. 3)*
-- **Done when:** No date is set. For the directive: priority corridors are identified and in corridor development, and the report on authorization and financing is delivered. The network itself is in no text, and Part IV has no target for it. The construction authorization, which would hold the rule that no corridor is authorized before a review along its route, is not yet drafted. For broadband, the directive states the aim and orders nothing yet. † *(E-25, Sec. 2; Part V)*
+- **Starts:** E-25 is one of seven texts that wait for a later phase, and one of the three that Part VIII says can be issued sooner. It is marked Phase III, which opens once its preconditions are met, but its corridor plans and environmental reviews rest on the Federal Railroad Administration's existing program and are prerequisites to the Phase III authorization. Construction waits for that authorization. *(Part III; E-25; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; E-25, Sec. 3)*
+- **Done when:** No date is set. For the directive: high-speed corridors are selected and in corridor development, and the report on authorization and financing is delivered. The network itself is in no text, and Part IV has no target for it. The construction authorization, which would hold the rule that no corridor is authorized before a review along its route, is not yet drafted. For broadband, the directive states the aim and orders nothing yet. † *(E-25, Sec. 2; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|When Phase III opens, or sooner|Directive issued. The Federal Railroad Administration identifies priority corridors and advances them through corridor development; the Secretary coordinates the co-location of transmission lines and reports on the authorization and financing a network would require.|Secretary of Transportation|E-25; Part VIII, "How to Read This Part"|
+|When Phase III opens, or sooner|Directive issued. The Federal Railroad Administration invites proposals for high-speed corridors and advances those selected through corridor development; the Secretary coordinates the co-location of transmission lines and reports on the authorization and financing a network would require.|Secretary of Transportation|E-25; Part VIII, "How to Read This Part"|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Priority corridors identified and in corridor development; the report on authorization and financing delivered ‡|69 passenger rail corridors chosen for the Federal corridor program in December 2023, seven of them new high-speed lines; no dedicated high-speed line outside the Northeast|Counted from the day E-25 is issued, which can be before Phase III: priority corridors identified; the report on authorization and financing delivered|Priority corridors in development; construction still waits for the Phase III authorization|The Transportation Department's yearly list of corridors and projects (49 U.S.C. 25101(g))|E-25, Sec. 2|
+|High-speed corridors selected and in corridor development; the report on authorization and financing delivered ‡|69 passenger rail corridors chosen for the Federal corridor program in December 2023, seven of them new high-speed lines; no dedicated high-speed line in service in the United States|Counted from the day E-25 is issued, which can be before Phase III: high-speed corridors selected; the report on authorization and financing delivered|Selected corridors in development; construction still waits for the Phase III authorization|The Transportation Department's yearly list of corridors and projects (49 U.S.C. 25101(g))|E-25, Sec. 2; Part V|
 
 **The law**
 
@@ -3714,16 +3681,16 @@ Phase III · Long horizon · **Vehicle:** Executive (DOT planning directive; con
 
 ### Military & Defense
 
-#### <a id="p69"></a>P69 · Expand Cyberwarfare Defenses
+#### <a id="cyber-defense"></a>P69 · Expand Cyberwarfare Defenses
 
-*Invest heavily in domestic cyber defense; treat foreign cyberattacks on critical infrastructure as hostile acts; respond with graduated options below the use of force (sanctions, cyber countermeasures, prosecution); any use of military force requires congressional approval under P71.*
+*Restore and strengthen domestic cyber defense; treat foreign cyberattacks on critical infrastructure as attacks on the American people; answer state-sponsored ones with graduated options below the use of force (sanctions, cyber countermeasures, prosecution); any use of military force requires authorization by Congress.*
 
 Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · Day 1
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Homeland Security|Leads|Presents, within 60 days, a plan to restore the operational staffing of the Cybersecurity and Infrastructure Security Agency and to give priority to protecting critical infrastructure operators with limited security resources. †|E-4, Sec. 2|
-|Cybersecurity and Infrastructure Security Agency|Takes part|The agency whose operational staffing the plan restores; it protects critical infrastructure operators.|E-4, Sec. 2; Part IV, "Civilian cyber defense capacity"|
+|Cybersecurity and Infrastructure Security Agency|Takes part|The agency whose operational staffing the plan is to restore; it protects critical infrastructure operators.|E-4, Sec. 2; Part IV, "Civilian cyber defense capacity"|
 |National Security Advisor|Takes part|Establishes, within 90 days, a framework of graduated responses to state-sponsored cyberattacks below the use of force.|E-4, Sec. 2|
 |Secretary of Defense|Takes part|With the Director of the National Security Agency, expands defensive support to civilian infrastructure under existing authorities.|E-4, Sec. 2|
 |Director of the National Security Agency|Takes part|With the Secretary of Defense, expands defensive support to civilian infrastructure.|E-4, Sec. 2|
@@ -3733,7 +3700,7 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · D
 - **States:** Federal only. No State acts. The infrastructure the order protects (grids, water systems, hospitals, elections) is largely run by States, localities and private operators, and the order gives them no duty. † *(E-4, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. It gives priority to operators with limited security resources and does not say whether tribal utilities are among them. † *(E-4, Sec. 2)*
 - **Starts:** Signed on Day 1 of the term, Inauguration Day, January 20, 2029. † *(E-4; Part IV, "The Day-1 Cadence"; Part IV, "The Three Phases"; Twentieth Amendment)*
-- **Done when:** The staffing plan is presented within 60 days and the response framework within 90; five years after the order is signed, a critical-infrastructure protection plan is in force for every sector. † *(E-4, Sec. 2; Part IV, "Civilian cyber defense capacity")*
+- **Done when:** The staffing plan is presented within 60 days and the response framework within 90; five years after the order is signed, the plan's priority protection reaches infrastructure operators with limited security resources. † *(E-4, Sec. 2; Part IV, "Civilian cyber defense capacity")*
 
 **Dates**
 
@@ -3747,7 +3714,7 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · D
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Civilian cyber defense capacity|CISA's operational staffing reduced|Operational staffing restored under the Secretary's plan|Critical-infrastructure protection plan in force for every sector|Department of Homeland Security|Part IV, "Civilian cyber defense capacity"|
+|Civilian cyber defense capacity|CISA staff down from 3,395 (September 2024) to 2,285 (March 2026)|Operational staffing restored under the Secretary's plan|The plan's priority protection reaching infrastructure operators with limited security resources|Department of Homeland Security; CRS|Part IV, "Civilian cyber defense capacity"|
 
 **The law**
 
@@ -3758,9 +3725,9 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · D
 |The Constitution|The President's constitutional authority. The text names no article or clause.|relies on it|E-4, Authority|
 |War Powers Resolution|The War Powers Resolution, which the order names as the limit on any use of military force; E-3 gives its citation. In the Code, from 50 U.S.C. 1541. †|refers to it|E-4, Sec. 2|
 
-#### <a id="p70"></a>P70 · Expand NASA & Space Force
+#### <a id="nasa-and-space-defense"></a>P70 · Long-Term Plan for NASA & Space Defense
 
-*Increase funding for space exploration and defensive space capabilities.*
+*Plan multiyear funding for space exploration and defensive space capabilities.*
 
 Phase II · Build · **Vehicle:** Executive (presidential memorandum; budget and defense authorization (NDAA) requests) · Held until conditions exist (Phase II)
 
@@ -3774,8 +3741,8 @@ Phase II · Build · **Vehicle:** Executive (presidential memorandum; budget and
 
 - **States:** Federal only. No State acts. † *(E-21, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. † *(E-21, Sec. 2)*
-- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part V calls Phase II, five to fifteen years out, the right window. *(Part III; E-21; Part IV, "The Day-1 Cadence"; Part V; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. The multiyear plan is in the President's budget and Congress has acted on it; Part V counts 9 to 16 years from authorization to output for crewed vehicles. Part IV has no target for it. † *(E-21, Sec. 2; Part V)*
+- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. *(Part III; E-21; Part IV, "The Day-1 Cadence"; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
+- **Done when:** No date is set. The multiyear plan is in the President's budget and Congress has acted on it. Part V says that crewed vehicles took 9 to 16 years and the Webb telescope 26. Part IV has no target for it. † *(E-21, Sec. 2; Part V)*
 
 **Dates**
 
@@ -3787,7 +3754,7 @@ Phase II · Build · **Vehicle:** Executive (presidential memorandum; budget and
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Money Congress provides each year for NASA and for the Space Force; the memorandum's three steps taken (E-21) ‡|NASA and the Defense Department already send Congress five-year budget estimates; the President's budget for 2027 asked for $18.8 billion for NASA, 23 percent less than 2026|—|The multiyear plan in the President's budget, the space priorities proposed and NASA's report delivered; the agenda gives no amount|Yearly appropriations Acts; the President's budget|E-21, Sec. 2|
+|Money Congress provides each year for NASA and for the Space Force; the memorandum's three steps taken (E-21) ‡|NASA and the Defense Department already send Congress five-year budget estimates; the President's budget for 2027 asked for $18.8 billion for NASA, 23 percent less than 2026, but over twice as much for the Space Force|—|The multiyear plan in the President's budget, the space priorities proposed and NASA's report delivered; the agenda gives no amount|Yearly appropriations Acts; the President's budget|E-21, Sec. 2; Part V|
 
 **The law**
 
@@ -3796,7 +3763,7 @@ Phase II · Build · **Vehicle:** Executive (presidential memorandum; budget and
 |National Aeronautics and Space Act|The law that sets up NASA; the memorandum names the Act and no section. The Act is now chapter 201 of title 51 (51 U.S.C. 20101: "This chapter may be cited as the 'National Aeronautics and Space Act'"). †|relies on it|E-21, Authority|
 |Title 10, United States Code|The title of the Code on the armed forces. The memorandum names no section of it.|relies on it|E-21, Authority|
 
-#### <a id="p71"></a>P71 · Reinforce War Powers Act
+#### <a id="war-powers"></a>P71 · Reinforce War Powers Act
 
 *Seek congressional authorization before entering hostilities, except in response to an attack or the imminent threat of one; annual re-authorization of active conflicts.*
 
@@ -3825,7 +3792,7 @@ Phase I · Build · **Vehicle:** Executive (presidential memorandum; legislative
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Hostilities entered or continued without a specific authorization from Congress, other than in response to an attack or the imminent threat of one; War Powers reports filed on time (E-3) ‡|The 2001 authorization for the use of military force still in force (Congress repealed the 1991 and 2002 Iraq authorizations in December 2025)|Proposed legislation sent to Congress within 90 days; every War Powers report filed within its statutory deadline|Outdated authorizations repealed or sunset; every ongoing deployment involving hostilities reauthorized each year|War Powers Resolution reports to Congress; the congressional record|E-3, Secs. 2 and 3|
+|Hostilities entered or continued without a specific authorization from Congress, other than in response to an attack or the imminent threat of one; War Powers reports filed on time (E-3) ‡|The war with Iran, begun in February 2026 without authorization by Congress; the 2001 authorization for the use of military force still in force (Congress repealed the 1991 and 2002 Iraq authorizations in December 2025)|Proposed legislation sent to Congress within 90 days; every War Powers report filed within its statutory deadline|Outdated authorizations repealed or sunset; every ongoing deployment involving hostilities reauthorized each year|War Powers Resolution reports to Congress; the congressional record|E-3, Secs. 2 and 3; Part V|
 
 **The law**
 
@@ -3835,23 +3802,23 @@ Phase I · Build · **Vehicle:** Executive (presidential memorandum; legislative
 |50 U.S.C. 1541 to 1548|The War Powers Resolution, whole: its purpose, the President's duty to consult and report, and what Congress may do.|relies on it|E-3, Authority|
 |U.S. Const., Art. I, §8, cl. 11|Congress's power to declare war, which the memorandum's purpose rests on.|refers to it|E-3, Sec. 1|
 
-#### <a id="p72"></a>P72 · Pentagon Budget Audit Accountability
+#### <a id="pentagon-audit"></a>P72 · Pentagon Budget Audit Accountability
 
-*Consequences for repeated failed audits that discourage waste without gutting military readiness.*
+*Tie senior managers' reviews to fixing failed audits, with a public scorecard every quarter; consequences in law for repeated failure are still to be drafted.*
 
-Phase I · Build · **Vehicle:** Executive (DoD directive; the yearly defense authorization (NDAA) for statutory consequences) · Day 1
+Phase I · Build · **Vehicle:** Executive (DoD directive; the yearly defense authorization (NDAA) or a bill of its own for statutory consequences) · Day 1
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Defense; each military department and defense agency|Leads|Issues the directive. Each military department and defense agency files a remediation plan for every material weakness, and remediation progress becomes a critical element in the performance plans of senior executives and of general and flag officers with financial-management responsibility. No step may reduce funding for operational readiness.|E-2; E-2, Secs. 2 and 3|
 |Under Secretary of Defense (Comptroller)|Takes part|Publishes a public scorecard of remediation progress by component each quarter.|E-2, Sec. 2|
 |Inspector General of the Department of Defense|Oversees|Is asked to report every six months on how accurate the components' own reporting is.|E-2, Sec. 2|
-|Congress|Oversees|Would write consequences for repeated audit failure into the annual defense authorization.|E-2, Sec. 4|
+|Congress|Oversees|Would write consequences for repeated audit failure into the annual defense authorization or a bill of its own.|E-2, Sec. 4|
 
 - **States:** Federal only. No State acts. † *(E-2, Sec. 2)*
 - **Tribal governments:** The text is internal to the Department of Defense and names no tribal government. † *(E-2, Sec. 2)*
 - **Starts:** Signed on Day 1 of the term, Inauguration Day, January 20, 2029. † *(E-2; Part IV, "The Day-1 Cadence"; Part IV, "The Three Phases"; Twentieth Amendment)*
-- **Done when:** Remediation plans are filed within 90 days and the scorecard is published each quarter; five years after the directive is signed, a majority of components have clean audit opinions. Congress set December 31, 2028 as the deadline for a clean opinion. † *(E-2, Secs. 1 and 2; Part IV, "Pentagon financial audit")*
+- **Done when:** Remediation plans are filed within 90 days and the scorecard is published each quarter; five years after the directive is signed, the Department as a whole has a clean audit opinion. Congress set December 31, 2028 as the deadline for a clean opinion. Consequences in law for repeated failure are still to be drafted. † *(E-2, Secs. 1 and 2; Part IV, "Pentagon financial audit"; Part V)*
 
 **Dates**
 
@@ -3866,7 +3833,7 @@ Phase I · Build · **Vehicle:** Executive (DoD directive; the yearly defense au
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Pentagon financial audit|No clean department-wide opinion since full audits began in 2018|Remediation plan for every material weakness; quarterly public scorecard|Clean opinions for a majority of components|Department of Defense audit reports|Part IV, "Pentagon financial audit"|
+|Pentagon financial audit|No clean department-wide opinion since full audits began in 2018|Remediation plan for every material weakness; quarterly public scorecard|A clean department-wide opinion|Department of Defense audit reports|Part IV, "Pentagon financial audit"|
 
 **The law**
 
@@ -3877,7 +3844,7 @@ Phase I · Build · **Vehicle:** Executive (DoD directive; the yearly defense au
 |5 U.S.C. 404; 5 U.S.C. 408|The Inspector General Act of 1978: the Inspector General's duties, and the provisions particular to the Department of Defense. ‡|relies on it|E-2, Authority|
 |10 U.S.C. 240a; 10 U.S.C. 240b|Title 10's own sections on the audit of the Department's financial statements and on its audit remediation plan, which the directive does not name. ‡|does not name it|E-2, Sec. 2|
 
-#### <a id="p73"></a>P73 · Reduce Military Contractor Dependence
+#### <a id="military-contractors"></a>P73 · Reduce Military Contractor Dependence
 
 *Directly hire civilians into non-combat roles; limit pass-through contracting that adds cost without adding value.*
 
@@ -3906,21 +3873,21 @@ Phase I · Build · **Vehicle:** Executive (DoD procurement reform) · Month 1�
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Contracted services brought in-house, and what remains contracted out (E-16) ‡|The contractor staff counted in the Department's latest yearly inventory of contracted services, to be taken when the directive is issued; contracts of every kind took 54% of the Pentagon's budget in 2020–2024|Every component's review of contracted services done within 120 days of the directive; an insourcing schedule published|Identified functions insourced on the published schedule; fewer contractor staff in the inventory than at the baseline; fraud referrals reported each quarter|The Department's yearly inventory of contracted services (10 U.S.C. 4505(c)); its quarterly reports on fraud referrals|Part V; E-16, Sec. 2|
+|Contracted services brought in-house, and what remains contracted out (E-16) ‡|The contractor staff counted in the Department's latest yearly inventory of contracted services, to be taken when the directive is issued; the inventory for fiscal year 2024 listed about 400,000 full-time jobs|Every component's review of contracted services done within 120 days of the directive; an insourcing schedule published|Identified functions insourced on the published schedule; fewer contractor staff in the inventory than at the baseline; fraud referrals reported each quarter|The Department's yearly inventory of contracted services (10 U.S.C. 4505(c)); its quarterly reports on fraud referrals|Part V; E-16, Sec. 2|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |10 U.S.C. 2463|Guidelines and procedures for using civilian employees to perform the Department's functions; its subsection (e) sets how costs are compared before a function is converted.|relies on it|E-16, Authority; E-16, Sec. 2|
-|10 U.S.C. 4505|The section of title 10 under which the Department tracks its purchases of services. Its subsection (c) requires a yearly inventory of activities performed under staff augmentation contracts and contracts closely associated with inherently governmental functions. Its subsection (d) already has each component review that inventory within 90 days and identify work that civilian employees could do. The text names the requirement and no section. ‡|does not name it|E-16, Authority|
+|10 U.S.C. 4505|The section of title 10 under which the Department tracks its purchases of services. Its subsection (c) requires a yearly inventory of activities performed under staff augmentation contracts and contracts closely associated with inherently governmental functions. Its subsection (d) already has each component review that inventory within 90 days after it is submitted each year and identify work that civilian employees could do; the review the directive orders within 120 days comes on top of that one. The text names the requirement and no section. ‡|does not name it|E-16, Authority|
 |Federal Acquisition Regulation (title 48, Code of Federal Regulations, chapter 1)|The Government-wide procurement rules. The text names the Regulation and no part of it.|relies on it|E-16, Authority|
 
-#### <a id="p74"></a>P74 · Strategic Military Workforce Pivot to Infrastructure
+#### <a id="military-workforce"></a>P74 · Strategic Military Workforce Pivot to Infrastructure
 
-*National Infrastructure Corps offering voluntary transition pathways for separating military personnel into energy-grid, transportation, and water-infrastructure work.*
+*National Infrastructure Corps offering voluntary transition pathways for separating military personnel into energy-grid, water, transportation and broadband work.*
 
-Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title VI · Year 3–6
+Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title VI (likely as an ordinary bill) · Year 3–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
@@ -3931,7 +3898,7 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title VI · Year 3–6
 
 - **States:** Federal only. Placements are "with public agencies and contractors on federally funded infrastructure projects", which can include State and local agencies; the section gives them no duty. † *(Sec. 601)*
 - **Tribal governments:** The section names no tribal government and directs no grant: it pays a stipend to participants. † *(Sec. 601)*
-- **Starts:** No date: the section sets no deadline for establishing the Corps, the fiscal years of its appropriation are left open, and Sec. 701's timeline has no line for it. Part V expects it to take three to five years to build up. *(Part III; Sec. 601; Part V; summary card)*
+- **Starts:** No date: the section sets no deadline for establishing the Corps, the fiscal years of its appropriation are left open, and Sec. 701's timeline has no line for it. Part V says that building it would take an estimated three to five years. *(Part III; Sec. 601; Part V; summary card)*
 - **Done when:** No date is set. The Corps is established and placing separating service members. Part IV has no target for it. † *(Sec. 601; Part V)*
 
 **Dates**
@@ -3952,9 +3919,9 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title VI · Year 3–6
 
 The section cites no existing law.
 
-#### <a id="p75"></a>P75 · Multilateral Peacekeeping Coalition
+#### <a id="peacekeeping"></a>P75 · Multilateral Peacekeeping
 
-*Work with allied nations to form a standing peacekeeping force; reduce burden of unilateral US military deployments.*
+*Consult allies on a standing peacekeeping arrangement, and plan to clear what the United States owes UN peacekeeping.*
 
 Phase II · Build · **Vehicle:** Executive (State Department) · Held until conditions exist (Phase II)
 
@@ -3964,12 +3931,12 @@ Phase II · Build · **Vehicle:** Executive (State Department) · Held until con
 |Director of the Office of Management and Budget|Takes part|Puts in the President's budget a plan to clear arrears to United Nations peacekeeping assessments.|E-22, Sec. 2|
 |Secretary of Defense|Takes part|Supports allied peacekeeping training through existing programs.|E-22, Sec. 2|
 |The President|Takes part|Signs the memorandum.|E-22|
-|Congress|Oversees|Appropriates the money to clear arrears, which built up partly because existing law caps the United States share at 25 percent.|E-22, Sec. 3; Part V|
+|Congress|Oversees|Appropriates the money to clear arrears, which built up partly because existing law caps the United States share at 25 percent. New ones will build while the cap stands.|E-22, Sec. 3; Part V|
 
 - **States:** Federal only. No State acts. † *(E-22, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. † *(E-22, Sec. 2)*
 - **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part VI counts the arrears and assessments from fiscal year 2033. *(Part III; E-22; Part IV, "The Day-1 Cadence"; Part VI, "P75 · UN peacekeeping"; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. Arrears are cleared and an arrangement with allies is concluded; Part V calls coalition-building a diplomatic effort of five to ten years. Part IV has no target for it. The memorandum forms no standing force; that step is not yet drafted. † *(E-22, Sec. 2; Part V)*
+- **Done when:** No date is set. The peacekeeping arrears are cleared, which takes money from Congress, and an arrangement with allies is concluded; Part V says that building a coalition would take an estimated five to ten years. Part IV has no target for it. The memorandum forms no standing force; that step is not yet drafted. † *(E-22, Sec. 2; Part V)*
 
 **Dates**
 
@@ -3981,7 +3948,7 @@ Phase II · Build · **Vehicle:** Executive (State Department) · Held until con
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|United States arrears to United Nations peacekeeping assessments; allies in the standing arrangement ‡|$2.95 billion in peacekeeping arrears at September 30, 2026|Arrears paid, or falling on the plan's schedule (Part VI counts them paid in the first year, fiscal year 2033)|No peacekeeping arrears; consultations with allies on a standing arrangement continuing (Part V expects five to ten years)|United Nations figures on unpaid assessments, as the Congressional Research Service reports them|Part V; E-22, Sec. 2|
+|United States arrears to United Nations peacekeeping assessments; allies in the standing arrangement ‡|$2.95 billion in peacekeeping arrears at September 30, 2026|Arrears paid, or falling on the plan's schedule (Part VI counts them paid in the first year, fiscal year 2033)|No peacekeeping arrears but those that build while Congress's 25 percent cap stands; consultations with allies on a standing arrangement continuing (Part V estimates five to ten years)|United Nations figures on unpaid assessments, as the Congressional Research Service reports them|Part V; E-22, Sec. 2; Part VI, "P75 · UN peacekeeping"|
 
 **The law**
 
@@ -3992,9 +3959,9 @@ Phase II · Build · **Vehicle:** Executive (State Department) · Held until con
 
 ### Agriculture & Environment
 
-#### <a id="p63"></a>P63 · Shoreline & Fishery Protection
+#### <a id="shorelines-and-fisheries"></a>P76 · Shoreline & Fishery Protection
 
-*Protected shorelines and sustainable fisheries management; marine protection, aquaculture, and the seafloor-mining moratorium belong to P78.*
+*Protected shorelines and sustainable fisheries management; marine protection, aquaculture, and the seafloor-mining moratorium belong to P79.*
 
 Phase I · Build · **Vehicle:** Executive (NOAA directive) · Month 1–6
 
@@ -4008,7 +3975,7 @@ Phase I · Build · **Vehicle:** Executive (NOAA directive) · Month 1–6
 - **Tribal governments:** The text names no tribal government. Its coastal grants name no recipient ("existing programs"), and its directions on fishery rebuilding plans and on deep-seabed mining act on waters and fisheries in which some tribes may hold treaty rights. † *(E-11, Sec. 2; Part II, "When Goals Conflict")*
   - Consult tribal governments before the directive is issued: on the coastal resilience and shoreline protection grants, for which the text names no recipient, and on the enforcement of rebuilding plans and the pause on deep-seabed mining, which act on waters and fisheries in which some tribes may hold treaty rights. ‡
 - **Starts:** Issued in Months 1–6 of the term; the agenda gives no day. *(E-11; Part IV, "The Day-1 Cadence")*
-- **Done when:** Not given in the agenda. The directive sets no end point for enforcing fish-stock rebuilding plans or expanding shoreline grants, which continue. Its one end point, the environmental study of deep-seabed mining, is part of P78. †
+- **Done when:** Not given in the agenda. The directive sets no end point for enforcing fish-stock rebuilding plans or expanding shoreline grants, which continue. Its one end point, the environmental study of deep-seabed mining, is part of P79. †
 
 **Dates**
 
@@ -4020,7 +3987,7 @@ Phase I · Build · **Vehicle:** Executive (NOAA directive) · Month 1–6
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Fish stocks overfished or subject to overfishing; shoreline protection grants made (E-11) ‡|15 stocks subject to overfishing and 42 overfished at the end of 2025 (NOAA)|Rebuilding plans for overfished stocks enforced first; shoreline protection grants expanded; no new deep-seabed mining license or permit issued (the pause belongs to P78 and is written in E-11)|Fewer stocks overfished than at the baseline, and no rise in the number subject to overfishing; the environmental impact statement completed and published|NOAA, Status of Stocks|Part V|
+|Fish stocks overfished or subject to overfishing; shoreline protection grants made (E-11) ‡|15 stocks subject to overfishing and 42 overfished at the end of 2025 (NOAA)|Rebuilding plans for overfished stocks enforced first; shoreline protection grants expanded; no new deep-seabed mining license or permit issued, as far as the law allows (the pause belongs to P79 and is written in E-11)|Fewer stocks overfished than at the baseline, and no rise in the number subject to overfishing; the environmental impact statement completed and published|NOAA, Status of Stocks|Part V|
 
 **The law**
 
@@ -4031,9 +3998,9 @@ Phase I · Build · **Vehicle:** Executive (NOAA directive) · Month 1–6
 |National Marine Sanctuaries Act|Named as authority; no directive in this text concerns a sanctuary. In the Code, from 16 U.S.C. 1431. †|relies on it|E-11, Authority|
 |30 U.S.C. 1412; 30 U.S.C. 1415; 30 U.S.C. 1419|The Deep Seabed Hard Mineral Resources Act: the law the pause would have to fit. It says the Administrator "shall issue" licenses and permits to eligible applicants (1412), after finding that the work is not likely to harm the environment significantly (1415), and it provides for a programmatic environmental impact statement (1419). It does not provide for a general pause. ‡|relies on it|E-11, Authority|
 
-#### <a id="p76"></a>P76 · Water Rights & Foreign Ownership Ban
+#### <a id="farm-water-and-foreign-land"></a>P77 · Farm Water Registry & Foreign Adversary Land Ban
 
-*National water ownership laws; prohibit foreign investment in domestic water and groundwater rights.*
+*A national registry of farm water rights and farmland owners; a bar on foreign adversaries buying farmland or water rights, with a wider limit on foreign buyers still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title I · Year 2–4
 
@@ -4041,11 +4008,11 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title I · Year 2–4
 |---|---|---|---|
 |Secretary of the Interior|Leads|Establishes, with the Secretary of Agriculture, a national registry of agricultural water rights and of who ultimately owns agricultural land. The section gives the registry to both and does not say who leads. †|Sec. 105|
 |Secretary of Agriculture|Takes part|Establishes the registry jointly, building on the reports foreign owners of farmland already file.|Sec. 105|
-|Committee on Foreign Investment in the United States|Takes part|The bill names no one to enforce the bar on farmland and water rights. For homes, Sec. 104 gives that job to this Committee, which could be given this one too. ‡|Secs. 104, 105 and 602; notes for counsel; Part V|
+|Committee on Foreign Investment in the United States|Takes part|The bill names no one to enforce the bar on farmland and water rights. For homes, Sec. 104 gives that job to this Committee, which could be given this one too. Today it can review only some farmland purchases, such as land near ports and listed military sites. ‡|Secs. 104, 105 and 602; notes for counsel; Part V|
 |Secretary of Housing and Urban Development|Takes part|Publishes the initial regulations implementing Title I, which holds this section, and is the Act's lead agency where the Act does not provide otherwise; Sec. 105(a) gives the registry itself to the two Secretaries. Transmits the three-year review of the Act.|Secs. 101, 601, 602 and 603|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
-- **States:** Federal only. Water rights are mostly a matter of State law, as Part V says; the section does not say how a Federal registry and a Federal bar fit with State water administration. † *(Sec. 105)*
+- **States:** Federal only. States usually allocate water, as Part V says; the section does not say how a Federal registry and a Federal bar fit with State water administration. † *(Sec. 105; Part V)*
 - **Tribal governments:** The section names no tribal government and directs no grant. It registers agricultural water rights and limits who may acquire rights to surface water and groundwater, in which some tribes may hold treaty rights. † *(Sec. 105)*
   - Consult tribal governments before the bill is introduced, on the registry of water rights and the bar on acquiring them, since some tribes may hold treaty rights in that water. ‡
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). Title I, which holds the section, must be operating within a number of months of enactment that the text leaves open; the section itself sets no date for the registry or for the bar. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 105 and 601)*
@@ -4063,7 +4030,7 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title I · Year 2–4
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Farmland and water rights held, and newly acquired, by foreign adversaries ‡|Foreign owners already report farmland to the Department of Agriculture: nearly 46 million acres at the end of 2024, 247,659 of them held by Chinese investors, with 8 new Chinese acquisitions that year. No national register of water rights|Registry established by the two departments|Holdings by foreign adversaries identified; no new acquisition recorded|The Department of Agriculture's yearly report on foreign-held farmland; the new registry once it exists|Sec. 105|
+|Farmland and water rights held, and newly acquired, by foreign adversaries ‡|Foreign owners already report farmland to the Department of Agriculture: nearly 46 million acres at the end of 2024, 247,659 of them held by Chinese investors, with 8 new Chinese acquisitions that year. Investors from all four adversary nations reported about 248,000 acres, a minimum. No national register of water rights|Registry established by the two departments|Holdings by foreign adversaries identified; no new acquisition recorded|The Department of Agriculture's yearly report on foreign-held farmland; the new registry once it exists|Sec. 105; Part V|
 
 **The law**
 
@@ -4072,15 +4039,15 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title I · Year 2–4
 |Agricultural Foreign Investment Disclosure Act of 1978|The existing law under which foreign owners of agricultural land report their holdings; the section names the Act and no section of it.|relies on it|Sec. 105|
 |15 C.F.R. 791.4|The Commerce Department's list of foreign adversaries, by which the note for counsel asks that "foreign adversary" be defined. The section itself does not define the term.|refers to it|notes for counsel|
 
-#### <a id="p77"></a>P77 · Domestic Food Security Reserve
+#### <a id="food-reserve"></a>P78 · Domestic Food Security Reserve
 
-*A national reserve of staple foods and public procurement that steadies domestic supply in shortages, in place of export minimums.*
+*A national reserve of staple foods and public procurement that steadies domestic supply in shortages, without limiting exports.*
 
 Phase I · Build · **Vehicle:** Executive (USDA, Commodity Credit Corporation) · Month 1–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Agriculture|Leads|Sets up a supply monitoring system with shortage indicators, establishes the reserve, buys perishable foods, with a standing fund from customs receipts (Section 32 of the Act of August 24, 1935), to steady their supply, and reports to Congress on the reserve's target size and cost.|E-13, Sec. 2; E-13, Authority; Part V|
+|Secretary of Agriculture|Leads|Sets up a supply monitoring system with shortage indicators, establishes the reserve, buys perishable foods to steady their supply (under Section 32 of the Act of August 24, 1935, which paid for about $1.4 billion of food purchases in fiscal 2025), and reports to Congress on the reserve's target size and cost.|E-13, Sec. 2; E-13, Authority; Part V|
 |Commodity Credit Corporation|Takes part|Acquires and holds the reserve's storable staple commodities, and releases them when shortage indicators are met.|E-13, Sec. 2|
 |Congress|Oversees|Receives the report on size and cost; would authorize the reserve by statute.|E-13, Secs. 2 and 3|
 
@@ -4089,7 +4056,7 @@ Phase I · Build · **Vehicle:** Executive (USDA, Commodity Credit Corporation) 
 - **Tribal governments:** The text names no tribal government and does not say which food assistance programs receive the purchases. † *(E-13, Sec. 2)*
   - Consult tribal governments before the directive is issued, on which food assistance programs receive the purchases. ‡
 - **Starts:** Issued in Months 1–6 of the term; the agenda gives no day. *(E-13; Part IV, "The Day-1 Cadence")*
-- **Done when:** The monitoring system and the release rules are published, the reserve is established, and the Secretary has reported its target size and cost to Congress. † *(E-13, Secs. 2 and 3)*
+- **Done when:** The supply monitoring system is in place, with defined shortage indicators; the reserve is established; and the Secretary has reported its target size and cost to Congress. † *(E-13, Sec. 2)*
 
 **Dates**
 
@@ -4101,7 +4068,7 @@ Phase I · Build · **Vehicle:** Executive (USDA, Commodity Credit Corporation) 
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Domestic food security reserve (E-13) ‡|The agenda names no existing national reserve of staple foods, and no published shortage indicators|Monitoring system and shortage indicators published; the reserve's target size and cost reported to Congress|Reserve established and its release rules published; the reserve authorized by statute|The Secretary of Agriculture's report to Congress under E-13|E-13, Sec. 2|
+|Domestic food security reserve (E-13) ‡|The agenda names no existing national reserve of staple foods, and no existing shortage indicators|Monitoring system in place, with defined shortage indicators; the reserve's target size and cost reported to Congress|Reserve established, and released when the shortage indicators are met; the reserve authorized by statute|The Secretary of Agriculture's report to Congress under E-13|E-13, Sec. 2|
 
 **The law**
 
@@ -4110,22 +4077,23 @@ Phase I · Build · **Vehicle:** Executive (USDA, Commodity Credit Corporation) 
 |7 U.S.C. 612c|Section 32 of the Act of August 24, 1935: the standing appropriation from customs receipts that pays for purchases of agricultural commodities. †|relies on it|E-13, Authority|
 |15 U.S.C. 714b; 15 U.S.C. 714c|The Commodity Credit Corporation Charter Act, the Corporation's general and specific powers: it supports prices through loans and purchases, procures commodities for sale, and contracts for their handling and storage. ‡|relies on it|E-13, Authority|
 
-#### <a id="p78"></a>P78 · Protect Marine Life & Expand Aquaculture
+#### <a id="marine-life-and-aquaculture"></a>P79 · Protect Marine Life & Expand Aquaculture
 
-*Invest in sustainable aquaculture and marine protection; pause new seafloor-mining licenses and permits until a programmatic environmental impact statement is published.*
+*Designate areas and set permit timelines for sustainable aquaculture; expand the management of marine protected areas; pause new seafloor-mining licenses and permits, as far as the law allows, until a programmatic environmental impact statement is published.*
 
-Phase I · Build · **Vehicle:** Executive (NOAA rulemaking) · Month 1–6
+Phase I · Build · **Vehicle:** Executive (NOAA directive) · Month 1–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Administrator of the National Oceanic and Atmospheric Administration|Leads|Completes the designation of aquaculture opportunity areas; sets permitting timelines for aquaculture operations that meet environmental standards; expands the management and monitoring of marine protected areas; and, as far as the Deep Seabed Hard Mineral Resources Act allows, issues no new license or permit for deep-seabed mining until the environmental impact statement is published (E-11).|E-12, Sec. 2|
+|Administrator of the National Oceanic and Atmospheric Administration|Leads|Completes the designation of aquaculture opportunity areas; sets permitting timelines for aquaculture operations that meet environmental standards, with the agencies that issue the permits and as lead agency for environmental review where it holds that role; expands the management and monitoring of marine protected areas; and, as far as the Deep Seabed Hard Mineral Resources Act allows, issues no new license or permit for deep-seabed mining until the environmental impact statement is published (E-11).|E-12, Sec. 2|
 |Secretary of Commerce|Oversees|Issues the directive, which NOAA carries out.|E-12|
+|Army Corps of Engineers; Environmental Protection Agency|Takes part|Work with NOAA on permitting timelines for aquaculture operations that meet environmental standards. NOAA sets them with the agencies that issue the permits.|E-12, Sec. 2|
 
 - **States:** Federal only. The directive binds NOAA. It does not say whether the opportunity areas lie in Federal or State waters. † *(E-12, Sec. 2)*
 - **Tribal governments:** The text names no tribal government; it requires "stakeholder consultation" for the opportunity areas without saying with whom. It directs no grant. It designates aquaculture areas, expands the management of marine protected areas and applies the pause on deep-seabed mining, all in waters and fisheries in which some tribes may hold treaty rights. † *(E-12, Sec. 2; Part II, "When Goals Conflict")*
   - Consult tribal governments before the directive is issued, on the designation of aquaculture opportunity areas, the management of marine protected areas and the pause on deep-seabed mining, which act on waters and fisheries in which some tribes may hold treaty rights. ‡
 - **Starts:** Issued in Months 1–6 of the term; the agenda gives no day. *(E-12; Part IV, "The Day-1 Cadence")*
-- **Done when:** The designation of aquaculture opportunity areas that the directive orders is complete, permit timelines are set by rule, and the environmental study of deep-seabed mining is completed and its findings published, with no new license or permit issued before then. ‡ *(E-12, Secs. 2 and 3; E-11, Sec. 2)*
+- **Done when:** The designation of aquaculture opportunity areas that the directive orders is complete, permitting timelines are set with the agencies that issue the permits, and the environmental study of deep-seabed mining is completed and its findings published, with no new license or permit issued before then, as far as the law allows. ‡ *(E-12, Sec. 2; E-11, Sec. 2)*
 
 **Dates**
 
@@ -4137,7 +4105,7 @@ Phase I · Build · **Vehicle:** Executive (NOAA rulemaking) · Month 1–6
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Farmed seafood produced in the United States; marine protected areas monitored; the pause on seabed mining (E-12) ‡|561 million pounds of farmed seafood, worth $1.3 billion, in 2024 (NOAA); 13 aquaculture opportunity areas identified in September 2025; NOAA's plan sets no production target|Designation of the opportunity areas completed; permitting timelines proposed by rule; no new seabed-mining license or permit issued|Permit standards in force by rule; production reported each year against the baseline; marine protected area monitoring expanded|NOAA, Fisheries of the United States (yearly)|Part V; E-12, Sec. 2|
+|Farmed seafood produced in the United States; marine protected areas monitored; the pause on seabed mining (E-12) ‡|561 million pounds of farmed seafood, worth $1.3 billion, in 2024 (NOAA); 13 aquaculture opportunity areas identified in September 2025; NOAA's plan sets no production target|Designation of the opportunity areas completed; permitting timelines set with the agencies that issue the permits; no new seabed-mining license or permit issued, as far as the law allows|Permitting timelines in use by the agencies that issue the permits; production reported each year against the baseline; marine protected area monitoring expanded|NOAA, Fisheries of the United States (yearly)|Part V; E-12, Sec. 2|
 
 **The law**
 
@@ -4147,44 +4115,46 @@ Phase I · Build · **Vehicle:** Executive (NOAA rulemaking) · Month 1–6
 |Marine Mammal Protection Act|Named as authority for marine protection; no directive turns on one section. In the Code, from 16 U.S.C. 1361. †|relies on it|E-12, Authority|
 |16 U.S.C. 1536|The Endangered Species Act's rule that a Federal agency consult before it authorizes, funds or carries out an action. It would apply when opportunity areas are designated. ‡|relies on it|E-12, Authority|
 |16 U.S.C. 1434; 16 U.S.C. 1440|The National Marine Sanctuaries Act: the review of each sanctuary's management plan at least every five years (1434(e)), and research, monitoring and education in sanctuaries (1440), for the expanded management and monitoring. ‡|relies on it|E-12, Authority|
+|42 U.S.C. 4336a|The National Environmental Policy Act, on the lead agency for an environmental review: NOAA sets permitting timelines as lead agency where it holds that role.|relies on it|E-12, Authority; E-12, Sec. 2|
+|Executive Order 13921 of May 7, 2020|Named as authority beside the National Aquaculture Act; the directive does not say for which of its parts.|relies on it|E-12, Authority|
 
-#### <a id="p79"></a>P79 · Subsidize Agricultural Electrification
+#### <a id="farm-electrification"></a>P80 · Subsidize Agricultural Electrification
 
-*Federal subsidies for farm electrification; tax incentives for transitioning agricultural equipment and processing away from fossil fuels.*
+*Keep federal grants for farm electrification and efficiency open, with technical help for electrifying equipment; tax incentives are still to be drafted.*
 
-Phase I · Build · **Vehicle:** Executive (USDA/DOE grants) · Month 1–6
+Phase I · Build · **Vehicle:** Executive (USDA grants, DOE technical help) · Month 1–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Agriculture|Leads|Proposes rules that rescind the restrictions of October 2026 and restore eligibility; reopens application windows, and will propose eligibility language for the statute.|E-14, Secs. 2 and 3|
+|Secretary of Agriculture|Leads|Runs the grants as Congress amended them in December 2026, proposes any rules still needed and keeps application windows open; will propose language for the statute that keeps the grants from being halted.|E-14, Secs. 2 and 3|
 |Secretary of Energy|Takes part|Provides technical assistance for electrifying agricultural equipment and processing.|E-14, Sec. 2|
 
 - **States:** Federal only. No State acts. The program's project grants go to producers and rural businesses; its grants for energy audits and development help may go to a unit of State government (7 U.S.C. 8107(b)). † *(E-14, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. The program's project grants go to "agricultural producers and rural small businesses" (7 U.S.C. 8107(c)(1)(A)(i)); its grants for energy audits and development help may go to units of State, tribal or local government (8107(b)). † *(E-14, Sec. 2)*
 - **Starts:** Issued in Months 1–6 of the term; the agenda gives no day. *(E-14; Part IV, "The Day-1 Cadence")*
-- **Done when:** A final rule restores eligibility, and application windows are open to pending and new applicants. The tax incentives are not yet drafted: no bill carries one for agricultural equipment or processing. † *(E-14, Secs. 2 and 3; Part V)*
+- **Done when:** The grants run under the law of December 2026, and application windows are open to pending and new applicants. The tax incentives are not yet drafted: no bill carries one for agricultural equipment or processing. † *(E-14, Secs. 2 and 3; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In Months 1–6|E-14 issued: Restoring Agricultural Electrification Grants ([what it does](#1--the-first-180-days))|Secretary of Agriculture, with the Secretary of Energy|E-14|
+|In Months 1–6|E-14 issued: Keeping Agricultural Electrification Grants Open ([what it does](#1--the-first-180-days))|Secretary of Agriculture, with the Secretary of Energy|E-14|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Agricultural electrification grants (E-14) ‡|By the text's account, program grants were halted in April 2026 and restricted by a final rule in October 2026.|Rule rescinding the restrictions proposed; application windows reopened|Eligibility restored by final rule; grants being made for electrification, efficiency and renewable-energy projects|None named|E-14, Secs. 1 and 2|
+|Agricultural electrification grants (E-14) ‡|By the text's account, program grants were halted in April 2026 and restricted by a final rule in October 2026, which Congress voided in December 2026.|Application windows open; grants made under the law of December 2026|Grants made every year, without a halt, for electrification, efficiency and renewable-energy projects|None named|E-14, Secs. 1 and 2|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|7 U.S.C. 8107|The Rural Energy for America Program.|relies on it|E-14, Authority|
+|7 U.S.C. 8107|The Rural Energy for America Program, the authority for the grants. The text says that the Energy Department's authority for its technical assistance is still to be cited.|relies on it|E-14, Authority|
 
-#### <a id="p80"></a>P80 · Address Farm Labor Abuses
+#### <a id="farm-labor"></a>P81 · Address Farm Labor Abuses
 
-*Enforce laws against underage and undocumented labor on farms; strengthen worker protections.*
+*Enforce child-labor, wage, housing and transport laws on farms; protect workers who report abuses.*
 
 Phase I · Build · **Vehicle:** Executive (DOL enforcement) · Month 1–6
 
@@ -4221,9 +4191,9 @@ Phase I · Build · **Vehicle:** Executive (DOL enforcement) · Month 1–6
 |20 C.F.R. part 655, subpart B; 29 C.F.R. part 501|The Labor Department's two sets of H-2A rules: labor certification for temporary farm jobs, and enforcement against employers, up to barring them from the program.|relies on it|E-15, Authority|
 |8 U.S.C. 1188|The statute behind the H-2A program for temporary farm workers. The directive cites the program's rules and not this section. ‡|does not name it|E-15, Authority|
 
-#### <a id="p81"></a>P81 · Break Up Agricultural Monopolies
+#### <a id="agricultural-antitrust"></a>P82 · Stronger Antitrust Enforcement in Agriculture
 
-*Apply antitrust law to equipment monopolies; prevent market capture in agriculture.*
+*Let livestock and poultry farmers challenge unfair dealing by packers and poultry companies without proving harm to the whole market, set up an agricultural competition unit, and review the equipment, seed, fertilizer and meatpacking markets; an antitrust rule for equipment makers is still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title V · Months 6–18
 
@@ -4237,7 +4207,7 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title V · Months 6–
 - **States:** Federal only. † *(Sec. 504)*
 - **Tribal governments:** Not named in the text. † *(Sec. 504)*
 - **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment. *(summary card; Sec. 1301)*
-- **Done when:** The joint report on concentration, with recommendations for structural remedies, reaches Congress within a year of enactment. Part IV has no target for it. A rule that applies antitrust law to equipment makers is not yet drafted. † *(Sec. 504; Part V)*
+- **Done when:** The joint report on concentration, with recommendations for structural remedies, reaches Congress within a year of enactment. Part IV has no target for it. An antitrust rule written for equipment makers is not yet drafted; the general law, and Sec. 501's changes to it, already cover them. † *(Sec. 504; Part V)*
 
 **Dates**
 
@@ -4251,7 +4221,7 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title V · Months 6–
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|The joint review of concentration in farm equipment and inputs, and what follows it ‡|No review or unit set by law. Since 2025 the two departments have had an agreement to work together on farm inputs and equipment, and an executive order of December 2025 has the Justice Department set up a task force on anti-competitive conduct in the food supply, naming meat processing, seed, fertilizer and equipment|Joint report delivered to Congress within a year of enactment; unit staffed|Cases brought by the unit, and action on the report's recommendations|The Act's yearly joint report, which counts violations adjudicated under each title (Sec. 1303)|Sec. 504|
+|The joint review of concentration in farm equipment and inputs, and what follows it ‡|No joint review or unit set by law; the farm law of December 2026 orders a study of concentration in fertilizer alone. Since 2025 the two departments have had an agreement to work together on farm inputs and equipment, and an executive order of December 2025 has the Justice Department set up a task force on anti-competitive conduct in the food supply, naming meat processing, seed, fertilizer and equipment|Joint report delivered to Congress within a year of enactment; unit staffed|Cases brought by the unit, and action on the report's recommendations|The Act's yearly joint report, which counts violations adjudicated under each title (Sec. 1303)|Sec. 504|
 
 **The law**
 
@@ -4259,9 +4229,9 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title V · Months 6–
 |---|---|---|---|
 |7 U.S.C. 192|The Packers and Stockyards Act, 1921: the list of unlawful practices in the livestock law, amended so that a producer need not show harm to competition across a whole market. †|amends it|Sec. 504|
 
-#### <a id="p82"></a>P82 · National Climate Preparedness Corps
+#### <a id="climate-preparedness"></a>P83 · National Climate Preparedness Fund & Standards
 
-*Consolidate FEMA and EPA preparedness functions under a unified climate-response mandate — environmental monitoring, disaster mitigation, and response.*
+*A national fund for disaster mitigation and national preparedness standards, both run by FEMA; a preparedness corps, and joining FEMA's and EPA's preparedness work, are still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Months 1–18
 
@@ -4269,12 +4239,12 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Months 1–18
 |---|---|---|---|
 |Administrator of the Federal Emergency Management Agency|Leads|Runs the mitigation fund and its grants, issues national preparedness standards, and reports to Congress each year on progress toward them.|Sec. 601; Part V|
 
-- **States:** Federal only. The section does not say who receives the Fund's grants. State trust accounts are Sec. 602, a Phase II amendment, which is another proposal's (P88). † *(Sec. 601)*
+- **States:** Federal only. The section does not say who receives the Fund's grants. State trust accounts are in Sec. 602, a Phase II section, which is another proposal's (P88). † *(Sec. 601)*
   - Not stated: Sec. 601(c): grants from the Fund, whose recipients the section does not name. *(Sec. 601)*
 - **Tribal governments:** The section names no tribal government and does not say who receives the Fund's grants; it gives priority to "communities with high risk and limited capacity". † *(Sec. 601)*
   - Consult tribal governments before the bill is introduced, on who receives the mitigation grants, which the section does not say. ‡
 - **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The National Pre-Disaster Mitigation Fund receives money in each of fiscal years 2030 through 2039: a percentage, left open in the text, of the previous year's disaster grants. *(Part IV, "The Three Phases"; Sec. 601)*
-- **Done when:** National preparedness standards are issued, and progress toward them is reported to Congress each year. The section dates neither, and Part IV has no target for it. The corps of the proposal's title, and the consolidation of FEMA and EPA preparedness functions, are not yet drafted. † *(Sec. 601; Part V)*
+- **Done when:** National preparedness standards are issued, and progress toward them is reported to Congress each year. The section dates neither, and Part IV has no target for it. A preparedness corps, and the consolidation of FEMA and EPA preparedness functions, are not yet drafted. † *(Sec. 601; Part V)*
 
 **Dates**
 
@@ -4293,12 +4263,12 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Months 1–18
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|Stafford Act|The disaster relief law. The note for counsel names it for Sec. 602, the Phase II amendment that follows this section; Sec. 601 itself cites no law.|refers to it|notes for counsel|
+|Stafford Act|The disaster relief law. The note for counsel names it for Sec. 602, the Phase II section that follows this one; Sec. 601 itself cites no law.|refers to it|notes for counsel|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p84"></a>P84 · FDA Split & Reform
+#### <a id="fda-and-food-safety"></a>P84 · FDA Reorganization & Food Safety Reform
 
-*Give food safety and drug regulation the separate focus each needs — through separate leadership and budgets, separate agencies within HHS, or full statutory separation, chosen on the findings of an independent study; benchmark food-additive and contaminant review to EU standards.*
+*A task force compares ways to give food safety and drug regulation the separate focus each needs (separate leadership, separate agencies within HHS, or full separation by law) and proposes one; review of food additives and contaminants takes European standards as benchmarks.*
 
 Phase I → II · Build · **Vehicle:** Phase I: Executive study (E-9) · Day 1; then Phase II: legislation · No date
 
@@ -4336,9 +4306,9 @@ Phase I → II · Build · **Vehicle:** Phase I: Executive study (E-9) · Day 1;
 |21 U.S.C. 393; 21 U.S.C. 348|The Federal Food, Drug, and Cosmetic Act: the section that establishes the Food and Drug Administration, and the food additives section, for the interim review of additives. ‡|relies on it|E-9, Authority|
 |5 U.S.C. 903; 5 U.S.C. 905|The reorganization-plan authority in title 5, which the text says lapsed in 1984. ‡|refers to it|E-9, Sec. 3|
 
-#### <a id="p85"></a>P85 · Data Center Water & Energy Transparency Standard
+#### <a id="data-centers"></a>P85 · Data Center Water & Energy Transparency Standard
 
-*Mandatory disclosure, consumption caps in stressed watersheds, closed-loop requirements for new builds.*
+*Large data centers report their electricity and water use every year; consumption caps in stressed watersheds and closed-loop requirements for new builds are still to be drafted.*
 
 Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title V · Year 2–4
 
@@ -4366,17 +4336,17 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title V · Year 2–4
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Data centers reporting electricity and water use, published by facility ‡|No Federal source yet measures data centers' energy use fully. The Energy Information Administration proposed a yearly survey of it in November 2026, to start in 2027; it would publish totals only, and its notice does not mention water|First yearly reports received and published|Yearly publication for every facility above the size the bill leaves open, combined only where security requires it; report on water-stressed basins delivered to Congress|The Energy Information Administration's yearly publication (HCI Act, Sec. 501(b))|Sec. 501|
+|Data centers reporting electricity and water use, published by facility ‡|No Federal source yet measures data centers' energy use fully. The Energy Information Administration proposed a yearly survey of it in November 2026, to start in 2027; it would publish totals only, and its notice does not mention water. A law of December 2026 orders data on electricity use, not on water (Pub. L. 119-155)|First yearly reports received and published|Yearly publication for every facility above the size the bill leaves open, combined only where security requires it; report on water-stressed basins delivered to Congress|The Energy Information Administration's yearly publication (HCI Act, Sec. 501(b))|Sec. 501; Part V; notes for counsel|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce. The note for counsel says that the reporting "regulates interstate energy and water use"; it does not name the clause. †|relies on it|notes for counsel|
+|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce, on which the Act rests Sec. 501. The note for counsel says that the reporting "regulates interstate energy and water use".|relies on it|notes for counsel; Sec. 3|
 
-#### <a id="p86"></a>P86 · Water Utility Anti-Monopoly & Ratepayer Protection Act
+#### <a id="water-utilities"></a>P86 · Water Utility Anti-Monopoly & Ratepayer Protection Act
 
-*Ban acquisition-cost pass-through, cap rate-of-return, mandatory public-benefit test before private acquisition, recurring municipal buy-back right.*
+*As a condition of federal water funds: no rate increases to recover the premium paid for a water system, a public-interest test before a private company buys one, and a recurring right for towns to buy theirs back. A cap on the rate of return is still to be drafted.*
 
 Phase II · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title XI · Enacted with the bill (Months 6–18); in effect during Phase II, on a date the text leaves open
 
@@ -4413,9 +4383,9 @@ Phase II · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title XI · Enacted w
 |---|---|---|---|
 |33 U.S.C. 1381; 42 U.S.C. 300j-12|The Federal Water Pollution Control Act's and the Safe Drinking Water Act's State revolving funds, whose assistance the title conditions. †|relies on it|Sec. 1101; IIC Act, Sec. 501|
 
-#### <a id="p87"></a>P87 · Water Infrastructure Modernization Fund
+#### <a id="water-infrastructure"></a>P87 · Water Infrastructure Modernization
 
-*Accelerated lead pipe replacement + remediation of PFAS and other emerging contaminants, expanding existing EPA/BIL funding.*
+*Lead pipe replacement and remediation of PFAS and other emerging contaminants, through EPA's existing funds and renewed infrastructure-law money.*
 
 Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V · Months 1–18
 
@@ -4426,7 +4396,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V · Months 1–18
 
 - **States:** Conditional funding. The title adds no condition of its own. Its lead-line and contaminant money (Secs. 502 and 503) names no recipient. † *(Sec. 501)*
   - Not stated: Secs. 502 and 503: money for lead service lines and emerging contaminants, with no recipient named. *(Secs. 502 and 503)*
-- **Tribal governments:** The title names no tribal government, and Secs. 502 and 503 name no recipient. Sec. 501 adds money to two existing revolving-fund programs, and each law sets a share aside for tribes: the drinking-water law (42 U.S.C. 300j-12(i)), and the clean-water law, which reserves 0.5 to 2.0 percent of the funds for its revolving-fund title before the allotments to States (33 U.S.C. 1377(c)). On its face the money Sec. 501 adds carries both shares. † *(Title V; Secs. 501 and 502)*
+- **Tribal governments:** The title names no tribal government, and Secs. 502 and 503 name no recipient. Sec. 501 adds money to two existing revolving-fund programs, and each law has a share for tribes: the drinking-water law (42 U.S.C. 300j-12(i)), and the clean-water law, which reserves 0.5 to 2.0 percent of the funds for its revolving-fund title before the allotments to States (33 U.S.C. 1377(c)). On its face the money Sec. 501 adds carries both: the clean-water law orders its share set aside, and the drinking-water law allows up to 1½ percent. † *(Title V; Secs. 501 and 502)*
   - Consult tribal governments before the bill is introduced, on the lead-line and contaminant money, for which the title names no recipient, and on how the tribal shares the two water laws set apply to the money Sec. 501 adds. ‡
 - **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Revolving-fund money for fiscal years 2030 through 2039; contaminant grants for 2030 through 2034; the last year of the lead-line money is left open. *(Part IV, "The Three Phases"; Secs. 501, 502 and 503)*
 - **Done when:** At least half of the remaining lead service lines are replaced five years after the title takes effect; the section's own aim is to complete the replacement. † *(Part IV, "Lead service lines"; Sec. 502)*
@@ -4451,23 +4421,23 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V · Months 1–18
 |42 U.S.C. 300j-12|The Safe Drinking Water Act: the drinking water State revolving funds. †|relies on it|Sec. 501|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
-#### <a id="p88"></a>P88 · State Disaster Relief Trust Accounts (Pre-Allocated, Formula-Based Drawdown Act)
+#### <a id="state-disaster-accounts"></a>P88 · State Disaster Relief Trust Accounts
 
-*Pre-allocated state trust accounts with formula-based drawdown, removing political discretion from disaster aid.*
+*State trust accounts filled in advance by formula; for smaller disasters a Governor can draw on them, under criteria FEMA sets, without waiting for the President.*
 
-Phase II · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Phase II; the section applies from a fiscal year it leaves open
+Phase II · Build · **Vehicle:** Bill 2 IIC Act, Title VI (likely as an ordinary bill) · Phase II; the section applies from a fiscal year it leaves open
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Administrator of the Federal Emergency Management Agency|Leads|Sets the criteria a Governor's declaration must meet for a State to draw on its account. The section does not say who runs the formula or keeps the accounts. †|Secs. 601 and 602|
-|State governments (their Governors)|Takes part|A Governor's declaration opens the State's account for an event below the threshold; the State reports what it spends within 90 days.|Sec. 602|
+|State governments (their Governors)|Takes part|A Governor's declaration that meets the Administrator's criteria opens the State's account for an event below the threshold; the State reports what it spends within 90 days.|Sec. 602|
 |Inspector General of the Department of Homeland Security|Oversees|Audits the States' use of the accounts.|Sec. 602|
 
-- **States:** Conditional funding. The money is pre-allocated by formula; a State draws on it by its Governor's declaration, reports what it spends and is audited. † *(Sec. 602)*
+- **States:** Conditional funding. The money is pre-allocated by formula; a State draws on it by its Governor's declaration, under criteria the FEMA Administrator sets, reports what it spends and is audited. † *(Sec. 602)*
 - **Tribal governments:** The accounts are State accounts, opened by a Governor's declaration; tribal governments are not named. Existing law gives them a path of their own: the Chief Executive of an affected Indian tribal government may ask the President for a major disaster declaration, and references to a State or a Governor are deemed to mean the tribal government or its Chief Executive (42 U.S.C. 5170(b)). The section does not say whether its accounts, or a declaration under it, reach tribal governments the same way. † *(Sec. 602)*
   - Consult tribal governments before the bill is introduced, on the State trust accounts, which name no tribal government. ‡
-- **Starts:** The section applies from a fiscal year it leaves open. The note for counsel says it belongs outside reconciliation, in the Senate's ordinary process, as a Phase II amendment, and the agenda gives it no window of its own. *(Part III; Sec. 602; notes for counsel)*
-- **Done when:** Each State has an account funded by the formula and draws on it by its Governor's declaration for events below the threshold. The section leaves its start year and the threshold open, and Part IV has no target for it. † *(Sec. 602)*
+- **Starts:** The section applies from a fiscal year it leaves open. The note for counsel says it belongs outside reconciliation, in the Senate's ordinary process, as a Phase II section, and the agenda gives it no window of its own. *(Part III; Sec. 602; notes for counsel)*
+- **Done when:** Each State has an account funded by the formula and draws on it by its Governor's declaration, under criteria the FEMA Administrator sets, for events below the threshold. The section leaves its start year and the threshold open, and Part IV has no target for it. † *(Sec. 602)*
 
 **Dates**
 
@@ -4481,7 +4451,7 @@ Phase II · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Phase II; the sect
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Share of disaster relief funding pre-allocated to State accounts; days from a Governor's request or declaration to the money; share of requests approved, by State ‡|No State accounts. In mid-2026, 80% of requests from Republican-led States had been approved and about 60% of those from Democratic-led States (Part V)|—|Accounts funded by the formula in every State|FEMA's public data on disaster requests, approvals and denials (updated daily)|Sec. 602|
+|Share of disaster relief funding pre-allocated to State accounts; days from a Governor's request or declaration to the money; share of requests approved, by State ‡|No State accounts. In mid-2026, over three-fourths of requests from States that voted for the President in 2024 had been approved and less than half of those from the rest (Part V)|—|Accounts funded by the formula in every State|FEMA's public data on disaster requests, approvals and denials (updated daily)|Sec. 602; Part V|
 
 **The law**
 
@@ -4491,15 +4461,15 @@ Phase II · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Phase II; the sect
 
 ### Foreign Affairs & Immigration
 
-#### <a id="p89"></a>P89 · Diplomatic Restoration & Strategic Investment
+#### <a id="diplomacy-and-investment"></a>P89 · Diplomatic Restoration & Strategic Investment
 
 *Systematic effort to repair damaged alliances; restore US credibility; continue support for nations under active external aggression.*
 
-Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a statute for the Millennium Challenge Corporation, the Development Finance Corporation and a development charter (no date)
+Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a statute for a development charter, still to be drafted, and yearly appropriations for the Millennium Challenge Corporation (no date)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of State|Leads|Reviews each withdrawal from an international organization since January 2025, convenes treaty allies, sends Congress a proposed development charter, and reports to the President.|E-1, Secs. 3 and 4|
+|Secretary of State|Leads|Reviews each withdrawal from an international organization, convention or treaty since January 2025, convenes treaty allies, sends Congress a proposed development charter, and reports to the President.|E-1, Secs. 3 and 4|
 |Chief Executive Officer, Millennium Challenge Corporation|Takes part|Presents an expanded pipeline of compacts.|E-1, Sec. 3|
 |Chief Executive Officer, U.S. International Development Finance Corporation|Takes part|Gives priority to investments that reduce partners' dependence on strategic competitors.|E-1, Sec. 3|
 |The President|Takes part|Signs the order and receives the Secretary's report.|E-1, Sec. 4|
@@ -4515,7 +4485,7 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 |When|What|Who|Where|
 |---|---|---|---|
 |On Day 1|E-1 issued: Restoring Alliances and Strategic Development Investment ([what it does](#1--the-first-180-days))|The President; Secretary of State; Chief Executive Officer of the Millennium Challenge Corporation; Chief Executive Officer of the U.S. International Development Finance Corporation|E-1|
-|Within 60 days of Day 1|The Secretary of State reviews each withdrawal from an international organization since January 2025 and recommends whether rejoining serves the national interest.|Secretary of State|E-1, Sec. 3|
+|Within 60 days of Day 1|The Secretary of State reviews each withdrawal from an international organization, convention or treaty since January 2025 and recommends whether rejoining serves the national interest.|Secretary of State|E-1, Sec. 3|
 |Within 90 days of Day 1|The Secretary of State convenes consultations with treaty allies on shared security and economic priorities.|Secretary of State|E-1, Sec. 3|
 |Within 120 days of Day 1|The Secretary of State reports to the President (and each year after).|Secretary of State|E-1, Sec. 4|
 
@@ -4523,7 +4493,7 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Alliance and development restoration (E-1) ‡|Withdrawals from international organizations since January 2025; development capacity absorbed into the Department of State|Review of withdrawals, allied consultations and the first report delivered; a development charter sent to Congress|A statutory development charter enacted; annual reports made|The Secretary of State's annual report under E-1|E-1, Secs. 1 and 4|
+|Alliance and development restoration (E-1) ‡|Withdrawals from international organizations, conventions and treaties since January 2025; development capacity absorbed into the Department of State|Review of withdrawals, allied consultations and the first report delivered; a development charter sent to Congress|A statutory development charter enacted; annual reports made|The Secretary of State's annual report under E-1|E-1, Secs. 1, 3 and 4|
 
 **The law**
 
@@ -4535,9 +4505,9 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 |22 U.S.C. 7703; 22 U.S.C. 7708|The Millennium Challenge Act of 2003: the Corporation and its compacts, for the expanded compact pipeline. ‡|relies on it|E-1, Authority|
 |22 U.S.C. 9612; 22 U.S.C. 9621|The BUILD Act of 2018: the Development Finance Corporation and its authority to provide support, for the investment priority. ‡|relies on it|E-1, Authority|
 
-#### <a id="p90"></a>P90 · Selective & Streamlined Immigration Policy
+#### <a id="immigration"></a>P90 · Selective & Streamlined Immigration Policy
 
-*Tighter admissions criteria paired with cleaner, faster citizenship pathway. Asylum and refugee protections maintained.*
+*Proposed rules that weight work visas toward skills and wages, and simpler, faster naturalization for permanent residents who qualify. Sets no new level of admissions. Asylum and refugee protections maintained.*
 
 Phase I · Build · **Vehicle:** Executive (presidential memorandum: DHS, DOL) · Month 1–6
 
@@ -4573,29 +4543,29 @@ Phase I · Build · **Vehicle:** Executive (presidential memorandum: DHS, DOL) �
 |---|---|---|---|
 |8 U.S.C. 1103; 8 U.S.C. 1153; 8 U.S.C. 1184; 8 U.S.C. 1427; 8 U.S.C. 1157; 8 U.S.C. 1158; 8 U.S.C. 1324a|The Immigration and Nationality Act: the Secretary's powers (1103); employment-based immigrant visas, which the law issues in the order petitions are filed, a limit on any rule that would weight them (1153); H-1B and other temporary work visas, where a rule has favored higher wages since February 2026 (1184); the requirements of naturalization (1427); refugee admissions (1157) and asylum (1158); and the ban on unlawful employment (1324a). ‡|relies on it|E-17, Authority; Part V|
 
-#### <a id="p91"></a>P91 · Nuclear Diplomacy via Allied Mediation
+#### <a id="nuclear-risk-reduction"></a>P91 · Nuclear Risk Reduction, Direct and Through Go-Betweens
 
-*Broker nuclear non-proliferation agreements through allied nations whose diplomatic standing exceeds current US leverage with the parties involved.*
+*Reduce nuclear risk through crisis channels and talks, with allied and partner governments as go-betweens where direct dialogue is blocked.*
 
 Phase II · Build · **Vehicle:** Executive (State Department) · Held until conditions exist (Phase II)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of State|Leads|Pursues crisis channels, transparency and launch-notification arrangements with nuclear-armed states; works through allies and partners where direct dialogue is blocked; reports on a framework for new arms control limits to follow the U.S.–Russia treaty that expired in February 2026.|E-23, Secs. 1 and 2|
+|Secretary of State|Leads|Continues and deepens crisis channels, transparency and launch-notification arrangements with nuclear-armed states; works through allied and partner governments where direct dialogue is blocked; reports on a framework for new arms control limits to follow the U.S.–Russia treaty that expired in February 2026.|E-23, Secs. 1 and 2|
 |The President|Takes part|Signs the memorandum.|E-23|
 |Senate|Oversees|Receives any agreement that is a treaty.|E-23, Sec. 3|
 |Congress|Oversees|Receives any other agreement for approval.|E-23, Sec. 3|
 
 - **States:** Federal only. No State acts. † *(E-23, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. † *(E-23, Sec. 2)*
-- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part V calls the conditions for starting "challenging". *(Part III; E-23; Part IV, "The Day-1 Cadence"; Part V; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. Risk-reduction measures are agreed, and any agreement has gone to the Senate or to Congress; Part V calls the engagement multi-year. Part IV has no target for it. Brokering non-proliferation agreements through allied governments is not yet drafted. † *(E-23, Sec. 3; Part V)*
+- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part V notes that the US, Russia and China announced a direct dialogue on nuclear risks in November 2026. *(Part III; E-23; Part IV, "The Day-1 Cadence"; Part V; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
+- **Done when:** No date is set. Risk-reduction measures are agreed, and any agreement has gone to the Senate or to Congress; Part V says that agreements can take years. Part IV has no target for it. Brokering non-proliferation agreements through allied governments is not yet drafted. † *(E-23, Sec. 3; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|When Phase II opens|Memorandum issued. The Secretary of State pursues risk-reduction measures with nuclear-armed states, through allied mediators where direct dialogue is blocked, and reports on a framework for new arms control limits to follow the U.S.–Russia treaty that expired in February 2026.|The President; Secretary of State|E-23|
+|When Phase II opens|Memorandum issued. The Secretary of State continues and deepens risk-reduction measures with nuclear-armed states, works through allied and partner governments where direct dialogue is blocked, and reports on a framework for new arms control limits to follow the U.S.–Russia treaty that expired in February 2026.|The President; Secretary of State|E-23|
 
 **How we would know**
 
@@ -4608,30 +4578,31 @@ Phase II · Build · **Vehicle:** Executive (State Department) · Held until con
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |U.S. Const., Art. II|The President's power over foreign relations, the only authority the memorandum names.|relies on it|E-23, Authority|
+|22 U.S.C. 2656|The law on the management of foreign affairs, under which Part V says the State Department may open talks.|relies on it|Part V|
 
 ### Workforce Fairness & Security
 
-#### <a id="p92"></a>P92 · Workplace Representation Fairness Act
+#### <a id="workplace-representation"></a>P92 · Workplace Representation Fairness Act
 
-*Card check, first-contract arbitration, ban on captive-audience meetings.*
+*Mediation and binding arbitration for first union contracts; later, majority sign-up and a ban on captive-audience meetings.*
 
 Phase II · Core · **Vehicle:** Phase II: Bill 13 WFA, Title I · Year 3–7; sooner if a window opens; then Phase III: Bill 13 WFA, Sec. 102 (majority sign-up; captive-audience meetings) · A date the text leaves open
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Federal Mediation and Conciliation Service|Leads|Phase II: Mediates a first contract on request once 90 days of bargaining have passed; if 30 days of mediation fail, refers the dispute to an arbitration panel.|Sec. 101|
-|First-contract arbitration panels (new; the bill calls them tripartite)|Takes part|Phase II: Set the terms of a first contract, binding for two years, weighing the employer's finances, its size, the cost of living and comparable pay.|Sec. 101|
+|First-contract arbitration panels (new; the bill calls them tripartite)|Takes part|Phase II: Set the terms of a first contract, binding for two years, weighing the employer's finances, its size, the cost of living and comparable pay. The section does not say who appoints them; the note for counsel suggests the Director of the Federal Mediation and Conciliation Service, who would also review their decisions.|Sec. 101; notes for counsel|
 |National Labor Relations Board|Takes part|Phase II: Certifies the workers' representative, where the employer has not recognized one, and enforces the duty to bargain that Sec. 101 amends. The 90 days run from the start of bargaining. †|notes for counsel; Sec. 101|
 |United States district courts|Oversees|Phase II: Review a panel's decision on the grounds available for arbitration awards.|Sec. 101|
 |Secretary of Labor|Oversees|Phase II: Reports to Congress each year on implementation, with the Commissioner of Social Security.|Sec. 503|
-|Employers|Takes part|Phase II: May not retaliate against an employee for exercising rights under the Act, which include the rights of Title I.|Sec. 501|
+|Employers|Takes part|Phase II: May not retaliate against an employee for exercising rights under the Act, which include the rights of Title I; the bill names no one to enforce this bar, and no remedy.|Sec. 501; notes for counsel|
 |National Labor Relations Board|Takes part|Phase III: A representative chosen by a majority through signed authorizations is certified without an election; the section does not say who certifies. †|Sec. 102|
 |Employers|Takes part|Phase III: May not require employees to attend meetings whose main purpose is to give the employer's views on representation.|Sec. 102|
 
 - **States:** Federal only. † *(Sec. 101)*
 - **Tribal governments:** Not named in the text. † *(Title I)*
-- **Starts:** Phase II: The bill's summary card dates its Phase II titles, this one among them, to Year 3–7 (2032 to 2036). Part III says the text on first contracts is ready to move whenever a window opens, and Part IV lists it among the measures that could move before 2029. The effective date is left open in the text. *(Part III; Part III, "The Core Agenda"; summary card; Part IV, "First-contract mediation and arbitration"; Sec. 502)* Phase III: A date the text leaves open. *(Sec. 102)*
-- **Done when:** Phase II: The first-contract rule is in force: either side can ask for mediation after 90 days of bargaining, and a dispute that mediation does not settle in 30 days goes to an arbitration panel, whose decision binds both sides for two years unless they agree otherwise. † *(Sec. 101)*
+- **Starts:** Phase II: The bill's summary card dates its Phase II titles, this one among them, to Year 3–7 (2032 to 2036). Part III says that first-contract mediation and arbitration can move when a window opens, once counsel has reviewed its binding arbitration, and Part IV lists it among the measures that could move before 2029. The effective date is left open in the text, and Sec. 502 makes it the same as for the bill's Phase I titles; the note for counsel asks for a date of its own. *(Part III; Part III, "The Core Agenda"; summary card; Part IV, "First-contract mediation and arbitration"; Sec. 502; notes for counsel)* Phase III: A date the text leaves open. *(Sec. 102)*
+- **Done when:** Phase II: The first-contract rule is in force: either side can ask for mediation after 90 days of bargaining, and a dispute that mediation does not settle in 30 days goes to an arbitration panel, whose decision binds both sides for two years unless they agree otherwise. † *(Sec. 101)* Phase III: A representative whom most employees choose in signed authorizations is certified without an election, and no employer requires attendance at a meeting held mainly to give its views on representation, from the date Sec. 102 leaves open. Part IV has no target for it. † *(Sec. 102)*
 
 **Dates**
 
@@ -4641,6 +4612,7 @@ Phase II · Core · **Vehicle:** Phase II: Bill 13 WFA, Title I · Year 3–7; s
 |When 30 days of mediation have passed|Phase II: The Service refers the dispute to an arbitration panel|Federal Mediation and Conciliation Service; First-contract arbitration panels|Sec. 101|
 |A number of days after enactment, left open in the text|Phase II: Title I takes effect|Federal Mediation and Conciliation Service; National Labor Relations Board †|Sec. 502|
 |Every year|Phase II: Annual report to Congress|Department of Labor; Social Security Administration|Sec. 503|
+|On a date the text leaves open|Phase III: Majority sign-up and the rule on captive-audience meetings take effect|National Labor Relations Board †|Sec. 102|
 
 **How we would know**
 
@@ -4655,9 +4627,9 @@ Phase II · Core · **Vehicle:** Phase II: Bill 13 WFA, Title I · Year 3–7; s
 |29 U.S.C. 158(d)|Phase II: The National Labor Relations Act, the duty to bargain collectively: a first-contract path of mediation, then binding arbitration. †|amends it|Sec. 101|
 |29 U.S.C. 172; 29 U.S.C. 173|Phase II: The Federal Mediation and Conciliation Service and its existing functions. †|relies on it|Sec. 101|
 
-#### <a id="p93"></a>P93 · National Paid Family & Medical Leave Standard
+#### <a id="paid-family-leave"></a>P93 · National Paid Family & Medical Leave Standard
 
-*Paid family and medical leave through a self-financing social insurance program, funded by a small contribution split equally between workers and employers.*
+*Paid family and medical leave through a social insurance program whose benefits are paid by a small contribution, split equally between workers and employers.*
 
 Phase II · Build · **Vehicle:** Bill 13 WFA, Title II · Year 3–7
 
@@ -4668,7 +4640,7 @@ Phase II · Build · **Vehicle:** Bill 13 WFA, Title II · Year 3–7
 |Secretary of the Treasury (Internal Revenue Service)|Takes part|Collects the dedicated contribution, which the section adds to the payroll taxes, and holds the Paid Family and Medical Leave Trust Fund, which is not one of Social Security's. The section names no collector. †|Sec. 203|
 |Secretary of Labor|Takes part|Reports to Congress each year, with the Commissioner, on implementation, benefit usage and the Trust Fund's solvency.|Sec. 503|
 |State governments with paid leave programs|Takes part|A State whose own program gives at least as much keeps it: its workers draw the State benefit, and the Commissioner pays the State from the Trust Fund.|Sec. 204|
-|Employers|Takes part|Pay half the contribution. Restore a worker who takes leave to the same or an equal job, and do not retaliate; these two duties move apart from the benefit, through the Senate's ordinary process (Sec. 3).|Secs. 3, 203 and 501|
+|Employers|Takes part|Pay half the contribution. Restore a worker who takes leave to the same or an equal job, and do not retaliate; these two duties move apart from the benefit, through the Senate's ordinary process (Sec. 3). The bill names no one to enforce the bar on retaliation, and no remedy.|Secs. 3, 203 and 501; notes for counsel|
 |Congress|Oversees|Receives the Commissioner's recommendations on benefits if the certified rate would pass the highest rate the bill allows, and the yearly report.|Secs. 203 and 503|
 
 - **States:** Federal only. A State need do nothing. A State that runs its own program with benefits at least equal keeps it and is paid from the Trust Fund. † *(Secs. 201 and 204)*
@@ -4701,7 +4673,7 @@ Phase II · Build · **Vehicle:** Bill 13 WFA, Title II · Year 3–7
 |2 U.S.C. 641(g); 2 U.S.C. 644|The Congressional Budget Act: the bar on carrying changes to Social Security in a reconciliation bill, which is why the note for counsel asks for a new section of the Code.|refers to it|notes for counsel|
 |U.S. Const., Art. I, §8, cl. 1|The taxing and spending powers, on which the contribution and the benefits rest.|relies on it|notes for counsel|
 
-#### <a id="p94"></a>P94 · Federal Paid Sick Leave Standard
+#### <a id="paid-sick-leave"></a>P94 · Federal Paid Sick Leave Standard
 
 *Workers earn paid sick time as they work, phased in for small employers, without overriding stronger State laws.*
 
@@ -4710,7 +4682,7 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title III · Months 24–30
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Labor|Leads|Reports to Congress each year on implementation, with the Commissioner of Social Security. The title names no one to enforce the standard. †|Sec. 503|
-|Employers|Takes part|Let each employee earn paid sick time, restore an employee who takes it to the same or an equal job, and do not retaliate.|Secs. 301 and 501|
+|Employers|Takes part|Let each employee earn paid sick time, restore an employee who takes it to the same or an equal job, and do not retaliate; the bill names no one to enforce the standard or the bar on retaliation, and no remedy for either.|Secs. 301 and 501; notes for counsel|
 
 - **States:** Sets a national floor. A State or local law, or a collective bargaining agreement, that gives more paid sick time stands. States are also employers under the title; the note for counsel asks that private damages suits against them be limited. † *(Sec. 303; notes for counsel)*
 - **Tribal governments:** The title names no tribal government and directs no grant. It does not say whether a tribal government is an "employer". † *(Sec. 301)*
@@ -4736,9 +4708,9 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title III · Months 24–30
 |---|---|---|---|
 |U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce, on which the note for counsel rests this title. The title amends no existing law and cites none.|relies on it|notes for counsel|
 
-#### <a id="p95"></a>P95 · Worker Mobility & Fair Competition Act
+#### <a id="worker-mobility"></a>P95 · Worker Mobility & Fair Competition Act
 
-*Limits on non-compete agreements for workers below the executive tier.*
+*A ban on non-compete agreements for workers below a pay threshold.*
 
 Phase I · Build · **Vehicle:** Bill 13 WFA, Title IV · Months 24–30
 
@@ -4747,7 +4719,7 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title IV · Months 24–30
 |Secretary of Labor|Leads|Enforces the title, with the Federal Trade Commission and State attorneys general, and reports to Congress each year on implementation, with the Commissioner of Social Security. The title names three enforcers and does not divide the work. †|Secs. 403 and 503; notes for counsel|
 |Federal Trade Commission|Takes part|Enforces the title as well.|Sec. 403|
 |State attorneys general|Takes part|Enforce the title as well.|Sec. 403|
-|Employers|Takes part|May not make, enforce or threaten to enforce a noncompete agreement with a worker paid less than a yearly amount the text leaves open, except in the sale of a business; must tell affected workers that existing ones cannot be enforced. A worker may sue for damages. An employer may not retaliate against a worker who exercises rights under the Act.|Secs. 401, 403 and 501|
+|Employers|Takes part|May not make, enforce or threaten to enforce a noncompete agreement with a worker paid less than a yearly amount the text leaves open, except in the sale of a business; must tell affected workers that existing ones cannot be enforced. A worker may sue for damages. An employer may not retaliate against a worker who exercises rights under the Act; the bill names no one to enforce that bar, and no remedy.|Secs. 401, 403 and 501; notes for counsel|
 
 - **States:** Federal only. A State attorney general may enforce it. The title does not say whether a State law that bans more noncompete agreements stays in force. † *(Secs. 401 and 403)*
 - **Tribal governments:** The title names no tribal government and directs no grant. † *(Sec. 401)*
@@ -4766,7 +4738,7 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title IV · Months 24–30
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Workers bound by a noncompete agreement who are paid less than the yearly amount the bill sets, which the text leaves open ‡|About one in five American workers is bound by a noncompete agreement (the bill's finding); the agenda gives no figure for workers under that pay level|Ban in force; employers have notified affected workers|No noncompete agreement made or enforced with a worker under that pay level; enforcement actions reported|The Secretary of Labor's annual report to Congress (WFA Sec. 503)|Sec. 401|
+|Workers bound by a noncompete agreement who are paid less than the yearly amount the bill sets, which the text leaves open ‡|About one in five American workers is subject to a noncompete agreement, as the Federal Trade Commission estimated in 2024 (the bill's finding); the agenda gives no figure for workers under that pay level|Ban in force; employers have notified affected workers|No noncompete agreement made or enforced with a worker under that pay level; enforcement actions reported|The Secretary of Labor's annual report to Congress (WFA Sec. 503)|Sec. 401|
 
 **The law**
 
@@ -4774,7 +4746,7 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title IV · Months 24–30
 |---|---|---|---|
 |U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce, on which the note for counsel rests this title. The title amends no existing law and cites none.|relies on it|notes for counsel|
 
-#### <a id="p116"></a>P116 · Expand the EITC for Workers Without Children
+#### <a id="eitc-without-children"></a>P96 · Expand the EITC for Workers Without Children
 
 *Make permanent, from tax year 2032, the 2021 expansion of the earned income tax credit for workers without qualifying children: a rate of 15.3%, a general minimum age of 19 and no upper age limit.*
 
@@ -4821,16 +4793,16 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title III · Year 3–6
 
 ### Second Chance & Public Safety
 
-#### <a id="p96"></a>P96 · Fresh Start & Workforce Reentry Act
+#### <a id="fresh-start-and-reentry"></a>P97 · Fresh Start & Workforce Reentry Act
 
-*Automatic record sealing + job training/housing grants.*
+*Automatic sealing of eligible federal records, and grants to States that do the same; grants for job training and placement after prison.*
 
 Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title I · Year 2–3
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Attorney General|Leads|Writes the rule on who may still see a sealed record; sets the standards a State sealing system must meet to earn a grant; reports each year on records sealed.|Secs. 101, 102 and 702|
-|Secretary of Labor|Leads|Expands the Federal Bonding Program and makes grants for job placement, training and transitional work for people leaving Federal and State custody.|Sec. 103|
+|Secretary of Labor|Leads|Expands the Federal Bonding Program and makes grants for job placement, training and transitional work for people leaving Federal and State custody; the section authorizes no money for them.|Sec. 103; notes for counsel|
 |Federal courts|Takes part|Would seal the court's own record of each case, which its clerk keeps; the Administrative Office sets the form of those records. The bill does not say who seals a record. ‡|notes for counsel|
 |Federal Bureau of Investigation|Takes part|Would seal arrest and conviction entries in the national criminal history files that background checks draw on. ‡|Sec. 101|
 |Office of Justice Programs (Department of Justice)|Takes part|Would award the sealing incentive grants to States. ‡|Sec. 102|
@@ -4841,7 +4813,7 @@ Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title I · Year 2–3
 - **Tribal governments:** The incentive grants go to States; tribal justice systems are not named. † *(Sec. 102)*
   - Consult tribal governments before the bill is introduced, on the reentry grants and on records held by tribal courts. ‡
 - **Starts:** Introduced in 2031, once Part A of the Anti-Corruption and Fair Markets Act has passed; in force a number of days after enactment that the text leaves open. The bill's summary card gives its Phase I titles Year 2–3 (2031 to 2032). *(summary card; Sec. 701)*
-- **Done when:** A sealing system is operating two years after the title takes effect, and five years after it takes effect all eligible Federal records are sealed automatically. † *(Part IV, "Automatic sealing of federal records")*
+- **Done when:** A sealing system is operating two years after the title takes effect, and five years after it takes effect all eligible Federal records are sealed automatically. Housing grants for people leaving prison are not yet drafted. † *(Part IV, "Automatic sealing of federal records"; Part V)*
 
 **Dates**
 
@@ -4865,26 +4837,26 @@ Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title I · Year 2–3
 |15 U.S.C. 1681c|The Fair Credit Reporting Act's limits on what a consumer report may contain. The note for counsel asks that sealed records be kept out of such reports. †|refers to it|notes for counsel|
 |28 U.S.C. 534|The Attorney General's authority over identification and criminal history records, which the bill does not cite. ‡|does not name it|Sec. 101|
 
-#### <a id="p97"></a>P97 · Expand First Step Act Nationwide
+#### <a id="first-step-act"></a>P98 · First Step Act Funding & Grants for States
 
-*Earned-time credit + PATTERN-style risk assessment for state systems, via DOJ grant conditions.*
+*Money authorized so that every eligible person in Federal prison can earn time off through programs, and grants to States that adopt the same earned-time and risk-assessment systems.*
 
 Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title II · Year 2–3
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Bureau of Prisons|Leads|Expands programs and productive activities until every eligible person in Federal custody can earn time credits.|Sec. 201|
-|Attorney General|Leads|Answers for the Justice Department's grants to States that adopt earned-time and risk-and-needs systems, which the bill gives no one to make; reports each year on capacity and participation. †|Part V; Sec. 702|
+|Bureau of Prisons|Leads|With the money the title authorizes, expands programs and productive activities so that every eligible person in Federal custody can earn time credits.|Sec. 201|
+|Attorney General|Leads|Answers for the Justice Department's grants to States that adopt earned-time and risk-and-needs systems, which the bill gives no one to make; reports each year on capacity and participation. †|Scoring Sheet, P98, "the path from here"; Sec. 702|
 |Office of Justice Programs (Department of Justice)|Takes part|Would award the State adoption grants. ‡|Sec. 202|
 |Inspector General of the Department of Justice|Oversees|Audits earned-time credits and program capacity every two years and reports to Congress.|Sec. 203|
 |State governments (their corrections departments)|Takes part|May adopt earned-time and risk-and-needs systems and receive a grant for it.|Sec. 202|
 
-- **States:** Conditional funding. New money for States that choose to adopt; no existing funds are at stake. † *(Secs. 3 and 202)*
+- **States:** Conditional funding. The title authorizes grants for States that choose to adopt earned-time and risk-and-needs systems; no existing funds are at stake. † *(Secs. 3 and 202)*
   - Federal only: Program capacity in Federal prisons. † *(Sec. 201)*
 - **Tribal governments:** The adoption grants go to States; tribal justice systems are not named. † *(Sec. 202)*
   - Consult tribal governments before the bill is introduced, on the grants to State correctional systems. ‡
 - **Starts:** Introduced in 2031, once Part A of the Anti-Corruption and Fair Markets Act has passed; in force a number of days after enactment that the text leaves open. The bill's summary card gives its Phase I titles Year 2–3 (2031 to 2032). Part IV lists Title II among the bills that could move in the 120th Congress, before 2029. *(summary card; Sec. 701; Part IV, "Earned-time credits for state systems")*
-- **Done when:** Within two years of taking effect a capacity plan is funded, and within five every eligible person in Federal custody is able to earn time credits. No target is set for State adoption. † *(Part IV, "First Step Act programming")*
+- **Done when:** Within two years of taking effect Congress has appropriated the money Sec. 201 authorizes, and within five every eligible person in Federal custody is able to earn time credits. No target is set for State adoption. † *(Part IV, "First Step Act programming")*
 
 **Dates**
 
@@ -4898,7 +4870,7 @@ Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title II · Year 2–3
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|First Step Act programming|Program capacity short of the eligible population|Capacity plan funded|Every eligible person able to earn time credits|Bureau of Prisons; DOJ Inspector General|Part IV, "First Step Act programming"|
+|First Step Act programming|Program capacity short of the eligible population|The money Sec. 201 authorizes is appropriated|Every eligible person able to earn time credits|Bureau of Prisons; DOJ Inspector General|Part IV, "First Step Act programming"|
 
 **The law**
 
@@ -4906,9 +4878,9 @@ Phase I · Core · **Vehicle:** Bill 14 SCPS Act, Title II · Year 2–3
 |---|---|---|---|
 |18 U.S.C. 3632|The First Step Act's risk and needs assessment system, under which time credits are earned.|relies on it|Sec. 201|
 
-#### <a id="p98"></a>P98 · Recidivism Reduction & Correctional Standards Act
+#### <a id="recidivism-and-corrections"></a>P99 · Recidivism Reduction & Correctional Standards Act
 
-*Small community-based facilities, vocational/education mandate, "normality principle".*
+*Standards for rehabilitation, mental and behavioral health care and family contact as a condition of federal grants, permission for pilot facilities, and one national measure of recidivism.*
 
 Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title III · Phase II; the bill's summary card gives no date
 
@@ -4920,7 +4892,7 @@ Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title III · Phase II; the b
 
 - **States:** Conditional funding. The condition attaches to an existing grant program. The note for counsel asks that it be kept modest relative to the grant. † *(Secs. 3 and 301; notes for counsel)*
 - **Tribal governments:** The condition and the standards name States; tribal justice systems and detention facilities are not named. † *(Sec. 301)*
-  - Consult tribal governments before the bill is introduced, on the correctional standards and the pilot facilities, which name States only. ‡
+  - Consult tribal governments before the bill is introduced, on the correctional standards, which name States only, and on the pilot facilities. ‡
 - **Starts:** The bill is introduced in 2031, once Part A of the Anti-Corruption and Fair Markets Act has passed; its summary card gives this Phase II title no date. The standards become a grant condition from a fiscal year the text leaves open. *(Part III; Title III; Sec. 301; summary card)*
 - **Done when:** The States that take justice assistance grants for corrections have adopted the standards, and one measure of recidivism is in use for Federal and State reporting. The start year is left open, and Part IV has no target for it. A rule on the size or place of facilities, a vocational and education mandate, and the principle of normality are not yet drafted. † *(Secs. 301 and 303; Part V)*
 
@@ -4944,9 +4916,9 @@ Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title III · Phase II; the b
 |34 U.S.C. 10151; 34 U.S.C. 10152|The Edward Byrne Memorial Justice Assistance Grant Program (10151), whose grants to States and localities may pay for corrections programs (10152). The bill puts its standards on that money. ‡|relies on it|Sec. 301|
 |U.S. Const., Art. I, §8, cl. 1|The Spending Clause: the standards bind a State only as a condition of a grant.|relies on it|Sec. 3|
 
-#### <a id="p99"></a>P99 · Pretrial Risk-Based Release Act
+#### <a id="pretrial-release"></a>P100 · Pretrial Risk-Based Release Act
 
-*Risk-based pretrial release, end wealth-based detention.*
+*Grants to States that adopt risk-based release, audits of risk tools, and a rule for the federal courts, close to current law, that no one is held before trial only for lack of money.*
 
 Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title IV · Phase II; the bill's summary card gives no date
 
@@ -4957,7 +4929,7 @@ Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title IV · Phase II; the bi
 |Office of Justice Programs (Department of Justice)|Takes part|Would award the incentive grants to States. ‡|Sec. 403|
 |State governments (their courts and pretrial agencies)|Takes part|May adopt risk-based pretrial release systems that meet the standards and receive a grant for it.|Sec. 403|
 
-- **States:** Federal only. Bail is mainly State law, as Part V says; the title reaches State systems only through grants a State may decline. † *(Secs. 3, 401 and 403; Part V)*
+- **States:** Federal only. Bail is mainly a State matter, as Part V says; the title reaches State systems only through grants a State may decline. † *(Secs. 3, 401 and 403; Part V)*
   - Conditional funding: State incentive grants. *(Sec. 403)*
 - **Tribal governments:** The incentive grants go to States; tribal courts are not named. † *(Sec. 403)*
   - Consult tribal governments before the bill is introduced, on the incentive grants, which go to States. ‡
@@ -4984,9 +4956,9 @@ Phase II · Build · **Vehicle:** Bill 14 SCPS Act, Title IV · Phase II; the bi
 |18 U.S.C. 3142|The statute on release or detention of a defendant pending trial.|amends it|Sec. 401|
 |U.S. Const., Art. I, §8, cl. 1|The Spending Clause, for the grants to States; the Federal rule rests on Congress's powers over Federal courts and offenses.|relies on it|Sec. 3|
 
-#### <a id="p100"></a>P100 · National Public Safety & Officer Standards Act
+#### <a id="officer-standards"></a>P101 · National Public Safety & Officer Standards Act
 
-*Federal decertification registry, use-of-force reporting mandate, qualified immunity reform.*
+*A national index of officers decertified or separated for serious misconduct, checked before agencies with federal policing grants hire; a duty to report uses of force and a reform of qualified immunity are still to be drafted.*
 
 Phase III · Long horizon · **Vehicle:** Bill 14 SCPS Act, Title V · Phase III; the bill's summary card gives no date
 
@@ -4999,7 +4971,7 @@ Phase III · Long horizon · **Vehicle:** Bill 14 SCPS Act, Title V · Phase III
 - **States:** Conditional funding. The duties fall on each law enforcement agency that takes community-policing funds, whoever runs it: the program's grants go to States, local governments and tribal governments (34 U.S.C. 10381(a)). † *(Secs. 3 and 502)*
 - **Tribal governments:** The title names no tribal government. Its index builds on "existing State reporting systems", and tribal certification systems are not mentioned, while the community-policing grants whose funds it conditions go to tribal governments too. † *(Secs. 501 and 502)*
   - Consult tribal governments before the bill is introduced, on an index that builds on State systems only and on a hiring condition that reaches tribal police. ‡
-- **Starts:** The bill is introduced in 2031, once Part A of the Anti-Corruption and Fair Markets Act has passed; its summary card gives this Phase III title no date. The title takes effect on a date the text leaves open, and Sec. 701 gives it none. *(Part III; Title V; summary card; Sec. 504)*
+- **Starts:** The bill is introduced in 2031, once Part A of the Anti-Corruption and Fair Markets Act has passed; its summary card gives this Phase III title no date. The title takes effect on a date that Sec. 504 leaves open. *(Part III; Title V; summary card; Sec. 504)*
 - **Done when:** No date is set. The index is kept; every agency that takes community-policing funds checks it before hiring and reports to it; and an officer can contest an entry, though Sec. 503 names no one to hear the contest. Part IV has no target for it. The mandate to report uses of force and the reform of qualified immunity are not yet drafted. † *(Secs. 501, 502 and 503; notes for counsel; Part V)*
 
 **Dates**
@@ -5023,9 +4995,9 @@ Phase III · Long horizon · **Vehicle:** Bill 14 SCPS Act, Title V · Phase III
 
 ### Housing & Land Use
 
-#### <a id="p101"></a>P101 · National Baseline Zoning Standard
+#### <a id="baseline-zoning"></a>P102 · Baseline Zoning Standard Through Grants
 
-*As-of-right multifamily in all residential zones, cap on local zoning-category proliferation, tied to transportation/CDBG funding.*
+*Multifamily homes as of right on any residential lot, as a condition of federal grants, not a mandate; a cap on the number of zoning categories is still to be drafted.*
 
 Phase II · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
@@ -5033,14 +5005,14 @@ Phase II · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |Secretary of Transportation|Leads|Awards the competitive grants that the baseline zoning standard is a condition of; publishes model ordinances and helps localities adopt them.|Secs. 201 and 602|
 |Secretary of Housing and Urban Development|Takes part|Lead agency for the Act; writes the technical-assistance rules with Transportation, takes part with it in awarding the grants, and runs the block-grant preference of Sec. 101(c), for which the standard is a criterion.|Secs. 201, 202 and 602; Part IV, "Housing continuation grants"|
-|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of four reforms (ending single-family-only zoning on a share of its residential land, cutting minimum lot sizes, ending parking minimums near transit, or legalizing accessory dwelling units), permit the standard's number of homes as of right on every residential lot, from a fiscal year the text leaves open, and keep the permitting shot clock (P102). As of right means that a project that meets the rules is approved with no special hearing. Grantees adopt anti-displacement measures and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
+|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of four reforms (ending single-family-only zoning on a share of its residential land, cutting minimum lot sizes, ending parking minimums near transit, or legalizing accessory dwelling units), permit the standard's number of homes as of right on every residential lot, from a fiscal year the text leaves open, and keep the permitting shot clock (P103). As of right means that a project that meets the rules is approved with no special hearing. Grantees adopt anti-displacement measures, inclusionary zoning and just-cause eviction protections among them, and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
 - **States:** Conditional funding. The condition falls on localities that apply for the grants, and the standard is also a criterion for the preference that Sec. 101(c) gives States in block-grant and HOME money; no State or locality is required to change its rules, and baseline HUD funding is not conditioned. *(Sec. 202; summary card)*
 - **Tribal governments:** The grants go to localities; tribal governments are not named as eligible applicants. † *(Sec. 201)*
   - Consult tribal governments before the bill is introduced, on the zoning grants, which go to local governments. ‡
-- **Starts:** P103 is the first stage of this standard. The agenda marks this second stage Phase II, gives the bill one window, Year 2–4 (2031 to 2033), and dates neither stage on its own. Sec. 202 makes the standard a condition from a fiscal year it leaves open; the grants are authorized for fiscal years 2031–2036. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(Part III; summary card; Secs. 201 and 202; Part V)*
-- **Done when:** Every grantee jurisdiction permits the standard's number of homes as of right on any lot zoned for residential use. The section leaves that number and its start year open, and Part IV's housing target is a Phase I target. The cap on zoning categories is not yet drafted. † *(Sec. 202; Part V)*
+- **Starts:** P104 is the first stage of this standard. The agenda marks this second stage Phase II, gives the bill one window, Year 2–4 (2031 to 2033), and dates neither stage on its own. Sec. 202 makes the standard a condition from a fiscal year it leaves open; the grants are authorized for fiscal years 2031–2036. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(Part III; summary card; Secs. 201 and 202; Part V)*
+- **Done when:** Every grantee jurisdiction permits the standard's number of homes as of right on any lot zoned for residential use. The section leaves that number and its start year open and does not yet tell this standard from its first stage (P104), and Part IV's housing target is a Phase I target. The cap on zoning categories is not yet drafted. † *(Sec. 202; Part V)*
 
 **Dates**
 
@@ -5063,9 +5035,9 @@ Phase II · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |U.S. Const., Art. I, §8, cl. 1|The Spending Clause: the standard is a condition on a grant, not a Federal land-use rule.|relies on it|Sec. 3|
 
-#### <a id="p102"></a>P102 · Federal Permitting Shot Clock
+#### <a id="permitting-deadlines"></a>P103 · Permitting Shot Clock Through Grants
 
-*A completeness check, then category-based review deadlines; deemed approval only for by-right, code-compliant projects, with health, safety, environmental, and utility-capacity exceptions.*
+*As a condition of federal zoning grants, not a mandate: a completeness check, then review deadlines by project category; deemed approval only for by-right, code-compliant projects, with exceptions for environmental review, sites with a documented hazard, and utility capacity.*
 
 Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
@@ -5073,7 +5045,7 @@ Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |Secretary of Transportation|Leads|Awards the competitive grants that the permitting shot clock is a condition of; publishes model ordinances and helps localities adopt them.|Secs. 201 and 602|
 |Secretary of Housing and Urban Development|Takes part|Lead agency for the Act; sets, by regulation, the review period for each category of project; writes the technical-assistance rules with Transportation, and takes part with it in awarding the grants.|Secs. 101, 201, 203 and 602; Part IV, "Housing continuation grants"|
-|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of the four zoning reforms Sec. 201(b) lists, meet the baseline zoning standard (P103) and adopt the permitting shot clock. Under the clock, a complete application that meets the codes, for a project permitted as of right (one that needs no special hearing), counts as approved if the deadline passes. That does not hold for a project that needs environmental review, stands on a site with a documented hazard, or lacks water, sewer or electric capacity; for those, the locality publishes the reason for delay and a binding new schedule. Grantees adopt anti-displacement measures and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
+|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of the four zoning reforms Sec. 201(b) lists, meet the baseline zoning standard (P102) and adopt the permitting shot clock. Under the clock, a complete application that meets the codes, for a project permitted as of right (one that needs no special hearing), counts as approved if the deadline passes. That does not hold for a project that needs environmental review, stands on a site with a documented hazard, or lacks water, sewer or electric capacity; for those, the locality publishes the reason for delay and a binding new schedule. Grantees adopt anti-displacement measures, inclusionary zoning and just-cause eviction protections among them, and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 |Local water, sewer and electric utilities|Takes part|May certify that capacity is lacking, which takes a project out of deemed approval.|Sec. 203|
 
@@ -5106,9 +5078,9 @@ Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |U.S. Const., Art. I, §8, cl. 1|The Spending Clause: the shot clock is a condition on a grant, not a Federal land-use rule.|relies on it|Sec. 3|
 
-#### <a id="p103"></a>P103 · End Single-Family-Only Zoning Nationwide
+#### <a id="duplexes-and-triplexes"></a>P104 · Legalize Duplexes and Triplexes Through Grants
 
-*Legalize duplex/triplex/ADU as-of-right.*
+*Grants for places that change their zoning to allow more homes, such as duplexes, triplexes and accessory units. Taking part is voluntary.*
 
 Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
@@ -5116,14 +5088,14 @@ Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |Secretary of Transportation|Leads|Awards the competitive grants that the baseline zoning standard is a condition of; publishes model ordinances and helps localities adopt them.|Secs. 201 and 602|
 |Secretary of Housing and Urban Development|Takes part|Lead agency for the Act; writes the technical-assistance rules with Transportation, takes part with it in awarding the grants, and runs the block-grant preference of Sec. 101(c), for which the standard is a criterion.|Secs. 101, 201, 202 and 602; Part IV, "Housing continuation grants"|
-|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of four reforms (ending single-family-only zoning on a share of its residential land, cutting minimum lot sizes, ending parking minimums near transit, or legalizing accessory dwelling units), permit the standard's number of homes as of right on every residential lot, from a fiscal year the text leaves open, and keep the permitting shot clock (P102). As of right means that a project that meets the rules is approved with no special hearing. Grantees adopt anti-displacement measures and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
+|Local governments that apply|Takes part|Choose whether to apply. To be eligible, a locality must have made at least one of four reforms (ending single-family-only zoning on a share of its residential land, cutting minimum lot sizes, ending parking minimums near transit, or legalizing accessory dwelling units), permit the standard's number of homes as of right on every residential lot, from a fiscal year the text leaves open, and keep the permitting shot clock (P103). As of right means that a project that meets the rules is approved with no special hearing. Grantees adopt anti-displacement measures, inclusionary zoning and just-cause eviction protections among them, and, for continuation grants, report homes permitted, started and completed.|Secs. 201, 202 and 203|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
 - **States:** Conditional funding. The condition falls on localities that apply for the grants, and the standard is also a criterion for the preference that Sec. 101(c) gives States in block-grant and HOME money; no State or locality is required to change its rules, and baseline HUD funding is not conditioned. *(Sec. 202; summary card)*
 - **Tribal governments:** The grants go to localities; tribal governments are not named as eligible applicants. † *(Sec. 201)*
   - Consult tribal governments before the bill is introduced, on the zoning grants, which go to local governments. ‡
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). The grants are authorized for fiscal years 2031 through 2036, and Title II must be operating within a number of months of enactment that the text leaves open. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 201 and 601)*
-- **Done when:** Grants are being awarded on the standard, continuation grants are prioritized by the homes actually built, and five years after it takes effect housing starts average at least 1.7 million a year over years 3 to 5, the target Part IV sets for this Act and the 2026 ROAD to Housing Act together. † *(Part IV, "Housing starts")*
+- **Done when:** Grants are being awarded on the standard, continuation grants are prioritized by the homes actually built, and five years after it takes effect housing starts average at least 1.7 million a year over years 3 to 5, the target Part IV sets for this Act and the 2026 ROAD to Housing Act together. The bill does not yet write this first stage apart from the full standard (P102). † *(Part IV, "Housing starts"; Part V)*
 
 **Dates**
 
@@ -5147,21 +5119,21 @@ Phase I · Core · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |---|---|---|---|
 |U.S. Const., Art. I, §8, cl. 1|The Spending Clause: the standard is a condition on a grant, not a Federal land-use rule.|relies on it|Sec. 3|
 
-#### <a id="p104"></a>P104 · NEPA Categorical Exclusion for Infill Housing
+#### <a id="infill-housing-review"></a>P105 · NEPA Exemption for Small Infill Housing
 
-*Streamlined federal environmental review below a size/impact threshold.*
+*Takes small, federally aided infill housing out of review under the National Environmental Policy Act, except in flood zones, wetlands and protected habitat.*
 
 Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Housing and Urban Development|Leads|Lead agency for the Act where it does not provide otherwise. The section itself names no office: it applies to any federally assisted residential project that meets its test. Transmits the three-year review of the Act.|Secs. 602 and 603; Part V|
+|Secretary of Housing and Urban Development|Leads|Lead agency for the Act where it does not provide otherwise. The section itself names no office: it applies to small infill housing projects with aid from any Federal agency. Transmits the three-year review of the Act.|Secs. 602 and 603; Part V; notes for counsel|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
 - **States:** Federal only. † *(Sec. 204)*
 - **Tribal governments:** The section names no tribal government and directs no grant. † *(Sec. 204)*
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). Title II, which holds the section, must be operating within a number of months of enactment that the text leaves open; the section sets no date of its own. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 204 and 601)*
-- **Done when:** The exclusion is in force for projects up to the number of units the text leaves open, by the date Sec. 601(b) sets for Title II, whose number of months is left open. Part IV has no target for it. † *(Secs. 204 and 601)*
+- **Done when:** The exemption is in force for projects up to the number of units the text leaves open, by the date Sec. 601(b) sets for Title II, whose number of months is left open. Part IV's target for housing starts is for this whole Act and the 2026 ROAD to Housing Act together; it has none for this section alone. † *(Secs. 204 and 601; Part IV, "Housing starts")*
 
 **Dates**
 
@@ -5174,20 +5146,20 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|How long environmental review takes for federally assisted infill housing; projects cleared without full review ‡|HUD-assisted infill housing is excluded by the 21st Century ROAD to Housing Act of 2026 (Pub. L. 119-101), once HUD amends its rules; the same law exempts housing assisted by the Department of Agriculture on infill sites|Exclusion in force for federally assisted infill projects of no more than the number of units left open in the text|Projects in flood hazard areas or wetlands, or affecting listed species, still reviewed in full|HUD's yearly report on cuts in review times, which the 2026 housing law requires from July 2028 to July 2033 (Pub. L. 119-101, sec. 206(d)); nothing is named for later years or other agencies|Sec. 204|
+|How long environmental review takes for federally assisted infill housing; projects cleared without full review ‡|The 21st Century ROAD to Housing Act of 2026 (Pub. L. 119-101) will normally spare HUD-assisted infill housing full NEPA review once HUD amends its rules; the same law frees housing assisted by the Department of Agriculture on infill sites from environmental studies|Exemption in force for federally assisted infill projects of no more than the number of units left open in the text|Projects in flood hazard areas or wetlands, or affecting listed species or their habitat, still under NEPA|HUD's yearly report on cuts in review times, which the 2026 housing law requires from July 2028 to July 2033 (Pub. L. 119-101, sec. 206(d)); nothing is named for later years or other agencies|Sec. 204; Part V|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|42 U.S.C. 4332|Section 102 of the National Environmental Policy Act (NEPA): the duty to review a project's effect on the environment, which the section lifts for small infill projects. †|refers to it|Sec. 204|
-|Endangered Species Act of 1973|One of the three limits on the exclusion; the section names the Act and no section of it.|refers to it|Sec. 204|
-|Pub. L. 119-101|The 21st Century ROAD to Housing Act of 2026, which already excludes HUD-assisted infill housing, once HUD amends its rules.|refers to it|Part V|
+|42 U.S.C. 4332|Section 102 of the National Environmental Policy Act (NEPA): the duty to review a project's effect on the environment, which the section lifts for small infill projects with federal aid. †|refers to it|Sec. 204|
+|Endangered Species Act of 1973|One of the three limits on the exemption; the section names the Act and no section of it.|refers to it|Sec. 204|
+|Pub. L. 119-101|The 21st Century ROAD to Housing Act of 2026, which will normally spare HUD-assisted infill housing full NEPA review once HUD amends its rules, for which it sets no deadline. Other environmental laws still apply.|refers to it|Part V|
 |Pub. L. 119-155|The December 2026 law that widens when any agency may rely on a categorical exclusion.|refers to it|Part V|
 
-#### <a id="p105"></a>P105 · Modular & Manufactured Housing Code Harmonization
+#### <a id="modular-and-manufactured-housing"></a>P106 · Modular & Manufactured Housing Code Harmonization
 
-*Uniform national code recognition across state lines.*
+*Modular homes built to a model code recognized across state lines; for manufactured homes, the end of the permanent-chassis rule became law in 2026.*
 
 Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 
@@ -5196,10 +5168,10 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |Secretary of Housing and Urban Development|Leads|Establishes recognition across State lines of modular housing built to a model code, and amends the standards for manufactured homes to drop the permanent chassis, so far as the 2026 housing law has not already done so. Transmits the three-year review of the Act.|Secs. 101, 205 and 603|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
-- **States:** Not stated. The section orders national recognition of modular homes built to a model code. It does not say which code, or whether a State or locality must accept such a home; if it must, the rule overrides State and local building codes. † *(Sec. 205; Scoring Sheet, P105, "will it hold up in court"; summary card)*
+- **States:** Not stated. The section orders national recognition of modular homes built to a model code. It does not say which code, or whether a State or locality must accept such a home; if it must, the rule overrides State and local building codes. † *(Sec. 205; Scoring Sheet, P106, "will it hold up in court"; summary card)*
 - **Tribal governments:** The section names no tribal government and directs no grant. † *(Sec. 205)*
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). Title II, which holds the section, must be operating within a number of months of enactment that the text leaves open; the section sets no date of its own. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 205 and 601)*
-- **Done when:** Modular housing built to a model code is recognized across State lines, and the standards for manufactured homes are amended, by the date Sec. 601(b) sets for Title II, whose number of months is left open. Part IV has no target for it. † *(Secs. 205 and 601)*
+- **Done when:** Modular homes built to a model code are recognized across State lines, by the date Sec. 601(b) sets for Title II, whose number of months is left open. For manufactured homes, the end of the permanent-chassis rule became law in 2026. Part IV's target for housing starts is for this whole Act and the 2026 ROAD to Housing Act together; it has none for this section alone. † *(Secs. 205 and 601; Part V; Part IV, "Housing starts")*
 
 **Dates**
 
@@ -5221,7 +5193,7 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title II · Year 2–4
 |The manufactured home construction and safety standards|The Federal standards for manufactured homes, which the Secretary is told to amend. The section cites no law or regulation for them.|amends it|Sec. 205|
 |Pub. L. 119-101|The 21st Century ROAD to Housing Act of 2026. Its section 301 already strikes the permanent-chassis requirement and orders new standards.|refers to it|notes for counsel|
 
-#### <a id="p117"></a>P117 · Affordable Housing Construction
+#### <a id="affordable-housing-construction"></a>P107 · Affordable Housing Construction
 
 *Grants and loan guarantees to build affordable homes to rent or own, kept affordable for 50 years where a grant pays for them and 30 years where a guarantee does.*
 
@@ -5229,9 +5201,9 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title III · Year 2–4
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Housing and Urban Development|Leads|Gives the grants and the loan guarantees by the five priorities of Sec. 301(c) (localities in States with limits on corporate owners; projects tied to public transit; rural and small metropolitan areas; homes for households at or below 30% of the area median income; and housing with services for vulnerable people); sets by regulation the rents and prices that are affordable; recaptures the subsidy when a home leaves affordable use; reports each year on the homes built; and reviews the Act every three years.|Secs. 301, 602 and 603|
+|Secretary of Housing and Urban Development|Leads|Gives the grants and the loan guarantees by the five priorities of Sec. 301(c) (localities in States with a law that qualifies under Sec. 101; projects tied to public transit; rural and small metropolitan areas; homes for households at or below 30% of the area median income; and housing with services for vulnerable people); sets by regulation the rents and prices that are affordable; recaptures the subsidy when a home leaves affordable use; reports each year on the homes built; and reviews the Act every three years.|Secs. 301, 602 and 603|
 |Office of Fair Housing and Equal Opportunity|Takes part|The office through which the Secretary fits the grants to the duty to further fair housing.|Sec. 602|
-|States and State housing finance agencies|Takes part|May receive the grants and guarantees; one of the five priorities is for localities in States that have adopted the limits on corporate owners (P41).|Sec. 301|
+|States and State housing finance agencies|Takes part|May receive the grants and guarantees; one of the five priorities is for localities in States with a law that qualifies under Sec. 101 (P42): limits on corporate owners, or a tax on vacant homes or on holdings beyond two homes.|Sec. 301; summary card|
 |Units of local government and public housing authorities|Takes part|May receive the grants and guarantees.|Sec. 301|
 |Indian tribes and tribally designated housing entities|Takes part|May receive the grants and guarantees; the yearly report counts the homes they build.|Secs. 301 and 603|
 |Nonprofit housing developers and community development corporations; for-profit housing developers|Takes part|Nonprofits may receive the grants and guarantees; for-profit developers may receive guarantees only, where the project meets all the covenant requirements.|Sec. 301|
@@ -5240,7 +5212,7 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title III · Year 2–4
 |Department of the Interior|Takes part|Approves a covenant that binds trust land for seven years or more, which the covenants of 50 and 30 years would.|notes for counsel|
 |Comptroller General (Government Accountability Office)|Oversees|Has access to the programs' records for audits Congress asks for.|Sec. 603|
 
-- **States:** Conditional funding. States and localities apply or not. One of the five priorities favors localities in States that have adopted the limits on corporate owners (P41); no State is shut out, and no baseline housing money is conditioned. *(Secs. 3 and 301)*
+- **States:** Conditional funding. States and localities apply or not. One of the five priorities favors localities in States with a law that qualifies under Sec. 101 (P42): limits on corporate owners, or a tax on vacant homes or on holdings beyond two homes; no State is shut out, and no baseline housing money is conditioned. *(Secs. 3 and 301; summary card)*
 - **Tribal governments:** Tribes and tribally designated housing entities may receive the grants and guarantees, and the yearly report counts the homes they build. The bill's notes for counsel name four things that need a rule where a tribe builds. The Native American Housing Assistance and Self-Determination Act exempts tribes from the Fair Housing Act and lets them set prevailing wages by their own law, but only for its own programs, and this title makes no exception. A tribe cannot earn the first priority. And a covenant that binds trust land for seven years or more needs the Interior Department's approval. *(Secs. 301 and 603; notes for counsel)*
   - Consult tribal governments before the bill is introduced, on these four points. ‡
 - **Starts:** Introduced in the Senate in 2031; its programs phase in through Year 4 (2033). The title must be operating within a number of months of enactment that the text leaves open. Its first awards are to begin in fiscal year 2031, which ends on September 30 of the year of enactment, so the note for counsel asks that the date be set with the rulemaking in view. Money is authorized for fiscal years 2031 through 2037. The bill depends on the 21st Century ROAD to Housing Act (Pub. L. 119-101) being put into effect. *(summary card; Secs. 301 and 601; notes for counsel)*
@@ -5266,7 +5238,7 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title III · Year 2–4
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §8, cl. 1|The Spending Clause, on which the Act and its grant conditions rest.|relies on it|Sec. 3|
+|U.S. Const., Art. I, §8, cl. 1|The Spending Clause, on which the Act's grants and grant conditions rest.|relies on it|Sec. 3|
 |42 U.S.C. 12745|The HOME program's rules on what makes a home affordable, the model for the Secretary's regulation on rents and prices.|relies on it|Sec. 301|
 |42 U.S.C. 12744|The HOME program's income limits, which Sec. 301(d) follows for homes that a grant helps pay for.|refers to it|notes for counsel|
 |26 U.S.C. 42|The Internal Revenue Code: the low-income housing tax credit. The guarantees follow its 30-year term, and buildings with a guaranteed loan and no grant follow its income test: at least 40% of the homes go to households at or below 60% of the area median income.|refers to it|Sec. 301; notes for counsel|
@@ -5279,15 +5251,15 @@ Phase I · Build · **Vehicle:** Bill 8 HCI Act, Title III · Year 2–4
 
 ### Fair Dealing & Marketplace Transparency
 
-#### <a id="p106"></a>P106 · All-In Pricing & Fee Transparency Act
+#### <a id="all-in-pricing"></a>P108 · All-In Pricing & Fee Transparency Act
 
-*All-in pricing across banking, ticketing, hotels, telecom.*
+*The total price, every mandatory fee included, shown up front in every industry; enforcement against banks, phone companies and airlines is still to be drafted.*
 
 Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title IX · Months 6–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Federal Trade Commission|Leads|Enforces the total-price rule, which binds anyone who sells goods or services to consumers, against the sellers it has power over, as it already enforces its own rule on ticket and lodging fees, in force since May 12, 2025. †|Sec. 901; Part IV, "Before January 2029: The 120th Congress"|
+|Federal Trade Commission|Leads|Enforces the total-price rule, which binds anyone who sells goods or services to consumers, against the sellers it has power over (banks, phone companies and airlines are not among them, and the bill names no other enforcer for them), as it already enforces its own rule on ticket and lodging fees, in force since May 2025. †|Sec. 901; Part V|
 |The Federal banking agencies (the Office of the Comptroller of the Currency, the Federal Reserve Board, the Federal Deposit Insurance Corporation and the National Credit Union Administration)|Takes part|Would enforce the rule against the banks, savings institutions and Federal credit unions they supervise, which the Federal Trade Commission cannot reach. The bill does not name them; its note for counsel asks either that these sectors' own regulators be given the job or that the Commission's reach be extended. ‡|Sec. 901; notes for counsel|
 |Federal Communications Commission|Takes part|Would enforce the rule against telephone and other common carriers, which the Federal Trade Commission cannot reach, if the bill is changed to say so. Its note for counsel asks either for that or for a longer reach for the Trade Commission. ‡|Sec. 901; notes for counsel|
 |Department of Justice; Office of Government Ethics; Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Oversees|Join the Act's yearly report to Congress, which counts the violations adjudicated under each title and the penalties imposed. They have no other part in this title.|Sec. 1303|
@@ -5308,7 +5280,7 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title IX · Months 6–
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Total price shown up front in the four named sectors: live-event ticketing, short-term lodging, telecommunications and consumer banking ‡|Required by Federal rule for live-event tickets and short-term lodging (since May 12, 2025) and, in telecommunications, for cable and satellite television (since December 19, 2024)|Standard in force in all four sectors|No mandatory fee added after the first price shown, apart from taxes and shipping disclosed before purchase|Enforcement reports of the agencies that end up enforcing|Sec. 901; Part IV, "Phase I Targets"; Part IV, "Before January 2029: The 120th Congress"|
+|Total price shown up front by every seller to consumers, the four sectors the section names included: live-event ticketing, short-term lodging, telecommunications and consumer banking ‡|Required by Federal rule for live-event tickets and short-term lodging (since May 2025) and, in telecommunications, for cable and satellite television (since December 19, 2024)|Standard in force in every industry, the four named sectors included|No mandatory fee added after the first price shown, apart from taxes and shipping disclosed before purchase|Enforcement reports of the agencies that end up enforcing|Sec. 901; Part IV, "Phase I Targets"; Part V|
 
 **The law**
 
@@ -5317,9 +5289,9 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title IX · Months 6–
 |15 U.S.C. 45|Section 5 of the Federal Trade Commission Act: the ban on unfair or deceptive acts, which a violation is treated as.|relies on it|Sec. 901|
 |15 U.S.C. 57a; 15 U.S.C. 45(m)(1)(A)|The Federal Trade Commission Act: the Commission's power to write rules against unfair or deceptive practices (15 U.S.C. 57a), and the civil penalties for knowingly breaking one (15 U.S.C. 45(m)(1)(A)). Sec. 901(d) as drafted does not bring those penalties in; the note for counsel asks whether it should.|refers to it|notes for counsel|
 
-#### <a id="p107"></a>P107 · Court Access Restoration Act
+#### <a id="court-access"></a>P109 · Court Access Restoration Act
 
-*Restore class-action and court access for consumers and workers.*
+*Bars clauses that keep consumers and workers out of court and class actions.*
 
 Phase III · Long horizon · **Vehicle:** Bill 3A ACFM Act Part A, Title XII · Enacted with the bill (Months 6–18); in effect during Phase III, on a date the text leaves open
 
@@ -5354,9 +5326,9 @@ Phase III · Long horizon · **Vehicle:** Bill 3A ACFM Act Part A, Title XII · 
 |9 U.S.C. 2|The Federal Arbitration Act's rule that an agreement to arbitrate is valid and enforceable. The title cuts back its reach and does not amend it.|refers to it|notes for counsel|
 |9 U.S.C. 402|The 2022 law on sexual-harassment and sexual-assault disputes, which lets the person who alleges the harm choose court or arbitration. Sec. 1201 goes further, for other kinds of dispute: the agreement binds neither side. In that it follows the FAIR Act, the wider bill the House has passed twice, which Part V names as the fix.|refers to it|notes for counsel|
 
-#### <a id="p108"></a>P108 · Underbanked Access Pilot Program
+#### <a id="underbanked-access"></a>P110 · Underbanked Access Pilot Program
 
-*Basic banking/check-cashing/small-dollar loans via USPS in underbanked ZIP codes.*
+*Lets the Postal Service pilot check cashing, bill payment, prepaid accounts and small loans at post offices in underbanked ZIP codes.*
 
 Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title VII · Year 2–4
 
@@ -5392,9 +5364,9 @@ Phase II · Build · **Vehicle:** Bill 7 DRDO Act, Title VII · Year 2–4
 |ACFM Act Part A, Title VI (Sec. 601)|The 36 percent limit on consumer credit in another bill of the agenda, which the pilot's small-dollar loans must meet.|refers to it|Sec. 701; ACFM Act — Part A, Sec. 601|
 |39 U.S.C. 404|The limit on what the Postal Service may offer besides mail: only the nonpostal services it already offered on January 1, 2006, and those chapter 37 of title 39 allows (404(e)(2)). Sec. 701 gives the pilot the express authority it needs to go beyond that. ‡|does not name it|notes for counsel|
 
-#### <a id="p109"></a>P109 · Medical Debt Fairness & Credit Accuracy Act
+#### <a id="medical-debt"></a>P111 · Medical Debt Fairness & Credit Accuracy Act
 
-*Remove medical debt from credit reports, cap collection practices.*
+*Remove medical debt from credit reports; make debt collectors wait before they pursue a medical bill, and cap the interest they charge on it.*
 
 Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title X · Months 6–18
 
@@ -5405,7 +5377,7 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title X · Months 6–1
 |State attorneys general|Takes part|Enforce the title beside the Bureau and the Commission.|Sec. 1001|
 |Department of Justice; Office of Government Ethics; Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Oversees|Join the Act's yearly report to Congress, which counts the violations adjudicated under each title and the penalties imposed. They have no other part in this title.|Sec. 1303|
 
-- **States:** Overrides State law. As drafted, the Fair Credit Reporting Act's clause on State laws puts this Federal rule in place of State rules on what a credit report may hold. The note for counsel asks for an amendment that would keep stronger State laws. State attorneys general enforce the title. † *(Sec. 1001; notes for counsel)*
+- **States:** Overrides State law. As drafted, the Fair Credit Reporting Act's clause on State laws may put this Federal rule in place of State rules on what a credit report may hold; courts are split on how far it reaches. The First Circuit reads the Act narrowly (2022), while in August 2026 a Texas court struck that State's law. The note for counsel asks for an amendment that would keep stronger State laws. State attorneys general enforce the title. † *(Sec. 1001; notes for counsel)*
 - **Tribal governments:** Not named in the text. † *(Title X)*
 - **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment. Part IV lists Titles IX–X among the bills that could move in the 120th Congress, before 2029. *(summary card; Sec. 1301; Part IV, "Before January 2029: The 120th Congress")*
 - **Done when:** No consumer report made after the effective date (180 days after enactment) contains medical debt; the target Part IV sets for five years after the title takes effect is zero. † *(Sec. 1301; Part IV, "Medical debt on credit reports")*
@@ -5432,9 +5404,9 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title X · Months 6–1
 |15 U.S.C. 1681t|The Fair Credit Reporting Act's clause on State laws, which the note for counsel says must be amended so that stronger State laws survive. Sec. 1001 does not do it.|refers to it|notes for counsel|
 |15 U.S.C. 1692f|The Fair Debt Collection Practices Act's list of unfair collection practices. Sec. 1001(b) limits debt collectors without amending that Act; the note for counsel says to place the limits there. ‡|refers to it|notes for counsel|
 
-#### <a id="p110"></a>P110 · Servicemember-Standard Lending Protection Act
+#### <a id="lending-protection"></a>P112 · Servicemember-Standard Lending Protection Act
 
-*36% APR, extending the Military Lending Act model to all consumers.*
+*Caps consumer loans at 36% a year, fees included, as for servicemembers.*
 
 Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title VI · Months 6–18
 
@@ -5448,7 +5420,7 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title VI · Months 6–
 |The Federal banking agencies (the Office of the Comptroller of the Currency, the Federal Reserve Board, the Federal Deposit Insurance Corporation and the National Credit Union Administration)|Takes part|Would examine the banks and credit unions they supervise for compliance, as they do under the Military Lending Act, if the bill adds them to the enforcers it names: the Consumer Financial Protection Bureau and State attorneys general. ‡|Sec. 601|
 |Department of Justice; Office of Government Ethics; Committee on Ethics of the House of Representatives; Select Committee on Ethics of the Senate|Oversees|Join the Act's yearly report to Congress, which counts the violations adjudicated under each title and the penalties imposed. They have no other part in this title.|Sec. 1303|
 
-- **States:** Sets a national floor. The protection is a cap on rates, which a State may lower but not raise. State attorneys general enforce it. About 20 States cap payday rates in some form today. † *(Sec. 601; Part V)*
+- **States:** Sets a national floor. The protection is a cap on rates, which a State may lower but not raise. State attorneys general enforce it. 19 States and D.C. hold a $500, six-month installment loan to 36% or less today. † *(Sec. 601; Part V)*
 - **Tribal governments:** The title does not name tribal governments. The bill's note for counsel asks counsel to confirm how the rate limit applies to lending by tribal entities. † *(notes for counsel)*
   - Consult tribal governments before the bill is introduced, on how the rate limit applies to lending by tribal entities. ‡
 - **Starts:** Introduced in the Senate from Month 6 (mid-2029), after the first reconciliation bill; its programs phase in through Month 18 (mid-2030). In force 180 days after enactment. *(summary card; Sec. 1301)*
@@ -5465,7 +5437,7 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title VI · Months 6–
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Consumer credit offered above a 36% all-in annual rate ‡|About 20 States cap payday rates in some form (Part V); 6.8% of households used payday, pawn, title, tax-refund or rent-to-own credit in 2025 (FDIC)|Limit in force nationally|No consumer credit offered above 36%; any loan made above it void|The FDIC's household survey (every two years)|Sec. 601; Part V|
+|Consumer credit offered above a 36% all-in annual rate ‡|19 States and D.C. hold a $500, six-month installment loan to 36% or less (Part V); 6.8% of households used payday, pawn, title, tax-refund or rent-to-own credit in 2025 (FDIC)|Limit in force nationally|No consumer credit offered above 36%; any loan made above it void|The FDIC's household survey (every two years)|Sec. 601; Part V|
 
 **The law**
 
@@ -5477,9 +5449,9 @@ Phase I · Core · **Vehicle:** Bill 3A ACFM Act Part A, Title VI · Months 6–
 
 ### Tribal Sovereignty & Trust Responsibility
 
-#### <a id="p111"></a>P111 · IHS Mandatory Funding & Trust Fund Act
+#### <a id="indian-health-service"></a>P113 · IHS Mandatory Funding & Trust Fund Act
 
-*Shift IHS from discretionary to mandatory funding, following the VA/Medicare model.*
+*Make the Indian Health Service's money automatic by law, as Medicare's is, and raise it in steps toward full funding; what Congress still votes each year comes a year ahead, as for veterans' health care.*
 
 Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation (target Year 1–3)
 
@@ -5495,7 +5467,7 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation
 
 - **States:** Federal only. † *(Sec. 101)*
 - **Tribal governments:** The bill is a consultation draft: it is not introduced until tribal governments have reviewed and shaped it, and where their input changes a provision, their version governs. Consultation follows Executive Order 13175, the agencies' own consultation policies and the protocols that tribal nations themselves establish; the agenda prescribes no process of its own. Nothing in the Act diminishes any tribe's sovereignty or treaty rights. *(summary card; Sec. 3)*
-- **Starts:** Introduced after consultation; the bill's summary card gives a target of Year 1–3 (2030 to 2032). Direct spending begins in a fiscal year the text leaves open, and its level is set in tribal consultation. For its cost estimate only, Part VI assumes a start in fiscal year 2030 and an even phase-in to full funding in fiscal year 2039; it calls that schedule illustrative. *(summary card; Sec. 101; Part VI, "The Ledger", P111; Part VI, "TSTR Act Title I")*
+- **Starts:** Introduced after consultation; the bill's summary card gives a target of Year 1–3 (2030 to 2032). Direct spending begins in a fiscal year the text leaves open, and its level is set in tribal consultation. For its cost estimate only, Part VI assumes a start in fiscal year 2030 and an even phase-in to full funding in fiscal year 2039; it calls that schedule illustrative. *(summary card; Sec. 101; Part VI, "The Ledger", P113; Part VI, "TSTR Act Title I")*
   - Waits on: Government-to-government consultation is completed, and a record of it is published and appended to the report that accompanies the bill. Tribal governments decide, through that consultation, when this is met. *(Part IV, "Tribal titles"; Sec. 401)*
 - **Done when:** Spending per user of the Indian Health Service reaches at least half of national health spending per person, on a path to parity, five years after the title takes effect. The bill's own phase-in period is left open. † *(Part IV, "Indian Health Service spending per user"; Sec. 101)*
 
@@ -5512,7 +5484,7 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Indian Health Service spending per user|$4,078 per user (FY2023), against $13,493 national health spending per person (2022)|Phase-in schedule set through tribal consultation|At least half of national per-person spending, on a path to parity|IHS budget justifications|Part IV, "Indian Health Service spending per user"|
+|Indian Health Service spending per user|about $4,100 per user (fiscal 2021), against $13,493 national health spending per person (2022)|Phase-in schedule set through tribal consultation|At least half of national per-person spending, on a path to parity|IHS budget justifications|Part IV, "Indian Health Service spending per user"|
 
 **The law**
 
@@ -5522,7 +5494,7 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation
 |U.S. Const., Art. I, §8, cl. 3 (the Indian Commerce Clause)|The power the note for counsel rests the Act on, with the trust responsibility.|relies on it|notes for counsel|
 |Executive Order 13175|The order under which consultation on the draft is held.|relies on it|summary card|
 
-#### <a id="p112"></a>P112 · Truth and Healing Commission on Indian Boarding School Policies
+#### <a id="indian-boarding-schools"></a>P114 · Truth and Healing Commission on Indian Boarding School Policies
 
 *Adopt the bipartisan Truth and Healing Commission text, with any changes tribal governments ask for in consultation.*
 
@@ -5538,9 +5510,9 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title II · After consultatio
 
 - **States:** Federal only. † *(Sec. 201)*
 - **Tribal governments:** The bill is a consultation draft: it is not introduced until tribal governments have reviewed and shaped it, and where their input changes a provision, their version governs. Consultation follows Executive Order 13175, the agencies' own consultation policies and the protocols that tribal nations themselves establish; the agenda prescribes no process of its own. Nothing in the Act diminishes any tribe's sovereignty or treaty rights. *(summary card; Sec. 3)*
-- **Starts:** Introduced after consultation; the bill's summary card gives a target of Year 1–3 (2030 to 2032). The section sets no date. It adopts two bills and does not say which governs where they differ; the Senate bill, the only one reported, authorizes funding for six years. *(summary card; Part V; notes for counsel)*
+- **Starts:** Introduced after consultation; the bill's summary card gives a target of Year 1–3 (2030 to 2032). The section sets no date. It adopts two bills, of which only the Senate's was reported, and does not say which governs where they differ. Each sets aside $90 million for the Commission's six years. *(summary card; Part V; notes for counsel)*
   - Waits on: Government-to-government consultation is completed, and a record of it is published and appended to the report that accompanies the bill. Tribal governments decide, through that consultation, when this is met. *(Part IV, "Tribal titles"; Sec. 401)*
-- **Done when:** The Commission is established and does its work over the six years for which the Senate bill authorizes funding. The section itself dates nothing, and Part IV has no target for it. † *(Sec. 201; Part V)*
+- **Done when:** The Commission is established and does its work over the six years for which each of the two bills sets money aside. The section itself dates nothing, and Part IV has no target for it. † *(Sec. 201; Part V)*
 
 **Dates**
 
@@ -5562,15 +5534,15 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title II · After consultatio
 |S. 761 and H.R. 7325, 119th Congress (bills)|Two bills of the 119th Congress, not laws: the section takes the Commission's whole design from them by reference, and the notes for counsel ask which text governs.|refers to it|Sec. 201; notes for counsel|
 |Executive Order 13175|The order under which consultation on the draft is held.|relies on it|summary card|
 
-#### <a id="p113"></a>P113 · MMIW Jurisdictional Restoration & Cold Case Office
+#### <a id="mmiw-cold-cases"></a>P115 · MMIW Jurisdictional Restoration & Cold Case Office
 
-*Close the Oliphant jurisdictional gap; fund implementation of the Not Invisible Act and Savanna's Act.*
+*Let tribes try non-Indians for more crimes, to be named in consultation; set up a cold case office; and authorize money for the Not Invisible Act and Savanna's Act.*
 
 Phase II · Build · **Vehicle:** Bill 15 TSTR Act, Title III · After consultation (target Year 1–3)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Attorney General|Leads|Houses the new Office of Missing and Murdered Indigenous Persons Cold Cases, with a tribal liaison in each United States Attorney's office whose district contains Indian country (the section gives the office no duties and no date); answers each recommendation of the Tribal Advisory Council within 90 days, with the Secretary of Health and Human Services; and reports each year to tribes and to Congress.|Secs. 302, 402 and 403; notes for counsel|
+|Attorney General|Leads|Houses the new Office of Missing and Murdered Indigenous Persons Cold Cases, with a tribal liaison in each United States Attorney's office whose district contains Indian country (the section gives the office no duties, and the title's date is left open); answers each recommendation of the Tribal Advisory Council within 90 days, with the Secretary of Health and Human Services; and reports each year to tribes and to Congress.|Secs. 302, 402 and 403; notes for counsel|
 |Tribal governments|Leads|Lead on the substance of the bill before it is introduced: their version of any provision governs. Identify through consultation the further crimes for which their courts may try non-Indians, with the same protections for defendants; and develop the data-sharing standards with the Department of Justice.|Secs. 301 and 302; summary card; notes for counsel|
 |Secretary of Health and Human Services|Takes part|Answers each recommendation of the Tribal Advisory Council in writing within 90 days, with the Attorney General, and reports each year to tribes and to Congress.|Secs. 402 and 403|
 |Tribal Advisory Council on Trust Responsibility|Oversees|A new council of representatives chosen by tribes, which may recommend amendments to the Act.|Sec. 402|
@@ -5579,7 +5551,7 @@ Phase II · Build · **Vehicle:** Bill 15 TSTR Act, Title III · After consultat
 - **Tribal governments:** The bill is a consultation draft: it is not introduced until tribal governments have reviewed and shaped it, and where their input changes a provision, their version governs. Consultation follows Executive Order 13175, the agencies' own consultation policies and the protocols that tribal nations themselves establish; the agenda prescribes no process of its own. Nothing in the Act diminishes any tribe's sovereignty or treaty rights. *(summary card; Sec. 3)*
 - **Starts:** A Phase II title of the consultation draft. The bill is introduced after consultation (its summary card gives a target of Year 1–3, which is 2030 to 2032), and the title takes effect on a date the text leaves open. *(Part III; summary card; Title III; Sec. 304)*
   - Waits on: Government-to-government consultation is completed, and a record of it is published and appended to the report that accompanies the bill. Tribal governments decide, through that consultation, when this is met. *(Part IV, "Tribal titles"; Sec. 401)*
-- **Done when:** Tribal courts try non-Indians for the further crimes that consultation identifies, the cold case office and its liaisons are in place, and the work under Savanna's Act and the Not Invisible Act is funded. The effective date and the funding years are left open, and Part IV has no target for it. † *(Secs. 301, 302, 303 and 304; notes for counsel)*
+- **Done when:** Tribal courts try non-Indians for the further crimes that consultation identifies, the cold case office and its liaisons are in place, and the work under Savanna's Act and the Not Invisible Act has the money Sec. 303 authorizes. The effective date, the amount and the funding years are left open, and Part IV has no target for it. † *(Secs. 301, 302, 303 and 304; notes for counsel)*
 
 **Dates**
 
@@ -5599,10 +5571,10 @@ Phase II · Build · **Vehicle:** Bill 15 TSTR Act, Title III · After consultat
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|Oliphant v. Suquamish Indian Tribe (1978)|The Supreme Court decision that removed tribal criminal jurisdiction over non-Indians: the gap the title's line speaks of. (MMIW stands for missing and murdered Indigenous women and people.)|refers to it|Part V|
+|Oliphant v. Suquamish Indian Tribe (1978)|The Supreme Court decision that tribes cannot try non-Indians unless Congress allows it. (MMIW stands for missing and murdered Indigenous women and people.)|refers to it|Part V|
 |25 U.S.C. 1304|Section 204 of the Indian Civil Rights Act: tribal jurisdiction over covered crimes by non-Indians, which the section extends to further crimes.|amends it|Sec. 301; notes for counsel|
 |Violence Against Women Act Reauthorization Act of 2022|The law that recognized the special tribal criminal jurisdiction the section extends; the section names the Act and no section of it.|refers to it|Sec. 301|
-|Savanna's Act; Not Invisible Act of 2019|The two laws whose implementation Sec. 303 funds; the section names the Acts and no section of either.|relies on it|Sec. 303|
+|Savanna's Act; Not Invisible Act of 2019|The two laws for whose implementation Sec. 303 authorizes money; the section names the Acts and no section of either.|relies on it|Sec. 303|
 |U.S. Const., Art. I, §8, cl. 3 (the Indian Commerce Clause)|The power the note for counsel rests the Act on, with the trust responsibility.|relies on it|notes for counsel|
 |Executive Order 13175|The order under which consultation on the draft is held.|relies on it|summary card|
 
@@ -5612,118 +5584,119 @@ The agenda's own sources stand in its register (Part XI). These are for facts th
 
 |Source|For|
 |---|---|
-|[New Economic Census Establishment and Firm Size Statistics Available (press release)](https://www.census.gov/newsroom/press-releases/2025/establishment-and-firm-size-statistics.html). U.S. Census Bureau, Apr. 24, 2025.|[P2](#p2): The Census Bureau's figures on how much of each industry the largest firms hold|
-|[Economic Census (program page)](https://www.census.gov/programs-surveys/economic-census.html). U.S. Census Bureau, page last revised Sept. 17, 2026.|[P2](#p2): The Economic Census, taken every five years|
-|[Final Rule: Integrating e-Manifest with Exports and Other Manifest-Related Reports, PCB Manifest Amendments, and Technical Corrections (Third Rule)](https://www.epa.gov/e-manifest/final-rule-integrating-e-manifest-exports-and-other-manifest-related-reports-pcb). U.S. Environmental Protection Agency, page last updated Apr. 9, 2026.|[P3](#p3): Exporters' shipping papers have gone into EPA's electronic system since December 2025; figures from EPA's electronic manifest system|
-|[Marijuana Related Businesses Metrics (updated through December 2024), spreadsheet, Exhibit 4](https://www.fincen.gov/system/files/shared/MRB_Metrics_Spreadsheet.xlsx). Financial Crimes Enforcement Network, U.S. Department of the Treasury, data for 2014 through 2024.|[P9](#p9): 507 banks and 182 credit unions filed reports on marijuana-related customers in the last quarter of 2024 (FinCEN)|
-|[Banking Services: Cannabis Businesses Face Access Challenges, GAO-26-107498](https://files.gao.gov/reports/GAO-26-107498/index.html). U.S. Government Accountability Office, Aug. 7, 2026 (released Sept. 8, 2026).|[P9](#p9): FinCEN's count of institutions that file reports on marijuana-related customers does not show how many serve them regularly|
-|[Frequently Requested FOIA-Processed Records](https://www.fincen.gov/frequently-requested-foia-processed-records). Financial Crimes Enforcement Network, U.S. Department of the Treasury, undated page.|[P9](#p9): Figures from FinCEN's count of institutions that file reports on marijuana-related customers, last posted through December 2024|
-|[Prize competitions, 15 U.S.C. § 3719 (United States Code, 2024 Edition)](https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap63-sec3719.htm). U.S. Government Publishing Office, 2024 Edition.|[P10](#p10): The law that requires the White House report on prize competitions every two years, from which the figures come|
-|[Financial Accounts of the United States - Z.1](https://www.federalreserve.gov/releases/z1/). Board of Governors of the Federal Reserve System, release of Dec. 10, 2026 (third quarter of 2026).|[P11](#p11): Figures from the Federal Reserve's Financial Accounts of the United States (every quarter)|
-|[Quarterly Census of Employment and Wages: Overview](https://www.bls.gov/cew/overview.htm). U.S. Bureau of Labor Statistics, page last modified Jan. 28, 2026.|[P12](#p12): Figures from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages (by county and industry). [P53](#p53): Figures from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages|
-|[Centers for Disease Control and Prevention (CDC) Funding Overview, R47207](https://www.congress.gov/crs_external_products/R/PDF/R47207/R47207.14.pdf). Congressional Research Service, updated May 14, 2026.|[P14](#p14): Figures from the yearly appropriations Acts|
-|[Head Start Operates Within Existing State Child Care Licensing Infrastructure and Includes Established Supports for Alignment and Coordination Between Systems (issue brief)](https://aspe.hhs.gov/sites/default/files/documents/70599722d07e3af8c73864069de2b67f/Head%20Start%20and%20State%20Licensing_Final.pdf). Office of the Assistant Secretary for Planning and Evaluation, U.S. Department of Health and Human Services, September 2026.|[P15](#p15): HHS now collects the number of licensed childcare providers in each State|
-|[National Prisoner Statistics (NPS)](https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps). Bureau of Justice Statistics, U.S. Department of Justice, undated page.|[P17](#p17): Figures from the Bureau of Justice Statistics' yearly prison counts|
-|[The Federal Status of Marijuana and the Policy Gap with States, IF12270](https://www.congress.gov/crs_external_products/IF/PDF/IF12270/IF12270.9.pdf). Congressional Research Service, updated Mar. 10, 2026.|[P18](#p18): 24 States and the District of Columbia allow adult use under their own laws (March 2026)|
-|[Thirty States and the District of Columbia Collected Nearly $3.6 Billion in Estimated Cannabis Excise Tax Revenues Between July 2025 and June 2026](https://www.census.gov/library/stories/2026/09/cannabis-excise-tax.html). U.S. Census Bureau, Sept. 10, 2026.|[P18](#p18): 30 States and the District collected about $3.6 billion in cannabis excise taxes from July 2025 through June 2026 (Census Bureau)|
-|[Quarterly Summary of State & Local Tax Revenue (QTAX)](https://www.census.gov/programs-surveys/qtax.html). U.S. Census Bureau, page last revised June 11, 2026.|[P18](#p18): Figures from the Census Bureau's quarterly tax survey|
-|[CMS Statement on Emergency Medical Treatment and Labor Act (EMTALA)](https://www.cms.gov/newsroom/press-releases/cms-statement-emergency-medical-treatment-labor-act-emtala). Centers for Medicare & Medicaid Services, June 3, 2025.|[P20](#p20): The 2022 guidance on emergency care was withdrawn in June 2025|
-|[Family Planning Annual Report (FPAR)](https://opa.hhs.gov/research-evaluation/title-x-services-research/family-planning-annual-report-fpar). Office of Population Affairs, U.S. Department of Health and Human Services, undated page.|[P20](#p20): The Title X program served 2.8 million people in 2023; figures from the Title X program's yearly report (latest: 2023)|
-|[Medicare Rural Hospital Flexibility Program Performance: notice and request for comment, 90 Fed. Reg. 45388](https://www.govinfo.gov/content/pkg/FR-2025-09-22/html/2025-18266.htm). Health Resources and Services Administration, Department of Health and Human Services (Federal Register), Sept. 22, 2025.|[P24](#p24): The Health Resources and Services Administration already makes grants to States for rural emergency medical services|
-|[Apportionment and Redistricting Process for the U.S. House of Representatives, R45951](https://www.congress.gov/crs_external_products/R/PDF/R45951/R45951.11.pdf). Congressional Research Service, updated May 20, 2026.|[P25](#p25): Commissions have the main say over congressional maps in 11 States (Congressional Research Service, May 2026)|
-|[History of Redistricting in California (information sheet)](https://selc.senate.ca.gov/system/files/2025-11/history-of-redistricting-in-california-info-sheet.pdf). California State Senate Committee on Elections and Constitutional Amendments, posted November 2025.|[P25](#p25): In California, where a commission has the main say over congressional maps, voters approved a map drawn by the legislature for use until after the 2030 census|
-|[Voting and Registration in the Election of November 2024 (P20-590)](https://www2.census.gov/library/publications/2026/demo/p20-590.pdf). U.S. Census Bureau, August 2026.|[P26](#p26): 17.8% of registered people who did not vote in 2024 said they were too busy or had a conflicting schedule (Census Bureau); figures from the Census Bureau's Voting and Registration Supplement, after every Federal election|
-|[Bill status, H.R. 5891, Withhold Member Pay During Shutdowns Act, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/5891). Library of Congress (Congress.gov), status as updated Sept. 19, 2026.|[P27](#p27): A House bill on Members' pay (H.R. 5891) had cleared only committee by September 2026|
-|[Funding Gaps and Shutdowns in the Federal Government](https://history.house.gov/Institution/Shutdown/Government-Shutdowns/). History, Art & Archives, U.S. House of Representatives, undated page.|[P27](#p27): Appropriations lapsed three times in fiscal year 2026, for 43, 3 and 76 days; figures from the House Historian's list of funding gaps and shutdowns|
-|[Annual Statistical Reports](https://www.justice.gov/usao/resources/annual-statistical-reports). Offices of the United States Attorneys, U.S. Department of Justice, page updated June 3, 2026.|[P29](#p29): The United States Attorneys' annual statistical reports, for prosecutions|
-|[FastStats: All Injuries](https://www.cdc.gov/nchs/fastats/injury.htm). National Center for Health Statistics, Centers for Disease Control and Prevention, page last reviewed Sept. 29, 2026.|[P30](#p30): 44,447 firearm deaths in 2024, 13.1 per 100,000 people (CDC)|
-|[Mortality Data, National Vital Statistics System](https://www.cdc.gov/nchs/nvss/deaths.htm). National Center for Health Statistics, Centers for Disease Control and Prevention, page last reviewed Dec. 17, 2026.|[P30](#p30): Figures from CDC's National Vital Statistics System|
-|[Ranked-Choice Voting: Legal Challenges and Considerations for Congress, LSB10837](https://www.congress.gov/crs_external_products/LSB/PDF/LSB10837/LSB10837.3.pdf). Congressional Research Service, updated Oct. 8, 2026.|[P31](#p31): Two States, Maine and Alaska, elect their House and Senate Members by ranked-choice voting|
-|[Filibusters and Cloture in the Senate, RL30360](https://www.congress.gov/crs_external_products/RL/PDF/RL30360/RL30360.22.pdf). Congressional Research Service, updated Apr. 7, 2017.|[P32](#p32): When a cloture vote fails, the Senate usually turns to other business; the threat of a filibuster is often enough to keep a measure off the floor|
-|[Senate Action on Cloture Motions](https://www.senate.gov/legislative/cloture/clotureCounts.htm). U.S. Senate, undated page.|[P32](#p32): Figures from the Senate's own table of cloture motions and votes for each Congress|
-|[Campaign finance statistics](https://www.fec.gov/campaign-finance-data/campaign-finance-statistics/). Federal Election Commission, undated page.|[P34](#p34): The Federal Election Commission's figures on small contributions to each campaign|
-|[About the EAC](https://www.eac.gov/about). U.S. Election Assistance Commission, undated page.|[P35](#p35): The Election Assistance Commission is the national clearinghouse on the running of elections, and keeps the national mail voter registration form|
-|[Grants](https://www.eac.gov/grants). U.S. Election Assistance Commission, undated page.|[P35](#p35): The Election Assistance Commission already distributes Federal election grants to States|
-|[U.S. Election Assistance Commission Operations in the Absence of Commissioners](https://www.eac.gov/sites/default/files/2026-08/Commission_Operations_in_the_Absence_of_Commissioners_August_2026.pdf). U.S. Election Assistance Commission, August 2026.|[P35](#p35): The Election Assistance Commission has had no members since July 9, 2026|
-|[Studies and Reports](https://www.eac.gov/research-and-data/studies-and-reports). U.S. Election Assistance Commission, undated page; it reports the survey of June 30, 2025.|[P35](#p35): The Commission's Election Administration and Voting Survey, every two years|
-|[STOCK Act (Pub. L. 112-105), sec. 8(b), as amended; printed in the notes to 5 U.S.C. 13107 under "Public Filing and Disclosure of Financial Disclosure Forms of Members of Congress and Congressional Staff"](https://uscode.house.gov/us/usc/t5/s13107/). Office of the Law Revision Counsel, U.S. House of Representatives, Apr. 4, 2012, as amended through Dec. 27, 2022.|[P37](#p37): The Clerk of the House and the Secretary of the Senate, with the Senate's Sergeant at Arms, already keep online public databases of Members' financial disclosure reports|
-|[STOCK Act (Pub. L. 112-105), sec. 11(b), as amended; printed in the notes to 5 U.S.C. 13107 under "Executive Branch Reporting"](https://uscode.house.gov/us/usc/t5/s13107/). Office of the Law Revision Counsel, U.S. House of Representatives, Apr. 4, 2012, as amended through Dec. 27, 2022.|[P38](#p38): The Office of Government Ethics already keeps an online public database for the President, the Vice President and the top two levels of appointees|
-|[The Constitution: Amendments 11-27 (Amendment XX, section 1)](https://www.archives.gov/founding-docs/amendments-11-27). National Archives and Records Administration, page last reviewed Nov. 20, 2025.|[P39](#p39): The next terms of a President and Vice President after 2029 begin in January 2033|
-|[Detention Management](https://www.ice.gov/detain/detention-management). U.S. Immigration and Customs Enforcement, page updated Oct. 27, 2026.|[P40](#p40): U.S. Immigration and Customs Enforcement's detention statistics|
-|[Biographical Directory of Article III Federal Judges, 1789-present](https://www.fjc.gov/history/judges). Federal Judicial Center, undated page.|[P43](#p43): Figures from the Federal Judicial Center's directory of Federal judges|
-|[Terminal Disclaimer Practice To Obviate Nonstatutory Double Patenting; Withdrawal, 89 Fed. Reg. 96152](https://www.govinfo.gov/content/pkg/FR-2024-12-04/html/2024-28263.htm). U.S. Patent and Trademark Office, Dec. 4, 2024.|[P45](#p45): The Patent Office proposed a rule on terminal disclaimers in May 2024 and withdrew it that December|
-|[Request for Information Regarding the Draft Interagency Guidance Framework for Considering the Exercise of March-In Rights, 88 Fed. Reg. 85593](https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26930.htm). National Institute of Standards and Technology, Dec. 8, 2023.|[P45](#p45): A draft march-in framework of December 2023|
-|[Intellectual Property: Information on Draft Guidance to Assert Government Rights Based on Price, GAO-26-107885](https://files.gao.gov/reports/GAO-26-107885/index.html). U.S. Government Accountability Office, Feb. 18, 2026.|[P45](#p45): The draft march-in framework of December 2023 was not final two years later|
-|[Statistical Summary of 24-Month Campaign Activity of the 2023-2024 Election Cycle](https://www.fec.gov/updates/statistical-summary-of-24-month-campaign-activity-of-the-2023-2024-election-cycle/). Federal Election Commission, Apr. 23, 2025.|[P46](#p46): Figures from the Federal Election Commission's totals of independent spending in each election|
-|[Annual Report to the President and Congress, Fiscal Year 2025](https://www.ignet.gov/sites/default/files/files/CIGIE%202025%20Annual%20Report%20to%20the%20President_FINAL.pdf). Council of the Inspectors General on Integrity and Efficiency, issued Feb. 3, 2026.|[P49](#p49): The offices reported $65.6 billion in potential savings in fiscal year 2025|
-|[CIGIE Annual Report Highlights Federal Inspector General Community Oversight Efforts and Achievements (news release)](https://www.ignet.gov/sites/default/files/files/CIGIE-Annual-Report-News-Release-2_3_2026.pdf). Council of the Inspectors General on Integrity and Efficiency, Feb. 3, 2026.|[P49](#p49): Figures from the yearly report of the Council of the Inspectors General|
-|[Code of Conduct for Justices of the Supreme Court of the United States, with the Statement of the Court](https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf). Supreme Court of the United States, Nov. 13, 2023.|[P52](#p52): The Justices adopted a code of conduct in November 2023|
-|[Legal Library: Cases and Proceedings](https://www.ftc.gov/legal-library/browse/cases-proceedings). Federal Trade Commission, undated page.|[P53](#p53): Cases brought by the Federal Trade Commission and State attorneys general|
-|[Program Memorandum 26-3, "Aligning Activities Under the Workforce Innovation and Opportunity Act (WIOA) and the Carl D. Perkins Career and Technical Education Act of 2006 (Perkins V) to Support a Unified Talent Development System" (copy on the Education Department's career and technical education network)](https://s3.amazonaws.com/PCRN/docs/FINAL_Aligning_WIOA_Perkins_03.26.2026.pdf). U.S. Department of Education, Office of Career, Technical, and Adult Education, Mar. 26, 2026.|[P54](#p54): Since May 2025 the Labor Department has helped run Perkins V, under an agreement with the Education Department|
-|[FY 2027 Congressional Budget Justification, Employment and Training Administration: State Unemployment Insurance and Employment Service Operations](https://www.dol.gov/sites/dolgov/files/general/budget/2027/CBJ-2027-V1-06.pdf). U.S. Department of Labor, fiscal year 2027 budget.|[P54](#p54): Congress gave reemployment services for people on unemployment benefits $388 million in fiscal year 2025|
-|[Non-Regulatory Guidance for Title II, Part A: Building Systems of Support for Excellent Teaching and Leading (copy posted by the New Jersey Department of Education)](https://www.nj.gov/education/essanj/title2/docs/Title%20IIA%20Non-Regulatory%20Guidance.pdf). U.S. Department of Education, Sept. 27, 2016.|[P57](#p57): The Department's 2016 guidance already covers title II funds for residencies, induction and mentoring|
-|[House Report 119-717, Science of Reading Act of 2026](https://www.govinfo.gov/content/pkg/CRPT-119hrpt717/html/CRPT-119hrpt717.htm). U.S. House of Representatives, Committee on Education and Workforce, June 29, 2026.|[P57](#p57): 23 States won literacy grants in fiscal year 2024|
-|[Assessment Schedule, National Assessment of Educational Progress](https://nces.ed.gov/nationsreportcard/about/calendar.aspx). National Center for Education Statistics, U.S. Department of Education, page last updated May 26, 2026.|[P57](#p57): Figures from the National Assessment of Educational Progress in reading and mathematics|
-|[Occupational Employment and Wage Statistics (OEWS)](https://www.bls.gov/oes/). U.S. Bureau of Labor Statistics, May 2025 estimates; State page last modified May 15, 2026.|[P58](#p58): Figures from the Bureau of Labor Statistics' yearly wage figures for teachers by State|
-|[18 C.F.R. 35.28(f)(1), "Standard generator interconnection procedures and agreements"](https://www.ecfr.gov/current/title-18/section-35.28). Federal Energy Regulatory Commission (eCFR), as in force Dec. 18, 2026.|[P61](#p61): The Federal Energy Regulatory Commission sets the rules for connecting new plants to the grid|
-|[Federal Workforce Data (FWD)](https://data.opm.gov/). U.S. Office of Personnel Management, Dec. 16, 2026 (site last updated).|[P62](#p62): Figures from the Office of Personnel Management's monthly federal workforce data|
-|[Semiconductors (Applied Economics in US Manufacturing)](https://www.nist.gov/el/applied-economics-office/manufacturing/competitiveness-dashboard/semiconductors). National Institute of Standards and Technology, Nov. 15, 2024 (page updated).|[P64](#p64): The United States held about 12% of the world's chipmaking capacity in 2020|
-|[Industrial Production and Capacity Utilization - G.17, Table 3 (supplement), Industrial Capacity](https://www.federalreserve.gov/releases/g17/current/table3_sup.htm). Board of Governors of the Federal Reserve System, Dec. 16, 2026.|[P64](#p64): Figures from the Federal Reserve's monthly index of U.S. semiconductor capacity (G.17)|
-|[Air Traffic Control Workforce: FAA Should Establish Goals and Better Assess Its Hiring Processes (GAO-26-107320)](https://files.gao.gov/reports/GAO-26-107320/index.html). U.S. Government Accountability Office, Dec. 17, 2025.|[P66](#p66): 13,164 controllers at the end of fiscal year 2025, against 14,007 in 2015|
-|[Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning (GAO-26-107992)](https://files.gao.gov/reports/GAO-26-107992/index.html). U.S. Government Accountability Office, Sept. 14, 2026.|[P66](#p66): A replacement system under way since 2025 with $12.5 billion, its first phase due by December 2028 (GAO)|
-|[49 U.S.C. 44506(e), Staffing Report](https://uscode.house.gov/us/usc/t49/s44506/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P66](#p66): The law that requires the Federal Aviation Administration's yearly controller staffing report, from which the figures come|
-|[Fleet Modernization: E-Transit Vehicle Acquisition Update (Report Number 25-063-R25)](https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-063-r25.pdf). U.S. Postal Service Office of Inspector General, Sept. 16, 2025.|[P67](#p67): The Postal Service had acquired 7,465 electric vans by June 2025 and was storing over 6,000 of them; its fleet has over 230,000 vehicles|
-|[FACT SHEET: President Biden Announces Billions to Deliver World-Class High-Speed Rail and Launch New Passenger Rail Corridors Across the Country](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/12/08/fact-sheet-president-biden-announces-billions-to-deliver-world-class-high-speed-rail-and-launch-new-passenger-rail-corridors-across-the-country). The White House (National Archives copy), Dec. 8, 2023.|[P68](#p68): 69 passenger rail corridors chosen for the Federal corridor program in December 2023, seven of them new high-speed lines|
-|[49 U.S.C. 25101(g), Project Pipeline](https://uscode.house.gov/us/usc/t49/s25101/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P68](#p68): The law that requires the Transportation Department's yearly list of corridors and projects, from which the figures come|
-|[51 U.S.C. 30103(c)(1), Information in Annual Budget Justification](https://uscode.house.gov/us/usc/t51/s30103/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#p70): NASA and the Defense Department already send Congress five-year budget estimates|
-|[10 U.S.C. 221(a), Future-years defense program](https://uscode.house.gov/us/usc/t10/s221/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#p70): NASA and the Defense Department already send Congress five-year budget estimates|
-|[Budget of the U.S. Government, Fiscal Year 2027: National Aeronautics and Space Administration](https://www.govinfo.gov/content/pkg/BUDGET-2027-BUD/pdf/BUDGET-2027-BUD-21.pdf). Office of Management and Budget, Apr. 3, 2026.|[P70](#p70): The 2027 budget asked $18.8 billion for NASA, 23 percent less than 2026|
-|[The federal budget process](https://www.usa.gov/federal-budget-process). USAGov, Mar. 2, 2026 (last updated).|[P70](#p70): Explains that Congress sets Federal agencies' funding each year, in appropriations Acts|
-|[31 U.S.C. 1105(a)](https://uscode.house.gov/us/usc/t31/s1105/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#p70): The law under which the President sends Congress a budget each year|
-|[National Defense Authorization Act for Fiscal Year 2026, Public Law 119-60, sec. 8370, 139 Stat. 1906](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm). U.S. Congress (GPO, govinfo), Dec. 18, 2025.|[P71](#p71): Congress repealed the 1991 and 2002 Iraq authorizations in December 2025|
-|[50 U.S.C. 1541, statutory notes: Authorization for Use of Military Force Against September 11 Terrorists](https://uscode.house.gov/us/usc/t50/s1541/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P71](#p71): The 2001 authorization for the use of military force is still in force|
-|[10 U.S.C. 4505(c), Inventory Summary](https://uscode.house.gov/us/usc/t10/s4505/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P73](#p73): The law that requires the Department's yearly inventory of contracted services, from which the figures come|
-|[Status of contributions, Committee on Contributions](https://www.un.org/en/ga/contributions/status.shtml). United Nations General Assembly, undated page.|[P75](#p75): United Nations figures on unpaid assessments|
-|[Agricultural Foreign Investment Disclosure Act (AFIDA)](https://www.fsa.usda.gov/resources/economic-policy-analysis/afida). U.S. Department of Agriculture, Farm Service Agency, Jan. 22, 2026 (latest news item on the page).|[P76](#p76): Figures from the Department of Agriculture's yearly report on foreign-held farmland|
-|[Fisheries of the United States](https://www.fisheries.noaa.gov/national/sustainable-fisheries/fisheries-united-states). NOAA Fisheries, Oct. 30, 2026 (page last updated).|[P78](#p78): 561 million pounds of farmed seafood, worth $1.3 billion, in 2024 (NOAA); NOAA's Fisheries of the United States (yearly)|
-|[Aquaculture Opportunity Areas](https://www.fisheries.noaa.gov/national/aquaculture/aquaculture-opportunity-areas). NOAA Fisheries, Oct. 1, 2026 (page last updated).|[P78](#p78): 13 aquaculture opportunity areas identified in September 2025|
-|[Fiscal Year Data for WHD: Agriculture](https://www.dol.gov/agencies/whd/data/charts/agriculture). U.S. Department of Labor, Wage and Hour Division, undated page; data through fiscal year 2025.|[P80](#p80): 649 compliance actions on farms in fiscal year 2025, down from 879 in 2022 (Wage and Hour Division); the Wage and Hour Division's yearly figures for agriculture|
-|[Justice Department and USDA Coordinate to Protect Competition in Agricultural Inputs](https://www.justice.gov/opa/pr/justice-department-and-usda-coordinate-protect-competition-agricultural-inputs). U.S. Department of Justice, Office of Public Affairs, Sept. 29, 2025.|[P81](#p81): Since 2025 the Justice and Agriculture Departments have had an agreement to work together on farm inputs and equipment|
-|[Executive Order 14364, Addressing Security Risks From Price Fixing and Anti-Competitive Behavior in the Food Supply Chain](https://www.govinfo.gov/content/pkg/DCPD-202501172/html/DCPD-202501172.htm). The President (GPO, Daily Compilation of Presidential Documents), Dec. 6, 2025.|[P81](#p81): An executive order of December 2025 has the Justice Department set up a task force on anti-competitive conduct in the food supply, naming meat processing, seed, fertilizer and equipment|
-|[42 U.S.C. 5133(i)(1), National public infrastructure predisaster mitigation assistance](https://uscode.house.gov/us/usc/t42/s5133/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P82](#p82): The law lets the President set aside 6 percent of major-disaster grants for mitigation but does not require it (42 U.S.C. 5133(i))|
-|[21 U.S.C. 393(b)(2) and (d)(1), Food and Drug Administration](https://uscode.house.gov/us/usc/t21/s393/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P84](#p84): The Food and Drug Administration regulates drugs and most food under one Commissioner|
-|[Food Safety: Further Action Needed to Implement Foodborne Illness Prevention Law and Assess Its Results (GAO-26-107394)](https://files.gao.gov/reports/GAO-26-107394/index.html). U.S. Government Accountability Office, Jan. 7, 2026.|[P84](#p84): The Food and Drug Administration has missed the law's targets for food inspections since fiscal year 2018 (GAO, 2026)|
-|[21 U.S.C. 393(h), Annual report regarding food](https://uscode.house.gov/us/usc/t21/s393/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P84](#p84): The law that requires the Food and Drug Administration's yearly report to Congress on the food facilities it inspects, from which the figures come|
-|[Agency Information Collection Proposed New Survey (Form EIA-872), 91 Fed. Reg. 76760](https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24077.pdf). U.S. Energy Information Administration (Federal Register), Nov. 27, 2026.|[P85](#p85): The Energy Information Administration proposed a yearly survey of data centers' energy use in November 2026, to start in 2027; it would publish totals only, and its notice does not mention water; no Federal source yet measures data centers' energy use fully|
-|[OpenFEMA Dataset: Declaration Denials - v1](https://www.fema.gov/openfema-data-page/declaration-denials-v1). Federal Emergency Management Agency, Dec. 20, 2026 (last refresh).|[P88](#p88): Figures from FEMA's public data on disaster requests, approvals and denials (updated daily)|
-|[OpenFEMA Dataset: FEMA Web Disaster Declarations - v1](https://www.fema.gov/openfema-data-page/fema-web-disaster-declarations-v1). Federal Emergency Management Agency, Dec. 21, 2026 (last refresh).|[P88](#p88): Figures from FEMA's public data on disaster requests, approvals and denials (updated daily)|
-|[Net Backlog, By Form Type, As of September 30, 2026 (spreadsheet)](https://www.uscis.gov/sites/default/files/document/data/net_backlog_frontlog_fy2026_q4_v1.xlsx). U.S. Citizenship and Immigration Services, fiscal year 2026, quarter 4 (data queried November 2026).|[P90](#p90): A net backlog of 7.8 million applications|
-|[Immigration and Citizenship Data](https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data). U.S. Citizenship and Immigration Services, Dec. 16, 2026 (latest files).|[P90](#p90): U.S. Citizenship and Immigration Services' quarterly figures on all forms and on the net backlog|
-|[Employee Benefits: Questions and Answers](https://www.bls.gov/ebs/questions-and-answers.htm). U.S. Bureau of Labor Statistics, Sept. 25, 2026 (last modified).|[P93](#p93): The Bureau of Labor Statistics' National Compensation Survey (yearly)|
-|[Federal Rules of Criminal Procedure, Rule 55 (Committee Print No. 5, 119th Congress)](https://www.uscourts.gov/sites/default/files/document/federal-rules-of-criminal-procedure.pdf). Committee on the Judiciary, U.S. House of Representatives; posted by the U.S. Courts, Dec. 1, 2025.|[P96](#p96): The clerk of each Federal court keeps the records of its criminal cases, in a form the Administrative Office prescribes|
-|[Recidivism of Prisoners Released in 34 States in 2012: A 5-Year Follow-Up Period (2012–2017)](https://bjs.ojp.gov/library/publications/recidivism-prisoners-released-34-states-2012-5-year-follow-period-2012-2017). Bureau of Justice Statistics, July 2021.|[P98](#p98): 71% of people released from prison in 34 States in 2012 were arrested again within five years|
-|[Recidivism Patterns Explorer](https://bjs.ojp.gov/recidivism-patterns-explorer). Bureau of Justice Statistics, undated page.|[P98](#p98): The Bureau of Justice Statistics counts new arrests, new convictions and returns to prison|
-|[Judicial Business 2025, Table H-14A, Pretrial Services Release and Detention, Excluding Immigration Cases](https://www.uscourts.gov/sites/default/files/document/jb_h14a_0930.2025.pdf). Administrative Office of the U.S. Courts, 12 months ending Sept. 30, 2025.|[P99](#p99): 61% of Federal defendants, immigration cases aside, were held and never released in the year to September 2025|
-|[Judicial Business 2025, Table H-15, Pretrial Services Violations Summary Report](https://www.uscourts.gov/sites/default/files/document/jb_h15_0930.2025.pdf). Administrative Office of the U.S. Courts, 12 months ending Sept. 30, 2025.|[P99](#p99): In 47,432 release cases the courts recorded 483 missed court dates and 1,122 new arrests|
-|[18 U.S.C. 3142(c)(2)](https://uscode.house.gov/us/usc/t18/s3142/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P99](#p99): Federal law already bars a money condition that results in detention|
-|[Judicial Business of the United States Courts](https://www.uscourts.gov/data-news/reports/statistical-reports/judicial-business-united-states-courts). Administrative Office of the U.S. Courts, latest edition: Judicial Business 2025.|[P99](#p99): The Federal courts' Judicial Business, Tables H-14A and H-15 (yearly)|
-|[Building Permits Survey (BPS)](https://www.census.gov/construction/bps/index.html). U.S. Census Bureau, Nov. 25, 2026 (latest notice on the page).|[P101](#p101): Figures from the Census Bureau's Building Permits Survey, for homes permitted in each locality by size of building. [P103](#p103): Figures from the Census Bureau's Building Permits Survey, for homes permitted in each locality by size of building|
-|[21st Century ROAD to Housing Act, Pub. L. 119-101, sec. 206(d)](https://www.govinfo.gov/content/pkg/PLAW-119publ101/html/PLAW-119publ101.htm). U.S. Congress (Government Publishing Office), July 2026.|[P104](#p104): The law that requires HUD's yearly report on cuts in review times, from which the figures come|
-|[Characteristics of New Housing: Type of Construction Method of New Single-Family Houses Completed (spreadsheet)](https://www.census.gov/construction/chars/xls/conmethod_cust.xls). U.S. Census Bureau, July 1, 2026 (2025 data).|[P105](#p105): 14,000 modular single-family homes completed in 2025, about 1% of the total (Census Bureau)|
-|[Characteristics of New Housing](https://www.census.gov/construction/chars/index.html). U.S. Census Bureau, July 1, 2026.|[P105](#p105): The Census Bureau's Characteristics of New Housing (yearly)|
-|[Comptroller's Handbook, Consumer Compliance, "Unfair or Deceptive Acts or Practices and Unfair, Deceptive, or Abusive Acts or Practices", version 1.1](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/unfair-deceptive-act/pub-ch-udap-udaap.pdf). Office of the Comptroller of the Currency, December 2024 (references to reputation risk struck Mar. 20, 2025).|[P106](#p106): The Office of the Comptroller of the Currency enforces the Federal Trade Commission Act's ban on unfair or deceptive practices against the banks it supervises|
-|[Consumer Compliance Handbook, "Federal Trade Commission Act, Section 5: Unfair or Deceptive Acts or Practices"](https://www.federalreserve.gov/boarddocs/supmanual/cch/ftca.pdf). Board of Governors of the Federal Reserve System, October 2025.|[P106](#p106): The Federal Reserve and the Federal Deposit Insurance Corporation enforce the Federal Trade Commission Act's ban on unfair or deceptive practices against State-chartered banks|
-|[47 C.F.R. 76.310, Truth in billing and advertising](https://www.ecfr.gov/current/title-47/section-76.310). Federal Communications Commission (eCFR), text of Dec. 18, 2026.|[P106](#p106): In telecommunications, the Federal rule covers cable and satellite television, since December 19, 2024|
-|[Credit card agreement database](https://www.consumerfinance.gov/credit-cards/agreements/). Consumer Financial Protection Bureau, latest quarter posted: Q2 2026.|[P107](#p107): Figures from the Consumer Financial Protection Bureau's public database of card agreements (quarterly)|
-|[2025 FDIC How America Banks Survey](https://www.fdic.gov/household-survey). Federal Deposit Insurance Corporation, Dec. 3, 2026 (last updated).|[P108](#p108): 4.1% of households, about 5.6 million, had no bank account in 2025 (FDIC); figures from the FDIC's household survey (every two years). [P110](#p110): 6.8% of households used payday, pawn, title, tax-refund or rent-to-own credit in 2025 (FDIC); figures from the FDIC's household survey (every two years)|
-|[Annual Compliance Determination Report, Fiscal Year 2023](https://prc.gov/sites/default/files/reports/FY-2023-ACD.pdf). Postal Regulatory Commission, Mar. 28, 2024.|[P108](#p108): The last pilot, a check-cashing service that paid in gift cards, began in September 2021 and had sold seven by March 2022|
-|[Comptroller's Handbook, Consumer Compliance, "Military Lending Act", version 1.0](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/military-lending-act/pub-ch-mla.pdf). Office of the Comptroller of the Currency, May 2018.|[P110](#p110): The Federal banking agencies already examine banks for compliance with the Military Lending Act|
-|[S. 761, 119th Congress, Truth and Healing Commission on Indian Boarding School Policies Act of 2025, as reported, sec. 111(e)](https://www.govinfo.gov/content/pkg/BILLS-119s761rs/html/BILLS-119s761rs.htm). U.S. Senate (Government Publishing Office), reported July 31, 2025.|[P112](#p112): The Senate bill makes the Commission's initial report due within four years of the members' appointment|
-|[American Indian/Alaska Native Missing Persons Cases Bi-Annual Report - June 2026](https://namus.nij.ojp.gov/sites/namus/files/media/document/namusbiannualreportjune26.pdf). National Missing and Unidentified Persons System (NamUs), National Institute of Justice, June 2026.|[P113](#p113): 926 American Indian and Alaska Native missing-person cases open in the national database in June 2026 (NamUs), which counts only cases reported to it|
-|[Reports & Statistics](https://namus.nij.ojp.gov/library/reports-and-statistics). National Missing and Unidentified Persons System (NamUs), National Institute of Justice, latest monthly report posted: July 2026.|[P113](#p113): Figures from NamUs, the Justice Department's missing-persons database (reports through the year)|
-|[Monthly Treasury Statement](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/). U.S. Department of the Treasury, Bureau of the Fiscal Service, updated each month; Table 9 for September 30, 2026.|[P115](#p115): All corporate income tax receipts were $381 billion in fiscal year 2026 (Treasury); figures from Treasury's Monthly Treasury Statement|
-|[Table 2.5, Returns with Earned Income Credit, by Size of Adjusted Gross Income and Number of Qualifying Children, Tax Year 2023 (Publication 1304) (spreadsheet)](https://www.irs.gov/pub/irs-soi/23in25ic.xls). Internal Revenue Service, Statistics of Income Division, March 2026.|[P116](#p116): 6.8 million returns without qualifying children claimed $2.5 billion for tax year 2023 (IRS)|
-|[SOI tax stats - Individual statistical tables by size of adjusted gross income](https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income). Internal Revenue Service, Mar. 27, 2026 (last reviewed or updated).|[P116](#p116): Figures from IRS Statistics of Income, Table 2.5 (yearly)|
+|[New Economic Census Establishment and Firm Size Statistics Available (press release)](https://www.census.gov/newsroom/press-releases/2025/establishment-and-firm-size-statistics.html). U.S. Census Bureau, Apr. 24, 2025.|[P2](#antitrust-enforcement): The Census Bureau's figures on how much of each industry the largest firms hold|
+|[Economic Census (program page)](https://www.census.gov/programs-surveys/economic-census.html). U.S. Census Bureau, page last revised Sept. 17, 2026.|[P2](#antitrust-enforcement): The Economic Census, taken every five years|
+|[Final Rule: Integrating e-Manifest with Exports and Other Manifest-Related Reports, PCB Manifest Amendments, and Technical Corrections (Third Rule)](https://www.epa.gov/e-manifest/final-rule-integrating-e-manifest-exports-and-other-manifest-related-reports-pcb). U.S. Environmental Protection Agency, page last updated Apr. 9, 2026.|[P3](#hazardous-waste-exports): Exporters' shipping papers have gone into EPA's electronic system since December 2025; figures from EPA's electronic manifest system|
+|[Marijuana Related Businesses Metrics (updated through December 2024), spreadsheet, Exhibit 4](https://www.fincen.gov/system/files/shared/MRB_Metrics_Spreadsheet.xlsx). Financial Crimes Enforcement Network, U.S. Department of the Treasury, data for 2014 through 2024.|[P9](#cannabis-banking): 507 banks and 182 credit unions filed reports on marijuana-related customers in the last quarter of 2024 (FinCEN)|
+|[Banking Services: Cannabis Businesses Face Access Challenges, GAO-26-107498](https://files.gao.gov/reports/GAO-26-107498/index.html). U.S. Government Accountability Office, Aug. 7, 2026 (released Sept. 8, 2026).|[P9](#cannabis-banking): FinCEN's count of institutions that file reports on marijuana-related customers does not show how many serve them regularly|
+|[Frequently Requested FOIA-Processed Records](https://www.fincen.gov/frequently-requested-foia-processed-records). Financial Crimes Enforcement Network, U.S. Department of the Treasury, undated page.|[P9](#cannabis-banking): Figures from FinCEN's count of institutions that file reports on marijuana-related customers, last posted through December 2024|
+|[Prize competitions, 15 U.S.C. § 3719 (United States Code, 2024 Edition)](https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap63-sec3719.htm). U.S. Government Publishing Office, 2024 Edition.|[P10](#innovation-incentives): The law that requires the White House report on prize competitions every two years, from which the figures come|
+|[Financial Accounts of the United States - Z.1](https://www.federalreserve.gov/releases/z1/). Board of Governors of the Federal Reserve System, release of Dec. 10, 2026 (third quarter of 2026).|[P11](#debt-equity-tax-parity): Figures from the Federal Reserve's Financial Accounts of the United States (every quarter)|
+|[Quarterly Census of Employment and Wages: Overview](https://www.bls.gov/cew/overview.htm). U.S. Bureau of Labor Statistics, page last modified Jan. 28, 2026.|[P12](#industrial-commons): Figures from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages (by county and industry). [P54](#right-to-repair): Figures from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages|
+|[Monthly Treasury Statement](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/). U.S. Department of the Treasury, Bureau of the Fiscal Service, updated each month; Table 9 for September 30, 2026.|[P15](#corporate-tax-rate): All corporate income tax receipts were $381 billion in fiscal year 2026 (Treasury); figures from Treasury's Monthly Treasury Statement|
+|[Centers for Disease Control and Prevention (CDC) Funding Overview, R47207](https://www.congress.gov/crs_external_products/R/PDF/R47207/R47207.14.pdf). Congressional Research Service, updated May 14, 2026.|[P16](#public-health-infrastructure): Figures from the yearly appropriations Acts|
+|[Head Start Operates Within Existing State Child Care Licensing Infrastructure and Includes Established Supports for Alignment and Coordination Between Systems (issue brief)](https://aspe.hhs.gov/sites/default/files/documents/70599722d07e3af8c73864069de2b67f/Head%20Start%20and%20State%20Licensing_Final.pdf). Office of the Assistant Secretary for Planning and Evaluation, U.S. Department of Health and Human Services, September 2026.|[P17](#childcare): HHS now collects the number of licensed childcare providers in each State|
+|[National Prisoner Statistics (NPS)](https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps). Bureau of Justice Statistics, U.S. Department of Justice, undated page.|[P19](#private-prisons): Figures from the Bureau of Justice Statistics' yearly prison counts|
+|[The Federal Status of Marijuana and the Policy Gap with States, IF12270](https://www.congress.gov/crs_external_products/IF/PDF/IF12270/IF12270.9.pdf). Congressional Research Service, updated Mar. 10, 2026.|[P20](#drug-rescheduling): 24 States and the District of Columbia allow adult use under their own laws (March 2026)|
+|[Thirty States and the District of Columbia Collected Nearly $3.6 Billion in Estimated Cannabis Excise Tax Revenues Between July 2025 and June 2026](https://www.census.gov/library/stories/2026/09/cannabis-excise-tax.html). U.S. Census Bureau, Sept. 10, 2026.|[P20](#drug-rescheduling): 30 States and the District collected about $3.6 billion in cannabis excise taxes from July 2025 through June 2026 (Census Bureau)|
+|[Quarterly Summary of State & Local Tax Revenue (QTAX)](https://www.census.gov/programs-surveys/qtax.html). U.S. Census Bureau, page last revised June 11, 2026.|[P20](#drug-rescheduling): Figures from the Census Bureau's quarterly tax survey|
+|[Medicare Rural Hospital Flexibility Program Performance: notice and request for comment, 90 Fed. Reg. 45388](https://www.govinfo.gov/content/pkg/FR-2025-09-22/html/2025-18266.htm). Health Resources and Services Administration, Department of Health and Human Services (Federal Register), Sept. 22, 2025.|[P25](#ground-ambulance-billing): The Health Resources and Services Administration already makes grants to States for rural emergency medical services|
+|[Report on Prevention of Out-of-Network Ground Ambulance Emergency Service Balance Billing, page 23 of the file](https://www.cms.gov/files/document/report-advisory-committee-ground-ambulance-and-patient-billing.pdf). Advisory Committee on Ground Ambulance and Patient Billing (Centers for Medicare & Medicaid Services), report to Congress, Aug. 28, 2024.|[P25](#ground-ambulance-billing): In 2014–2017 claims from three large insurers, 85% of emergency ground ambulance rides were out of network and 28% were paid below the billed charge|
+|[Apportionment and Redistricting Process for the U.S. House of Representatives, R45951](https://www.congress.gov/crs_external_products/R/PDF/R45951/R45951.11.pdf). Congressional Research Service, updated May 20, 2026.|[P26](#gerrymandering): Commissions have the main say over congressional maps in 11 States (Congressional Research Service, May 2026)|
+|[History of Redistricting in California (information sheet)](https://selc.senate.ca.gov/system/files/2025-11/history-of-redistricting-in-california-info-sheet.pdf). California State Senate Committee on Elections and Constitutional Amendments, posted November 2025.|[P26](#gerrymandering): In California, where a commission has the main say over congressional maps, voters approved a map drawn by the legislature for use until after the 2030 census|
+|[Voting and Registration in the Election of November 2024 (P20-590)](https://www2.census.gov/library/publications/2026/demo/p20-590.pdf). U.S. Census Bureau, August 2026.|[P27](#voting-holiday): 17.8% of registered people who did not vote in 2024 said they were too busy or had a conflicting schedule (Census Bureau); figures from the Census Bureau's Voting and Registration Supplement, after every Federal election|
+|[Bill status, H.R. 5891, Withhold Member Pay During Shutdowns Act, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/5891). Library of Congress (Congress.gov), status as updated Sept. 19, 2026.|[P28](#shutdown-accountability): A House bill on Members' pay (H.R. 5891) had cleared only committee by September 2026|
+|[Funding Gaps and Shutdowns in the Federal Government](https://history.house.gov/Institution/Shutdown/Government-Shutdowns/). History, Art & Archives, U.S. House of Representatives, undated page.|[P28](#shutdown-accountability): Appropriations lapsed three times in fiscal year 2026, for 43, 3 and 76 days; figures from the House Historian's list of funding gaps and shutdowns|
+|[Annual Statistical Reports](https://www.justice.gov/usao/resources/annual-statistical-reports). Offices of the United States Attorneys, U.S. Department of Justice, page updated June 3, 2026.|[P30](#foreign-interference): The United States Attorneys' annual statistical reports, for prosecutions|
+|[FastStats: All Injuries](https://www.cdc.gov/nchs/fastats/injury.htm). National Center for Health Statistics, Centers for Disease Control and Prevention, page last reviewed Sept. 29, 2026.|[P31](#firearm-standards): 44,447 firearm deaths in 2024, 13.1 per 100,000 people (CDC)|
+|[Mortality Data, National Vital Statistics System](https://www.cdc.gov/nchs/nvss/deaths.htm). National Center for Health Statistics, Centers for Disease Control and Prevention, page last reviewed Dec. 17, 2026.|[P31](#firearm-standards): Figures from CDC's National Vital Statistics System|
+|[Ranked-Choice Voting: Legal Challenges and Considerations for Congress, LSB10837](https://www.congress.gov/crs_external_products/LSB/PDF/LSB10837/LSB10837.3.pdf). Congressional Research Service, updated Oct. 8, 2026.|[P32](#voter-choice): Two States, Maine and Alaska, elect their House and Senate Members by ranked-choice voting|
+|[Filibusters and Cloture in the Senate, RL30360](https://www.congress.gov/crs_external_products/RL/PDF/RL30360/RL30360.22.pdf). Congressional Research Service, updated Apr. 7, 2017.|[P33](#senate-deliberation): When a cloture vote fails, the Senate usually turns to other business; the threat of a filibuster is often enough to keep a measure off the floor|
+|[Senate Action on Cloture Motions](https://www.senate.gov/legislative/cloture/clotureCounts.htm). U.S. Senate, undated page.|[P33](#senate-deliberation): Figures from the Senate's own table of cloture motions and votes for each Congress|
+|[Campaign finance statistics](https://www.fec.gov/campaign-finance-data/campaign-finance-statistics/). Federal Election Commission, undated page.|[P35](#small-donors): The Federal Election Commission's figures on small contributions to each campaign|
+|[About the EAC](https://www.eac.gov/about). U.S. Election Assistance Commission, undated page.|[P36](#voter-rolls-and-registration): The Election Assistance Commission is the national clearinghouse on the running of elections, and keeps the national mail voter registration form|
+|[Grants](https://www.eac.gov/grants). U.S. Election Assistance Commission, undated page.|[P36](#voter-rolls-and-registration): The Election Assistance Commission already distributes Federal election grants to States|
+|[U.S. Election Assistance Commission Operations in the Absence of Commissioners](https://www.eac.gov/sites/default/files/2026-08/Commission_Operations_in_the_Absence_of_Commissioners_August_2026.pdf). U.S. Election Assistance Commission, August 2026.|[P36](#voter-rolls-and-registration): The Election Assistance Commission has had no members since July 9, 2026|
+|[Studies and Reports](https://www.eac.gov/research-and-data/studies-and-reports). U.S. Election Assistance Commission, undated page; it reports the survey of June 30, 2025.|[P36](#voter-rolls-and-registration): The Commission's Election Administration and Voting Survey, every two years|
+|[STOCK Act (Pub. L. 112-105), sec. 8(b), as amended; printed in the notes to 5 U.S.C. 13107 under "Public Filing and Disclosure of Financial Disclosure Forms of Members of Congress and Congressional Staff"](https://uscode.house.gov/us/usc/t5/s13107/). Office of the Law Revision Counsel, U.S. House of Representatives, Apr. 4, 2012, as amended through Dec. 27, 2022.|[P38](#congressional-stock-trading): The Clerk of the House and the Secretary of the Senate, with the Senate's Sergeant at Arms, already keep online public databases of Members' financial disclosure reports|
+|[STOCK Act (Pub. L. 112-105), sec. 11(b), as amended; printed in the notes to 5 U.S.C. 13107 under "Executive Branch Reporting"](https://uscode.house.gov/us/usc/t5/s13107/). Office of the Law Revision Counsel, U.S. House of Representatives, Apr. 4, 2012, as amended through Dec. 27, 2022.|[P39](#standards-for-officials): The Office of Government Ethics already keeps an online public database for the President, the Vice President and the top two levels of appointees|
+|[The Constitution: Amendments 11-27 (Amendment XX, section 1)](https://www.archives.gov/founding-docs/amendments-11-27). National Archives and Records Administration, page last reviewed Nov. 20, 2025.|[P40](#presidential-finances): The next terms of a President and Vice President after 2029 begin in January 2033|
+|[Detention Management](https://www.ice.gov/detain/detention-management). U.S. Immigration and Customs Enforcement, page updated Oct. 27, 2026.|[P41](#detention-oversight): U.S. Immigration and Customs Enforcement's detention statistics|
+|[Biographical Directory of Article III Federal Judges, 1789-present](https://www.fjc.gov/history/judges). Federal Judicial Center, undated page.|[P44](#term-limits-for-judges): Figures from the Federal Judicial Center's directory of Federal judges|
+|[Terminal Disclaimer Practice To Obviate Nonstatutory Double Patenting; Withdrawal, 89 Fed. Reg. 96152](https://www.govinfo.gov/content/pkg/FR-2024-12-04/html/2024-28263.htm). U.S. Patent and Trademark Office, Dec. 4, 2024.|[P46](#patent-law): The Patent Office proposed a rule on terminal disclaimers in May 2024 and withdrew it that December|
+|[Request for Information Regarding the Draft Interagency Guidance Framework for Considering the Exercise of March-In Rights, 88 Fed. Reg. 85593](https://www.govinfo.gov/content/pkg/FR-2023-12-08/html/2023-26930.htm). National Institute of Standards and Technology, Dec. 8, 2023.|[P46](#patent-law): A draft march-in framework of December 2023|
+|[Intellectual Property: Information on Draft Guidance to Assert Government Rights Based on Price, GAO-26-107885](https://files.gao.gov/reports/GAO-26-107885/index.html). U.S. Government Accountability Office, Feb. 18, 2026.|[P46](#patent-law): The draft march-in framework of December 2023 was not final two years later|
+|[Statistical Summary of 24-Month Campaign Activity of the 2023-2024 Election Cycle](https://www.fec.gov/updates/statistical-summary-of-24-month-campaign-activity-of-the-2023-2024-election-cycle/). Federal Election Commission, Apr. 23, 2025.|[P47](#citizens-united): Figures from the Federal Election Commission's totals of independent spending in each election|
+|[Annual Report to the President and Congress, Fiscal Year 2025](https://www.ignet.gov/sites/default/files/files/CIGIE%202025%20Annual%20Report%20to%20the%20President_FINAL.pdf). Council of the Inspectors General on Integrity and Efficiency, issued Feb. 3, 2026.|[P50](#inspectors-general): The offices reported $65.6 billion in potential savings in fiscal year 2025|
+|[CIGIE Annual Report Highlights Federal Inspector General Community Oversight Efforts and Achievements (news release)](https://www.ignet.gov/sites/default/files/files/CIGIE-Annual-Report-News-Release-2_3_2026.pdf). Council of the Inspectors General on Integrity and Efficiency, Feb. 3, 2026.|[P50](#inspectors-general): Figures from the yearly report of the Council of the Inspectors General|
+|[Code of Conduct for Justices of the Supreme Court of the United States, with the Statement of the Court](https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf). Supreme Court of the United States, Nov. 13, 2023.|[P53](#judicial-nominations-and-ethics): The Justices adopted a code of conduct in November 2023|
+|[Legal Library: Cases and Proceedings](https://www.ftc.gov/legal-library/browse/cases-proceedings). Federal Trade Commission, undated page.|[P54](#right-to-repair): Cases brought by the Federal Trade Commission and State attorneys general|
+|[Program Memorandum 26-3, "Aligning Activities Under the Workforce Innovation and Opportunity Act (WIOA) and the Carl D. Perkins Career and Technical Education Act of 2006 (Perkins V) to Support a Unified Talent Development System" (copy on the Education Department's career and technical education network)](https://s3.amazonaws.com/PCRN/docs/FINAL_Aligning_WIOA_Perkins_03.26.2026.pdf). U.S. Department of Education, Office of Career, Technical, and Adult Education, Mar. 26, 2026.|[P55](#job-training-and-adult-education): Since May 2025 the Labor Department has helped run Perkins V, under an agreement with the Education Department|
+|[FY 2027 Congressional Budget Justification, Employment and Training Administration: State Unemployment Insurance and Employment Service Operations](https://www.dol.gov/sites/dolgov/files/general/budget/2027/CBJ-2027-V1-06.pdf). U.S. Department of Labor, fiscal year 2027 budget.|[P55](#job-training-and-adult-education): Congress gave reemployment services for people on unemployment benefits $388 million in fiscal year 2025|
+|[Non-Regulatory Guidance for Title II, Part A: Building Systems of Support for Excellent Teaching and Leading (copy posted by the New Jersey Department of Education)](https://www.nj.gov/education/essanj/title2/docs/Title%20IIA%20Non-Regulatory%20Guidance.pdf). U.S. Department of Education, Sept. 27, 2016.|[P58](#high-performing-schools): The Department's 2016 guidance already covers title II funds for residencies, induction and mentoring|
+|[House Report 119-717, Science of Reading Act of 2026](https://www.govinfo.gov/content/pkg/CRPT-119hrpt717/html/CRPT-119hrpt717.htm). U.S. House of Representatives, Committee on Education and Workforce, June 29, 2026.|[P58](#high-performing-schools): 23 States won literacy grants in fiscal year 2024|
+|[Assessment Schedule, National Assessment of Educational Progress](https://nces.ed.gov/nationsreportcard/about/calendar.aspx). National Center for Education Statistics, U.S. Department of Education, page last updated May 26, 2026.|[P58](#high-performing-schools): Figures from the National Assessment of Educational Progress in reading and mathematics|
+|[Occupational Employment and Wage Statistics (OEWS)](https://www.bls.gov/oes/). U.S. Bureau of Labor Statistics, May 2025 estimates; State page last modified May 15, 2026.|[P59](#teacher-pay): Figures from the Bureau of Labor Statistics' yearly wage figures for teachers by State|
+|[18 C.F.R. 35.28(f)(1), "Standard generator interconnection procedures and agreements"](https://www.ecfr.gov/current/title-18/section-35.28). Federal Energy Regulatory Commission (eCFR), as in force Dec. 18, 2026.|[P62](#clean-power-and-grid): The Federal Energy Regulatory Commission sets the rules for connecting new plants to the grid|
+|[Federal Workforce Data (FWD)](https://data.opm.gov/). U.S. Office of Personnel Management, Dec. 16, 2026 (site last updated).|[P63](#federal-inspectors): Figures from the Office of Personnel Management's monthly federal workforce data|
+|[Semiconductors (Applied Economics in US Manufacturing)](https://www.nist.gov/el/applied-economics-office/manufacturing/competitiveness-dashboard/semiconductors). National Institute of Standards and Technology, Nov. 15, 2024 (page updated).|[P64](#strategic-technology): The United States held about 12% of the world's chipmaking capacity in 2020|
+|[Industrial Production and Capacity Utilization - G.17, Table 3 (supplement), Industrial Capacity](https://www.federalreserve.gov/releases/g17/current/table3_sup.htm). Board of Governors of the Federal Reserve System, Dec. 16, 2026.|[P64](#strategic-technology): Figures from the Federal Reserve's monthly index of U.S. semiconductor capacity (G.17)|
+|[Value of U.S. mineral production rose last year, driven by precious metals prices (news release)](https://www.usgs.gov/news/national-news-release/value-us-mineral-production-rose-last-year-driven-precious-metals-prices). U.S. Geological Survey, Feb. 6, 2026.|[P65](#cooperative-mining): China is a major source for 14 of the 33 critical minerals for which the United States most depends on imports|
+|[Air Traffic Control Workforce: FAA Should Establish Goals and Better Assess Its Hiring Processes (GAO-26-107320)](https://files.gao.gov/reports/GAO-26-107320/index.html). U.S. Government Accountability Office, Dec. 17, 2025.|[P66](#airports-and-air-traffic-control): 13,164 controllers at the end of fiscal year 2025, against 14,007 in 2015|
+|[Air Traffic Control Systems: Ambitious New Modernization Effort Needs Cost and Schedule Planning (GAO-26-107992)](https://files.gao.gov/reports/GAO-26-107992/index.html). U.S. Government Accountability Office, Sept. 14, 2026.|[P66](#airports-and-air-traffic-control): A replacement system under way since 2025 with $12.5 billion, its first phase due by December 2028 (GAO)|
+|[49 U.S.C. 44506(e), Staffing Report](https://uscode.house.gov/us/usc/t49/s44506/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P66](#airports-and-air-traffic-control): The law that requires the Federal Aviation Administration's yearly controller staffing report, from which the figures come|
+|[Fleet Modernization: E-Transit Vehicle Acquisition Update (Report Number 25-063-R25)](https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-063-r25.pdf). U.S. Postal Service Office of Inspector General, Sept. 16, 2025.|[P67](#postal-service): The Postal Service had acquired 7,465 electric vans by June 2025 and was storing over 6,000 of them; its fleet has over 230,000 vehicles|
+|[FACT SHEET: President Biden Announces Billions to Deliver World-Class High-Speed Rail and Launch New Passenger Rail Corridors Across the Country](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/12/08/fact-sheet-president-biden-announces-billions-to-deliver-world-class-high-speed-rail-and-launch-new-passenger-rail-corridors-across-the-country). The White House (National Archives copy), Dec. 8, 2023.|[P68](#high-speed-rail): 69 passenger rail corridors chosen for the Federal corridor program in December 2023, seven of them new high-speed lines|
+|[49 U.S.C. 25101(g), Project Pipeline](https://uscode.house.gov/us/usc/t49/s25101/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P68](#high-speed-rail): The law that requires the Transportation Department's yearly list of corridors and projects, from which the figures come|
+|[51 U.S.C. 30103(c)(1), Information in Annual Budget Justification](https://uscode.house.gov/us/usc/t51/s30103/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#nasa-and-space-defense): NASA and the Defense Department already send Congress five-year budget estimates|
+|[10 U.S.C. 221(a), Future-years defense program](https://uscode.house.gov/us/usc/t10/s221/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#nasa-and-space-defense): NASA and the Defense Department already send Congress five-year budget estimates|
+|[Budget of the U.S. Government, Fiscal Year 2027: National Aeronautics and Space Administration](https://www.govinfo.gov/content/pkg/BUDGET-2027-BUD/pdf/BUDGET-2027-BUD-21.pdf). Office of Management and Budget, Apr. 3, 2026.|[P70](#nasa-and-space-defense): The 2027 budget asked $18.8 billion for NASA, 23 percent less than 2026|
+|[The federal budget process](https://www.usa.gov/federal-budget-process). USAGov, Mar. 2, 2026 (last updated).|[P70](#nasa-and-space-defense): Explains that Congress sets Federal agencies' funding each year, in appropriations Acts|
+|[31 U.S.C. 1105(a)](https://uscode.house.gov/us/usc/t31/s1105/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P70](#nasa-and-space-defense): The law under which the President sends Congress a budget each year|
+|[National Defense Authorization Act for Fiscal Year 2026, Public Law 119-60, sec. 8370, 139 Stat. 1906](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm). U.S. Congress (GPO, govinfo), Dec. 18, 2025.|[P71](#war-powers): Congress repealed the 1991 and 2002 Iraq authorizations in December 2025|
+|[50 U.S.C. 1541, statutory notes: Authorization for Use of Military Force Against September 11 Terrorists](https://uscode.house.gov/us/usc/t50/s1541/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P71](#war-powers): The 2001 authorization for the use of military force is still in force|
+|[10 U.S.C. 4505(c), Inventory Summary](https://uscode.house.gov/us/usc/t10/s4505/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P73](#military-contractors): The law that requires the Department's yearly inventory of contracted services, from which the figures come|
+|[Status of contributions, Committee on Contributions](https://www.un.org/en/ga/contributions/status.shtml). United Nations General Assembly, undated page.|[P75](#peacekeeping): United Nations figures on unpaid assessments|
+|[Agricultural Foreign Investment Disclosure Act (AFIDA)](https://www.fsa.usda.gov/resources/economic-policy-analysis/afida). U.S. Department of Agriculture, Farm Service Agency, Jan. 22, 2026 (latest news item on the page).|[P77](#farm-water-and-foreign-land): Figures from the Department of Agriculture's yearly report on foreign-held farmland|
+|[Fisheries of the United States](https://www.fisheries.noaa.gov/national/sustainable-fisheries/fisheries-united-states). NOAA Fisheries, Oct. 30, 2026 (page last updated).|[P79](#marine-life-and-aquaculture): 561 million pounds of farmed seafood, worth $1.3 billion, in 2024 (NOAA); NOAA's Fisheries of the United States (yearly)|
+|[Aquaculture Opportunity Areas](https://www.fisheries.noaa.gov/national/aquaculture/aquaculture-opportunity-areas). NOAA Fisheries, Oct. 1, 2026 (page last updated).|[P79](#marine-life-and-aquaculture): 13 aquaculture opportunity areas identified in September 2025|
+|[Fiscal Year Data for WHD: Agriculture](https://www.dol.gov/agencies/whd/data/charts/agriculture). U.S. Department of Labor, Wage and Hour Division, undated page; data through fiscal year 2025.|[P81](#farm-labor): 649 compliance actions on farms in fiscal year 2025, down from 879 in 2022 (Wage and Hour Division); the Wage and Hour Division's yearly figures for agriculture|
+|[Justice Department and USDA Coordinate to Protect Competition in Agricultural Inputs](https://www.justice.gov/opa/pr/justice-department-and-usda-coordinate-protect-competition-agricultural-inputs). U.S. Department of Justice, Office of Public Affairs, Sept. 29, 2025.|[P82](#agricultural-antitrust): Since 2025 the Justice and Agriculture Departments have had an agreement to work together on farm inputs and equipment|
+|[Executive Order 14364, Addressing Security Risks From Price Fixing and Anti-Competitive Behavior in the Food Supply Chain](https://www.govinfo.gov/content/pkg/DCPD-202501172/html/DCPD-202501172.htm). The President (GPO, Daily Compilation of Presidential Documents), Dec. 6, 2025.|[P82](#agricultural-antitrust): An executive order of December 2025 has the Justice Department set up a task force on anti-competitive conduct in the food supply, naming meat processing, seed, fertilizer and equipment|
+|[42 U.S.C. 5133(i)(1), National public infrastructure predisaster mitigation assistance](https://uscode.house.gov/us/usc/t42/s5133/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P83](#climate-preparedness): The law lets the President set aside 6 percent of major-disaster grants for mitigation but does not require it (42 U.S.C. 5133(i))|
+|[21 U.S.C. 393(b)(2) and (d)(1), Food and Drug Administration](https://uscode.house.gov/us/usc/t21/s393/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P84](#fda-and-food-safety): The Food and Drug Administration regulates drugs and most food under one Commissioner|
+|[Food Safety: Further Action Needed to Implement Foodborne Illness Prevention Law and Assess Its Results (GAO-26-107394)](https://files.gao.gov/reports/GAO-26-107394/index.html). U.S. Government Accountability Office, Jan. 7, 2026.|[P84](#fda-and-food-safety): The Food and Drug Administration has missed the law's targets for food inspections since fiscal year 2018 (GAO, 2026)|
+|[21 U.S.C. 393(h), Annual report regarding food](https://uscode.house.gov/us/usc/t21/s393/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P84](#fda-and-food-safety): The law that requires the Food and Drug Administration's yearly report to Congress on the food facilities it inspects, from which the figures come|
+|[Agency Information Collection Proposed New Survey (Form EIA-872), 91 Fed. Reg. 76760](https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24077.pdf). U.S. Energy Information Administration (Federal Register), Nov. 27, 2026.|[P85](#data-centers): The Energy Information Administration proposed a yearly survey of data centers' energy use in November 2026, to start in 2027; it would publish totals only, and its notice does not mention water; no Federal source yet measures data centers' energy use fully|
+|[OpenFEMA Dataset: Declaration Denials - v1](https://www.fema.gov/openfema-data-page/declaration-denials-v1). Federal Emergency Management Agency, Dec. 20, 2026 (last refresh).|[P88](#state-disaster-accounts): Figures from FEMA's public data on disaster requests, approvals and denials (updated daily)|
+|[OpenFEMA Dataset: FEMA Web Disaster Declarations - v1](https://www.fema.gov/openfema-data-page/fema-web-disaster-declarations-v1). Federal Emergency Management Agency, Dec. 21, 2026 (last refresh).|[P88](#state-disaster-accounts): Figures from FEMA's public data on disaster requests, approvals and denials (updated daily)|
+|[Net Backlog, By Form Type, As of September 30, 2026 (spreadsheet)](https://www.uscis.gov/sites/default/files/document/data/net_backlog_frontlog_fy2026_q4_v1.xlsx). U.S. Citizenship and Immigration Services, fiscal year 2026, quarter 4 (data queried November 2026).|[P90](#immigration): A net backlog of 7.8 million applications|
+|[Immigration and Citizenship Data](https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data). U.S. Citizenship and Immigration Services, Dec. 16, 2026 (latest files).|[P90](#immigration): U.S. Citizenship and Immigration Services' quarterly figures on all forms and on the net backlog|
+|[Employee Benefits in the United States, March 2026 (news release USDL-26-1534)](https://www.bls.gov/news.release/ebs2.nr0.htm). U.S. Bureau of Labor Statistics, Sept. 25, 2026.|[P93](#paid-family-leave): 49% of private-industry workers had access to paid family and medical leave in March 2026|
+|[Employee Benefits: Questions and Answers](https://www.bls.gov/ebs/questions-and-answers.htm). U.S. Bureau of Labor Statistics, Sept. 25, 2026 (last modified).|[P93](#paid-family-leave): The Bureau of Labor Statistics' National Compensation Survey (yearly)|
+|[Table 2.5, Returns with Earned Income Credit, by Size of Adjusted Gross Income and Number of Qualifying Children, Tax Year 2023 (Publication 1304) (spreadsheet)](https://www.irs.gov/pub/irs-soi/23in25ic.xls). Internal Revenue Service, Statistics of Income Division, March 2026.|[P96](#eitc-without-children): 6.8 million returns without qualifying children claimed $2.5 billion for tax year 2023 (IRS)|
+|[SOI tax stats - Individual statistical tables by size of adjusted gross income](https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income). Internal Revenue Service, Mar. 27, 2026 (last reviewed or updated).|[P96](#eitc-without-children): Figures from IRS Statistics of Income, Table 2.5 (yearly)|
+|[Federal Rules of Criminal Procedure, Rule 55 (Committee Print No. 5, 119th Congress)](https://www.uscourts.gov/sites/default/files/document/federal-rules-of-criminal-procedure.pdf). Committee on the Judiciary, U.S. House of Representatives; posted by the U.S. Courts, Dec. 1, 2025.|[P97](#fresh-start-and-reentry): The clerk of each Federal court keeps the records of its criminal cases, in a form the Administrative Office prescribes|
+|[Recidivism of Prisoners Released in 34 States in 2012: A 5-Year Follow-Up Period (2012–2017)](https://bjs.ojp.gov/library/publications/recidivism-prisoners-released-34-states-2012-5-year-follow-period-2012-2017). Bureau of Justice Statistics, July 2021.|[P99](#recidivism-and-corrections): 71% of people released from prison in 34 States in 2012 were arrested again within five years|
+|[Recidivism Patterns Explorer](https://bjs.ojp.gov/recidivism-patterns-explorer). Bureau of Justice Statistics, undated page.|[P99](#recidivism-and-corrections): The Bureau of Justice Statistics counts new arrests, new convictions and returns to prison|
+|[Judicial Business 2025, Table H-14A, Pretrial Services Release and Detention, Excluding Immigration Cases](https://www.uscourts.gov/sites/default/files/document/jb_h14a_0930.2025.pdf). Administrative Office of the U.S. Courts, 12 months ending Sept. 30, 2025.|[P100](#pretrial-release): 61% of Federal defendants, immigration cases aside, were held and never released in the year to September 2025|
+|[Judicial Business 2025, Table H-15, Pretrial Services Violations Summary Report](https://www.uscourts.gov/sites/default/files/document/jb_h15_0930.2025.pdf). Administrative Office of the U.S. Courts, 12 months ending Sept. 30, 2025.|[P100](#pretrial-release): In 47,432 release cases the courts recorded 483 missed court dates and 1,122 new arrests|
+|[18 U.S.C. 3142(c)(2)](https://uscode.house.gov/us/usc/t18/s3142/). Office of the Law Revision Counsel, U.S. House of Representatives, current through Public Law 119-162 (Dec. 12, 2026); changes made by Public Law 119-155 are not yet shown.|[P100](#pretrial-release): Federal law already bars a money condition that results in detention|
+|[Judicial Business of the United States Courts](https://www.uscourts.gov/data-news/reports/statistical-reports/judicial-business-united-states-courts). Administrative Office of the U.S. Courts, latest edition: Judicial Business 2025.|[P100](#pretrial-release): The Federal courts' Judicial Business, Tables H-14A and H-15 (yearly)|
+|[Building Permits Survey (BPS)](https://www.census.gov/construction/bps/index.html). U.S. Census Bureau, Nov. 25, 2026 (latest notice on the page).|[P102](#baseline-zoning): Figures from the Census Bureau's Building Permits Survey, for homes permitted in each locality by size of building. [P104](#duplexes-and-triplexes): Figures from the Census Bureau's Building Permits Survey, for homes permitted in each locality by size of building|
+|[21st Century ROAD to Housing Act, Pub. L. 119-101, sec. 206(d)](https://www.govinfo.gov/content/pkg/PLAW-119publ101/html/PLAW-119publ101.htm). U.S. Congress (Government Publishing Office), July 2026.|[P105](#infill-housing-review): The law that requires HUD's yearly report on cuts in review times, from which the figures come|
+|[Characteristics of New Housing: Type of Construction Method of New Single-Family Houses Completed (spreadsheet)](https://www.census.gov/construction/chars/xls/conmethod_cust.xls). U.S. Census Bureau, July 1, 2026 (2025 data).|[P106](#modular-and-manufactured-housing): 14,000 modular single-family homes completed in 2025, about 1% of the total (Census Bureau)|
+|[Characteristics of New Housing](https://www.census.gov/construction/chars/index.html). U.S. Census Bureau, July 1, 2026.|[P106](#modular-and-manufactured-housing): The Census Bureau's Characteristics of New Housing (yearly)|
+|[Comptroller's Handbook, Consumer Compliance, "Unfair or Deceptive Acts or Practices and Unfair, Deceptive, or Abusive Acts or Practices", version 1.1](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/unfair-deceptive-act/pub-ch-udap-udaap.pdf). Office of the Comptroller of the Currency, December 2024 (references to reputation risk struck Mar. 20, 2025).|[P108](#all-in-pricing): The Office of the Comptroller of the Currency enforces the Federal Trade Commission Act's ban on unfair or deceptive practices against the banks it supervises|
+|[Consumer Compliance Handbook, "Federal Trade Commission Act, Section 5: Unfair or Deceptive Acts or Practices"](https://www.federalreserve.gov/boarddocs/supmanual/cch/ftca.pdf). Board of Governors of the Federal Reserve System, October 2025.|[P108](#all-in-pricing): The Federal Reserve and the Federal Deposit Insurance Corporation enforce the Federal Trade Commission Act's ban on unfair or deceptive practices against State-chartered banks|
+|[47 C.F.R. 76.310, Truth in billing and advertising](https://www.ecfr.gov/current/title-47/section-76.310). Federal Communications Commission (eCFR), text of Dec. 18, 2026.|[P108](#all-in-pricing): In telecommunications, the Federal rule covers cable and satellite television, since December 19, 2024|
+|[Credit card agreement database](https://www.consumerfinance.gov/credit-cards/agreements/). Consumer Financial Protection Bureau, latest quarter posted: Q2 2026.|[P109](#court-access): Figures from the Consumer Financial Protection Bureau's public database of card agreements (quarterly)|
+|[2025 FDIC How America Banks Survey](https://www.fdic.gov/household-survey). Federal Deposit Insurance Corporation, Dec. 3, 2026 (last updated).|[P110](#underbanked-access): 4.1% of households, about 5.6 million, had no bank account in 2025 (FDIC); figures from the FDIC's household survey (every two years). [P112](#lending-protection): 6.8% of households used payday, pawn, title, tax-refund or rent-to-own credit in 2025 (FDIC); figures from the FDIC's household survey (every two years)|
+|[Annual Compliance Determination Report, Fiscal Year 2023](https://prc.gov/sites/default/files/reports/FY-2023-ACD.pdf). Postal Regulatory Commission, Mar. 28, 2024.|[P110](#underbanked-access): The last pilot, a check-cashing service that paid in gift cards, began in September 2021 and had sold seven by March 2022|
+|[Comptroller's Handbook, Consumer Compliance, "Military Lending Act", version 1.0](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/military-lending-act/pub-ch-mla.pdf). Office of the Comptroller of the Currency, May 2018.|[P112](#lending-protection): The Federal banking agencies already examine banks for compliance with the Military Lending Act|
+|[S. 761, 119th Congress, Truth and Healing Commission on Indian Boarding School Policies Act of 2025, as reported, sec. 111(e)](https://www.govinfo.gov/content/pkg/BILLS-119s761rs/html/BILLS-119s761rs.htm). U.S. Senate (Government Publishing Office), reported July 31, 2025.|[P114](#indian-boarding-schools): The Senate bill makes the Commission's initial report due within four years of the members' appointment|
+|[American Indian/Alaska Native Missing Persons Cases Bi-Annual Report - June 2026](https://namus.nij.ojp.gov/sites/namus/files/media/document/namusbiannualreportjune26.pdf). National Missing and Unidentified Persons System (NamUs), National Institute of Justice, June 2026.|[P115](#mmiw-cold-cases): 926 American Indian and Alaska Native missing-person cases open in the national database in June 2026 (NamUs), which counts only cases reported to it|
+|[Reports & Statistics](https://namus.nij.ojp.gov/library/reports-and-statistics). National Missing and Unidentified Persons System (NamUs), National Institute of Justice, latest monthly report posted: July 2026.|[P115](#mmiw-cold-cases): Figures from NamUs, the Justice Department's missing-persons database (reports through the year)|
 
 ---
 
