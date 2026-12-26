@@ -13,7 +13,7 @@ Most entries say what the agenda says, and the place named beside each one holds
 - **† Follows from the text.** Drawn from the text or the law it relies on: the office that an existing law puts in charge, for example, or the last date a bill sets.
 - **‡ Added here.** Not in the agenda; it fills a gap the agenda leaves. Most often it is a way to measure a proposal that Part IV gives no target. The step of consulting tribal governments before a text goes forward carries this mark too, except where the agenda itself requires it.
 
-Of the 2,045 entries in section 3, 1,311 carry no mark, 532 carry † and 202 carry ‡.
+Of the 2,170 entries in section 3, 1,436 carry no mark, 533 carry † and 201 carry ‡.
 
 ## Words used here
 
@@ -76,10 +76,10 @@ This table gives the duties that have no date. Those that have one are in the ta
 
 |Text|What it does|Who issues it|Proposal|
 |---|---|---|---|
-|**E-1** · Executive Order|**Restoring Alliances and Strategic Development Investment.** Executive order signed. It directs the Millennium Challenge Corporation to present a longer list of planned compacts, its grant agreements with partner countries; the Development Finance Corporation to favor investments that reduce partners' dependence on strategic competitors; and the Secretary of State to send Congress a proposed statutory charter for development assistance.|The President|[P89](#diplomacy-and-investment)|
+|**E-1** · Executive Order|**Restoring Alliances and Strategic Development Investment.** Executive order signed. It directs the Millennium Challenge Corporation to present a plan to restore its pipeline of compacts, its grant agreements with partner countries, and asks Congress for the Corporation's old level, $930 million a year, and once for $661 million; the Development Finance Corporation to favor investments that reduce partners' dependence on strategic competitors; and the Secretary of State to send Congress a proposed statutory charter for development assistance.|The President|[P89](#diplomacy-and-investment)|
 |**E-2** · Secretarial Directive (Secretary of Defense)|**Pentagon Audit Accountability.** Directive issued. Audit remediation becomes a critical element in the performance plans of senior executives and general and flag officers who have financial-management responsibility; no measure may reduce funding for operational readiness.|Secretary of Defense|[P72](#pentagon-audit)|
 |**E-3** · Presidential Memorandum|**War Powers Compliance.** Memorandum signed. The Administration commits to seek specific statutory authorization before introducing armed forces into hostilities (except in response to an attack, or the imminent threat of one, on the United States, its territories or its armed forces), to file every War Powers report on time, to give classified briefings to congressional leaders of both parties, and to ask Congress each year to reauthorize any ongoing deployment involving hostilities.|The President|[P71](#war-powers)|
-|**E-4** · Executive Order|**National Cyber Defense and Response.** Executive order signed. The Secretary of Defense and the Director of the National Security Agency expand defensive support to civilian infrastructure under existing authorities; the Administration supports long-term reauthorization of the Cybersecurity Information Sharing Act of 2015.|The President|[P69](#cyber-defense)|
+|**E-4** · Executive Order|**National Cyber Defense and Response.** Executive order signed. The Secretary of Defense and the Director of the National Security Agency expand defensive support to civilian infrastructure under existing authorities; the President's budget asks each year from fiscal 2030 for the cyber agency's fiscal 2025 funding, $2,873 million; the Administration supports long-term reauthorization of the Cybersecurity Information Sharing Act of 2015.|The President|[P69](#cyber-defense)|
 |**E-5** · Presidential Memorandum|**Allied Critical Minerals Cooperation.** Memorandum signed. The Secretary of State negotiates joint agreements with allied producer nations to mine and process critical minerals and to buy the output; the Secretary of Defense uses Defense Production Act Title III authority to support processing capacity and reviews stockpile targets; the Development Finance Corporation favors allied projects that meet a responsible-mining standard. No dates are set.|The President|[P65](#cooperative-mining)|
 |**E-6** · Executive Order|**Bipartisan Oversight of Detention Facilities.** Executive order signed. The Secretary of Homeland Security ensures Members of Congress may visit any immigration detention facility without notice, sets up a Detention Oversight Advisory Board, with equal membership designated in consultation with the leaders of both parties in each House, that is authorized to make rotating, unannounced inspections and publish what it finds, and writes enforceable detention standards into every contract and agreement; the Department's Inspector General is asked to publish inspection results on a regular schedule. No dates are set.|The President|[P41](#detention-oversight)|
 |**E-7** · Proposed Rules of the House and Senate, transmitted with a presidential message|**Shutdown Accountability (Proposed Rules).** Proposed shutdown-accountability rules sent to the House and Senate with a presidential message: model rules keeping each chamber in session during a lapse in appropriations, and a statutory escrow of Members' pay for a future Congress. Each chamber decides whether to adopt the rules; the escrow takes an Act of Congress.|The President|[P28](#shutdown-accountability)|
@@ -130,18 +130,18 @@ Tribal governments are consulted before four texts are issued: E-10, on who rece
 
 ### In Congress
 
-Most proposals are carried by bills. The agenda fixes no day for any of these steps. The Phase I reconciliation bill carries 19 proposals: [P1](#irs-direct-file), [P8](#automatic-stabilizers), [P10](#innovation-incentives), [P12](#industrial-commons), [P13](#apprenticeships), [P15](#corporate-tax-rate), [P17](#childcare), [P21](#universal-healthcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P64](#strategic-technology), [P66](#airports-and-air-traffic-control), [P67](#postal-service), [P83](#climate-preparedness), [P87](#water-infrastructure).
+Most proposals are carried by bills. The agenda fixes no day for any of these steps. The Phase I reconciliation bill carries 20 proposals, P14 with one of its three taxes and P62 with its first stage: [P1](#irs-direct-file), [P8](#automatic-stabilizers), [P10](#innovation-incentives), [P12](#industrial-commons), [P13](#apprenticeships), [P14](#general-revenue), [P15](#corporate-tax-rate), [P17](#childcare), [P21](#universal-healthcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P64](#strategic-technology), [P66](#airports-and-air-traffic-control), [P67](#postal-service), [P83](#climate-preparedness), [P87](#water-infrastructure).
 
 |When|Step|Who|Proposals|Where|
 |---|---|---|---|---|
-|Before the reconciliation bill is considered|The budget resolution for fiscal year 2030 is adopted with reconciliation instructions, with room made for the bill under the Senate's own pay-as-you-go rule. The agenda's Phase I reconciliation bill cannot move without it; the agenda gives no date. †|Congress|The same 19|COLT Act, Sec. 3; Part VII, "The Senate's Rules: Reconciliation Exposure"|
+|Before the reconciliation bill is considered|The budget resolution for fiscal year 2030 is adopted with reconciliation instructions, with room made for the bill under the Senate's own pay-as-you-go rule. The agenda's Phase I reconciliation bill cannot move without it; the agenda gives no date. †|Congress|The same 20|COLT Act, Sec. 3; Part VII, "The Senate's Rules: Reconciliation Exposure"|
 |Before introduction|Tribal governments are consulted on the parts of the Phase I reconciliation bill that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P8](#automatic-stabilizers), [P12](#industrial-commons), [P17](#childcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P66](#airports-and-air-traffic-control), [P83](#climate-preparedness), [P87](#water-infrastructure)|Part II, "When Goals Conflict"|
-|Before introduction|Before the Phase I reconciliation bill is introduced, Senate Budget Committee staff write on which provisions the Byrd rule could strike (a "Byrd letter"), and an advisory ruling is sought on each provision at risk. Under that rule any senator may object to what does not belong in a budget bill, and it falls unless 60 senators waive the rule. The Congressional Budget Office (CBO) and the Joint Committee on Taxation (JCT) estimate the bill's effects, including the years after the ten-year budget period, and every number and date the text leaves open is set. The bill's three parts (the COLT Act, the IIC Act and Title II of the ECFA) go to the Senate Parliamentarian as one package.|Senate Budget Committee staff; Senate Parliamentarian; Congressional Budget Office; Joint Committee on Taxation; Office of Legislative Counsel|The same 19|COLT Act, notes for counsel; IIC Act, notes for counsel|
-|From Month 1|The Phase I reconciliation bill can be introduced from Month 1: the COLT Act, the IIC Act and Title II of the ECFA, moving as one bill. Its summary cards in Part IX give Months 1–18, which cover its introduction and the start of its programs; the agenda has it enacted in 2029, so that the programs start in fiscal year 2030, and gives no date for introduction or passage.|Congress|The same 19|COLT Act, summary card; IIC Act, summary card; ECFA, summary card; Part IV, "The Three Phases"; Part IX, "How the Bills Hold Together"|
+|Before introduction|Before the Phase I reconciliation bill is introduced, Senate Budget Committee staff write on which provisions the Byrd rule could strike (a "Byrd letter"), and an advisory ruling is sought on each provision at risk. Under that rule any senator may object to what does not belong in a budget bill, and it falls unless 60 senators waive the rule. The Congressional Budget Office (CBO) and the Joint Committee on Taxation (JCT) estimate the bill's effects, including the years after the ten-year budget period, and every number and date the text leaves open is set. The bill's three parts (the COLT Act, the IIC Act and Title II of the ECFA) go to the Senate Parliamentarian as one package.|Senate Budget Committee staff; Senate Parliamentarian; Congressional Budget Office; Joint Committee on Taxation; Office of Legislative Counsel|The same 20|COLT Act, notes for counsel; IIC Act, notes for counsel|
+|From Month 1|The Phase I reconciliation bill can be introduced from Month 1: the COLT Act, the IIC Act and Title II of the ECFA, moving as one bill. Its summary cards in Part IX give Months 1–18, which cover its introduction and the start of its programs; the agenda has it enacted in 2029, so that the programs start in fiscal year 2030, and gives no date for introduction or passage.|Congress|The same 20|COLT Act, summary card; IIC Act, summary card; ECFA, summary card; Part IV, "The Three Phases"; Part IX, "How the Bills Hold Together"|
 |Before introduction|Before ACFM Act Part A is introduced: an opinion of the Office of Legal Counsel on the rules for the President's and Vice President's finances (Sec. 204).|Office of Legal Counsel, Department of Justice|[P40](#presidential-finances)|ACFM Act — Part A, notes for counsel|
 |Before introduction|Tribal governments are consulted on the parts of ACFM Act Part A that reach them, before it is introduced. ‡|Tribal governments; the offices that lead each proposal|[P86](#water-utilities), [P112](#lending-protection)|Part II, "When Goals Conflict"|
 |From Month 6|ACFM Act Part A can be introduced from Month 6, which begins June 20, 2029: a standalone bill, introduced in the Senate, that needs 60 votes there and follows the COLT and IIC Acts.|Congress|[P2](#antitrust-enforcement), [P9](#cannabis-banking), [P38](#congressional-stock-trading), [P39](#standards-for-officials), [P40](#presidential-finances), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection)|ACFM Act — Part A, summary card|
-|After the reconciliation bill is enacted|A separate law keeps the reconciliation bill's cost off the pay-as-you-go scorecards, so that no automatic cut follows. The agenda seeks it in the first funding law after the bill; as an ordinary bill it needs 60 votes in the Senate.|Congress|The same 19|Part VII, "The Senate's Rules: Reconciliation Exposure"|
+|After the reconciliation bill is enacted|A separate law keeps the reconciliation bill's cost off the pay-as-you-go scorecards, so that no automatic cut follows. The agenda seeks it in the first funding law after the bill; as an ordinary bill it needs 60 votes in the Senate. Without it a cut of about $15 to $23 billion a year follows, early in 2030 at the earliest (Part VII).|Congress|The same 20|Part VII, "The Senate's Rules: Reconciliation Exposure"|
 |In 2029|S-6, the Social Security Protection Act, is introduced in 2029, so that three years remain before the retirement trust fund runs short in late 2032. The agenda gives no month.|Congress|[P22](#social-security)|S-6 (Social Security Protection Act), notes for counsel; Part IV, "The Three Phases"|
 
 ### Dates existing law sets
@@ -163,7 +163,7 @@ These are not the agenda's commitments. They are the dates the law already fixes
 
 ## 2 · The offices, and what each carries
 
-103 departments, agencies, bodies and groups have a part, listed by how many proposals they lead. An office inside a department is listed under it: the Internal Revenue Service under the Treasury, for example. Ten of the bodies do not exist yet: the bills would create them, and they are marked (new). What each one does stands in the entry of the proposal, one click away.
+104 departments, agencies, bodies and groups have a part, listed by how many proposals they lead. An office inside a department is listed under it: the Internal Revenue Service under the Treasury, for example. Ten of the bodies do not exist yet: the bills would create them, and they are marked (new). What each one does stands in the entry of the proposal, one click away.
 
 Where a rule binds an office and the agenda names no one to run it, the office it binds is shown as the lead. Congress must pass every bill and the President sign it; those two are listed only where a text gives them a task of its own.
 
@@ -198,11 +198,10 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P4](#wealth-loopholes) · Close Wealth Accumulation Loopholes|Secretary of the Treasury|
 |[P5](#billionaire-tax-and-digital-levy) · Billionaire Income Tax & Digital Services Levy|Secretary of the Treasury|
 |[P6](#ai-wealth-fund) · US Sovereign AI & Autonomous Systems Wealth Fund|Secretary of the Treasury|
-|[P8](#automatic-stabilizers) · Automatic Countercyclical Stabilization Act|Secretary of the Treasury|
 |[P11](#debt-equity-tax-parity) · Debt-Equity Tax Parity Act|Secretary of the Treasury †|
 |[P14](#general-revenue) · General Revenue for the Series|Secretary of the Treasury|
-|[P15](#corporate-tax-rate) · Raise the Corporate Tax Rate to 23%|Secretary of the Treasury (Internal Revenue Service) †|
-|[P17](#childcare) · Affordable, Available Childcare|Secretary of the Treasury †|
+|[P15](#corporate-tax-rate) · Raise the Corporate Tax Rate to 28%|Secretary of the Treasury (Internal Revenue Service) †|
+|[P17](#childcare) · Affordable, Available Childcare|Secretary of the Treasury|
 |[P18](#childrens-investment-accounts) · Children's Investment Accounts (Trump Account Progressive Top-Up)|Secretary of the Treasury|
 |[P21](#universal-healthcare) · Universal Government-Funded Healthcare|Secretary of the Treasury|
 |[P22](#social-security) · Social Security Modernization|Secretary of the Treasury (Internal Revenue Service) †|
@@ -210,12 +209,13 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P57](#employer-training) · Shift Corporate Role from Healthcare to Training|Secretary of the Treasury †|
 |[P96](#eitc-without-children) · Expand the EITC for Workers Without Children|Secretary of the Treasury †|
 
-**Also has a part in:** [P13](#apprenticeships), [P20](#drug-rescheduling), [P25](#ground-ambulance-billing), [P31](#firearm-standards), [P37](#data-rights), [P40](#presidential-finances), [P42](#residential-ownership), [P55](#job-training-and-adult-education), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P77](#farm-water-and-foreign-land), [P93](#paid-family-leave), [P107](#affordable-housing-construction).
+**Also has a part in:** [P8](#automatic-stabilizers), [P13](#apprenticeships), [P20](#drug-rescheduling), [P25](#ground-ambulance-billing), [P31](#firearm-standards), [P37](#data-rights), [P40](#presidential-finances), [P42](#residential-ownership), [P55](#job-training-and-adult-education), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P77](#farm-water-and-foreign-land), [P93](#paid-family-leave), [P107](#affordable-housing-construction).
 
 ### Department of Health and Human Services
 
 |Leads|Through|
 |---|---|
+|[P8](#automatic-stabilizers) · Automatic Countercyclical Stabilization Act|Secretary of Health and Human Services (Centers for Medicare & Medicaid Services)|
 |[P16](#public-health-infrastructure) · Restore Public Health Infrastructure & Biomedical Accountability|Secretary of Health and Human Services|
 |[P17](#childcare) · Affordable, Available Childcare|Secretary of Health and Human Services|
 |[P20](#drug-rescheduling) · Drug Rescheduling & Harm Reduction|Secretary of Health and Human Services †|
@@ -226,7 +226,7 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P84](#fda-and-food-safety) · FDA Reorganization & Food Safety Reform|Secretary of Health and Human Services|
 |[P113](#indian-health-service) · IHS Mandatory Funding & Trust Fund Act|Secretary of Health and Human Services|
 
-**Also has a part in:** [P8](#automatic-stabilizers), [P37](#data-rights), [P43](#advertising-laws), [P46](#patent-law), [P54](#right-to-repair), [P55](#job-training-and-adult-education), [P63](#federal-inspectors), [P96](#eitc-without-children), [P114](#indian-boarding-schools), [P115](#mmiw-cold-cases).
+**Also has a part in:** [P18](#childrens-investment-accounts), [P37](#data-rights), [P43](#advertising-laws), [P46](#patent-law), [P54](#right-to-repair), [P55](#job-training-and-adult-education), [P63](#federal-inspectors), [P96](#eitc-without-children), [P114](#indian-boarding-schools), [P115](#mmiw-cold-cases).
 
 ### Department of Labor
 
@@ -238,11 +238,11 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P55](#job-training-and-adult-education) · Free Job Training & Adult Education|Secretary of Labor †|
 |[P74](#military-workforce) · Strategic Military Workforce Pivot to Infrastructure|Secretary of Labor|
 |[P81](#farm-labor) · Address Farm Labor Abuses|Secretary of Labor|
-|[P94](#paid-sick-leave) · Federal Paid Sick Leave Standard|Secretary of Labor †|
+|[P94](#paid-sick-leave) · Federal Paid Sick Leave Standard|Secretary of Labor|
 |[P95](#worker-mobility) · Worker Mobility & Fair Competition Act|Secretary of Labor †|
 |[P97](#fresh-start-and-reentry) · Fresh Start & Workforce Reentry Act|Secretary of Labor|
 
-**Also has a part in:** [P17](#childcare), [P21](#universal-healthcare), [P25](#ground-ambulance-billing), [P57](#employer-training), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P90](#immigration), [P92](#workplace-representation), [P93](#paid-family-leave), [P96](#eitc-without-children), [P107](#affordable-housing-construction).
+**Also has a part in:** [P17](#childcare), [P18](#childrens-investment-accounts), [P21](#universal-healthcare), [P25](#ground-ambulance-billing), [P57](#employer-training), [P62](#clean-power-and-grid), [P63](#federal-inspectors), [P90](#immigration), [P92](#workplace-representation), [P93](#paid-family-leave), [P96](#eitc-without-children), [P107](#affordable-housing-construction).
 
 ### Department of Commerce
 
@@ -257,6 +257,18 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 
 **Also has a part in:** [P6](#ai-wealth-fund), [P13](#apprenticeships).
 
+### Department of Homeland Security
+
+|Leads|Through|
+|---|---|
+|[P41](#detention-oversight) · Bipartisan Oversight of Detention Facilities|Secretary of Homeland Security|
+|[P69](#cyber-defense) · Expand Cyberwarfare Defenses|Secretary of Homeland Security †|
+|[P83](#climate-preparedness) · National Climate Preparedness Fund & Standards|Administrator of the Federal Emergency Management Agency|
+|[P88](#state-disaster-accounts) · State Disaster Relief Trust Accounts|Administrator of the Federal Emergency Management Agency †|
+|[P90](#immigration) · Selective & Streamlined Immigration Policy|Secretary of Homeland Security|
+
+**Also has a part in:** [P17](#childcare), [P19](#private-prisons), [P62](#clean-power-and-grid).
+
 ### Federal Trade Commission
 
 |Leads|Through|
@@ -268,18 +280,6 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P108](#all-in-pricing) · All-In Pricing & Fee Transparency Act|Federal Trade Commission †|
 
 **Also has a part in:** [P2](#antitrust-enforcement), [P6](#ai-wealth-fund), [P60](#education-network-security), [P63](#federal-inspectors), [P95](#worker-mobility), [P110](#underbanked-access), [P111](#medical-debt).
-
-### Department of Homeland Security
-
-|Leads|Through|
-|---|---|
-|[P41](#detention-oversight) · Bipartisan Oversight of Detention Facilities|Secretary of Homeland Security|
-|[P69](#cyber-defense) · Expand Cyberwarfare Defenses|Secretary of Homeland Security †|
-|[P83](#climate-preparedness) · National Climate Preparedness Fund & Standards|Administrator of the Federal Emergency Management Agency|
-|[P88](#state-disaster-accounts) · State Disaster Relief Trust Accounts|Administrator of the Federal Emergency Management Agency †|
-|[P90](#immigration) · Selective & Streamlined Immigration Policy|Secretary of Homeland Security|
-
-**Also has a part in:** [P19](#private-prisons), [P62](#clean-power-and-grid).
 
 ### Department of Housing and Urban Development
 
@@ -334,7 +334,7 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P72](#pentagon-audit) · Pentagon Budget Audit Accountability|Secretary of Defense; each military department and defense agency|
 |[P73](#military-contractors) · Reduce Military Contractor Dependence|Secretary of Defense; each component|
 
-**Also has a part in:** [P21](#universal-healthcare), [P52](#insurrection-act), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P65](#cooperative-mining), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P74](#military-workforce), [P75](#peacekeeping), [P79](#marine-life-and-aquaculture), [P112](#lending-protection).
+**Also has a part in:** [P17](#childcare), [P21](#universal-healthcare), [P52](#insurrection-act), [P62](#clean-power-and-grid), [P64](#strategic-technology), [P65](#cooperative-mining), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P74](#military-workforce), [P75](#peacekeeping), [P79](#marine-life-and-aquaculture), [P112](#lending-protection).
 
 ### Department of Education
 
@@ -394,6 +394,15 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 
 **Also has a part in:** [P77](#farm-water-and-foreign-land), [P81](#farm-labor), [P82](#agricultural-antitrust).
 
+### Social Security Administration
+
+|Leads|Through|
+|---|---|
+|[P22](#social-security) · Social Security Modernization|Commissioner of Social Security (Social Security Administration) †|
+|[P93](#paid-family-leave) · National Paid Family & Medical Leave Standard|Social Security Administration|
+
+**Also has a part in:** [P17](#childcare).
+
 ### Senate
 
 |Leads|Through|
@@ -402,13 +411,6 @@ Where a rule binds an office and the agenda names no one to run it, the office i
 |[P33](#senate-deliberation) · Senate Deliberation & Accountability Standard|Senate|
 
 **Also has a part in:** [P48](#supreme-court-reform), [P91](#nuclear-risk-reduction).
-
-### Social Security Administration
-
-|Leads|Through|
-|---|---|
-|[P22](#social-security) · Social Security Modernization|Commissioner of Social Security (Social Security Administration) †|
-|[P93](#paid-family-leave) · National Paid Family & Medical Leave Standard|Social Security Administration|
 
 ### United States Postal Service
 
@@ -432,7 +434,7 @@ Headed by the Postmaster General.
 |---|---|
 |[P34](#national-popular-vote) · National Popular Vote Compact — Federal Backstop|Congress|
 
-**Also has a part in:** [P4](#wealth-loopholes), [P5](#billionaire-tax-and-digital-levy), [P6](#ai-wealth-fund), [P7](#wage-and-benefit-indexing), [P14](#general-revenue), [P20](#drug-rescheduling), [P21](#universal-healthcare), [P26](#gerrymandering), [P27](#voting-holiday), [P28](#shutdown-accountability), [P30](#foreign-interference), [P31](#firearm-standards), [P35](#small-donors), [P41](#detention-oversight), [P46](#patent-law), [P47](#citizens-united), [P49](#emergency-powers), [P52](#insurrection-act), [P55](#job-training-and-adult-education), [P57](#employer-training), [P61](#education-functions), [P68](#high-speed-rail), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P72](#pentagon-audit), [P75](#peacekeeping), [P78](#food-reserve), [P84](#fda-and-food-safety), [P89](#diplomacy-and-investment), [P90](#immigration), [P91](#nuclear-risk-reduction), [P93](#paid-family-leave), [P96](#eitc-without-children).
+**Also has a part in:** [P4](#wealth-loopholes), [P5](#billionaire-tax-and-digital-levy), [P6](#ai-wealth-fund), [P7](#wage-and-benefit-indexing), [P8](#automatic-stabilizers), [P14](#general-revenue), [P20](#drug-rescheduling), [P21](#universal-healthcare), [P26](#gerrymandering), [P27](#voting-holiday), [P28](#shutdown-accountability), [P30](#foreign-interference), [P31](#firearm-standards), [P35](#small-donors), [P41](#detention-oversight), [P46](#patent-law), [P47](#citizens-united), [P49](#emergency-powers), [P52](#insurrection-act), [P55](#job-training-and-adult-education), [P57](#employer-training), [P61](#education-functions), [P68](#high-speed-rail), [P69](#cyber-defense), [P70](#nasa-and-space-defense), [P71](#war-powers), [P72](#pentagon-audit), [P75](#peacekeeping), [P78](#food-reserve), [P84](#fda-and-food-safety), [P89](#diplomacy-and-investment), [P90](#immigration), [P91](#nuclear-risk-reduction), [P93](#paid-family-leave), [P96](#eitc-without-children).
 
 ### State governments
 
@@ -476,6 +478,14 @@ Headed by the Comptroller General.
 
 **Also has a part in:** [P2](#antitrust-enforcement), [P9](#cannabis-banking), [P39](#standards-for-officials), [P40](#presidential-finances), [P54](#right-to-repair), [P82](#agricultural-antitrust), [P86](#water-utilities), [P108](#all-in-pricing), [P109](#court-access), [P111](#medical-debt), [P112](#lending-protection).
 
+### Office of Management and Budget
+
+|Leads|Through|
+|---|---|
+|[P70](#nasa-and-space-defense) · Long-Term Plan for NASA & Space Defense|Director of the Office of Management and Budget †|
+
+**Also has a part in:** [P7](#wage-and-benefit-indexing), [P14](#general-revenue), [P49](#emergency-powers), [P63](#federal-inspectors), [P69](#cyber-defense), [P75](#peacekeeping), [P89](#diplomacy-and-investment).
+
 ### Election Assistance Commission
 
 |Leads|Through|
@@ -491,14 +501,6 @@ Headed by the Comptroller General.
 |[P35](#small-donors) · Small-Donor Empowerment & Anti-Corruption Act|Federal Election Commission|
 
 **Also has a part in:** [P26](#gerrymandering), [P32](#voter-choice), [P34](#national-popular-vote), [P47](#citizens-united), [P48](#supreme-court-reform).
-
-### Office of Management and Budget
-
-|Leads|Through|
-|---|---|
-|[P70](#nasa-and-space-defense) · Long-Term Plan for NASA & Space Defense|Director of the Office of Management and Budget †|
-
-**Also has a part in:** [P7](#wage-and-benefit-indexing), [P14](#general-revenue), [P49](#emergency-powers), [P63](#federal-inspectors), [P75](#peacekeeping).
 
 ### Department of the Interior
 
@@ -587,12 +589,12 @@ New bodies, created by ACFM Act Part B, Sec. 702.
 |Congressional Budget Office|[P1](#irs-direct-file), [P4](#wealth-loopholes), [P5](#billionaire-tax-and-digital-levy), [P14](#general-revenue), [P17](#childcare), [P18](#childrens-investment-accounts), [P21](#universal-healthcare), [P22](#social-security), [P55](#job-training-and-adult-education), [P57](#employer-training), [P74](#military-workforce), [P96](#eitc-without-children)|
 |Independent Oversight Board (new)|[P1](#irs-direct-file), [P13](#apprenticeships), [P15](#corporate-tax-rate), [P17](#childcare), [P21](#universal-healthcare), [P24](#rural-health), [P25](#ground-ambulance-billing), [P29](#local-news), [P59](#teacher-pay)|
 |Joint Committee on Taxation|[P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P11](#debt-equity-tax-parity), [P14](#general-revenue), [P15](#corporate-tax-rate), [P96](#eitc-without-children)|
-|Senate Committee on Finance|[P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P17](#childcare)|
+|Senate Committee on Finance|[P1](#irs-direct-file), [P5](#billionaire-tax-and-digital-levy), [P14](#general-revenue), [P17](#childcare)|
+|House Committee on Ways and Means|[P1](#irs-direct-file), [P14](#general-revenue), [P17](#childcare)|
 |Senate Parliamentarian|[P25](#ground-ambulance-billing), [P33](#senate-deliberation), [P62](#clean-power-and-grid)|
 |Supreme Court of the United States|[P47](#citizens-united), [P48](#supreme-court-reform), [P53](#judicial-nominations-and-ethics)|
 |Tribal Advisory Council on Trust Responsibility (new)|[P113](#indian-health-service), [P114](#indian-boarding-schools), [P115](#mmiw-cold-cases)|
 |Committees on the Judiciary of the House and the Senate|[P31](#firearm-standards), [P51](#prosecutorial-integrity)|
-|House Committee on Ways and Means|[P1](#irs-direct-file), [P17](#childcare)|
 |House and Senate Committees on Appropriations|[P16](#public-health-infrastructure), [P49](#emergency-powers)|
 |Offices that keep financial disclosure reports|[P38](#congressional-stock-trading), [P39](#standards-for-officials)|
 |Securities and Exchange Commission|[P6](#ai-wealth-fund), [P63](#federal-inspectors)|
@@ -619,6 +621,7 @@ New bodies, created by ACFM Act Part B, Sec. 702.
 |Nuclear Regulatory Commission|[P62](#clean-power-and-grid)|
 |Physician to the President|[P40](#presidential-finances)|
 |Postal Regulatory Commission|[P67](#postal-service)|
+|Railroad Retirement Board|[P8](#automatic-stabilizers)|
 |Senate Committee on Health, Education, Labor, and Pensions; House Committee on Energy and Commerce|[P16](#public-health-infrastructure)|
 |Social Security Board of Trustees|[P22](#social-security)|
 |The Vice President|[P40](#presidential-finances)|
@@ -670,7 +673,7 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I · Months 1–18
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of the Treasury|Leads|Sets up the pre-filled return program and operates Direct File; sets up the oversight board; reports each year to the tax committees.|Secs. 101, 102, 702 and 703|
-|Internal Revenue Service|Takes part|Runs Direct File and the pre-filled returns; hires for and carries out the enforcement the appropriation pays for, aimed at incomes over $400,000, complex partnerships and offshore accounts, without raising audit rates below $400,000 above their fiscal 2022 level.|Secs. 102 and 103; summary card|
+|Internal Revenue Service|Takes part|Runs Direct File and the pre-filled returns; hires for and carries out the enforcement the appropriation pays for, aimed at incomes over $400,000, complex partnerships and offshore accounts, and without auditing people with incomes under $400,000 more often than in the last year before the law, or in fiscal 2022 if that was less.|Secs. 102 and 103; summary card|
 |Independent Oversight Board (a new body)|Oversees|Monitors pre-fill accuracy and taxpayer satisfaction and the enforcement limit of Sec. 103(c); reports each year to Congress.|Sec. 702|
 |House Committee on Ways and Means; Senate Committee on Finance|Oversees|Receive the Secretary's report within 90 days after each fiscal year: revenue recovered, compliance cost savings.|Sec. 703|
 |Congressional Budget Office|Estimates|Gives, beside its official estimate, a separate figure for the revenue the enforcement funding brings in, which the bill asks to count against the cost of Titles I and II.|Sec. 301; notes for counsel|
@@ -679,13 +682,14 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I · Months 1–18
 
 - **States:** Federal only. No State acts. Part IV's two-year target is Direct File open to every individual filer "in every state", so in practice the service must also work for filers who owe a State return; the text does not say how. † *(summary card; Part IV, "Free, pre-filled tax filing")*
 - **Tribal governments:** Not named in the text. † *(Title I)*
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Fiscal year 2030: appropriations begin. 2030: the voluntary pre-filled pilot and enforcement hiring begin. The bill gives no date for Direct File itself to reopen. *(Part IV, "The Three Phases"; Secs. 103 and 701)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Fiscal year 2030: appropriations begin, among them $200 million a year for Direct File and the pre-filled returns through fiscal year 2039. 2030: the voluntary pre-filled pilot and enforcement hiring begin. The bill gives no date for Direct File itself to reopen. *(Part IV, "The Three Phases"; Secs. 102, 103 and 701)*
 - **Done when:** Pre-filled returns are the default for every eligible filer, from taxable year 2032, and enforcement is at full operation (2032); five years after the title takes effect, net enforcement revenue is at or above CBO's central estimate. † *(Sec. 701; Part IV, "Free, pre-filled tax filing"; Part IV, "Enforcement revenue")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
+|Within 90 days of enactment|The Secretary publishes the audit rates below $400,000 for fiscal 2022 and for the last year before the law|Department of the Treasury|Sec. 103|
 |In 2030|Launch the voluntary pre-filled return pilot, for taxable year 2030; begin enforcement hiring|Department of the Treasury; Internal Revenue Service|Sec. 701|
 |On January 1, 2030|The penalty changes apply to taxable years beginning after December 31, 2029|Internal Revenue Service †|Sec. 104|
 |For taxable years beginning after December 31, 2031|Pre-filled returns become the default for eligible filers, who may opt out; for taxable years 2030 and 2031 they are voluntary|Department of the Treasury; Internal Revenue Service|Sec. 101; summary card|
@@ -795,53 +799,63 @@ Phase I · Build · **Vehicle:** Executive (EPA rulemaking) · Month 1–6
 
 #### <a id="wealth-loopholes"></a>P4 · Close Wealth Accumulation Loopholes
 
-*Bring billionaires' offshore accounts and Americans' foreign shell companies into view, with penalties for hiding them on purpose, and close trust and valuation gaps that let wealth pass untaxed; tax capital gains as ordinary income above $1 million of taxable income, gains at death above a $5 million exclusion, and gains on gifts once a person's lifetime gifts pass $1 million.*
+*Bring billionaires' offshore accounts and Americans' foreign shell companies into view, and close trust and valuation gaps that let wealth pass untaxed; tax capital gains as ordinary income above $1 million, and large gains at a gift or a death; keep today's tax, once in a lifetime, on up to $5 million from the sale of a family business; halve the tax-free break for startup shares at high incomes.*
 
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, with the FSW Act (Year 3–6)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury|Leads|Coordinates the wider offshore reporting with the existing regimes and notifies treaty partners; writes the regulations on transfers by gift and at death; may require security for installment payments; reports to Congress each year.|Secs. 301, 306 and 502|
+|Secretary of the Treasury|Leads|Coordinates the wider offshore reporting with the existing regimes and notifies treaty partners; writes the regulations on transfers by gift and at death; may require security for installment payments; keeps a record of the gain each owner has left out on the sale of a family business; reports to Congress each year.|Secs. 301, 306, 310 and 502|
 |Internal Revenue Service|Takes part|Its information returns are cross-referenced with the ownership disclosures; it administers the changed income, gift, estate and generation-skipping rules. †|Secs. 301 and 309|
 |Financial Crimes Enforcement Network|Takes part|Receives the beneficial-ownership disclosures for foreign entities.|Sec. 301|
 |Congressional Budget Office|Estimates|Reports in 2035 on revenue capture, compliance and the state of litigation.|Sec. 501|
 |Congress|Oversees|Receives Treasury's yearly report on the Act.|Sec. 502|
 
 - **States:** Federal only. † *(Sec. 305)*
-- **Tribal governments:** The title changes Federal taxes; it names no tribal government and directs no grant. † *(Sec. 301)*
-- **Starts:** Secs. 305 through 309 apply after December 31, 2032 (tax year 2033), and Sec. 501 puts them and the wider reporting of billionaires' foreign accounts in effect in the Act's Year 1 (2033). Secs. 301 to 304 state no date of their own, and the timeline gives none for the ownership reports of Sec. 301(b) or for Secs. 302 to 304. Part VI counts the revenue from fiscal year 2033. *(Part III; Secs. 305, 306, 309 and 501; Part VI, "P4 · Close wealth-accumulation loopholes"; notes for counsel; Part V)*
-- **Done when:** The wider reporting of billionaires' foreign accounts and Secs. 305 to 309 are in effect (2033), long-held property of trusts, partnerships and other noncorporate entities reaches the first date on which its gain is taxed (December 31, 2033), and the Act's Year 5 review is done (2037). Part IV has no target for it. The title eliminates no account and no corporation; a bar on either is not yet drafted. † *(Secs. 306 and 501; Part V)*
+- **Tribal governments:** The title changes Federal taxes and directs no grant. Its rules for gifts, deaths and property held 90 years leave out land and funds that the United States holds in trust for tribes and Indians. *(Sec. 306)*
+- **Starts:** Secs. 302, 303 and 305 through 311 apply after December 31, 2032 (tax year 2033): Sec. 310 to gain taxed in tax year 2033 or later, whenever the sale was made, and Sec. 311 to sales and exchanges after that day. Payments on most sales made before the Act became law stay outside the ordinary rates (Sec. 305(c)). Sec. 501 puts these sections and the wider reporting of billionaires' foreign accounts in effect in the Act's Year 1 (2033). Sec. 301 states no date of its own, and the timeline gives none for its ownership reports (Sec. 301(b)). Part VI counts the revenue from fiscal year 2033. *(Part III; Secs. 302, 303, 305, 306, 309, 310, 311 and 501; Part VI, "P4 · Close wealth-accumulation loopholes"; notes for counsel; Part V)*
+- **Done when:** The wider reporting of billionaires' foreign accounts and Secs. 302, 303 and 305 to 311 are in effect (2033), long-held property of trusts, partnerships and other noncorporate entities reaches the first date on which its gain is taxed (December 31, 2033), and the Act's Year 5 review is done (2037). Part IV has no target for it. The title eliminates no account and no corporation; a bar on either is not yet drafted. † *(Secs. 306 and 501; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2033|The wider reporting of billionaires' foreign accounts and Secs. 305 through 309 are in effect|Department of the Treasury; Internal Revenue Service †|Sec. 501; Part V|
+|In 2033|The wider reporting of billionaires' foreign accounts and Secs. 302, 303 and 305 through 311 are in effect|Department of the Treasury; Internal Revenue Service †|Sec. 501; Part V|
 |For taxable years beginning after December 31, 2032|Capital gains and dividends are taxed at ordinary rates above $1 million of taxable income|Department of the Treasury; Internal Revenue Service †|Sec. 305|
-|For gifts made, and decedents dying, after December 31, 2032|Transfers at death are treated as sales, with the first $5 million of gain left out, and so are gifts once a person's lifetime gifts pass $1 million; transfers to a spouse or a charity are not|Department of the Treasury; Internal Revenue Service|Sec. 306|
+|Gain taxed in years beginning after December 31, 2032|An owner who sells a business they worked in and partly owned for ten of the last fifteen years may leave up to $5 million of the gain out of the new taxes, once in a lifetime; one who dies, or becomes too ill to work in the business, earlier keeps a tenth for each full year|Department of the Treasury; Internal Revenue Service †|Sec. 310|
+|Sales and exchanges after December 31, 2032|The tax-free break for startup shares is halved, step by step, for people with incomes above $300,000 ($600,000 for couples), and for trusts and estates|Department of the Treasury; Internal Revenue Service †|Sec. 311|
+|For gifts made, and decedents dying, after December 31, 2032|Transfers at death are treated as sales, with the first $5 million of gain left out, and so are gifts once a person's lifetime gifts pass $1 million; for a business given to the family member who runs it the tax can wait until it is sold or the family stops running it, and the giver keeps the $5 million; a transfer to a spouse or a charity is not taxed|Department of the Treasury; Internal Revenue Service|Sec. 306|
+|Deaths after December 31, 2032|A surviving spouse pays only when selling, on the gain beyond $500,000 (beyond $5 million in a business that one of the two ran)|Department of the Treasury; Internal Revenue Service|Sec. 306|
 |On December 31, 2033|First date on which gain is taxed on property that a trust, partnership or other noncorporate entity held on January 1, 1944, with no taxable event since|Department of the Treasury; Internal Revenue Service|Sec. 306|
 |For transfers, valuations and taxable years after December 31, 2032|The estate, gift and generation-skipping changes apply|Department of the Treasury; Internal Revenue Service †|Sec. 309|
+|Within 30 days of a final judgment that a gift or a death is no sale|Treasury publishes notice that the old cost passes on, with guidance on it|Department of the Treasury|Sec. 503|
 |In 2035|CBO interim report on revenue capture, compliance and the state of litigation|Congressional Budget Office|Sec. 501|
-|In 2037|Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Not named in the text|Sec. 501|
+|In 2037|Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Department of the Treasury|Sec. 501|
 |Every fiscal year, within 90 days after it ends|Annual report to Congress, with this title's revenue, disclosures and enforcement actions|Department of the Treasury|Sec. 502|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Revenue from the wider offshore reporting and from the new taxes on capital gains, gifts and estates (Secs. 305 to 309); ownership disclosures; civil and criminal enforcement actions ‡|None for the new taxes; the agenda gives no count of today's disclosures or cases|—|Receipts on the path Part VI projects: about $283 billion through FY2039 in the central case, starting in FY2033|Treasury's yearly report under Sec. 502|Sec. 502|
+|Revenue from the wider offshore reporting and from the new taxes on capital gains, gifts and estates (Secs. 305 to 311); owners who used the relief for a family business, and the tax it saved them, by size of gain; ownership disclosures; civil and criminal enforcement actions ‡|None for the new taxes; the agenda gives no count of today's disclosures or cases|—|Receipts on the path Part VI projects: about $269 billion through FY2039 in the central case, starting in FY2033|Treasury's yearly report under Sec. 502|Sec. 502|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 1471|Chapter 4 of the tax code (the Foreign Account Tax Compliance Act), which opens at this section: its reporting thresholds are lowered for people whose net wealth is above $1 billion.|amends it|Secs. 201 and 301|
+|26 U.S.C. 1471|Chapter 4 of the tax code (the Foreign Account Tax Compliance Act), which opens at this section: its reporting thresholds are lowered for people whose net wealth is above $1 billion, a line that rises with prices.|amends it|Secs. 201 and 301|
 |31 U.S.C. 5336|The beneficial-ownership reporting law, under whose "existing" authority the section sends disclosures on foreign entities to FinCEN. That law reaches a foreign company only if it is registered to do business in the United States; the note for counsel says to amend it or place the duty elsewhere.|relies on it|Sec. 301; notes for counsel|
 |31 U.S.C. 5314|The foreign bank account report, one of the regimes enforcement is coordinated with.|refers to it|Sec. 301|
 |26 U.S.C. 671|The Internal Revenue Code, the grantor trust rules (sections 671 through 679): a transfer to or from a grantor trust becomes a transfer for income and gift tax.|amends it|Sec. 302|
 |26 U.S.C. 2702|The Internal Revenue Code, grantor retained annuity trusts: a minimum term of 10 years and a minimum remainder value.|amends it|Sec. 302|
 |26 U.S.C. 1061|The Internal Revenue Code, carried interest: taxed as ordinary income to the extent the taxpayer's adjusted gross income is above $300,000 ($600,000 on a joint return), the lines of the surtax in Sec. 603.|amends it|Secs. 303 and 603|
 |26 U.S.C. 1(h)|The Internal Revenue Code, the capital-gains rates: ordinary rates on net capital gain and qualified dividends above $1,000,000 of taxable income.|amends it|Sec. 305|
+|26 U.S.C. 453; 26 U.S.C. 6601|The Internal Revenue Code: installment sales, whose payments stay outside the ordinary rates when the sale was made before the Act became law; and interest on unpaid tax, due if the sale of a family business is not completed in five years.|relies on it|Secs. 305 and 310|
+|26 U.S.C. 469(h)(1); 26 U.S.C. 121(d)(2); 26 U.S.C. 2032A; 26 U.S.C. 267(c)(1)|The Internal Revenue Code's rules that decide who has the relief for a family business: what counts as working in it, a late spouse's years, an owner who can no longer work, who belongs to the family, and what is held through a company or trust.|relies on it|Secs. 304 and 310|
+|26 U.S.C. 6166(b)(9)(B); 26 U.S.C. 469(j)(8); 26 U.S.C. 1061(c); 26 U.S.C. 1411(c)(2)(B)|The Internal Revenue Code's words for gain that does not count: on passive assets, rented property, a fund manager's share of profits and trading.|relies on it|Sec. 310|
+|26 U.S.C. 1202|The Internal Revenue Code: the tax-free break for startup shares (small business stock). A new paragraph halves it, step by step, for people with incomes above $300,000 ($600,000 for couples), and for trusts and estates.|amends it|Sec. 311|
+|26 U.S.C. 1014; 26 U.S.C. 1015; 26 U.S.C. 1041|The Internal Revenue Code: what inherited or given property counts as having cost the person who gets it. A surviving spouse gets the new, higher cost only for part of the gain. If a court holds that a gift or a death is no sale, the old cost passes on and the gain is taxed when the property is sold.|refers to it|Sec. 306|
+|26 U.S.C. 2010(c); 26 U.S.C. 2056; 26 U.S.C. 2523|The Internal Revenue Code: how an amount that a decedent did not use passes to the spouse, and which trusts count as the spouse.|relies on it|Sec. 306|
 |26 U.S.C. 2642|The Internal Revenue Code: the generation-skipping exemption allocated to a trust, limited to two generations below the transferor.|amends it|Sec. 307|
 |26 U.S.C. 2704(b)|The Internal Revenue Code's rule on family-held property is replaced by one that values a family's partial interests in property as if one person held them.|amends it|Sec. 308|
 |26 U.S.C. 2503|The Internal Revenue Code, the annual gift exclusion: the present-interest test is replaced by a $50,000 yearly limit per donor on a new category of transfers.|amends it|Sec. 309|
@@ -849,55 +863,65 @@ Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III · Opens Phase II, 
 
 #### <a id="billionaire-tax-and-digital-levy"></a>P5 · Billionaire Income Tax & Digital Services Levy
 
-*Tax billionaires' investment gains as income each year, as wages already are, with a deferral charge and tax at death for assets without a market price; a targeted levy on large digital services platforms.*
+*Tax billionaires' new investment gains as income each year, as wages already are, once earlier losses are made up; tax their older gains, and gains without a market price, at a sale, a gift or death, with interest on the tax put off; a targeted levy on large digital services platforms.*
 
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy) · Opens Phase II, with the FSW Act (Year 3–6)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury|Leads|Administers the income tax and its fallback, under which only taxpayers who choose the yearly method would use it; sets the protocols for defending the Act in court; publishes notice within 30 days if a court strikes or suspends the yearly tax; reports to Congress each year. Sec. 101 names no office for the levy.|Secs. 204, 502 and 503|
-|Internal Revenue Service|Takes part|Collects both taxes, and values assets that have no market price. †|Scoring Sheet, P5, "the path from here"|
+|Secretary of the Treasury|Leads|Administers the income tax and writes its regulations; certifies each year what the yearly tax brought in, money that waits until the courts have ruled; if that tax falls, publishes notice within 30 days and pays the money back with interest; sets the protocols for defending the Act in court; reports to Congress each year. Sec. 101 names no office for the levy.|Secs. 204, 205, 502 and 503|
+|Internal Revenue Service|Takes part|Collects both taxes, and works out who is worth more than $1 billion. †|Scoring Sheet, P5, "the path from here"|
 |Office of Legal Counsel, Department of Justice|Takes part|Coordinates with Treasury on the Act's constitutional defense; reviews the bill, title by title, before introduction.|Sec. 503; notes for counsel|
 |Senate Committee on Finance|Takes part|Its constitutional counsel joins the defense protocols; Treasury coordinates with the Committee on a legislative response to an adverse ruling.|Sec. 503|
 |Large digital platforms|Takes part|Pay the levy on digital services revenue from United States users, once above both thresholds.|Sec. 101|
+|Partnerships, private companies, trusts and estates|Takes part|Once told that a billionaire holds assets through them, give that person and the IRS the figures the tax needs; a trust or estate that is not treated as its owner's pays the yearly tax itself, and a company may choose to.|Secs. 201 and 205|
 |Joint Committee on Taxation|Estimates|Gave a preliminary estimate for a similar Senate bill, which Part VI draws on; one of the offices that would settle the amounts and dates the bill leaves open.|Part VI, "P5 · Billionaire income tax"; notes for counsel|
 |Congressional Budget Office|Estimates|Reports in 2035 on revenue capture, compliance and the state of litigation.|Sec. 501|
 |Congress|Oversees|Receives Treasury's yearly report on the Act.|Sec. 502|
 
 - **States:** Federal only. † *(Sec. 201)*
 - **Tribal governments:** The title changes Federal taxes; it names no tribal government and directs no grant. † *(Sec. 101)*
-- **Starts:** Titles I and II state no effective date. Sec. 501 puts the levy in effect, and Treasury's rules for the fallback published, in the Act's Year 1 (2033). Of the income tax itself it says only that the first compliance cycle is complete in Year 3 (2035), so no section says when that tax starts. Part VI counts both taxes from fiscal year 2033. *(Part III; Sec. 501; Part VI, "P5 · Billionaire income tax"; summary card; notes for counsel)*
-  - Waits on: The revenue counts toward programs only once enacted and in force, and the Treasury keeps a prepared fallback ready if a court narrows it. Certified by the Secretary of the Treasury. *(Part IV, "Wealth-tax revenue as a funding source"; Part IV, "Implementation Readiness", P5)*
-- **Done when:** The first compliance cycle of the income tax is complete, which Sec. 501 puts in the Act's Year 3 (2035), and the Year 5 review is done (2037). Part IV has no target for it. † *(Sec. 501; Part V)*
+- **Starts:** The income tax applies to taxable years beginning after December 31, 2032 (tax year 2033), and to gifts made and deaths after that date. The first yearly gain is counted from values on the last business day of 2032, and the first returns are due in April 2034. The levy applies to the same taxable years; Sec. 501 puts it in effect in the Act's Year 1 (2033). Part VI counts the levy from fiscal year 2033 and the income tax from fiscal year 2034. *(Part III; Secs. 101, 201, 205 and 501; Part VI, "P5 · Billionaire income tax"; summary card)*
+  - Waits on: The courts. Money from the yearly tax is not spent until they have ruled; if they uphold the tax, it pays for the children's accounts, and if not, it goes back. The Treasury keeps a prepared fallback ready if a court narrows the tax, and publishes the amounts each October. *(Part IV, "Wealth-tax revenue as a funding source"; Part IV, "Implementation Readiness", P5)*
+- **Done when:** The first compliance cycle of the income tax is complete, which Sec. 501 puts in the Act's Year 3 (2035), the courts have ruled on the yearly tax, for which no date can be given, and the Year 5 review is done (2037). Part IV has no target for it. † *(Secs. 204 and 501)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2033|The digital levy is in effect, and Treasury's rules for the income tax's fallback are published|Department of the Treasury|Sec. 501|
+|For taxable years beginning after December 31, 2032, and gifts and deaths after that date|The income tax applies: new gains in traded assets each year, other gains at a sale, a gift or death with interest|Department of the Treasury; Internal Revenue Service †|Sec. 205|
+|In 2033|The digital levy is in effect, and Treasury's regulations for the income tax and for its fallback are published|Department of the Treasury|Sec. 501|
+|In April 2034|First returns and payments of the yearly tax, for 2033|Internal Revenue Service †|Part V; Sec. 205|
 |In 2035|First compliance cycle of the income tax complete|Department of the Treasury; Internal Revenue Service|Sec. 501|
 |In 2035|CBO interim report on revenue capture, compliance and the state of litigation|Congressional Budget Office|Sec. 501|
-|In 2037|Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Not named in the text|Sec. 501|
+|In 2037|Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Department of the Treasury|Sec. 501|
+|Every year, by October 31|Treasury certifies and publishes what the yearly tax brought in, which waits until the courts have ruled|Department of the Treasury|Sec. 204|
 |Every fiscal year, within 90 days after it ends|Annual report to Congress, with levy revenue, Title II participation and the state of litigation|Department of the Treasury|Sec. 502|
-|Within 30 days of a final judgment or stay affecting Sec. 201(a)|Treasury publishes notice that the yearly tax now applies only to taxpayers who choose it, with guidance for those it covered|Department of the Treasury|Sec. 503|
+|Within 30 days of a final judgment against the yearly tax, or a stay of its collection|Treasury publishes notice that the fallback applies, with guidance on the election and on refunds|Department of the Treasury|Sec. 503|
+|Within 1 year of a final judgment against the yearly tax|Taxpayers claim back what they paid, with interest|Internal Revenue Service †|Sec. 204|
+|Within 3 years of the death of an owner whose loss was not made up and does not pass to the spouse|The executor claims back the tax of the last three years on the gain that is gone|Internal Revenue Service †|Sec. 201|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Levy revenue by category of covered entity; taxpayers under the yearly inclusion, deferral charges accumulated, and revenue from realization at death ‡|None: neither tax exists|—|Receipts on the path Part VI projects: about $335 billion from the income tax (weighted for legal risk) and $47 billion from the levy through FY2039 in the central case, starting in FY2033|Treasury's yearly report under Sec. 502|Sec. 502|
+|Levy revenue by category of covered entity; covered taxpayers, receipts from the yearly tax, interest on tax put off, and receipts at gift and death ‡|None: neither tax exists|—|Receipts on the path Part VI projects: about $197 billion from the income tax (weighted for legal risk, from FY2034) and $36 billion from the levy, after the income and payroll tax it costs elsewhere, through FY2039 in the central case, starting in FY2033|Treasury's yearly report under Sec. 502|Sec. 502|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 446|The Internal Revenue Code: the general rule for methods of accounting, which the section anchors the yearly inclusion to. The title amends no section of the tax code.|relies on it|Sec. 201|
-|26 U.S.C. 475|The Internal Revenue Code: mark-to-market for dealers in securities, one of three existing rules the section calls its parallels.|refers to it|Sec. 201|
-|26 U.S.C. 1256|The Internal Revenue Code: mark-to-market for regulated futures and like contracts.|refers to it|Sec. 201|
-|26 U.S.C. 1296|The Internal Revenue Code: the mark-to-market election for marketable stock in passive foreign investment companies.|refers to it|Sec. 201|
-|26 U.S.C. 1291|The Internal Revenue Code: the interest charge on deferred tax from passive foreign investment companies, a parallel for the deferral charge.|refers to it|Sec. 202|
-|26 U.S.C. 453A|The Internal Revenue Code: the interest charge on installment sales, the second parallel for the deferral charge.|refers to it|Sec. 202|
-|26 U.S.C. 877A|The Internal Revenue Code: deemed sale on expatriation, the parallel for realization at death; expatriation is also a realization event for the deferral charge.|refers to it|Sec. 203|
+|26 U.S.C. 485; 26 U.S.C. 486|New sections of the Internal Revenue Code: the yearly tax on billionaires' new gains, and who and what is covered.|adds it|Sec. 201|
+|26 U.S.C. 487; 26 U.S.C. 488; 26 U.S.C. 489|New sections of the Internal Revenue Code: interest on tax put off, a gift and death treated as a sale, and information, estimated tax and regulations.|adds it|Secs. 202, 203 and 205|
+|26 U.S.C. 446|The Internal Revenue Code: the general rule for methods of accounting, on which the title rests the yearly tax.|relies on it|Sec. 204|
+|26 U.S.C. 475; 26 U.S.C. 1256; 26 U.S.C. 1296|The Internal Revenue Code's mark-to-market rules for dealers, futures and certain foreign funds, the parallels the title names; assets under any of the three are left out.|refers to it|Secs. 201 and 204|
+|26 U.S.C. 1291; 26 U.S.C. 453A; 26 U.S.C. 877A|The Internal Revenue Code's parallels for interest on tax put off (foreign investment companies, installment sales) and for a gift and death treated as a sale (giving up the citizenship). For billionaires the title closes the exception for people with two citizenships since birth.|refers to it|Secs. 201 and 204|
+|26 U.S.C. 931; 26 U.S.C. 932; 26 U.S.C. 933|The Internal Revenue Code's rules for residents of Puerto Rico and the other territories: a billionaire's gain that arose before the move stays taxable, and the yearly tax goes on after it.|refers to it|Sec. 201|
+|26 U.S.C. 170(b)(1)(A); 26 U.S.C. 509(a); 26 U.S.C. 4966(d)(2)|The Internal Revenue Code's line between charities that the public supports, which are spared, and private foundations, which count as a sale; so do charities and funds that the giver, the family and the people they appointed control, alone or together.|relies on it|Sec. 203|
+|26 U.S.C. 1411; 26 U.S.C. 1274(d)|The Internal Revenue Code: the 3.8 percent net investment income tax, which reaches the yearly gains, and the Federal mid-term rate, at which the interest on tax put off runs.|refers to it|Secs. 201 and 202|
+|26 U.S.C. 6511; 26 U.S.C. 6611|The Internal Revenue Code: the time limit for refund claims, which the title widens to 1 year after a final judgment against the yearly tax and to 3 years after a death with a loss not made up, and the interest paid on refunds.|refers to it|Secs. 201 and 204|
+|26 U.S.C. 101(a); 26 U.S.C. 1014; 26 U.S.C. 1202(a); 26 U.S.C. 1400Z-2(a)|The Internal Revenue Code's breaks that the title sets aside for people under the tax: on life insurance that follows investments, on what a surviving spouse inherits, on startup shares and on opportunity funds.|refers to it|Secs. 201 and 203|
+|26 U.S.C. 1211; 26 U.S.C. 1212|The Internal Revenue Code: the rules on capital losses, by which a loss on other property counts against the yearly gain.|refers to it|Sec. 201|
 |U.S. Const., Amend. XVI|The income tax power the title rests on.|relies on it|Sec. 204|
 |U.S. Const., Art. I, §9, cl. 4|The rule that direct taxes be apportioned, which the title says it does not come under.|refers to it|Sec. 204|
 
@@ -964,30 +988,31 @@ Phase II · Build · **Vehicle:** Bill 10 AIPE Act, Secs. 4–7 · Year 6–12
 
 #### <a id="wage-and-benefit-indexing"></a>P7 · Universal Benefit & Wage Floor Indexing Act
 
-*Raise the federal minimum wage to a level Congress sets, then index it to median hourly earnings, and benefit-eligibility thresholds and program income caps to the CPI, automatically.*
+*Raise the federal minimum wage in yearly steps to a level Congress sets; after that, raise it with consumer prices every year, automatically, and do the same for the income limits of federal benefit programs.*
 
 Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I · Year 1–2
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Labor (Wage and Hour Division)|Leads|Applies and enforces the indexed minimum wage, as it does the current one; publishes each January's new rate. †|Part IV, "Federal minimum wage"; Sec. 101|
-|Bureau of Labor Statistics|Takes part|Publishes the median hourly earnings figure that sets each year's increase.|Sec. 101|
+|Secretary of Labor (Wage and Hour Division)|Leads|Applies and enforces the minimum wage through its yearly steps and after; after the last step, determines each January's rate and publishes it by October 31. †|Part IV, "Federal minimum wage"; Sec. 101|
+|Bureau of Labor Statistics|Takes part|Publishes the consumer price index that sets each year's increase after the last step.|Sec. 101|
 |Wage Advisory Commission (a new body)|Oversees|Reports to Congress on whether the indexed wage should rise in real terms; its recommendation gets an up-or-down vote in each House.|Sec. 102|
 |The President|Takes part|Appoints the Commission's members, with the advice and consent of the Senate.|Sec. 102|
 |Director of the Office of Management and Budget|Takes part|Publishes the list of means-tested thresholds, limits and benefit amounts that are now indexed.|Sec. 103|
 |The agencies that run Federal means-tested programs|Takes part|Apply the yearly adjustment in each program they run, from the list the Office of Management and Budget publishes. †|Sec. 103|
-|Congress|Oversees|Sets the starting wage in the bill; votes on each Commission recommendation under expedited procedures.|Secs. 101 and 102|
+|Congress|Oversees|Sets the first wage, the steps and their number in the bill; votes on each Commission recommendation under expedited procedures.|Secs. 101 and 102|
 
-- **States:** Sets a national floor. States with higher minimum wages keep them (29 U.S.C. 218). Sec. 103 also changes thresholds in means-tested programs that States administer, and the text does not say how they are told or paid for the change. † *(Secs. 101 and 103)*
+- **States:** Sets a national floor. States with higher minimum wages keep them (29 U.S.C. 218). American Samoa keeps its own, slower schedule, and in Puerto Rico the lower minimum for young workers reaches those under 25. Sec. 103 also changes thresholds in means-tested programs that States administer, and the text does not say how they are told or paid for the change. † *(Secs. 101 and 103; notes for counsel)*
 - **Tribal governments:** Not named in the text. † *(Title I)*
-- **Starts:** Introduced as a standalone title; the bill's summary card gives it Year 1–2 (2030 to 2031). The start date and the starting wage are left open in the text; Part VI counts the cost from fiscal year 2030. Benefit thresholds are indexed from the first fiscal year after enactment. *(summary card; Secs. 101 and 103; Part VI, "P7 · Wage floor indexing")*
-- **Done when:** The wage is indexed every year and Congress has voted on the Commission's first recommendation (the target Part IV sets for five years after the title takes effect). † *(Part IV, "Federal minimum wage")*
+- **Starts:** Introduced as a standalone title; the bill's summary card gives it Year 1–2 (2030 to 2031). The first January, the first wage and the steps are left open in the text; Part VI counts the cost from fiscal year 2030, with the steps of a 2023 bill, $9.50 to $17 over five years. Benefit thresholds are indexed from the first fiscal year after enactment. *(summary card; Secs. 101 and 103; Part VI, "P7 · Minimum wage")*
+- **Done when:** Every step due by then has been taken, and Congress has voted on the Commission's first recommendation (the target Part IV sets for five years after the title takes effect). † *(Part IV, "Federal minimum wage")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|Every year, on January 1|Minimum wage increased by the rise in median hourly earnings that the Bureau of Labor Statistics publishes|Department of Labor †|Sec. 101|
+|Every year, on January 1|The next step of the minimum wage; after the last step, an increase by the rise in consumer prices, never a cut|Department of Labor †|Sec. 101|
+|Every year, by October 31|After the last step, the Secretary determines the next January's rate and publishes it|Department of Labor|Sec. 101|
 |Once in a number of years left open in the text|Wage Advisory Commission reports to Congress|Wage Advisory Commission|Sec. 102|
 |Within a number of days of continuous session after the recommendation, left open in the text|Each House votes on the Commission's recommendation|Congress|Sec. 102|
 |Every fiscal year|Fixed-dollar thresholds in means-tested programs adjusted for inflation|Agencies that run Federal means-tested programs; Office of Management and Budget|Sec. 103|
@@ -996,64 +1021,85 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I · Year 1–2
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Federal minimum wage|$7.25, unchanged since 2009|Annual indexing in effect|Indexed every year; first Wage Advisory Commission recommendation voted on|Department of Labor|Part IV, "Federal minimum wage"|
+|Federal minimum wage|$7.25, unchanged since 2009|Each yearly step taken on time|Every step due by then taken; first Wage Advisory Commission recommendation voted on|Department of Labor|Part IV, "Federal minimum wage"|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|29 U.S.C. 206(a)(1)|The Fair Labor Standards Act, the Federal minimum wage: a new starting level, then an increase each January 1 by the rise in median hourly earnings. †|amends it|Sec. 101|
+|29 U.S.C. 206(a)(1)|The Fair Labor Standards Act, the Federal minimum wage: yearly steps, then in a new subsection (h) an increase each January 1 by the rise in consumer prices.|amends it|Sec. 101|
+|29 U.S.C. 203(m)(2)(A); 29 U.S.C. 206(g)|The Fair Labor Standards Act's lower minimums for tipped workers ($2.13 an hour in cash) and for workers under 20 in their first 90 days with an employer ($4.25). The bill sets them at 30 and 60 percent of the full minimum.|amends it|Sec. 101|
 |29 U.S.C. 204|The Fair Labor Standards Act: the Wage and Hour Division's existing authority to administer it. †|relies on it|Sec. 101|
 |29 U.S.C. 218|The Fair Labor Standards Act's rule that a higher State or local minimum wage still applies. The bill leaves it unchanged. ‡|does not name it|Sec. 101|
+|29 U.S.C. 214(c)|The Fair Labor Standards Act's certificates to pay workers with disabilities less than the minimum. The bill leaves them unchanged.|refers to it|notes for counsel|
+|42 U.S.C. 1396a(xx)(2)(F); 7 U.S.C. 2015(d)(2)|Medicaid's work rule and food aid's work registration, which measure income in hours at the Federal minimum wage, so that each step raises their lines. The COLT Act ends the first.|refers to it|notes for counsel|
 
 #### <a id="automatic-stabilizers"></a>P8 · Automatic Countercyclical Stabilization Act
 
-*Direct payments and other recession aid that start by formula when the Sahm Rule's signal and a second indicator agree.*
+*In a recession, extra weeks of unemployment benefits, more federal Medicaid money for States and help against evictions start by themselves, with the money already voted; a check to households goes out only if Congress votes it.*
 
-Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II · Months 1–18
+Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II · Months 1–18; Sec. 303 (the vote on a payment to households) · Year 1–2
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Commissioner of Labor Statistics|Leads|Certifies the trigger, a statistical finding no officer may delay or override: the rise in unemployment must be confirmed by falling payroll employment, or by a second indicator the Bureau names by rule. Reports each year on the trigger indicators.|Secs. 201 and 302|
-|Secretary of the Treasury|Leads|Pays households by formula once the trigger is certified (no section says when the payments end); keeps the payment system ready and tests it every year.|Secs. 202 and 301; notes for counsel|
-|Internal Revenue Service|Takes part|Would deliver the household payments, as it has delivered earlier ones. †|Scoring Sheet, P8, "the path from here"|
-|Secretary of Labor|Leads|Keeps the unemployment payment systems ready and tests them every year; reports within 90 days after any activation. No section tells this Secretary, or anyone else, to pay out the added weeks of benefits.|Secs. 301 and 302; notes for counsel|
-|Secretary of Housing and Urban Development|Leads|Sends emergency rental and foreclosure funds to States and localities by formula each quarter the assistance is active.|Sec. 204|
-|Secretary of Health and Human Services (Centers for Medicare & Medicaid Services)|Takes part|Pays the higher Medicaid matching rate, which a State receives only while it keeps its eligibility standards. The bill's sections leave this Secretary out; its note for counsel asks that the Secretary be added to the yearly readiness tests and to the report after an activation.|notes for counsel; Sec. 203|
-|State unemployment insurance and Medicaid agencies; States and localities for housing aid|Takes part|Keep Medicaid eligibility standards in place to draw the higher match, and distribute the housing funds. The added weeks of unemployment benefits are payable in every State, but the text does not say how a State takes part.|Secs. 203 and 204; notes for counsel|
+|Commissioner of Labor Statistics|Leads|Publishes the two figures that start the help, unemployment and payroll employment, and says in each monthly report whether the tests are met and whether the help is on. The help does not wait for that statement, and no officer may delay it. Reports each year on the trigger indicators.|Secs. 201 and 302|
+|Secretary of Labor|Leads|Pays the States the full cost of the extra weeks; offers every State an agreement under which it can pay them before its own law provides for them; keeps the system ready and tests it every year; reports within 90 days after any activation.|Secs. 202, 205, 301 and 302|
+|Secretary of Health and Human Services (Centers for Medicare & Medicaid Services)|Leads|Pays a Federal share of Medicaid that is 3 points higher in every quarter that begins while the help is on, or 6 points if unemployment is then at 10 percent or more, to each State whose eligibility rules are no tighter than in the month in which unemployment was lowest in the year before; keeps the system ready and tests it every year; reports within 90 days after any activation.|Secs. 203, 301 and 302|
+|Secretary of Housing and Urban Development|Leads|Shares out $1 billion on the first day, and again every three months while the help is on, by an existing formula, against evictions and foreclosures; keeps the system ready and tests it every year; reports within 90 days after any activation.|Secs. 204, 301 and 302|
+|Railroad Retirement Board|Takes part|Pays the extra weeks to railroad workers, under their own law; keeps its system ready and tests it every year; reports within 90 days after any activation.|Secs. 202, 205, 301 and 302|
+|Secretary of the Treasury|Takes part|Credits the money for the extra weeks to the unemployment trust fund. Within 10 days after the help starts, sends Congress the price of one payment to households; makes that payment only if Congress votes it. Keeps the system for it ready and tests it every year.|Secs. 205, 301 and 303|
+|Internal Revenue Service|Takes part|Would deliver a payment to households if Congress votes one, as an advance refund of a tax credit, the way it was done in December 2020. †|Sec. 303|
+|Congress|Takes part|Votes yes or no on a payment to households under a fast procedure: at most 10 days in committee, 10 hours of debate in each House and no amendments; the House goes first.|Sec. 303|
+|State unemployment insurance and Medicaid agencies; States and localities for housing aid|Takes part|Pay the extra weeks through the State unemployment office and check each week that people look for work, as the law of 1970 asks; keep Medicaid eligibility rules no tighter than in the month in which unemployment was lowest in the year before, to draw the higher share; spend the housing money on households at risk of losing their home.|Part V; Secs. 203 and 204|
 
-- **States:** Federal only. Three of the title's four kinds of help run through States. † *(Sec. 202)*
-  - Not stated: Added weeks of unemployment benefits, "payable in all States" and paid for by the Federal Government (Sec. 203(1)). No section tells anyone to pay them out or says how a State takes part. A State cannot be ordered to run a Federal program, so in practice each would have to agree to pay the benefits. † *(notes for counsel)*
-  - Conditional funding: Higher Medicaid matching rate, if the State keeps its eligibility standards (Sec. 203(2)). *(Sec. 203; notes for counsel)*
-  - Conditional funding: Emergency rental assistance and foreclosure mitigation. Formula funds a State may decline; the text sets no terms. † *(Sec. 204)*
-- **Tribal governments:** The housing funds go to "States and localities" and the added benefits and matching rate to "States"; tribal governments are not named as recipients. † *(Sec. 204)*
-  - Consult tribal governments before the bill is introduced, on how the housing funds and the added benefits, which go to States and localities, reach tribal communities. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill, whose programs take effect in fiscal year 2030; the title gives no effective date of its own. It pays nothing until the trigger is certified: unemployment up half a point on a three-month average, confirmed by a second indicator. No section appropriates the money for the payments. *(Part IV, "The Three Phases"; summary card; Sec. 201; notes for counsel)*
-- **Done when:** The trigger is law, the payment systems have been tested, and, five years after the title takes effect, the yearly tests show payments can reach households within the statutory window. † *(Part IV, "Recession readiness")*
+- **States:** Conditional funding. The extra weeks and the Medicaid money run through States, the rent money through States, cities, counties, territories and tribes; the Federal Government pays for all of the help. † *(Secs. 203, 204 and 205)*
+  - A term of taking part: Extra weeks of unemployment benefits. A State must run them through its own unemployment office, under the program that every State's law must already have (26 U.S.C. 3304(a)(11)). It need not put up any money for the benefits. If its law names only the old triggers, as many do, it adds the new one by the end of its legislature's next regular session, or signs an agreement with the Department of Labor; until it has done one of the two, its people get no extra weeks, and if it does neither, its employers lose a tax credit. *(Secs. 202 and 205; notes for counsel; Part V)*
+  - Conditional funding: A Federal share of Medicaid 3 points higher, or 6 while unemployment is at 10 percent or more, for a State whose eligibility rules are no tighter, and whose counties pay no larger share, than in the month in which unemployment, averaged over three months, was lowest in the year before (Sec. 203). *(Sec. 203; notes for counsel)*
+  - Conditional funding: Money against evictions and foreclosures, by formula, for households with incomes up to 80 percent of the area median. A State need not take it, no matching money is asked, and what is not spent within two years goes back. † *(Sec. 204)*
+  - Federal only: The extra weeks of railroad workers, which the Railroad Retirement Board pays (Sec. 202(d)). † *(notes for counsel)*
+- **Tribal governments:** A share of the housing money, its size left open in the text, is set aside for tribes, their housing entities and the Department of Hawaiian Home Lands. The extra weeks and the higher Medicaid share go through States. *(Sec. 204; notes for counsel)*
+  - Consult tribal governments before the bill is introduced, on the size of their share of the housing money and on how the extra weeks, which States pay, reach tribal communities. ‡
+- **Starts:** Title II is enacted in 2029 in the Phase I reconciliation bill, and the help can start from October 1, 2029, the first day of fiscal year 2030. Nothing is paid until two published figures agree, unemployment up half a point on a three-month average and payrolls down over three months, or until that average reaches 10 percent. The title appropriates the money, and its last payment falls on September 30, 2039 at the latest. The vote on a payment to households (Sec. 303) goes with Title I in a standalone bill (Year 1–2) that needs 60 votes in the Senate. *(Part IV, "The Three Phases"; summary card; Secs. 3, 201 and 205)*
+- **Done when:** The trigger and its money are law, the systems have been tested, and, five years after the title takes effect, every yearly test shows that the help can start within the time the law sets. † *(Part IV, "Recession readiness")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|Every year|Treasury and Labor test the payment systems|Department of the Treasury; Department of Labor|Sec. 301|
+|Every month|The jobs report gives the three-month average of unemployment and says whether the tests are met and whether the help is on|Bureau of Labor Statistics|Sec. 201|
+|Every year|Labor, HHS, HUD, the Railroad Retirement Board and Treasury test their systems and publish the results|Department of Labor; Department of Health and Human Services; Department of Housing and Urban Development; Railroad Retirement Board; Department of the Treasury|Sec. 301|
 |Every year|Report to Congress on the trigger indicators|Bureau of Labor Statistics|Sec. 302|
-|Within 90 days of activation|Treasury, Labor and HUD report on assistance delivered|Department of the Treasury; Department of Labor; Department of Housing and Urban Development|Sec. 302|
-|Within a number of days of activation, left open in the text|Payment systems able to deliver the household payments, the added unemployment benefits and the State aid|Department of the Treasury; Department of Labor|Sec. 301|
-|Over a number of quarters, left open in the text, once unemployment is back within half a point of its earlier low|The added weeks of benefits, the higher Medicaid match and the housing funds phase down|Department of Labor; Centers for Medicare & Medicaid Services; Department of Housing and Urban Development †|Sec. 205|
+|Within 60 days of enactment|Every State is offered an agreement to pay the extra weeks before its own law provides for them|Department of Labor|Sec. 202|
+|Within 10 days of activation|Congress receives the price of one payment to households|Department of the Treasury|Sec. 303|
+|Within 30 days of activation, and of every three months after it while the help is on|$1 billion against evictions and foreclosures is shared out|Department of Housing and Urban Development|Sec. 204|
+|Within 90 days of activation|Labor, HHS, HUD and the Railroad Retirement Board report on assistance delivered|Department of Labor; Department of Health and Human Services; Department of Housing and Urban Development; Railroad Retirement Board|Sec. 302|
+|Within a number of days of activation, left open in the text|Systems able to start the extra weeks, the higher Medicaid share and the housing money|Department of Labor; Department of Health and Human Services; Department of Housing and Urban Development; Railroad Retirement Board|Sec. 301|
+|12 to 36 months after activation, or longer while unemployment is at 10 percent or more|The help ends: after 12 months if unemployment has risen by less than 0.3 points or is already half a point below its peak, otherwise as soon as it is, and after 36 months at the latest; never while it is 10 percent or more. People in the middle of their extra weeks have six more months to finish them|Department of Labor; Department of Health and Human Services; Department of Housing and Urban Development; Railroad Retirement Board †|Secs. 201 and 202|
+|On September 30, 2039|Last day on which anything is paid under the title; the last extra weeks are those of August|Department of Labor; Department of Health and Human Services; Department of Housing and Urban Development; Railroad Retirement Board †|Sec. 205|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Recession readiness|No automatic relief payments; extended unemployment benefits start by formula|Trigger in law; payment systems tested|Annual tests show payments can reach households within the statutory window|Treasury and Labor yearly system tests (Sec. 301; a public report of them is still to be drafted)|Part IV, "Recession readiness"|
+|Recession readiness|Extra weeks of unemployment benefits start State by State, half at the State's cost, and were payable in no State in fiscal 2025|Trigger and money in law; an agreement or a changed law in every State; every system tested, with the result published|Every yearly test shows that the help can start within the time the law sets|Yearly system tests, published (ECFA Sec. 301)|Part IV, "Recession readiness"|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |2 U.S.C. 641|The Congressional Budget Act section on reconciliation, the procedure Title II is written for.|refers to it|Sec. 3|
-|42 U.S.C. 1396d(b)|The Social Security Act: the definition of the Federal medical assistance percentage, the share of a State's Medicaid costs that the Federal Government pays. Sec. 203(2) raises that share once the recession trigger is met and does not amend this section. ‡|does not name it|notes for counsel|
-|26 U.S.C. 6428; 26 U.S.C. 6428A; 26 U.S.C. 6428B|The Internal Revenue Code, the three recovery rebates of 2020 and 2021, paid through the tax system: the nearest models for the household payments. ‡|does not name it|Sec. 202|
+|26 U.S.C. 3304 note|The Federal-State Extended Unemployment Compensation Act of 1970, under which every State already pays extra weeks when its own unemployment is high enough. The title adds a national trigger and full Federal payment.|amends it|Sec. 202|
+|26 U.S.C. 3304(a)(11)|The Federal Unemployment Tax Act: a State's law must provide for those extra weeks, or the State must have an agreement, or its employers lose their tax credit. †|relies on it|Sec. 202; notes for counsel|
+|42 U.S.C. 1105|The Social Security Act: the account of the Unemployment Trust Fund from which the States are paid for extra weeks.|relies on it|Sec. 205|
+|45 U.S.C. 352(c)(2)|The Railroad Unemployment Insurance Act: extended benefits for railroad workers. The title adds 65 days, 13 weeks, while the help is on, for workers with fewer than ten years of service too.|amends it|Sec. 202|
+|45 U.S.C. 360|The Railroad Unemployment Insurance Act: the account from which railroad workers are paid.|relies on it|Sec. 205|
+|42 U.S.C. 1396d(b)|The Social Security Act: the definition of the Federal medical assistance percentage, the share of a State's Medicaid costs that the Federal Government pays. The title raises that share while the help is on and does not amend the section.|relies on it|Sec. 203|
+|42 U.S.C. 1396d(cc)|The Social Security Act: a State that raises the share its counties and cities must pay does not get the higher one.|relies on it|Sec. 203|
+|42 U.S.C. 11373|The McKinney-Vento Homeless Assistance Act: the formula of the Emergency Solutions Grants, by which the housing money is shared out.|relies on it|Sec. 204|
+|15 U.S.C. 9058a|The emergency rental assistance of December 2020: its rules on households, uses and the share for tribes.|relies on it|Sec. 204|
+|2 U.S.C. 905(g)(1)(A)|The list of payments that automatic budget cuts may not touch. The title adds the money for the extra weeks.|amends it|Sec. 205|
+|26 U.S.C. 6428A|The Internal Revenue Code, the payment to households of December 2020: a payment that Congress votes would follow its rules, but with $300 for a child, half as much, and a ceiling on the total.|relies on it|Sec. 303|
+|2 U.S.C. 933(d)|The Statutory Pay-As-You-Go Act: its scorecards, from which a payment that Congress votes is left out.|refers to it|Sec. 303|
 
 #### <a id="cannabis-banking"></a>P9 · SAFE Banking Act Adoption
 
@@ -1206,19 +1252,21 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 |Secretary of Labor|Leads|Establishes the pipeline, names the occupations it covers beyond those the section lists, and issues the standards its credentials must meet.|Sec. 501|
 |Secretary of Education|Takes part|Coordinates with the Secretary of Labor on the pipeline, whose apprentices take related instruction at accredited institutions.|Sec. 501|
 |Secretary of Commerce|Takes part|Coordinates with the Secretary of Labor on the pipeline.|Sec. 501|
-|Secretary of the Treasury (Internal Revenue Service)|Takes part|Administers the employer credit for apprentices' wages, which the section adds to the tax code without naming who runs it. †|Sec. 501|
+|Secretary of the Treasury (Internal Revenue Service)|Takes part|Administers the credit for new apprentices, up to $1,000 each, a part of it below 180 days of employment and nothing below 90; publishes the total claimed by March 31 of each year, and closes the credit to new apprentices, with 60 days' notice, once $3 billion will be claimed, after consulting the Secretary of Labor.|Sec. 501|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
 - **States:** Federal only. † *(Sec. 501)*
 - **Tribal governments:** The section names no tribal government. Its grants name their recipients: industry intermediaries, labor-management partnerships and employer consortia. † *(Sec. 501)*
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The fiscal years of the grants are left open. *(Part IV, "The Three Phases"; Sec. 501)*
-- **Done when:** 1.25 million active registered apprentices, with a completion rate of at least 55%, five years after the title takes effect. The section itself dates nothing. † *(Part IV, "Active registered apprentices")*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The grants, $600 million a year, run for fiscal years 2030 through 2039. The credit is for apprentices who begin after December 31, 2029. *(Part IV, "The Three Phases"; Sec. 501)*
+- **Done when:** 1.25 million active registered apprentices, with a completion rate of at least 55%, five years after the title takes effect. The section itself sets no such goal. Its grants end with fiscal year 2039; its credit covers no apprentice who starts after 2037, and may end sooner. † *(Part IV, "Active registered apprentices"; Sec. 501)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
 |Every year|The oversight board reports to Congress on the Act's implementation|Independent Oversight Board|Sec. 702|
+|Every year, by March 31|The Treasury publishes the total of the credits claimed|Department of the Treasury|Sec. 501|
+|On December 31, 2037, or sooner|Last day on which a new apprentice brings the employer the credit. If the Secretary announces earlier that $3 billion will be claimed, it is the 60th day after the announcement.|Department of the Treasury|Sec. 501|
 
 **How we would know**
 
@@ -1230,100 +1278,104 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|National Apprenticeship Act|The existing law under which the Secretary of Labor sets apprenticeship standards; the section names the Act and no section of it.|relies on it|Sec. 501|
-|Internal Revenue Code of 1986, subpart D of part IV of subchapter A of chapter 1|The business credits of the tax code, to which the section adds an employer credit for apprentices' wages. The new credit has no section number yet.|amends it|Sec. 501|
+|29 U.S.C. 50|The National Apprenticeship Act: the law under which the Secretary of Labor sets apprenticeship standards; the credit is for apprenticeships registered under it.|relies on it|Sec. 501|
+|26 U.S.C. 45BB|New section 45BB of the Internal Revenue Code: the credit for new apprentices.|adds it|Sec. 501|
+|26 U.S.C. 38(b); 26 U.S.C. 280C(a)|The Internal Revenue Code: the list of business credits, and the rule that wages behind a credit are not deducted as well.|amends it|Sec. 501|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
 #### <a id="general-revenue"></a>P14 · General Revenue for the Series
 
-*Three taxes toward the net cost of the agenda's bills, apart from universal coverage and Social Security: U.S. corporations' foreign income taxed at the full corporate rate, the 3.8% investment income tax extended to high earners' business income that now escapes both it and payroll taxes, and a surtax on income above $300,000 ($600,000 for couples) that moves between 2% and 4% with what those bills add to the deficit.*
+*Three taxes toward the net cost of the agenda's bills, apart from universal coverage and Social Security: U.S. corporations' foreign income taxed at the full corporate rate; the 3.8% investment income tax extended to high earners' business income that now escapes both it and payroll taxes; and a surtax on income above $300,000 ($600,000 for couples), at rates the law itself sets: 2% in 2033, rising to 5% from 2041.*
 
-Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title VI · Opens Phase II, with the FSW Act (Year 3–6)
+Phase I → II · Build · **Vehicle:** Phase I: Bill 1 COLT Act, Sec. 305 — foreign income · Months 1–18; then Phase II: Bill 5 BWDS Act, Title VI — business income and surtax · Opens Phase II, with the FSW Act (Year 3–6)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury|Leads|Administers the three taxes; publishes the surtax's rate for each calendar year by October 1 of the year before; reports options to Congress within 90 days if a gap remains at the 4 percent cap; reports to Congress each year.|Secs. 502, 604 and 606|
-|Director of the Office of Management and Budget|Takes part|Determines the covered balance by August 15 each year from 2033: what the bills the rule covers bring in and save, less what they cost, before interest. Uses its own estimates, taking CBO's into account; publishes each determination with an explanation of any material difference from CBO's; revises the long-term estimates at least every five years.|Sec. 604|
-|Internal Revenue Service|Takes part|Collects the taxes: Part V says it already administers the two that Secs. 601 and 602 change.|Part V|
-|Congressional Budget Office|Estimates|Its estimates inform OMB's determination and do not bind it; reports in 2035 on revenue capture and litigation.|Secs. 501 and 604|
-|Joint Committee on Taxation|Estimates|Estimates each option in Treasury's report on further revenue; estimated the three taxes, on which Part VI's figures rest.|Sec. 606; Part V|
-|Congress|Oversees|Receives Treasury's yearly report on the Act.|Sec. 502|
+|Secretary of the Treasury|Leads|Administers the three taxes. Phase II: Writes a yearly account of what the bills of the series cost and raise, publishes it on the day it goes to Congress, and testifies on it. Reports in 2037, and every five years after, whether the surtax's rates should rise, fall or stay, with options to close any gap. Neither document changes a rate.|BWDS Act, Secs. 502, 604 and 606|
+|Director of the Office of Management and Budget|Takes part|Phase II: Is consulted on the yearly account.|BWDS Act, Sec. 604|
+|Internal Revenue Service|Takes part|Collects the taxes: Part V says it already administers the two that the bills widen.|Part V|
+|Congressional Budget Office|Estimates|Phase II: Its latest estimates stand in the yearly account beside Treasury's; reports in 2035 on revenue capture and litigation.|BWDS Act, Secs. 501 and 604|
+|Joint Committee on Taxation|Estimates|Estimated the three taxes, on which Part VI's figures rest. Phase I: Is asked to price the tax on companies' foreign profits at the bill's corporate rate of 28 percent before the first budget bill is introduced. Phase II: Its latest estimates stand in the yearly account, and it estimates each option in Treasury's five-year report.|BWDS Act, Sec. 606; Part V; Part VII, "Open Drafting Before Introduction"|
+|House Committee on Ways and Means; Senate Committee on Finance|Oversees|Phase II: Each is told to hold a public hearing on the yearly account by March 31, whether or not it has been sent. Each House can drop this duty, and no court can enforce it.|BWDS Act, Sec. 604; Part V|
+|Congress|Oversees|Phase II: Receives the yearly report and account and the five-year report. Only a law changes a rate.|BWDS Act, Secs. 502, 604 and 606|
 
-- **States:** Federal only. † *(Sec. 605)*
-- **Tribal governments:** The title changes Federal taxes; it names no tribal government and directs no grant. † *(Sec. 603)*
-- **Starts:** Taxable years beginning after December 31, 2032 (tax year 2033) for all three taxes; Sec. 501 puts the title in effect in the Act's Year 1 (2033). The first balance determination is due August 15, 2033. Part VI counts the revenue from fiscal year 2033. *(Part III; Secs. 501, 601, 602, 603 and 604)*
-- **Done when:** There is no end point: the taxes are permanent and the surtax's rate is set each year. The last dated step is the Act's Year 5 review (2037); in the central case the surtax reaches its 4 percent cap by fiscal year 2038. Part IV has no target for it. † *(Sec. 501; Part V)*
+- **States:** Federal only. † *(BWDS Act, Sec. 605)*
+- **Tribal governments:** The sections change Federal taxes; they name no tribal government and direct no grant. † *(BWDS Act, Sec. 603; COLT Act, Sec. 305)*
+- **Starts:** Phase I: Taxable years beginning after December 31, 2029, for the tax on foreign income. *(COLT Act, Sec. 305)* Phase II: Taxable years beginning after December 31, 2032 (tax year 2033), for the tax on business income and the surtax; Sec. 501 puts the title in effect in the Act's Year 1 (2033). Part VI counts the revenue from fiscal years 2030 and 2033. *(Part III; BWDS Act, Secs. 501, 602 and 603)*
+- **Done when:** Phase II: There is no end point: the taxes are permanent. The surtax's last step, to 5 percent, applies to taxable years beginning after December 31, 2040. Part IV has no target for it. † *(BWDS Act, Sec. 603)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|For taxable years beginning after December 31, 2032|The three taxes apply|Department of the Treasury; Internal Revenue Service †|Secs. 501, 601, 602 and 603|
-|Every year, by August 15, from 2033|OMB determines the covered balance for the coming fiscal year and publishes it with its estimates|Office of Management and Budget|Sec. 604|
-|Every year, by October 1 of the year before|Treasury publishes the surtax's rate for the coming calendar year|Department of the Treasury|Sec. 604|
-|At least once every five years|OMB revises its long-term estimates of the covered Acts|Office of Management and Budget|Sec. 604|
-|Within 90 days of a negative balance, or a missed determination, while the rate is 4 percent|Treasury reports to Congress options to close a gap that remains at the 4 percent cap, each with JCT's estimate|Department of the Treasury; Joint Committee on Taxation|Sec. 606|
-|In 2035|CBO interim report on revenue capture, compliance and the state of litigation|Congressional Budget Office|Sec. 501|
-|In 2037|Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Not named in the text|Sec. 501|
-|Every fiscal year, within 90 days after it ends|Annual report to Congress, with this title's receipts, the covered balance and the surtax's rate|Department of the Treasury|Sec. 502|
+|For taxable years beginning after December 31, 2029|Phase I: The tax on foreign income at the full corporate rate applies|Department of the Treasury; Internal Revenue Service †|COLT Act, Sec. 305|
+|For taxable years beginning after December 31, 2032|Phase II: The 3.8 percent tax on high earners' business income applies, and the surtax starts at 2 percent|Department of the Treasury; Internal Revenue Service †|BWDS Act, Secs. 501, 602 and 603|
+|For taxable years beginning in 2034, 2035, 2036 and 2037|Phase II: The surtax rises half a point each year, to 4 percent|Internal Revenue Service †|BWDS Act, Sec. 603|
+|For taxable years beginning in 2040, and those beginning after December 31, 2040|Phase II: The surtax rises to 4.5 percent, then to 5 percent|Internal Revenue Service †|BWDS Act, Sec. 603|
+|Every fiscal year, within 90 days after it ends, from fiscal year 2033|Phase II: Annual report to Congress, with this title's receipts and the public account of what the bills of the series cost and raise|Department of the Treasury|BWDS Act, Secs. 502 and 604|
+|Every year, by March 31, from 2034|Phase II: Each of the two tax committees holds a public hearing on the account|House Committee on Ways and Means; Senate Committee on Finance|BWDS Act, Sec. 604|
+|In 2035|Phase II: CBO interim report on revenue capture, compliance and the state of litigation|Congressional Budget Office|BWDS Act, Sec. 501|
+|By December 31, 2037, and every five years after|Phase II: Treasury reports whether the surtax's rates should rise, fall or stay, with options to close any gap, each with JCT's estimate|Department of the Treasury; Joint Committee on Taxation|BWDS Act, Sec. 606|
+|In 2037|Phase II: Program review and reauthorization assessment of the Act, with a report on cumulative revenue, compliance and litigation outcomes|Department of the Treasury|BWDS Act, Sec. 501|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Receipts under Secs. 601 to 603; the covered balance; the surtax's rate ‡|U.S. corporations' foreign income is taxed at a reduced rate, much business income of high earners escapes the investment income tax, and there is no surtax|All three taxes in force (tax years beginning after 2032); the Office of Management and Budget's yearly determination published, the first due August 15, 2033|Receipts on the path Part VI projects: about $1.2 trillion over FY2030–2039 in the central case; the surtax at the rate its rule sets|Treasury's yearly report under Sec. 502; OMB's yearly determination|Sec. 502|
+|Receipts from each of the three taxes; the yearly public account of what the bills cost and raise ‡|U.S. corporations' foreign income is taxed at a reduced rate, much business income of high earners escapes the investment income tax, and there is no surtax|All three taxes in force; the yearly account published, the first by December 29, 2033, and a public hearing on it held by each of the two tax committees by March 31, 2034|Receipts on the path Part VI projects: about $1.3 trillion over FY2030–2039 in the central case, with the surtax at the rate the law sets for each year|Treasury's yearly report and account|BWDS Act, Secs. 502 and 604|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 250(a)(1)|The Internal Revenue Code: subparagraph (B), the deduction that lets the income of U.S. companies' foreign subsidiaries (controlled foreign corporations, or CFCs) be taxed at a reduced rate, is struck, so that income is taxed at the full corporate rate.|amends it|Sec. 601|
-|26 U.S.C. 960(d)|The Internal Revenue Code: the credit for foreign taxes on tested income rises from 90 percent to 100 percent.|amends it|Sec. 601|
-|26 U.S.C. 11|The Internal Revenue Code: the corporate rate that then applies in full.|refers to it|Sec. 601|
-|26 U.S.C. 55|The Internal Revenue Code: the corporate alternative minimum tax, left unchanged.|refers to it|Sec. 601|
-|26 U.S.C. 1411(c)|The Internal Revenue Code: net investment income is widened to active business income that now escapes both this tax and payroll taxes.|amends it|Sec. 602|
-|26 U.S.C. 1411(b)|The Internal Revenue Code: the income thresholds above which the wider base applies to individuals.|refers to it|Sec. 602|
-|26 U.S.C. 67(e)|The Internal Revenue Code: adjusted gross income of an estate or trust, by which the surtax and the wider base reach them.|refers to it|Sec. 603|
-|26 U.S.C. 1A|New section 1A of the Internal Revenue Code: the surtax on adjusted gross income above $600,000 for joint returns and $300,000 for others.|adds it|Sec. 603|
-|26 U.S.C. 1(f)(3)|The Internal Revenue Code: the cost-of-living adjustment that indexes the surtax's lines after 2033.|refers to it|Sec. 603|
+|26 U.S.C. 250(a)|Phase I: The Internal Revenue Code: the deduction that lets the income of U.S. companies' foreign subsidiaries (controlled foreign corporations, or CFCs) be taxed at a reduced rate ends, so that income is taxed at the full corporate rate. The deduction for export income stays.|amends it|COLT Act, Sec. 305|
+|26 U.S.C. 960(d)|Phase I: The Internal Revenue Code: the credit for foreign taxes on tested income rises from 90 percent to 100 percent.|amends it|COLT Act, Sec. 305|
+|26 U.S.C. 962|Phase I: The Internal Revenue Code: a new subsection keeps individuals, trusts and estates that own a foreign company under the rate, the deduction and the credit of 2029. Phase II: the surtax counts their income from that company, whatever they choose under this section.|amends it|COLT Act, Sec. 305; BWDS Act, Sec. 603|
+|26 U.S.C. 78; 26 U.S.C. 163(j); 26 U.S.C. 904(b)(5)|Phase I: The Internal Revenue Code: three sections that point to that deduction or that credit, changed to fit.|amends it|COLT Act, Sec. 305|
+|26 U.S.C. 11|Phase I: The Internal Revenue Code: the corporate rate that then applies in full.|refers to it|COLT Act, Sec. 305|
+|26 U.S.C. 55|Phase I: The Internal Revenue Code: the corporate alternative minimum tax, left unchanged. Phase II: the alternative minimum tax of individuals, which the surtax does not lower.|refers to it|COLT Act, Sec. 305; BWDS Act, Sec. 603|
+|26 U.S.C. 1411|Phase II: The Internal Revenue Code: the net investment income tax. A new subsection (f) extends it to active business income that now escapes both this tax and payroll taxes, on the part of an income above $600,000 for joint returns and $300,000 for others. The lower lines for investment income, $250,000 and $200,000, stay in force.|amends it|BWDS Act, Sec. 602|
+|26 U.S.C. 1A|Phase II: New section 1A of the Internal Revenue Code: the surtax on adjusted gross income above $600,000 for joint returns and $300,000 for others, with its rate for each year.|adds it|BWDS Act, Sec. 603|
+|26 U.S.C. 67(e); 26 U.S.C. 642(c); 26 U.S.C. 641(c)|Phase II: The Internal Revenue Code: adjusted gross income of an estate or trust, by which both taxes reach them, less what it gives to charity; and the rule that splits an electing small business trust in two, which does not count here.|refers to it|BWDS Act, Sec. 603|
+|26 U.S.C. 1(f)(3); 26 U.S.C. 15; 26 U.S.C. 871(b)|Phase II: The Internal Revenue Code: the yearly adjustment of both taxes' lines for prices; the rule that blends two rates inside a taxable year, which does not apply, so that each year has one rate; and a nonresident's income from a U.S. business, the only income of a nonresident that the surtax reaches.|refers to it|BWDS Act, Sec. 603|
 
-#### <a id="corporate-tax-rate"></a>P15 · Raise the Corporate Tax Rate to 23%
+#### <a id="corporate-tax-rate"></a>P15 · Raise the Corporate Tax Rate to 28%
 
-*Raise the corporate income tax rate from 21% to 23% for tax years beginning after 2029, still well below the 35% top rate in force before 2018. The revenue is scored against the cost of the COLT Act's childcare title and its workforce and teacher title.*
+*Raise the corporate income tax rate from 21% to 28% for tax years beginning after 2029, below the 35% top rate in force before 2018. Two points are scored against the COLT Act's childcare title and its workforce and teacher title. Five pay for the end of two Medicaid rules of 2025 and stand in one section with it, so that they pass or fall together.*
 
-Phase I · Build · **Vehicle:** Bill 1 COLT Act, Sec. 304 · Months 1–18
+Phase I · Build · **Vehicle:** Bill 1 COLT Act, Secs. 304 and 407 · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury (Internal Revenue Service)|Leads|Administers the corporate income tax at the new rate. The section changes a rate in the tax code and names no office. †|Sec. 304|
+|Secretary of the Treasury (Internal Revenue Service)|Leads|Administers the corporate income tax at the new rate. The sections change a rate in the tax code and name no office. †|Secs. 304 and 407|
 |Internal Revenue Service|Takes part|Collects the tax, as it does now.|Part V|
-|Joint Committee on Taxation|Estimates|Estimated the same two-point rise for CBO's December 2026 options, and is among those that would settle the amounts and dates the bill leaves open.|Part V; notes for counsel|
-|Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
+|Joint Committee on Taxation|Estimates|Estimated a two-point rise for CBO's December 2026 options, and is among those that would settle the amounts and dates the bill leaves open.|Part V; notes for counsel|
+|Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, these sections included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name the corporate rate. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
-- **States:** Federal only. † *(Sec. 304)*
-- **Tribal governments:** The section names no tribal government and directs no grant. † *(Sec. 304)*
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The new rate applies to taxable years beginning after December 31, 2029; a year that includes that date falls under the Code's rule for a rate that changes in mid-year. *(Part IV, "The Three Phases"; Sec. 304)*
-- **Done when:** The 23 percent rate is in force for taxable years beginning after December 31, 2029. Part IV has no target for it. † *(Sec. 304)*
+- **States:** Federal only. The Medicaid change that stands in one section with the rate reaches the States; see P21. † *(Secs. 304 and 407)*
+- **Tribal governments:** The sections name no tribal government and direct no grant. † *(Secs. 304 and 407)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The new rate applies to taxable years beginning after December 31, 2029; a year that begins before January 1, 2030, and ends later is taxed in part at each rate. *(Part IV, "The Three Phases"; Secs. 304 and 407)*
+- **Done when:** The 28 percent rate is in force for taxable years beginning after December 31, 2029. If Sec. 407 does not pass, the rate is 23 percent. Part IV has no target for it. † *(Secs. 304 and 407)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|For taxable years beginning after December 31, 2029|The 23 percent rate applies|Department of the Treasury; Internal Revenue Service †|Sec. 304|
+|For taxable years beginning after December 31, 2029|The 28 percent rate applies|Department of the Treasury; Internal Revenue Service †|Secs. 304 and 407|
 |Every year|The oversight board reports to Congress on the Act's implementation|Independent Oversight Board|Sec. 702|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Added corporate income tax receipts from the two-point rise ‡|A rate of 21 percent; all corporate income tax receipts were $381 billion in fiscal year 2026 (Treasury)|The 23 percent rate in force for tax years beginning after 2029|Added receipts on the path Part VI projects: about $319 billion over ten years, FY2030–2039, in the central case|Treasury's Monthly Treasury Statement, for all corporate receipts; the part due to the higher rate needs an estimate by Treasury or the Joint Committee on Taxation|Part V|
+|Added corporate income tax receipts from the seven-point rise ‡|A rate of 21 percent; all corporate income tax receipts were $381 billion in fiscal year 2026 (Treasury)|The 28 percent rate in force for tax years beginning after 2029|Added receipts on the path Part VI projects: about $1.1 trillion over ten years, FY2030–2039, in the central case|Treasury's Monthly Treasury Statement, for all corporate receipts; the part due to the higher rate needs an estimate by Treasury or the Joint Committee on Taxation|Part V|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 11|The Internal Revenue Code: the corporate income tax. Subsection (b) sets the rate, now 21 percent of taxable income.|amends it|Sec. 304|
-|26 U.S.C. 15|The Code's rule for a rate that changes during a taxable year, which the section applies to years that include December 31, 2029.|relies on it|Sec. 304|
+|26 U.S.C. 11|The Internal Revenue Code: the corporate income tax. Subsection (b) sets the rate, now 21 percent of taxable income; Sec. 304 makes it 23 percent and Sec. 407 28 percent.|amends it|Secs. 304 and 407|
+|26 U.S.C. 15|The Code's rule for a rate that changes during a taxable year, which both sections apply to a year that begins before January 1, 2030, and ends on or after that date.|relies on it|Secs. 304 and 407|
 
 ### Healthcare & Social Programs
 
@@ -1348,8 +1400,8 @@ Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agend
   - Conditional funding: E-8 Sec. 2(a): existing public health grants restored. Restores grants already made under existing programs, where appropriations remain available. † *(E-8, Sec. 2)*
   - Federal only: S-3 Sec. 5 and E-8 Sec. 2(c): Vaccines for Children funds. A limit on the Federal Government: it may add no condition of its own to a program States take part in. † *(Sec. 5)*
 - **Tribal governments:** Tribal health departments are named, beside State, local and territorial ones, as recipients of the restored grants and of the workforce grants. *(S-3, Sec. 6; E-8, Sec. 2)*
-- **Starts:** The directive is issued on Day 1, January 20, 2029. The bill does not say which Congress would take it up or which fiscal years it covers, and the agenda gives no date for its introduction. † *(E-8; S-3, Sec. 4; Part V; Part IV, "The Three Phases"; Twentieth Amendment)*
-- **Done when:** The Public Health Integrity Act (S-3) is law, the vaccine advisory committee meets the Act's standards, and funding for the CDC and the NIH is at or above the fiscal year 2019 level after inflation. ‡ *(E-8, Sec. 3; S-3, Sec. 4)*
+- **Starts:** The directive is issued on Day 1, January 20, 2029. The bill does not say which Congress would take it up, and the agenda gives no date for its introduction. Its two funding sections cover fiscal years 2030 through 2039. † *(E-8; S-3, Secs. 4 and 6; Part V; Part IV, "The Three Phases"; Twentieth Amendment)*
+- **Done when:** The Public Health Integrity Act (S-3) is law, the vaccine advisory committee meets the Act's standards, and funding for the CDC and the NIH is at or above the fiscal year 2019 level after inflation, by consumer prices and without the Advanced Research Projects Agency–Health. ‡ *(E-8, Sec. 3; S-3, Sec. 4)*
 
 **Dates**
 
@@ -1362,7 +1414,7 @@ Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agend
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|CDC and NIH funding against the fiscal year 2019 level after inflation; public health grants and research awards restored (E-8) ‡|NIH: $47.5 billion in fiscal year 2026, about $3.6 billion below its 2019 level after inflation by consumer prices, or about $1.1 billion by the research price index the Congressional Research Service uses. CDC: about $0.3 billion a year below its 2019 level after inflation (Part VI). The agenda gives no funding level for CDC, and no count of the grants or awards cut since January 2025|Grants restored to their full appropriated levels where money remains available; terminated awards reviewed, and those ended without justification reinstated; no Vaccines for Children funds withheld on grounds the law does not list|CDC and NIH funding at or above the 2019 level after inflation, as far as Congress appropriates it; the advisory committee's standards written into law by S-3|The yearly appropriations Acts|E-8, Secs. 2 and 3; Part V; Part VI, "P16 · Public health infrastructure"|
+|CDC and NIH funding against the fiscal year 2019 level after inflation; public health grants and research awards restored (E-8) ‡|NIH: $47.5 billion in fiscal year 2026, about $3.6 billion below its 2019 level after inflation by consumer prices, or about $1.1 billion by the research price index the Congressional Research Service uses. CDC: about $0.3 billion a year below its 2019 level after inflation (Part VI). The agenda gives no funding level for CDC, and no count of the grants or awards cut since January 2025|Grants restored to their full appropriated levels where money remains available; terminated awards reviewed, and those ended without justification reinstated; no Vaccines for Children funds withheld on grounds the law does not list|CDC and NIH funding at or above the 2019 level after inflation, as far as Congress appropriates it; the advisory committee's standards written into law by S-3|The yearly appropriations Acts|E-8, Secs. 2 and 3; Part V; Part VI, "P16 · Public health workers"|
 
 **The law**
 
@@ -1371,47 +1423,57 @@ Phase I · Build · **Vehicle:** Standalone S-3 · Directive on Day 1; the agend
 |42 U.S.C. 241; 42 U.S.C. 247b; 42 U.S.C. 247d|The Public Health Service Act: research and investigations, project grants for preventive health services, and public health emergencies. †|relies on it|E-8, Authority|
 |42 U.S.C. 1396s|The Social Security Act: the Vaccines for Children program, whose funds neither text allows to be conditioned beyond the section's own terms. †|relies on it|E-8, Authority; S-3, Sec. 5|
 |42 U.S.C. 1396s(e)|The Social Security Act, where existing law names the committee: the Vaccines for Children section uses the list the committee establishes. †|refers to it|Sec. 2|
+|42 U.S.C. 290c|The Public Health Service Act: the Advanced Research Projects Agency–Health, which the law places inside the NIH and the bill leaves out of the NIH's funding level.|refers to it|Sec. 4|
 |42 U.S.C. 217a|The Public Health Service Act: the Secretary's general authority over advisory committees, under which the committee is constituted today; the bill sets its membership by statute without amending any section by name. ‡|does not name it|Sec. 3|
 
 #### <a id="childcare"></a>P17 · Affordable, Available Childcare
 
-*Childcare made affordable through a refundable federal credit, planned to reach households up to about 300% of the poverty line, with provider supply grants that raise capacity and workforce pay; public systems like the Nordic ones are a long-run goal, not yet drafted.*
+*Licensed childcare for parents who work or study, held to 7% of income up to a local price limit and paid every month to the provider: first for children not yet in school, in full up to three times the poverty line; later for every family. Grants raise capacity and workforce pay. Public systems like the Nordic ones are a long-run goal, not yet drafted.*
 
 Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Phase I stage · Months 1–18; then Phase II: Bill 4 FSW Act, Title I — Phase II stage · Year 3–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury|Leads|Phase I: Administers the credit as part of the tax code; models the income limit and phase-out before introduction; sets up the oversight board that watches credit delivery. †|FSW Act, Sec. 702; COLT Act, Sec. 201|
-|Internal Revenue Service|Takes part|Phase I: Pays the refundable credit and opens enrollment in 2030; supplies the credit data on which Part IV's five-year target is measured.|FSW Act, Sec. 702; Part IV, "Childcare cost"; COLT Act, Sec. 701|
-|Secretary of Health and Human Services|Leads|Phase I: Sets up and awards the provider supply grants, with priority for childcare deserts and the areas with the highest cost burden.|COLT Act, Sec. 202|
-|Administration for Children and Families, Office of Child Care|Takes part|Phase I: Would run the supply grants if they are drafted, as the bill's note for counsel advises, as added funding for the Child Care and Development Block Grant, which this office administers through State lead agencies. ‡|COLT Act, notes for counsel|
+|Secretary of the Treasury|Leads|Phase I: Pays the credit every month, to the provider or, where that is not possible, to the parent; tests the family share together with the income tax and the earned income credit before introduction; sets up the oversight board that watches credit delivery.|COLT Act, Secs. 201 and 702; COLT Act, notes for counsel|
+|Internal Revenue Service|Takes part|Phase I: Works out each family's share from its last tax return and tells HHS that amount and nothing else; supplies the payment data on which Part IV's five-year target is measured.|FSW Act, Sec. 702; Part IV, "Childcare cost"; COLT Act, Sec. 201|
+|Secretary of Health and Human Services|Leads|Phase I: Signs up families and decides what is paid for whom; keeps the list of licensed providers and visits a share of them each year without notice; publishes the local price limits; has the child's status checked. Sets up the provider supply grants and gives them to the States' lead agencies and to Tribes, childcare deserts and the areas with the highest cost burden first.|COLT Act, Secs. 201 and 202|
+|Administration for Children and Families, Office of Child Care|Takes part|Phase I: Would run the supply grants, which go to the States' lead agencies for the Child Care and Development Block Grant: this office administers that grant. ‡|COLT Act, Sec. 202|
 |Secretary of Health and Human Services|Oversees|Phase II: Certifies, State by State, that licensed capacity has grown enough for the wider credit to take effect, or sets a later date so that demand does not outrun supply; defines childcare deserts and high-cost areas for the added grants.|FSW Act, Sec. 101; Part IV, "Near-universal childcare credit"|
-|Secretary of the Treasury|Oversees|Phase II: Certifies each year how much the taxes in Titles I to III of the BWDS Act are projected to raise, and how much the AIPE Act's fund is projected to pay into children's accounts. That sum, corrected for the year before, caps the cost of the wider credit and the children's accounts together; Treasury holds the phase-in at the cap and resumes it when there is room. Certifies to Congress, within 90 days of enactment, that this Act is coordinated with the COLT Act.|FSW Act, Secs. 5 and 702|
-|Congressional Budget Office|Estimates|Phase II: Its estimate of the dedicated receipts is published beside Treasury's certification.|FSW Act, Sec. 5|
+|Secretary of the Treasury|Oversees|Phase II: Keeps the Family Programs Account, the record of what the taxes in Titles I to III of the BWDS Act bring in and of what the wider credit and the added grants cost. Both are paid in full whatever the balance; if the taxes do not cover these costs, the general fund advances the difference, the October statement says so, and the wider credit starts in no further State until the loan is repaid. Certifies to Congress, within 90 days of enactment, that this Act is coordinated with the COLT Act.|FSW Act, Secs. 5 and 702|
+|Congressional Budget Office|Estimates|Phase II: Its latest estimates of the same receipts are printed beside the Treasury's in the October statement.|FSW Act, Sec. 5|
 |Independent Oversight Board (a new body)|Oversees|Phase I: Monitors credit delivery and what the provider grants produce.|COLT Act, Sec. 702|
-|House Committee on Ways and Means; Senate Committee on Finance|Oversees|Phase I: Receive the yearly report on families receiving the credit, the average benefit and where supply grants went.|COLT Act, Sec. 703|
+|House Committee on Ways and Means; Senate Committee on Finance|Oversees|Phase I: Receive the yearly report on families and providers paid, the average payment, payments held back or recovered, the share of eligible families reached, families that found no licensed place, and where supply grants went.|COLT Act, Sec. 703|
 |Secretary of Labor|Takes part|Phase II: Joins Treasury and HHS in the yearly report on the FSW Act; its own work there is the training title, not childcare.|FSW Act, Sec. 703|
-|State childcare licensing and lead agencies|Takes part|Phase I: License the providers whose care the credit can pay for; receive the supply grants if they are drafted as block-grant funding. †|COLT Act, Sec. 201; COLT Act, notes for counsel|
+|State childcare licensing and lead agencies|Takes part|Phase I: License and inspect the providers whose care the credit can pay for, under State law; may sign up families and visit providers by agreement with HHS and at Federal cost; their price surveys set the local limits; receive the supply grants, and offer in return a way to a license for small homes and programs that State law exempts.|COLT Act, Secs. 201 and 202|
+|Commissioner of Social Security|Takes part|Phase I: Checks the child's name, birth date, number and stated citizenship against its records, by computer.|COLT Act, Sec. 201|
+|Secretary of Homeland Security; Commandant of the Coast Guard|Takes part|Phase I: The Secretary checks a child's stated lawful presence against the Department's records. The Commandant tells HHS which childcare centers and certified homes of the Coast Guard count.|COLT Act, Sec. 201|
+|Secretaries of the military departments (Department of Defense)|Takes part|Phase I: Tell HHS which of their childcare centers and certified homes count; their own inspections stand in the place of the State's visits and of HHS's.|COLT Act, Sec. 201|
 
-- **States:** Federal only. The credit is federal, but two things depend on States: only care by a provider a State has licensed counts, and in Phase II the wider credit takes effect in each State only after HHS certifies that the State's capacity has grown, or on a later date HHS sets so that demand does not outrun supply. † *(COLT Act, Sec. 201; COLT Act, summary card; FSW Act, Sec. 101)*
-  - Conditional funding: Provider supply grants (COLT Sec. 202; FSW Sec. 101(d)). † *(COLT Act, Sec. 202; COLT Act, notes for counsel)*
+- **States:** Federal only. The credit is federal, but two things depend on States: only care by a provider that a State or an Indian Tribe has licensed counts, so what a State exempts from a license is left out (military childcare counts as licensed), and in Phase II the wider credit takes effect in each State only after HHS certifies that the State's capacity has grown, or on a later date HHS sets so that demand does not outrun supply. † *(COLT Act, Sec. 201; COLT Act, summary card; FSW Act, Sec. 101)*
+  - Conditional funding: Provider supply grants (COLT Sec. 202; FSW Sec. 101(d)): within 30 months of its first grant a State offers small homes, and programs that its law exempts, a way to a license. *(COLT Act, Sec. 202; FSW Act, Sec. 101)*
   - Federal only: Phase II eligibility, State by State (FSW Sec. 101(f)). *(FSW Act, Sec. 101)*
   - Conditional funding: Pay floor for childcare workers, a condition on supply grants (FSW Sec. 101(e)). *(FSW Act, Sec. 101)*
-- **Tribal governments:** Whether tribal childcare programs share in the supply grants depends on how Sec. 202 is drafted; the text does not say. † *(COLT Act, Title II)*
-  - Consult tribal governments before the bill is introduced, on how the provider supply grants reach tribal childcare programs. ‡
-- **Starts:** Phase I: Enacted in 2029. 2030: credit enrollment opens and the first provider supply grants go out. 2031: the full credit. *(Part IV, "The Three Phases"; COLT Act, Secs. 202 and 701)* Phase II: Taxable years beginning after December 31, 2031 (fiscal year 2033 in Part VI), in each State once its capacity is certified or on a later date the Secretary of HHS sets, and only as fast as the dedicated revenue allows. *(FSW Act, Sec. 101; Part IV, "The Three Phases")*
-  - Waits on: Phase II: In each State, licensed childcare capacity has grown by a set percentage since the COLT Act, or the Secretary of HHS sets a later date; provider grants carry a worker pay floor. Certified by the Secretary of HHS. *(Part IV, "Near-universal childcare credit"; FSW Act, Sec. 5)*
-- **Done when:** Phase I: The full credit is in effect (2031) and, five years after the title takes effect, no family below the credit's phase-out pays more than 7% of income for licensed care, up to the bill's limit per child. † *(COLT Act, Sec. 701; Part IV, "Childcare cost")* Phase II: The wider eligibility is in effect in every State, by certification or on the later date the Secretary of HHS sets (Sec. 101(f)), and the revenue-linked phase-in of Sec. 5 is complete. † *(FSW Act, Secs. 5 and 101)*
+- **Tribal governments:** A tribe's license counts as a State's does, and a tribal agency may sign up families and visit providers by agreement with HHS (Sec. 201). Indian Tribes and tribal organizations that receive block-grant funds receive the supply grants too (Sec. 202). *(COLT Act, Secs. 201 and 202)*
+  - Consult tribal governments before the bill is introduced, on what a tribal license and its yearly visits have to be for the credit, and on the provider supply grants. ‡
+- **Starts:** Phase I: Enacted in 2029. 2030: local price limits and the list of licensed providers by July 1, sign-up of families by October 1, and the first provider supply grants. January 2031: the first monthly payments. *(Part IV, "The Three Phases"; COLT Act, Secs. 202 and 701)* Phase II: January 2033 (fiscal year 2033 in Part VI), in each State once its capacity is certified or on a later date the Secretary of HHS sets. It is paid first and in full. If the family taxes do not cover it, it starts in no further State until the loan from the general fund is repaid. *(FSW Act, Sec. 101; Part IV, "The Three Phases"; Part V)*
+  - Waits on: Phase II: In each State, licensed childcare capacity has grown by a set percentage since the COLT Act, or the Secretary of HHS sets a later date; provider grants carry a worker pay floor. Certified by the Secretary of HHS. *(Part IV, "Near-universal childcare credit"; FSW Act, Sec. 101)*
+- **Done when:** Phase I: Monthly payments are made in every State (2031) and, five years after the title takes effect, no family with working parents, a child not yet in school and an income up to three times the poverty line pays more than 7% of it for licensed care, up to the local price limit. † *(COLT Act, Sec. 701; Part IV, "Childcare cost")* Phase II: The wider eligibility is in effect in every State, by certification or on the later date the Secretary of HHS sets (Sec. 101(f)). † *(FSW Act, Sec. 101)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2030|Phase I: Open credit enrollment; launch the first round of provider supply grants|Internal Revenue Service; Department of Health and Human Services|COLT Act, Sec. 701|
-|In 2031|Phase I: Full childcare credit|Internal Revenue Service|COLT Act, Sec. 701|
-|Every fiscal year, within 90 days after it ends|Phase I: Annual report: families receiving the credit, the average benefit, and where supply grants went|Department of the Treasury|COLT Act, Sec. 703|
-|For taxable years beginning after December 31, 2031, in each State once its capacity is certified or on a later date the Secretary of HHS sets|Phase II: The wider credit applies|Internal Revenue Service †|FSW Act, Sec. 101|
+|In 2030|Phase I: Publish the local price limits and open the list of licensed providers (by July 1); open sign-up for families (by October 1); launch the first round of provider supply grants|Department of Health and Human Services|COLT Act, Secs. 201 and 701|
+|In January 2031|Phase I: First monthly payments|Department of the Treasury; Department of Health and Human Services|COLT Act, Secs. 201 and 701|
+|Every fiscal year, within 90 days after it ends|Phase I: Annual report: families and providers paid, the average payment, payments held back or recovered, the share of eligible families reached, families that found no licensed place, and where supply grants went|Department of the Treasury|COLT Act, Sec. 703|
+|Within 30 days of the request|Phase I: A provider's request to be listed is decided|Department of Health and Human Services|COLT Act, Sec. 201|
+|After 30 days of absence in a row|Phase I: Payment ends for a child who has been absent for a reason other than illness|Department of Health and Human Services|COLT Act, Sec. 201|
+|Within 90 days of the notice|Phase I: The family clears up a mismatch between the child's data and federal records; the payments go on until then|Department of Health and Human Services|COLT Act, Sec. 201|
+|Within 30 months of its first grant|Phase I: A State that receives supply grants offers a way to a license for small homes and exempt programs|State governments|COLT Act, Sec. 202|
+|From January 2033, in each State once its capacity is certified or on a later date the Secretary of HHS sets|Phase II: The wider credit applies|Department of the Treasury; Department of Health and Human Services|FSW Act, Sec. 101|
+|Fiscal years 2033 through 2037|Phase II: Added provider supply grants, beside those of the COLT Act|Department of Health and Human Services|FSW Act, Sec. 101|
 |Within 90 days of enactment|Phase II: Treasury certifies that the FSW amendments are coordinated with the IRS's implementation of the COLT Act|Department of the Treasury|FSW Act, Sec. 702|
+|By October 31 of each year, from 2033 on|Phase II: Statement of the Family Programs Account for the fiscal year that ended on September 30, with any advance from the general fund|Department of the Treasury|FSW Act, Sec. 5|
 |In 2035|Phase II: Enrollment milestone review of the childcare expansion|Not named in the text|FSW Act, Sec. 701|
 |Every fiscal year, within 90 days after it ends|Phase II: Joint annual report by Treasury, Labor and HHS|Department of the Treasury; Department of Labor; Department of Health and Human Services|FSW Act, Sec. 703|
 |In 2035|Phase II: CBO interim report on workforce participation gains and revenue offsets|Congressional Budget Office|FSW Act, Sec. 701|
@@ -1421,58 +1483,73 @@ Phase I → II · Core · **Vehicle:** Phase I: Bill 1 COLT Act, Title II — Ph
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Childcare cost for eligible families|8.9%–16.0% of median family income for full-day care for one child (2022)|Credit operating for all eligible filers|No family below the credit's phase-out pays more than 7% of income for licensed care, up to the bill's limit per child|DOL National Database of Childcare Prices; IRS credit data|Part IV, "Childcare cost"|
+|Childcare cost for eligible families|8.9%–16.0% of median family income for full-day care for one child (2022)|Monthly payments in every State|No family with working parents, a child not yet in school and an income up to three times the poverty line pays more than 7% of it for licensed care, up to the local price limit|DOL National Database of Childcare Prices; IRS and HHS payment data|Part IV, "Childcare cost"|
 |Licensed childcare capacity, by State, against its level when the COLT Act is enacted ‡|—|Each State's licensed capacity at enactment published|Each State's growth since enactment published beside the percentage FSW Sec. 101(f) sets|The bill names no measure of capacity; HHS now collects the number of licensed providers in each State|FSW Act, Sec. 101|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 36C|Phase I: New section 36C of the Internal Revenue Code: the refundable childcare affordability credit. The note for counsel says the section still needs its amending clause, an effective date, the amendment that lets a refundable credit be paid (31 U.S.C. 1324) and payment in advance, month by month.|adds it|COLT Act, Sec. 201; COLT Act, notes for counsel|
-|26 U.S.C. 21|Phase I: The Internal Revenue Code: the existing credit for dependent-care expenses, which the new credit must be coordinated with.|refers to it|COLT Act, notes for counsel|
-|42 U.S.C. 9858|Phase I: The Child Care and Development Block Grant, the existing program the note for counsel advises the supply grants be added to.|relies on it|COLT Act, notes for counsel|
-|26 U.S.C. 36C|Phase II: The childcare credit in the Internal Revenue Code: the Phase II stage sets the income limit at 300% of the poverty line, with a new phase-out range that ends at an amount left open, and raises the per-child cap.|amends it|FSW Act, Sec. 101|
-|42 U.S.C. 9902(2)|Phase II: The Community Services Block Grant Act: the poverty line the wider eligibility is measured against.|refers to it|FSW Act, Sec. 101|
+|26 U.S.C. 36C|Phase I: New section 36C of the Internal Revenue Code: the refundable childcare affordability credit, paid every month.|adds it|COLT Act, Sec. 201|
+|31 U.S.C. 1324; 26 U.S.C. 6211|Phase I: The standing appropriation that pays refundable credits, and the rule that counts them when a return is corrected: the new credit is added to both.|amends it|COLT Act, Sec. 201|
+|26 U.S.C. 6402|Phase I: The Internal Revenue Code: how a tax refund pays a parent's debts and unpaid child support. The monthly payment and the credit are kept out of it.|refers to it|COLT Act, Sec. 201|
+|42 U.S.C. 18082|Phase I: The Affordable Care Act: advance payment of the health premium credit, the model for who decides (HHS) and who pays (the Treasury).|refers to it|COLT Act, notes for counsel|
+|42 U.S.C. 18081(c); 42 U.S.C. 18081(e)(3)|Phase I: The Affordable Care Act: the check of citizenship and lawful presence for the premium credit, by computer, with 90 days to clear up a mismatch. The credit uses it for the child alone.|relies on it|COLT Act, Sec. 201|
+|10 U.S.C. 1794; 10 U.S.C. 1800; 14 U.S.C. 2921; 14 U.S.C. 2923|Phase I: The childcare laws of the armed forces and the Coast Guard: care that counts as licensed without a State's license.|relies on it|COLT Act, Sec. 201|
+|26 U.S.C. 21; 26 U.S.C. 129|Phase I: The Internal Revenue Code: the existing credit for dependent-care expenses and the untaxed childcare help from an employer. An expense counted for the new credit counts for neither.|refers to it|COLT Act, Sec. 201|
+|42 U.S.C. 9858b; 42 U.S.C. 9858c; 42 U.S.C. 9858l; 42 U.S.C. 9858n|Phase I: The Child Care and Development Block Grant Act: the State price surveys, the rules on religion, and the meaning of a childcare certificate, of a child with a disability and of an Indian Tribe, which the credit borrows; and the lead agencies that receive the supply grants.|relies on it|COLT Act, Secs. 201 and 202|
+|42 U.S.C. 9902(2)|Phase I: The Community Services Block Grant Act: the poverty line; above three times that line the family's share rises faster.|refers to it|COLT Act, Sec. 201|
+|8 U.S.C. 1601|Phase I: Title IV of the welfare law of 1996 (8 U.S.C. 1601 and following), which closes federal benefits to many immigrants. It does not apply to the credit: the child's own lawful presence decides.|refers to it|COLT Act, Sec. 201|
+|26 U.S.C. 36C|Phase II: The childcare credit in the Internal Revenue Code: the Phase II stage ends the income line, takes in licensed care of children under 13 outside school hours, and raises the local price limit from six of ten places to three of four.|amends it|FSW Act, Sec. 101|
 
 #### <a id="childrens-investment-accounts"></a>P18 · Children's Investment Accounts (Trump Account Progressive Top-Up)
 
-*Annual progressive contributions to the investment account of every child in a low- or middle-income household from age 1 to 16, invested in index funds or Treasury securities and available at 18.*
+*Yearly deposits into the investment accounts of children aged 1 to 16 in low- and middle-income households, the poorest children first, out of what the family taxes leave after childcare; invested in index funds or Treasury securities and available from the year they turn 18.*
 
 Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title V · Year 3–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury|Leads|Makes the yearly contributions; sets up each eligible child's account without an application; certifies each year the revenue that caps the cost of these contributions and the wider childcare credit together and, when it falls short, pays first for children in the lowest-income households.|Secs. 5, 501 and 502|
+|Secretary of the Treasury|Leads|Makes the yearly contributions and sets up each eligible child's account without an application. A child who lives with a parent of 18 or older counts by that parent's income, also in the grandparents' home. Determines by September 1 what the family taxes leave after childcare, and pays it by September 30 in this order: this year's contributions for children at or below the poverty line, what earlier years left unpaid to them, and then the others from the lowest income up. Publishes the Family Programs Account by October 31.|Secs. 5, 501 and 502|
 |Internal Revenue Service|Takes part|Holds the tax records the automatic enrollment draws on. †|Sec. 502|
-|Trustees of the accounts|Takes part|Hold the accounts. The fee cap binds whoever charges an account; the section does not name them. †|Sec. 503|
-|Congressional Budget Office|Estimates|Its estimate of the dedicated receipts is published beside Treasury's certification; reports in 2035 on workforce participation gains and revenue offsets.|Secs. 5 and 701|
+|Trustees of the accounts|Takes part|Hold the accounts; may charge no more than a share of the balance that the text leaves open. †|Sec. 503|
+|Secretary of Labor; Secretary of Health and Human Services|Takes part|Join the yearly report on the Act that the three Secretaries send to Congress.|Sec. 703|
+|Congressional Budget Office|Estimates|Its latest estimates of the receipts are printed beside the Treasury's in the October statement; reports in 2035 on workforce participation gains and revenue offsets.|Secs. 5 and 701|
 
 - **States:** Federal only. Contributions go from the Treasury to children's accounts. The automatic enrollment relies on "birth registration", which States keep, and the title does not say how those records reach the Secretary. † *(Sec. 502)*
 - **Tribal governments:** The title names no tribal government and directs no grant: its money goes to children's accounts. † *(Sec. 501)*
-- **Starts:** No date in the title: Title V states no effective date and appropriates no money for the contributions, and Sec. 701's timeline has no line for it. Part VI counts them from fiscal year 2033, and Sec. 5 lets them grow only as fast as the dedicated revenue. *(Part III; Part VI, "P18"; Sec. 5; summary card; notes for counsel)*
-  - Waits on: Phase II revenue: the contributions and the wider childcare credit together may cost no more than the revenue dedicated to them (FSW Sec. 5). Certified each year by the Secretary of the Treasury. *(Part IV, "Implementation Readiness", P18; Sec. 5)*
-- **Done when:** Every eligible child from age 1 through 16 receives the yearly contribution, with the phase-in of Sec. 5 complete. The title dates nothing, and Part IV has no target for it. † *(Secs. 5 and 501)*
+- **Starts:** The first contributions, at half size, are paid by September 30, 2033. Each year Sec. 5 appropriates what the family taxes leave after childcare, up to the full amounts. *(Part VI, "P18"; Secs. 5, 501 and 701)*
+  - Waits on: The courts, for part of the money. What the yearly tax on billionaires' gains brings in is not spent until they have ruled on it; the rest of what the family taxes leave after childcare is paid each September. The Secretary of the Treasury publishes the amounts each October. *(Part IV, "Wealth-tax revenue as a funding source"; Part IV, "Implementation Readiness", P18; Sec. 5)*
+- **Done when:** Every eligible child from age 1 through 16 receives the full yearly contribution, and nothing is left unpaid from earlier years. In Part VI's central case the money does not reach that far by 2059, and Part IV has no target for it. † *(Secs. 5 and 501; Part VI, "Childcare's second stage and the children's accounts")*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|Every fiscal year|Treasury certifies the dedicated revenue projected for the fiscal year and publishes it with CBO's latest estimate; the next year's limit is corrected for the difference between the projection and what came in|Department of the Treasury|Sec. 5|
-|Every year|Yearly contribution to each eligible child's account, from age 1 through age 16 (the amount is left open)|Department of the Treasury|Sec. 501|
+|By September 1 of each year, from 2033 on|Treasury determines what the family taxes leave after childcare; until it does, the amount of the year before stands in|Department of the Treasury|Sec. 5|
+|By September 30 of each year, from 2033 on|Contributions paid into children's accounts, from age 1 through age 16, the poorest children first (the full amount is left open; the first year's is half)|Department of the Treasury|Secs. 5 and 501|
+|By October 31 of each year, from 2033 on|Statement of the Family Programs Account: what came in, what childcare cost, what was paid into the accounts, what waits for the courts and what is still unpaid to the poorest children|Department of the Treasury|Sec. 5|
+|Within 30 days after the courts uphold the yearly tax for good; if no one contests it, on January 1, 2038|The money that waited becomes available for contributions. If the tax falls, it goes back to those who paid it|Department of the Treasury|Sec. 5|
 |In 2035|CBO interim report on workforce participation gains and revenue offsets|Congressional Budget Office|Sec. 701|
 |In 2037|Program review and reauthorization assessment of the Act|Not named in the text|Sec. 701|
+|Every fiscal year, within 90 days after it ends|Joint annual report by Treasury, Labor and HHS, with the contributions by household income and what is still unpaid to the poorest children|Department of the Treasury; Department of Labor; Department of Health and Human Services|Sec. 703|
+|On a date the text leaves open|The Treasury signs up the children born from 2025 through 2028 whom nobody has signed up for the $1,000 of current law|Department of the Treasury|Sec. 504|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Children receiving a contribution each year, by household income; total paid, against the full amounts the title will set ‡|None: the contributions do not exist|—|Not given in the agenda for this program alone; Part VI expects its dedicated revenue to cover 80% of the full cost of these accounts and the wider childcare credit together in 2039|None named: the bill's yearly report (Sec. 703) has no line for the accounts|Sec. 501|
+|Children receiving a contribution each year, by household income; total paid, against the full amounts the title will set ‡|None: the contributions do not exist|—|If the courts have upheld the yearly tax on billionaires' gains: the full amount for every child, and all that the poorest children missed. If not: about 38% of the full amount for children at or below the poverty line, and nothing for the others|Treasury's October statement (Sec. 5) and the Act's yearly report (Sec. 703)|Secs. 5, 501 and 703|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 530A|The Internal Revenue Code: the children's accounts created by the 2025 reconciliation law, which receive the contributions. The title relies on the section and does not amend it. The note for counsel says three amendments are needed: to allow the Treasury securities, to say whether these contributions are exempt from the section's $5,000 yearly limit, and to fit the title's cap on fees to the section's own.|relies on it|Sec. 501; notes for counsel|
+|26 U.S.C. 530A|The Internal Revenue Code: the children's accounts created by the 2025 reconciliation law, which receive the contributions. Sec. 504 amends the section to allow Treasury securities and to put these contributions outside its $5,000 yearly limit.|amends it|Secs. 501 and 504|
+|26 U.S.C. 139J; 26 U.S.C. 6434|The Internal Revenue Code: what does not count as the child's income, and the $1,000 deposit for children born from 2025 through 2028.|amends it|Sec. 504|
+|42 U.S.C. 9902(2)|The Community Services Block Grant Act: the poverty line that decides who is paid first.|refers to it|Sec. 501|
+|26 U.S.C. 36C|The childcare credit, as the COLT Act adds it: its count of the household's income (subsection (c)) decides who is paid first.|refers to it|Sec. 501|
+|42 U.S.C. 401(d)|The Social Security Act: the interest that the trust funds earn on new obligations; a deposit that the poorest children had to wait for earns the same.|relies on it|Sec. 5|
 
 #### <a id="private-prisons"></a>P19 · Phasing Out Private Prisons
 
@@ -1565,7 +1642,7 @@ Phase I → II · Build · **Vehicle:** Phase I: Executive (DEA/HHS rulemaking) 
 
 #### <a id="universal-healthcare"></a>P21 · Universal Government-Funded Healthcare
 
-*Universal public coverage of medically necessary care, with vision, hearing and dental care, from a date Congress sets. It builds on the public option and Medicare's network. Anyone eligible may join from that date, and private plans may continue. A healthcare contribution on all wages, general revenue and, if needed, a corporate surtax pay for it. Low-income households get the worker's share back, workers on Medicare pay none, and workers who keep their employer's plan start to pay by age group, those under 26 first.*
+*Universal public coverage of medically necessary care, with vision, hearing and dental care, from a date Congress sets. It builds on the public option and Medicare's network. Anyone eligible may join from that date, and private plans may continue. A healthcare contribution on all wages, general revenue and a surtax on large companies pay for it. Low-income households get the worker's share back, people on Medicare stay in Medicare and pay no share, and workers in a job plan start to pay by age group, those under 26 first.*
 
 Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title IV — bridge · Months 1–18; then Phase II: Bill 6 POHE Act (public option: health-shortage areas, counties with few insurers and small businesses first; statutory expansion trigger) · Year 3–7; then Phase III: Bill 9 UCT Act (universal coverage, open from its start date) · Year 15–30
 
@@ -1573,10 +1650,10 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |---|---|---|---|
 |Secretary of the Treasury|Leads|Phase I: Administers the premium credits, whose 2021 to 2025 schedule the bill restores, and coordinates their effective date with open enrollment so that premiums can be recalculated before the plan year.|COLT Act, Sec. 401|
 |Secretary of Health and Human Services (Marketplaces)|Takes part|Phase I: Would work with Treasury on when the restored credits take effect, so that premiums can be recalculated before the plan year. This Secretary sets the limits on the yearly open enrollment period and runs the Marketplace in States that do not run their own. The bill names only Treasury. ‡|COLT Act, Sec. 401|
-|Secretary of Health and Human Services|Leads|Phase I: Pays the higher Medicaid matching rate to States that renew eligibility from data; raises the Medicare Advantage coding adjustment; sets by rule, each year, which outpatient services are paid at the physician-office rate; reports to Congress.|COLT Act, Secs. 402, 405 and 406|
-|Centers for Medicare & Medicaid Services|Takes part|Phase I: Carries out the two Medicare payment changes and the Medicaid matching rate; already applies the coding adjustment the bill raises.|COLT Act, notes for counsel|
+|Secretary of Health and Human Services|Leads|Phase I: Ends the proof of work hours and the six-month renewals that a 2025 law asks of low-income adults on Medicaid; pays the higher Medicaid matching rate to States that renew eligibility from data; raises the average Medicare Advantage coding adjustment, sets it insurer by insurer and publishes it each year; sets by rule, each year, which outpatient services are paid at the physician-office rate; reports to Congress.|COLT Act, Secs. 402, 405, 406 and 407|
+|Centers for Medicare & Medicaid Services|Takes part|Phase I: Carries out the two Medicare payment changes and the Medicaid matching rate; already applies a coding adjustment, today one percentage for every plan.|COLT Act, notes for counsel|
 |Medicare Payment Advisory Commission|Oversees|Phase I: Its recommendations are weighed when the list of outpatient services paid at the physician-office rate is set and reviewed.|COLT Act, Sec. 406|
-|State Medicaid and Children's Health Insurance Program (CHIP) agencies|Takes part|Phase I: In a State that takes the higher matching rate: build and run automated renewal systems, renew from data before asking enrollees for forms, and report each quarter how many renewals were made from data and how many people were dropped for a procedural reason.|COLT Act, Sec. 402|
+|State Medicaid and Children's Health Insurance Program (CHIP) agencies|Takes part|Phase I: In every State, from January 1, 2030: ask no adult in the Medicaid expansion for proof of work hours, by waiver or otherwise, unless the State first opened Medicaid to them on that condition, as Georgia did; ask none of a parent on Medicaid either, with the same exception, and end no one's Medicaid because cash assistance ended for refusing to work; and renew the coverage of most adults and children no more than once in 12 months (Sec. 407). In a State that takes the higher matching rate: build and run automated renewal systems, renew from data before asking enrollees for forms, and report each quarter how many renewals were made from data and how many people were dropped for a procedural reason.|COLT Act, Secs. 402 and 407; Part V|
 |Congressional Budget Office|Estimates|Phase I: Scores the credits and the two Medicare offsets that pay for most of them.|COLT Act, Sec. 303; Part IV, "Before January 2029: The 120th Congress"|
 |Independent Oversight Board (a new body)|Oversees|Phase I: Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|COLT Act, Sec. 702; COLT Act, notes for counsel|
 |Secretary of Health and Human Services|Leads|Phase II: Establishes the public option and offers it on the Marketplace; sets the rules for insurers that take part; applies the expansion formula, with no power to delay or refuse it; may sue to enforce the consumer protections; reports to Congress.|POHE Act, Secs. 101, 102, 201, 204 and 503|
@@ -1593,33 +1670,34 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Comptroller General (Government Accountability Office)|Oversees|Phase II: Has access to the plan's data and records for audits that committees of Congress ask for.|POHE Act, Sec. 502|
 |Congressional Budget Office|Oversees|Phase II: Reviews the plan's actuarial position at least every three years.|POHE Act, Sec. 503|
 |Congress|Oversees|Phase II: May stop an expansion by a joint resolution under fast-track rules. If the plan misses its soundness standard three years running, automatic expansion stops until Congress reauthorizes the plan.|POHE Act, Secs. 102 and 402|
-|Secretary of Health and Human Services|Leads|Phase III: Runs the Federal Healthcare Fund (the Fund), the account in the Treasury that pays for the coverage, through CMS; sets coverage standards, provider rates and the method for the State contribution; consults tribal governments; reports each year on readiness and on the Fund; and reports once, within two years after the last age band opens, on the two systems Congress may choose between after full rollout: a permanent hybrid, with private and employer plans beside the Fund, or a single payer.|UCT Act, Secs. 102, 103, 201, 202, 301, 401, 403 and 404|
+|Secretary of Health and Human Services|Leads|Phase III: Runs the Federal Healthcare Fund (the Fund), the account in the Treasury that pays for the coverage, through CMS. Enrolls people on Medicaid and CHIP after 60 days' notice, unless they decline, and tells whoever has other coverage what joining means. Checks citizenship and immigration status as the exchanges do, hears appeals, and ends an enrollment when somebody turns out not to be eligible; the Fund pays for the care given until then. Sets coverage standards, the method for the State contribution and the rates: for three years, the bill's suggestion, those at which hospitals and doctors together earn for the same care what they would have earned without the Act; then rates of the Fund's own, in four yearly steps and never below Medicare's; a price list for teeth, glasses and hearing aids; and for medicines no more than Medicaid pays after its rebates. Consults tribal governments; reports each year on readiness and on the Fund; and reports once, within two years after the last age band opens, on the two systems Congress may choose between after full rollout: a permanent hybrid, with private and employer plans beside the Fund, or a single payer.|UCT Act, Secs. 101, 102, 103, 201, 202, 301, 401, 403 and 404|
 |Centers for Medicare & Medicaid Services|Takes part|Phase III: Administers the Fund's plan, on the public option's agreements and Medicare's enrollment, claims and payment systems.|UCT Act, Sec. 103|
-|Chief Actuary of the Centers for Medicare & Medicaid Services|Oversees|Phase III: Projects the Fund's receipts and outlays for thirty years in each report; determines, before each age band opens, whether the corporate surtax rises.|UCT Act, Secs. 305 and 401|
-|Secretary of the Treasury|Takes part|Phase III: Holds the Fund's account; collects the healthcare contribution, employers' transition payments and the surtax; certifies that collection can begin on time.|UCT Act, Secs. 101, 301, 303, 305 and 401|
+|Chief Actuary of the Centers for Medicare & Medicaid Services|Oversees|Phase III: Projects the Fund's receipts and outlays for thirty years in each report; certifies with it the rates at which hospitals and doctors together earn what they would have earned without the Act; determines, before each age band opens, whether the corporate surtax rises.|UCT Act, Secs. 202, 305 and 401|
+|Secretary of the Treasury|Takes part|Phase III: Holds the Fund's account; collects the healthcare contribution, employers' transition payments and the surtax; certifies that collection can begin on time; advances, without interest, what the reserve lacks on the first day, and fills it each year from general revenue.|UCT Act, Secs. 101, 301, 303, 305 and 401|
 |Secretary of Defense, on the advice of the Chairman of the Joint Chiefs of Staff|Takes part|Phase III: Certifies each year that moving money from the defense base budget does not impair readiness; without the certification none moves. TRICARE pays before the Fund.|UCT Act, Secs. 102 and 302|
 |Department of Veterans Affairs|Takes part|Phase III: Remains responsible for the care it furnishes or authorizes; the Fund pays for covered care the Department does not cover.|UCT Act, Sec. 102|
 |Indian Health Service|Takes part|Phase III: Pays last, after the Fund; may take part as a provider, at no less than Medicaid's rates.|UCT Act, Sec. 102|
 |Indian tribes, tribal organizations and urban Indian organizations|Takes part|Phase III: Are consulted before the commencement date; may take part as providers; pay last, after the Fund.|UCT Act, Sec. 102|
-|State governments|Takes part|Phase III: Pay the Fund each month a share, left open in the text, of their own (non-Federal) part of what their Medicaid and CHIP programs no longer spend.|UCT Act, Sec. 102|
-|Employers|Takes part|Phase III: Pay their share of the contribution; pay the Fund part of the premium saved when a worker moves to it before the worker's age band opens; may move all their eligible employees at once, and not some. An employer that ends its plan, or cuts its part of the cost by more than a set share, pays for every worker whose band has not opened.|UCT Act, Secs. 101 and 303|
+|State governments|Takes part|Phase III: Pay the Fund each month 75 percent, the bill's suggestion, of their own (non-Federal) part of what their Medicaid and CHIP programs no longer spend, also for people whom they drop from the programs after the start. Medicaid goes on paying for what the Fund does not cover. The Federal limit on Medicaid's payments to hospitals that treat many uninsured patients shrinks with the number of the uninsured.|UCT Act, Secs. 102 and 202|
+|Employers|Takes part|Phase III: Pay their share of the contribution from the first day; pay the Fund 75 percent, the bill's suggestion, of the premium saved when a worker moves to it, or chooses it over the plan when hired, before the worker's age band opens; may move all their eligible employees at once, and not some, after 60 days' notice, and each may decline. The notice goes to everyone whose plan ends, too, also to those who may not join. It says who is enrolled, who has to apply and who may not join, what the plan costs, how much of it the employer pays and whether pay will change. An employer that ends its plan, or cuts its part of the cost or what the plan pays for by more than a set share, pays the same part of what it saves for every worker who may join the Fund and whose band has not opened. All of this binds public employers as well. If a worker with a low income signs a statement, the employer leaves the worker's share in the paycheck.|UCT Act, Secs. 101 and 303|
 |Providers and suppliers that take Medicare|Takes part|Phase III: Must take the Fund's patients on the same terms as Medicare's, accept its payment in full, and bill no balance.|UCT Act, Sec. 202|
 |Office of Personnel Management|Takes part|Phase III: Works with the Secretary of Health and Human Services on the staff the Fund will need.|UCT Act, Sec. 402|
 |Congressional Budget Office|Estimates|Phase III: Makes the cost estimate Congress is to have in hand when it sets the date; estimates the Fund's first-year outlays; makes the financing determination if a yearly report is not sent.|UCT Act, Secs. 304 and 401; UCT Act, notes for counsel|
-|The President|Takes part|Phase III: Sends Congress a proposal when two reports running show general revenue above the set share of the Fund's outlays.|UCT Act, Sec. 304|
+|The President|Takes part|Phase III: Sends Congress a proposal when two reports running show general revenue above 45 percent of the Fund's outlays, the bill's suggested line.|UCT Act, Sec. 304|
 |Congress|Oversees|Phase III: Sets the commencement date in the Act; alone can move it; chooses between the two systems by law.|UCT Act, Secs. 101, 401 and 404|
 
-- **States:** Differs by stage. Phase I offers money that a State may take or decline. Phase II leaves each State to choose. In Phase III every State in Medicaid or CHIP pays the Fund each month. States that run their own Marketplaces also reprice when the Phase I credits return, before open enrollment. † *(COLT Act, Sec. 401; UCT Act, Sec. 102)*
+- **States:** Differs by stage. Phase I ends two duties that a 2025 law put on States, and offers money that a State may take or decline. Phase II leaves each State to choose. In Phase III every State in Medicaid or CHIP pays the Fund each month, and the Federal limit on its Medicaid payments to hospitals with many uninsured patients shrinks with the number of the uninsured. States that run their own Marketplaces also reprice when the Phase I credits return, before open enrollment. † *(COLT Act, Sec. 401; UCT Act, Sec. 102)*
   - Conditional funding: Higher Medicaid and CHIP matching rate for automated renewals (Sec. 402). New money on a new condition; a State that declines keeps what it has. *(COLT Act, Sec. 402)*
+  - A term of taking part: Phase I: every State ends the proof of work hours that the 2025 law asks for, and renews the coverage of adults in the Medicaid expansion no more than once in 12 months, from January 1, 2030; from the same day no State may ask parents on Medicaid for work, and the option of 1996 to end Medicaid with cash welfare over a refusal to work is gone (Sec. 407). *(COLT Act, Sec. 407)*
   - Federal only: Medicare payment changes (Secs. 405–406). † *(COLT Act, Sec. 406)*
   - Voluntary: Phase II: a State may open the public option to every resident who can use the Marketplace, and may carry it on its own Marketplace (POHE Secs. 102(a)(4) and 203(b)). *(POHE Act, Secs. 102 and 203)*
   - Conditional funding: Phase II: grants to States that run their own Marketplaces (POHE Sec. 303(b)). *(POHE Act, Sec. 303)*
-  - A term of taking part: Phase III: every State in Medicaid or CHIP pays the Fund each month a share, left open in the text, of its own part of what those programs no longer spend, as a term of taking part in the two programs (UCT Secs. 2(b) and 102(e)). *(UCT Act, Secs. 2 and 102)*
+  - A term of taking part: Phase III: every State in Medicaid or CHIP pays the Fund each month 75 percent, the bill's suggestion, of its own part of what those programs no longer spend, also for people whom it drops from them after the start, as a term of taking part in the two programs (UCT Secs. 2(b) and 102(e)). *(UCT Act, Secs. 2 and 102)*
 - **Tribal governments:** The UCT Act (Phase III) requires consultation, with its record published, before the commencement date; lets tribal programs take part as providers; keeps them payers of last resort; and charges Indians no cost-sharing for care these programs furnish or refer them for (Sec. 102(b)(5) and (f)). The POHE Act (Phase II) does not mention tribal governments or Indian health programs, and its Marketplace grants go to States only. The Phase I coverage provisions (COLT Act, Title IV) name neither. *(UCT Act, Sec. 102; POHE Act, Sec. 303)*
   - Consult tribal governments before the POHE Act is introduced, on the Marketplace grants, which go to States only, and on the place of Indian health programs, which the Act does not mention. ‡
-- **Starts:** Phase I: Enacted in 2029. The bill leaves open the first plan year of the restored premium credits; Part VI counts them from January 2030. The Medicare Advantage adjustment is 7% for 2030; payment for outpatient services at the physician-office rate starts January 1, 2030, at half the reduction. The quarter in which the Medicaid match starts is left open. Part IV lists the two Medicare payment changes among the measures that could move in the 120th Congress, before 2029. *(Part IV, "The Three Phases"; Part VI, "P21 · Coverage bridge"; COLT Act, Secs. 401, 402, 405 and 406; Part VI, "The Ledger"; Part IV, "Before January 2029: The 120th Congress")* Phase II: Introduced in the House in 2032; its programs phase in through Year 7 (2036). The plan is to be open for enrollment within a number of months of enactment that the text leaves open; ten of the Act's provisions run from an "effective date" that its timeline does not set. Part VI counts savings from fiscal year 2033. *(POHE Act, Sec. 501; POHE Act, summary card; Part VI, "P21 · Public option savings (POHE Act)"; POHE Act, notes for counsel)* Phase III: January 1 of a year the Act leaves for Congress to set. From that date anyone eligible without coverage is covered and anyone eligible with other coverage may join. Eligible means a resident who is a citizen, a national or lawfully present, and who is not on Medicare. The move from job-based plans phases in by age band over nine years. The bill's summary card gives Year 15–30, and Part IV says it can come sooner. *(UCT Act, Sec. 101; UCT Act, summary card; Part IV, "When the Sequence Adapts")*
-  - Waits on: Phase III: Before Congress sets the date, the public option must have an operating record and the Act a cost estimate, which it does not have yet. Once the Act is law, nothing: coverage begins on the date in it; yearly readiness reports test five minimum operating conditions, and a report sent by a set deadline that finds one unmet, or a missing report, opens a fast-track vote on a later date. *(Part IV, "Universal coverage (UCT Act)"; UCT Act, summary card; Part VI, "Long-Run Commitments Outside the Ten-Year Window"; UCT Act, notes for counsel)*
-- **Done when:** Phase I: The restored credits are in effect for a full plan year, both Medicare changes are at their full level (2031), and, five years after the title takes effect, the uninsured rate is at or below 7.0%, a target that needs more than Title IV. † *(COLT Act, Sec. 405; Part IV, "Uninsured rate")* Phase II: The plan is on offer in every area the Act opens it to; its start-up period has ended, within five years of the effective date, and its start-up loan is repaid, within fifteen; premiums, credits and reinsurance cover its costs. Part IV has no target for it. † *(POHE Act, Sec. 103)* Phase III: The last age band has opened, in the ninth year of coverage, and within two years more Congress has the report comparing a permanent hybrid, with private and employer plans beside the Fund, and a single payer. Until Congress chooses, the hybrid continues. Part IV has no target for it. † *(UCT Act, Secs. 101 and 404)*
+- **Starts:** Phase I: Enacted in 2029. The bill leaves open the first plan year of the restored premium credits; Part VI counts them from January 2030. The Medicare Advantage adjustment is 7% on average for 2030; payment for outpatient services at the physician-office rate starts January 1, 2030, at half the reduction. The two Medicaid rules of 2025 end on January 1, 2030. The quarter in which the Medicaid match starts is left open. Part IV lists the two Medicare payment changes, together with the premium credits they pay for, among the measures that could move in the 120th Congress, before 2029. *(Part IV, "The Three Phases"; Part VI, "P21 · Coverage bridge"; COLT Act, Secs. 401, 402, 405, 406 and 407; Part VI, "The Ledger"; Part IV, "Before January 2029: The 120th Congress")* Phase II: Introduced in the House in 2032; its programs phase in through Year 7 (2036). The plan is to be open for enrollment within a number of months of enactment that the text leaves open; ten of the Act's provisions run from an "effective date" that its timeline does not set. Part VI counts savings from fiscal year 2033. *(POHE Act, Sec. 501; POHE Act, summary card; Part VI, "P21 · Public option savings (POHE Act)"; POHE Act, notes for counsel)* Phase III: January 1 of a year the Act leaves for Congress to set. From that date anyone eligible without coverage is covered and anyone eligible with other coverage may join. Eligible means a resident who is a citizen, a national or lawfully present, and who is not on Medicare. The move from job-based plans phases in by age band, by the age on the first day, over nine years. The bill's summary card gives Year 15–30, and Part IV says it can come sooner. *(UCT Act, Sec. 101; UCT Act, summary card; Part IV, "When the Sequence Adapts")*
+  - Waits on: Phase III: Before Congress sets the date, the public option must have an operating record and the Act an official cost estimate. So far it has only this agenda's own. Once the Act is law, nothing: coverage begins on the date in it; yearly readiness reports test five minimum operating conditions, and a report sent by a set deadline that finds one unmet, or a missing report, opens a fast-track vote on a later date. *(Part IV, "Universal coverage (UCT Act)"; UCT Act, summary card; Part VI, "Long-Run Commitments Outside the Ten-Year Window"; UCT Act, notes for counsel)*
+- **Done when:** Phase I: The restored credits are in effect for a full plan year, both Medicare changes are at their full level (2031), no State asks for the proof of work hours that the 2025 law required, and, five years after the title takes effect, the uninsured rate is at or below 8.3%, where the budget office expects 10.4% in 2036 under today's law. † *(COLT Act, Secs. 405 and 407; Part IV, "Uninsured rate")* Phase II: The plan is on offer in every area the Act opens it to; its start-up period has ended, within five years of the effective date, and its start-up loan is repaid, within fifteen; premiums, credits and reinsurance cover its costs. Part IV has no target for it. † *(POHE Act, Sec. 103)* Phase III: The last age band has opened, in the ninth year of coverage, and within two years more Congress has the report comparing a permanent hybrid, with private and employer plans beside the Fund, and a single payer. Until Congress chooses, the hybrid continues. Part IV has no target for it. † *(UCT Act, Secs. 101 and 404)*
 
 **Dates**
 
@@ -1627,9 +1705,11 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |---|---|---|---|
 |For taxable years beginning after December 31 of a year the text leaves open|Phase I: The restored premium credits apply|Department of the Treasury|COLT Act, Sec. 401|
 |On January 1, 2030|Phase I: Payment for outpatient services at the physician-office rate begins, at half the reduction for 2030|Department of Health and Human Services; Centers for Medicare & Medicaid Services|COLT Act, Sec. 406|
-|On January 1, 2030|Phase I: Medicare Advantage coding adjustment: at least 7% for 2030, 8% from 2031|Department of Health and Human Services; Centers for Medicare & Medicaid Services|COLT Act, Sec. 405|
+|On January 1, 2030|Phase I: Medicare Advantage coding adjustment, set insurer by insurer: on average at least 7% for 2030, 8% from 2031|Department of Health and Human Services; Centers for Medicare & Medicaid Services|COLT Act, Sec. 405|
+|On January 1, 2030|Phase I: Proof of work hours ends for adults in the Medicaid expansion, and their coverage is renewed no more than once in 12 months; no State may set a work rule for parents on Medicaid, and a State option of 1996 ends|Department of Health and Human Services; State governments|COLT Act, Sec. 407|
 |Every quarter|Phase I: States that take the higher matching rate report how many renewals they completed from data already on file ("ex parte") and how many people were dropped for a procedural reason, such as a form not returned|State governments|COLT Act, Sec. 402|
-|Every year|Phase I: HHS reports on changes in Medicare Advantage supplemental benefits|Department of Health and Human Services|COLT Act, Sec. 405|
+|Every year, with Medicare's announcement in April for the year after|Phase I: The method of the Medicare Advantage coding adjustment published, with each insurer's finding and percentage|Department of Health and Human Services; Centers for Medicare & Medicaid Services|COLT Act, Sec. 405; COLT Act, notes for counsel|
+|Every year|Phase I: HHS reports on changes in Medicare Advantage supplemental benefits, insurer by insurer|Department of Health and Human Services|COLT Act, Sec. 405|
 |Every year|Phase I: HHS sets by rule, and reviews each year, the services paid at the physician-office rate|Department of Health and Human Services|COLT Act, Sec. 406|
 |Every year|Phase I: The oversight board reports to Congress on the Act's implementation|Independent Oversight Board|COLT Act, Sec. 702|
 |Within a number of months of enactment, left open in the text|Phase II: Public option established and open for enrollment|Department of Health and Human Services; Centers for Medicare & Medicaid Services|POHE Act, Sec. 501|
@@ -1643,13 +1723,16 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Every three years, at least|Phase II: Independent actuarial review|Congressional Budget Office|POHE Act, Sec. 503|
 |Within 5 years of the Act's effective date|Phase II: Start-up period ends, and the start-up loan is repaid within fifteen years|Department of Health and Human Services; Department of the Treasury|POHE Act, Sec. 103|
 |10 years after the Act's effective date|Phase II: The reinsurance corridor, which makes extra payments to the plan where claims run well above what was projected, ends unless Congress reauthorizes it|Department of Health and Human Services|POHE Act, Sec. 401|
-|On January 1 of a year the text leaves open|Phase III: The Fund begins providing coverage, and the healthcare contribution on wages begins. Premium tax credits for Marketplace plans end, because everyone who could claim one may join the Fund, and the public option is no longer offered as a separate plan|Department of Health and Human Services; Centers for Medicare & Medicaid Services; Department of the Treasury|UCT Act, Secs. 101, 102, 103 and 303|
-|Every year|Phase III: Report on readiness, against five minimum operating conditions, beginning a number of years before coverage that the text leaves open|Department of Health and Human Services|UCT Act, Sec. 401|
+|On January 1 of a year the Act leaves for Congress to set|Phase III: The Fund begins providing coverage, and the healthcare contribution on wages begins, at a fifth of its rate. The Treasury advances what the reserve lacks. Premium tax credits for Marketplace plans end, because nearly everyone who could claim one may join the Fund, and the public option is no longer offered as a separate plan|Department of Health and Human Services; Centers for Medicare & Medicaid Services; Department of the Treasury|UCT Act, Secs. 101, 102, 103, 301 and 303|
+|At least 60 days before the enrollment takes effect|Phase III: Written notice to each person on Medicaid or CHIP that the Fund will enroll them unless they decline|Department of Health and Human Services|UCT Act, Sec. 101|
+|At least 60 days before the plan ends or the move takes effect|Phase III: An employer's written notice to each employee before it ends its plan or moves all its eligible employees to the Fund|Employers|UCT Act, Sec. 101|
+|Every year, with the yearly projection, until the permanent rates apply in full|Phase III: Certificate of the rates for the following year at which hospitals and doctors together earn what they would have earned without the Act|Chief Actuary of the Centers for Medicare & Medicaid Services|UCT Act, Sec. 202|
+|Every year|Phase III: Report on readiness, against five minimum operating conditions, beginning four years before coverage, the bill's suggested value|Department of Health and Human Services|UCT Act, Sec. 401|
 |Every year, by April 1|Phase III: Yearly report on the Fund, posted publicly within 30 days after it is sent|Department of Health and Human Services|UCT Act, Sec. 403|
-|Within a number of months of enactment, left open in the text|Phase III: Review of how comparable countries' systems work|Department of Health and Human Services|UCT Act, Sec. 402|
-|Within a number of months of enactment, left open in the text|Phase III: Regulations proposed, then made final|Department of Health and Human Services|UCT Act, Sec. 402|
+|Within 12 months of enactment, the bill's suggested value|Phase III: Review of how comparable countries' systems work|Department of Health and Human Services|UCT Act, Sec. 402|
+|Within 16 months of enactment in proposed form and within 24 in final form, the bill's suggested values|Phase III: Regulations proposed, then made final|Department of Health and Human Services|UCT Act, Sec. 402|
 |Before the commencement date|Phase III: Consultation with tribal governments complete and its record published|Department of Health and Human Services; Tribal governments|UCT Act, Sec. 102|
-|Every two years, from the first year of coverage to the ninth|Phase III: Age bands open. First year: people under 26, and people 55 to 64 without a job-based plan. Third: ages 45 to 54, and people 55 to 64 with a job-based plan. Fifth: ages 35 to 44. Seventh: ages 26 to 34. Ninth: everyone else who is eligible. A band does not limit who may join, which anyone eligible may do from the first day. Until a person's band opens, an employer whose worker moves to the Fund pays it part of the premium saved, and a worker who keeps their own employer's plan pays no share of the contribution; after it opens, that worker pays the contribution as well as the premium. The contribution reaches its full rates in the ninth year|Department of Health and Human Services; Department of the Treasury|UCT Act, Secs. 101 and 303|
+|Every two years, from the first year of coverage to the ninth|Phase III: Age bands open, by the age on the first day. First year: people under 26, and people 55 to 64 without a job-based plan. Third: ages 45 to 54, and people 55 to 64 with a job-based plan. Fifth: ages 35 to 44. Seventh: ages 26 to 34. Ninth: everyone else. A band does not limit who may join, which anyone eligible may do from the first day. Until a person's band opens, an employer whose worker moves to the Fund pays it part of the premium saved, and a worker covered by a job plan, their own or a family member's, pays no share of the contribution; after it opens, or from the day the worker, or a spouse or child on the worker's plan, joins the Fund as well, that worker pays the contribution as well as the premium. The contribution reaches its full rates in the ninth year|Department of Health and Human Services; Department of the Treasury|UCT Act, Secs. 101 and 303|
 |At least 60 days before each date an age band opens|Phase III: Determination whether the corporate surtax rises by a step|Chief Actuary of the Centers for Medicare & Medicaid Services|UCT Act, Sec. 305|
 |At least 90 days before the fiscal year it applies to|Phase III: Certification that a defense reallocation does not impair readiness|Department of Defense|UCT Act, Sec. 302|
 |Every month after the commencement date|Phase III: State contributions to the Fund|State governments|UCT Act, Sec. 102|
@@ -1661,7 +1744,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Uninsured rate, all ages|8.3% (28.0 million), 2025; CBO expects the 2025 law to add 10.0 million by 2034, which Title IV does not reverse (P21), so these targets need more than Title IV|At or below 8.0%|At or below 7.0%|CDC National Health Interview Survey|Part IV, "Uninsured rate"|
+|Uninsured rate, all ages|8.3% (28.0 million), 2025. Under today's law CBO expects 37.4 million (10.4%) in 2036. Title IV would insure an estimated 3.8 million more by 2035 through the credits, and 4 to 6 million more in 2034 by ending two Medicaid rules (P21); with a little overlap that leaves about 8%|Falling, and lower than in 2029|At or below 8.3%, the rate of 2025|CDC National Health Interview Survey|Part IV, "Uninsured rate"|
 |Public option: change in premiums where it is offered against where it is not, adjusted for differences in risk and population; enrollment; and the yearly finding of the Chief Actuary of the Centers for Medicare & Medicaid Services on whether it pays its own way ‡|None: the plan does not exist|—|—|The Secretary's yearly report (POHE Sec. 503), which carries the premium and enrollment data of Sec. 102(b) and the certification of Sec. 402|POHE Act, Sec. 102|
 |Fund: people enrolled, by age band and earlier coverage; the uninsured rate; the five operating conditions met; and the Government contribution as a share of outlays ‡|None: the Fund does not exist|—|—|The Secretary's yearly report (UCT Sec. 403); for the uninsured rate, CDC's National Health Interview Survey, as in Part IV|UCT Act, Sec. 403|
 
@@ -1670,9 +1753,11 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |26 U.S.C. 36B(b)(3)(A) and (c)(1)|Phase I: The Internal Revenue Code: the premium tax credit's applicable-percentage schedule and its income limit, restored to their 2021–2025 form, with no 400% limit and no end date. Under the UCT Act the credits end the day the Fund opens (Sec. 102(d)(4)).|amends it|COLT Act, Sec. 401; UCT Act, Sec. 102|
-|42 U.S.C. 1395w-23(a)(1)(C)(ii)|Phase I: The Social Security Act, the Medicare Advantage coding adjustment: not less than 7% for 2030 and 8% from 2031.|amends it|COLT Act, Sec. 405|
+|42 U.S.C. 1395w-23(a)(1)(C)(ii)|Phase I: The Social Security Act, the Medicare Advantage coding adjustment: on average not less than 7% for 2030 and 8% from 2031, set insurer by insurer.|amends it|COLT Act, Sec. 405|
 |42 U.S.C. 1395l(t)|Phase I: The Social Security Act, outpatient payment: services commonly furnished in physicians' offices are paid at the office rate from January 1, 2030, half the reduction in 2030.|amends it|COLT Act, Sec. 406|
 |42 U.S.C. 1396b|Phase I: The Social Security Act, Medicaid's payment-to-States section, which sets the Federal share of the cost of State claims and information systems: 90 percent to build them and 75 percent to run them. Sec. 402(a) sets its own share for automatic renewal systems and does not amend this section; the note for counsel says to amend it, and to set the new share above those two.|refers to it|COLT Act, Sec. 402; COLT Act, notes for counsel|
+|42 U.S.C. 1396a(xx); 42 U.S.C. 1396a(e)(14)(L)|Phase I: The Social Security Act, two Medicaid rules of 2025 for most adults in the expansion: proof of 80 hours of work, school or community service, and renewal every six months. Sec. 407 strikes both, allows no more than one renewal in 12 months, and bars a work rule, by waiver too, where a State already covers these adults, and for parents on Medicaid. Sec. 401(d) turns one sentence of the first rule around even if Sec. 407 does not pass: people who lose Medicaid under that rule may then claim the premium credits, which the sentence closes to them.|amends it|COLT Act, Secs. 401 and 407|
+|42 U.S.C. 1396u-1(b)(3)|Phase I: The Social Security Act, a State option of 1996: to end Medicaid for somebody whose cash assistance ended for refusing to work. Sec. 407(h) strikes it. The rules of the cash assistance itself stay.|amends it|COLT Act, Sec. 407|
 |42 U.S.C. 18031(c)(6)|Phase I: The Affordable Care Act: the Secretary of HHS's authority to set annual open enrollment periods, which Sec. 401(c) depends on. ‡|does not name it|COLT Act, Sec. 401|
 |42 U.S.C. 18022|Phase II: The Affordable Care Act: the essential health benefits, which set the public plan's floor of coverage.|relies on it|POHE Act, Sec. 101|
 |42 U.S.C. 254e|Phase II: The Public Health Service Act: the designation of primary care shortage areas, where eligibility starts.|relies on it|POHE Act, Sec. 102|
@@ -1680,37 +1765,47 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 |29 U.S.C. 1132|Phase II: The enforcement section of the Employee Retirement Income Security Act (ERISA), which governs claims under most job plans and is set aside for claims under the public plan.|refers to it|POHE Act, Sec. 301; Part V|
 |42 U.S.C. 1395cc|Phase III: The Social Security Act: the Medicare provider agreement. Taking the Fund's patients becomes a condition of it.|relies on it|UCT Act, Sec. 202|
 |42 U.S.C. 1396u-5(c)|Phase III: The Social Security Act: the States' phased-down contribution to Medicare's drug benefit, the model for the State contribution and for its collection.|relies on it|UCT Act, Sec. 102|
+|42 U.S.C. 1396r-4(f)|Phase III: The Social Security Act: Medicaid's allotments for hospitals that treat many uninsured patients. They shrink with the number of the uninsured, as Medicare's payments for the same purpose do (42 U.S.C. 1395ww(r)(2)(B)).|amends it|UCT Act, Sec. 202|
+|42 U.S.C. 1396r-8|Phase III: The Social Security Act: the rebate agreements that drug makers sign for Medicaid. They cover the Fund's purchases too, and the Fund's prices do not count as a best price.|relies on it|UCT Act, Sec. 202|
+|42 U.S.C. 1320f(c)(3)|Phase III: The Social Security Act: the price that Medicare negotiates for a drug, which the Fund pays where it is lower than Medicaid's.|relies on it|UCT Act, Sec. 202|
+|42 U.S.C. 1395y(b)(4); 42 U.S.C. 1395y(b)(7); 26 U.S.C. 5000|Phase III: Medicare's rules for a second payer: the limits on what the Fund adds after a job plan, the reports of plans on whom they cover, and the tax on a plan that treats people differently because they have the Fund.|relies on it|UCT Act, Sec. 102|
+|42 U.S.C. 1396d(a)|Phase III: Medicaid's rule on inmates of public institutions: no coverage inside, except as a patient in a medical institution. It goes on as today, because the Fund covers nobody who is in prison or jail.|refers to it|UCT Act, notes for counsel|
 |10 U.S.C. 1079(i)(1)|Phase III: TRICARE's rule on other coverage, amended so that TRICARE pays before the Fund.|amends it|UCT Act, Sec. 102|
 |38 U.S.C. 1729(i)(1)(B)|Phase III: The Veterans Affairs recovery law, amended so that the Department does not bill the Fund.|amends it|UCT Act, Sec. 102|
 |25 U.S.C. 1623(b)|Phase III: The Affordable Care Act: the rule that the Indian Health Service and tribal programs pay last.|relies on it|UCT Act, Sec. 102|
-|Internal Revenue Code of 1986, chapters 2 and 21|Phase III: The self-employment and payroll tax chapters of the Internal Revenue Code, changed to impose the healthcare contribution on all wages and self-employment income.|amends it|UCT Act, Sec. 303|
+|Internal Revenue Code of 1986, subtitle C|Phase III: The Internal Revenue Code's employment taxes: the healthcare contribution on all wages and self-employment income gets a chapter of its own there.|amends it|UCT Act, Sec. 303|
 |Internal Revenue Code of 1986, subpart C of part IV of subchapter A of chapter 1|Phase III: The Internal Revenue Code's refundable credits, to which the section adds one that returns the worker's share to low-income households.|amends it|UCT Act, Sec. 303|
 |26 U.S.C. 36B(c)(2)(B)|Phase III: The part of the Internal Revenue Code that says who may claim the premium tax credit. Once the Fund opens, no one who may join it can.|relies on it|UCT Act, Sec. 102|
 |26 U.S.C. 5000A(f)(1)(A)|Phase III: The Internal Revenue Code: the list of government-sponsored coverage, to which the Fund is added.|amends it|UCT Act, Sec. 102|
-|26 U.S.C. 3121(a)|Phase III: The Internal Revenue Code: the definition of wages on which the healthcare contribution is laid, without the Social Security wage limit.|relies on it|UCT Act, Sec. 303|
+|26 U.S.C. 3101(b)(1); 26 U.S.C. 3111(b); 26 U.S.C. 1401(b)(1); 26 U.S.C. 3201(a)|Phase III: The Internal Revenue Code: the pay that Medicare's hospital tax reaches, without a limit, on which the healthcare contribution is laid; railroad workers and the State and local workers outside Social Security are in it.|relies on it|UCT Act, Sec. 303|
+|26 U.S.C. 1402(g); 26 U.S.C. 3127|Phase III: The Internal Revenue Code: the exemption of members of faiths that reject insurance from the self-employment and payroll taxes. It extends to the healthcare contribution if the waiver of benefits does.|relies on it|UCT Act, Sec. 303|
+|26 U.S.C. 6051(a)(14); 29 U.S.C. 203(x)|Phase III: The cost of a worker's health plan as the W-2 form shows it, which the employer's notice states, and the wage law's words for public employers, whom the payment and the notice bind too.|relies on it|UCT Act, Sec. 101|
+|42 U.S.C. 18081(c); 42 U.S.C. 18081(f)|Phase III: The Affordable Care Act: how the exchanges check citizenship and immigration status and hear appeals, which the Fund follows.|relies on it|UCT Act, Sec. 101|
+|26 U.S.C. 6682|Phase III: The Internal Revenue Code: the penalty for a statement on withholding without a reasonable basis, which also covers the low earner's statement.|relies on it|UCT Act, Sec. 303|
+|8 U.S.C. 1611|Phase III: The law of 1996 on Federal public benefits, which people without legal status may not get. The bill says that the low-earner credit is a return of tax and not such a benefit.|relies on it|UCT Act, Sec. 303|
 |26 U.S.C. 11|Phase III: The Internal Revenue Code: the corporate income tax, to which the surtax is added.|amends it|UCT Act, Sec. 305|
 |31 U.S.C. 1105(a)|Phase III: The date the President's budget is due, ahead of which the note for counsel asks that the defense certification be moved.|refers to it|UCT Act, notes for counsel|
 |42 C.F.R. 406.6(d)|Phase III: Medicare's rule that entitlement to Part A can reach back six months, or twelve with kidney failure, for a person who applies late, which is why the note for counsel asks how a share already withheld is returned.|refers to it|UCT Act, notes for counsel|
 
 #### <a id="social-security"></a>P22 · Social Security Modernization
 
-*Apply the payroll tax to earnings above $250,000, which would close about 57% of the long-range gap if begun in 2027, somewhat less from the bill's later start, and keep full benefits payable for about two more decades while Congress completes the rest; add a special minimum benefit for long-career low earners; cut no current beneficiary's benefit. A later link with the children's investment accounts is still to be drafted.*
+*Apply the payroll tax to earnings above $250,000, which would close about 57% of the long-range gap if begun in 2027, somewhat less from the bill's later start. By the Chief Actuary's estimate, for a start in 2027, full benefits would be payable for about two more decades; by the budget office's numbers, with the bill's start in 2030, for about seven more years, while Congress completes the rest. Raise the minimum benefit after 30 years of work to 125% of the poverty line (at full retirement age); cut no current beneficiary's benefit. A later link with the children's investment accounts is still to be drafted.*
 
 Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date · Introduced in 2029; in force before late 2032; then Phase III: link with the children's investment accounts · No text is drafted
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Chief Actuary of the Social Security Administration|Oversees|Phase I: Certifies the bill's effect on the long-range balance before it takes effect; supplies the estimate for the start year Congress chooses.|Sec. 6; Part IV, "Social Security protection"; notes for counsel|
+|Chief Actuary of the Social Security Administration|Oversees|Phase I: Certifies the bill's effect on the long-range balance, the higher minimum benefit included, before it takes effect; supplies the estimate for the start year Congress chooses.|Sec. 6; Part IV, "Social Security protection"; notes for counsel|
 |Social Security Board of Trustees|Oversees|Phase I: Reports each year on the gap that remains, including the part further legislation must close.|Sec. 6|
-|Commissioner of Social Security (Social Security Administration)|Leads|Phase I: Pays the new special minimum benefit and keeps the earnings records the tax and the benefit rest on. †|Sec. 5|
+|Commissioner of Social Security (Social Security Administration)|Leads|Phase I: Pays the higher minimum benefit to people who first become eligible once the law applies; tells the States how much of a benefit is the raise; keeps the earnings records the tax and the benefit rest on. †|Secs. 5 and 7|
 |Secretary of the Treasury (Internal Revenue Service)|Leads|Phase I: Collects the payroll and self-employment tax on earnings above $250,000 and credits it to the two trust funds. †|Sec. 4|
 |Congressional Budget Office|Estimates|Phase I: Helps settle the amounts and dates the bill leaves open. The agenda's revenue figure is built on its December 2024 estimate of a tax of this kind.|notes for counsel; Part VI, "Social Security in Its Own Ledger"|
 
-- **States:** Federal only. † *(Sec. 4)*
+- **States:** Federal only. A State's Medicaid agency does not count the raise in the minimum benefit when it decides who qualifies; the Commissioner gives it the amount. † *(Secs. 4 and 5)*
 - **Tribal governments:** Not named in the text. † *(Sec. 1)*
-- **Starts:** Phase I: Introduced in 2029. In force before the retirement trust fund is projected to run short in late 2032; the first taxable year is left open in the text. *(Part IV, "The Three Phases"; Sec. 7; notes for counsel)* Phase III: Nothing is drafted. *(Part III, "The Scored and Sourced Framework")*
+- **Starts:** Phase I: Introduced in 2029. In force before the retirement trust fund is projected to run short in late 2032; the first taxable year is left open in the text. The higher minimum benefit is for people who turn 62 or become disabled in that year or later, and for the families of those who die before 62 in those years. *(Part IV, "The Three Phases"; Sec. 7; notes for counsel)* Phase III: Nothing is drafted. *(Part III, "The Scored and Sourced Framework")*
   - Waits on: Phase I: The Chief Actuary's certification of the bill's effect, which must come before the bill takes effect. *(Part IV, "Social Security protection")*
-- **Done when:** Phase I: S-6 is in force before the projected late-2032 depletion, with the Chief Actuary's certification of its effect. The Chief Actuary puts the share of the long-range gap that the tax alone would close at about 57% if it begins in 2027; S-6 would start later and close somewhat less, and its minimum benefit would use part of the gain. The rest is left to later legislation. *(Part IV, "Social Security protection"; Sec. 6; notes for counsel; Part VI, "Social Security in Its Own Ledger")* Phase III: Not defined: no text exists for the Phase III stage. † *(Part V)*
+- **Done when:** Phase I: S-6 is in force before the projected late-2032 depletion, with the Chief Actuary's certification of its effect. The Chief Actuary puts the share of the long-range gap that the tax alone would close at about 57% if it begins in 2027; S-6 would start later and close somewhat less, and its minimum benefit would use about 3 of those points. The rest is left to later legislation. *(Part IV, "Social Security protection"; Sec. 6; notes for counsel; Part VI, "Social Security in Its Own Ledger")* Phase III: Not defined: no text exists for the Phase III stage. † *(Part V)*
 
 **Dates**
 
@@ -1719,14 +1814,14 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 |In 2029|Phase I: S-6 introduced|Congress|notes for counsel|
 |Before the bill's effective date|Phase I: Chief Actuary certifies the bill's effect on the long-range balance|Office of the Chief Actuary, Social Security Administration|Sec. 6|
 |Before late 2032|Phase I: S-6 in force|Congress; Social Security Administration; Department of the Treasury|Part IV, "Social Security protection"|
-|When S-6 is enacted|Phase I: The income tax lost to S-6's payroll tax is kept off the pay-as-you-go scorecards by law, so that no automatic cut follows|Congress|Part VII, "The Senate's Rules: Reconciliation Exposure"|
+|When S-6 is enacted|Phase I: The bill's own Sec. 8 keeps the income tax lost to its payroll tax off the pay-as-you-go scorecards, so that no automatic cut follows|Congress|Sec. 8; Part VII, "The Senate's Rules: Reconciliation Exposure"|
 |Every year|Phase I: Board of Trustees reports the remaining gap|Social Security Board of Trustees|Sec. 6|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid; somewhat less than 57% of the 75-year gap closed, the share certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
+|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid, as they would be for about two more decades by the Chief Actuary's estimate for a start in 2027, for about seven more years by the budget office's numbers and the bill's start in 2030; somewhat less than 57% of the 75-year gap closed, the share certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
 
 **The law**
 
@@ -1734,7 +1829,13 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 |---|---|---|---|
 |26 U.S.C. 3101; 26 U.S.C. 3111; 26 U.S.C. 1401; 26 U.S.C. 3121(a)(1)|Phase I: The Internal Revenue Code, the employee, employer and self-employment taxes and the definition of wages: the tax applies again above $250,000, with no benefit credit for those earnings.|amends it|Sec. 4|
 |42 U.S.C. 401|Phase I: The Social Security Act: the two trust funds the new revenue is credited to and may not leave. †|relies on it|Sec. 3|
+|42 U.S.C. 415(a)(1)(C); 42 U.S.C. 409(k)(1)|Phase I: The Social Security Act: the special minimum benefit, in the law since 1972, and the wage index, with which the minimum of each new group of retirees rises. After 30 years of work it is 125 percent of the poverty line.|amends it|Sec. 5|
+|42 U.S.C. 402(w)|Phase I: The Social Security Act: the credits for people who retire later. Today's special minimum gets none; as written the higher minimum does, and counsel is asked whether it should.|refers to it|notes for counsel|
+|42 U.S.C. 1383c|Phase I: The Social Security Act: the link between Supplemental Security Income and Medicaid. The raise costs no one Medicaid.|amends it|Sec. 5|
+|42 U.S.C. 9902(2)|Phase I: The Community Services Block Grant Act: the poverty line by which the minimum benefit is measured.|refers to it|Sec. 5|
 |2 U.S.C. 641(g)|Phase I: The Congressional Budget Act rule that reconciliation may not change Social Security, which is why this is a standalone bill.|refers to it|notes for counsel|
+|2 U.S.C. 933(d)|Phase I: The Statutory Pay-As-You-Go Act of 2010: the two scorecards from which the bill keeps its effects.|refers to it|Sec. 8|
+|42 U.S.C. 1382(b); 42 U.S.C. 1437a(a)(1); 42 U.S.C. 1437f(o)(2)(A); 7 U.S.C. 2017(a)|Phase I: Supplemental Security Income, rent in public housing or with a voucher, and food help. Each of them can fall as the check rises, and the bill leaves that as it is.|refers to it|notes for counsel|
 
 #### <a id="emerging-reproductive-technology"></a>P23 · Emerging Reproductive Technology Protection & Oversight Act
 
@@ -1984,13 +2085,13 @@ Phase I · Build · **Vehicle:** Proposed House and Senate rules, E-7, for daily
 
 #### <a id="local-news"></a>P29 · Local News Sustainability Act
 
-*A tax credit for local news jobs and State grants for local reporting; as a second track, still to be drafted, FCC ownership caps, local news minimums and newsrooms independent of owners.*
+*A refundable tax credit for local news jobs and State grants for local reporting; as a second track, still to be drafted, FCC ownership caps, local news minimums and newsrooms independent of owners.*
 
 Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of the Treasury (Internal Revenue Service)|Leads|Administers the credit for local news employment, which the section adds to the tax code without naming who runs it. †|Sec. 601|
+|Secretary of the Treasury (Internal Revenue Service)|Leads|Administers the credit for local news jobs, which the section adds to the payroll-tax part of the tax code without naming who runs it, and pays out what is more than the tax. †|Sec. 601|
 |State governments|Takes part|Receive the formula grants (the bill names no Federal office to make them), pass them on through an entity independent of the State's executive and legislature, and report each year on who received them.|Sec. 602; notes for counsel|
 |Federal Communications Commission|Takes part|Says it may still set ownership limits (2026). Its regular reviews may only loosen them (Zimmer Radio v. FCC, 2025), so new caps would take a separate rule or a law. The caps and the production minimums are a secondary track and are not in this title.|Part V|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
@@ -1999,8 +2100,8 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
   - Conditional funding: Sec. 602: formula grants to States, which a State must pass on through an independent entity and report on each year. *(Sec. 602)*
 - **Tribal governments:** The block grants go to States; tribal governments are not named. † *(Sec. 602)*
   - Consult tribal governments before the bill is introduced, on the civic information block grants, which go to States. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The fiscal years of the block grants are left open. *(Part IV, "The Three Phases"; Sec. 602)*
-- **Done when:** At or below 150 counties with no local news source, five years after the title takes effect. The title itself dates nothing. The ownership caps and the production minimums are a secondary track, still to be drafted, and are not in this title. † *(Part IV, "Local news coverage"; Part V)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The block grants are $535 million a year for fiscal years 2030 through 2039. *(Part IV, "The Three Phases"; Sec. 602)*
+- **Done when:** At or below 150 counties with no local news source, five years after the title takes effect. The title itself sets no such goal. Its grants end with fiscal year 2039; its credit has no end date. The ownership caps and the production minimums are a secondary track, still to be drafted, and are not in this title. † *(Part IV, "Local news coverage"; Part V; Sec. 602; Part VII, "COLT, Title VI")*
 
 **Dates**
 
@@ -2019,8 +2120,10 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI · Months 1–18
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|Internal Revenue Code of 1986, subpart D of part IV of subchapter A of chapter 1|The business credits of the tax code, to which the section adds a credit for local news employment. The new credit has no section number yet.|amends it|Sec. 601|
-|Foreign Agents Registration Act|The registration law Sec. 601 uses as a test: an organization controlled by anyone required to register under it cannot claim the credit. The section names the Act and no section of it.|refers to it|Sec. 601|
+|26 U.S.C. 3135|New section 3135 of the Internal Revenue Code, in its payroll-tax part: a credit for local news jobs against the employer's Medicare tax; what is left over is paid out. It counts at most 1,500 journalists of one organization.|adds it|Sec. 601|
+|26 U.S.C. 3111(b); 31 U.S.C. 1324(b)(2)|The employer's Medicare tax, against which the credit counts, and the standing appropriation for refunds, to which the section adds the credit. The Medicare fund loses nothing, because the law credits it by wages (42 U.S.C. 1395i(a)(1)).|relies on it|Sec. 601|
+|26 U.S.C. 501(c)(4); 26 U.S.C. 527|Advocacy groups and political organizations, which cannot claim the credit, nor can an outlet they control.|refers to it|Sec. 601|
+|Foreign Agents Registration Act|The registration law Sec. 601 uses as a test: an organization that must register under it, or that such a person controls, cannot claim the credit. The section names the Act and no section of it.|refers to it|Sec. 601|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
 #### <a id="foreign-interference"></a>P30 · Foreign Interference Enforcement Act
@@ -3112,13 +3215,13 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II · Year 3–6
 |Congress|Oversees|Receives the yearly joint report on the Act.|Sec. 703|
 
 - **States:** Conditional funding. States carry the title: their unemployment agencies make the offer and their workforce boards administer the services. The duty binds every State that takes the Federal unemployment grants. For the person, taking part is voluntary. † *(Sec. 201; notes for counsel)*
-  - Conditional funding: The offer of services (Sec. 201(a)). Written as a duty of every State that receives the grants; the note for counsel prepares a restatement as a higher Federal share for States that offer the services. *(Sec. 201; notes for counsel)*
+  - Conditional funding: The offer of services (Sec. 201(a)). Written as a duty of every State that receives the grants, until September 30, 2037, when the money ends too; whoever has enrolled by then can finish until September 30, 2041. A note for counsel prepares a restatement as a higher Federal share for States that offer the services. *(Sec. 201; notes for counsel)*
   - Conditional funding: The supplemental appropriation (Sec. 201(c)). Goes to State workforce development boards; the amount is open and the section gives no formula. *(Sec. 201)*
   - Not stated: Added weeks of benefits during training (Sec. 201(d)). The section does not say who pays for the added weeks; the note for counsel asks that they be stated as federally financed, or they fall on State trust funds. *(Sec. 201; notes for counsel)*
 - **Tribal governments:** The section names no tribal government. Its duty falls on States and its money goes to State workforce development boards. The workforce law has Native American programs of its own (29 U.S.C. 3221), which the section does not name. † *(Sec. 201)*
   - Consult tribal governments before the bill is introduced, on whether the training money, which goes to State workforce development boards, reaches tribal workforce programs. ‡
 - **Starts:** Appropriations run for fiscal years 2032 through 2037, and Sec. 701 has them distributed to State workforce development boards in the Act's Year 1 (2033). Part VI counts the cost from fiscal year 2032. The bill rides the second reconciliation bill, which Part IV has enacted by September 30, 2032; the duty on States to offer the services is at high risk there under the Byrd rule. *(Part III; Secs. 201 and 701; Part VI, "P55 · Adult education"; Part IV, "The Three Phases"; Part V)*
-- **Done when:** The training pipeline is at full operating capacity, which Sec. 701 puts in the Act's Year 3 (2035). The appropriations end with fiscal year 2037; Part VI assumes they continue. Part IV has no target for it. The tuition cap is not yet drafted. † *(Secs. 201 and 701; Part VI, "P55 · Adult education"; Part V)*
+- **Done when:** The training pipeline is at full operating capacity, which Sec. 701 puts in the Act's Year 3 (2035). The appropriations end with fiscal year 2037, the year of the review that Sec. 701 orders, and Part VI counts them to that year; going on takes a new law. Part IV has no target for it. The tuition cap is not yet drafted. † *(Secs. 201 and 701; Part VI, "P55 · Adult education"; Part V)*
 
 **Dates**
 
@@ -3129,6 +3232,8 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II · Year 3–6
 |In 2035|CBO interim report on workforce participation gains and revenue offsets|Congressional Budget Office|Sec. 701|
 |In 2037|Program review and reauthorization assessment of the Act|Not named in the text|Sec. 701|
 |Every fiscal year, within 90 days after it ends|Joint annual report by Treasury, Labor and HHS, with participation data for this title|Department of the Treasury; Department of Labor; Department of Health and Human Services|Sec. 703|
+|By March 31, 2037|Report to Congress on which services raised employment or earnings, and whether to renew them|Department of Labor|Sec. 201|
+|On September 30, 2037|The duty on States, the added weeks and the money end; whoever has enrolled can finish until September 30, 2041|State governments; State workforce development boards|Sec. 201|
 
 **How we would know**
 
@@ -3205,7 +3310,7 @@ Phase III · Long horizon · **Vehicle:** Bill 9 UCT Act, Title V · Year 15–3
 |Secretary of the Treasury|Leads|Administers the credit as part of the tax code, and reports to Congress each year on claims, qualifying spending and the pay threshold. †|Sec. 501|
 |Bureau of Labor Statistics|Takes part|Determines each year the median annual compensation of each industry, against which an employee's pay is tested.|Sec. 501|
 |Department of Labor|Takes part|Registers the employer-run and on-the-job training programs, and the apprenticeships, whose costs qualify.|Sec. 501|
-|Employers|Takes part|Pay for the training and claim the credit, for employees the Fund covers.|Sec. 501|
+|Employers|Takes part|Pay for the training and claim the credit, for employees who are in the Fund and not in the employer's plan.|Sec. 501|
 |Congressional Budget Office|Estimates|Is to score the credit from the commencement date; no estimate exists yet.|notes for counsel; Part VI, "P57 · Employer training credit"|
 |Congress|Oversees|Receives Treasury's yearly report; sets the commencement date on which the credit depends.|Sec. 501; summary card|
 
@@ -3218,10 +3323,10 @@ Phase III · Long horizon · **Vehicle:** Bill 9 UCT Act, Title V · Year 15–3
 
 |When|What|Who|Where|
 |---|---|---|---|
-|On the commencement date, January 1 of a year the Act leaves open|The credit applies to training costs paid or incurred|Department of the Treasury|Secs. 101 and 501|
+|On the commencement date, January 1 of a year the Act leaves for Congress to set|The credit applies to training costs paid or incurred|Department of the Treasury|Secs. 101 and 501|
 |Every year|Report to Congress on claims of the credit, qualifying spending and the pay threshold|Department of the Treasury|Sec. 501|
 |Every year|The median annual compensation of each industry is determined|Bureau of Labor Statistics|Sec. 501|
-|Within a number of months of enactment, left open in the text|Implementing regulations under the Act, which cover the credit, are published in proposed form and then final (both intervals are left open)|Department of the Treasury †|Secs. 402 and 501|
+|Within 16 months of enactment in proposed form and within 24 in final form, the bill's suggested values|Implementing regulations under the Act, which cover the credit, are published in proposed form and then final|Department of the Treasury †|Secs. 402 and 501|
 
 **How we would know**
 
@@ -3282,14 +3387,14 @@ Phase III · Long horizon · **Vehicle:** Executive (guidance on title II funds;
 
 #### <a id="teacher-pay"></a>P59 · Teacher Minimum Salary Grants & Protection Act
 
-*Grants to States that set a teacher salary floor ($60,000 proposed, raised yearly with the cost of living), with matching funds for high-need districts, on three conditions: classroom-management liability protection, violence-reporting standards, and due process against politically motivated termination.*
+*Grants to States that set a teacher salary floor ($60,000 proposed, raised yearly with consumer prices), with matching funds for high-need districts, on three conditions: classroom-management liability protection, violence-reporting standards, and due process against politically motivated termination.*
 
 Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of Education|Leads|Defines the high-need local educational agencies that receive matching funds. It is the only Federal office the section names; the section does not say who makes the grants. †|Sec. 502|
-|State educational agencies|Takes part|Where the State takes a grant: set and keep the minimum salary, raised each year with the cost of living; use the grants where districts cannot meet it; and maintain the three conditions: reporting of violence, protection from liability, and due process. No State has to take part.|Sec. 502|
+|State educational agencies|Takes part|Where the State takes a grant: set and keep the minimum salary, raised each year with consumer prices; use the grants where districts cannot meet it; and maintain the three conditions: reporting of violence, protection from liability, and due process. No State has to take part.|Sec. 502|
 |Independent Oversight Board (a new body)|Oversees|Monitors how the Act is carried out, this title included, and reports to Congress each year. The subjects Sec. 702 names are pre-filled returns, enforcement and childcare; it does not name this title. The note for counsel says that the board may be struck from a reconciliation bill, and that the Secretary of the Treasury can set it up under existing authority.|Sec. 702; notes for counsel|
 
 - **States:** Conditional funding. A State that takes the grant sets the minimum salary and keeps three conditions. No State is required to take part, and curriculum, licensing and instruction stay with States and localities. *(Sec. 502)*
@@ -3399,48 +3504,50 @@ Phase II · Build · **Vehicle:** Standalone S-5 · Phase II; the agenda gives n
 
 *Public investment in advanced nuclear (including thorium), geothermal, long-duration storage, long-distance power lines and hydroelectric upgrades, then in wind and solar, which take most of the estimated cost; a grid hardened against cyberattack and extreme weather.*
 
-Phase I · Core · **Vehicle:** Phase I: Bill 2 IIC Act, Title I · Months 1–18; then Phase II: Bill 2 IIC Act, Sec. 103 (wind and solar support) · Enacted with the Act; support begins in a fiscal year the text leaves open
+Phase I → II · Core · **Vehicle:** Phase I: Bill 2 IIC Act, Title I — clean firm power and the grid · Months 1–18; then Phase II: Bill 4 FSW Act, Title IV — wind and solar support · Year 3–6
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Energy|Leads|Sets up and runs the Grid Modernization Investment Fund; makes grants, loans and loan guarantees for advanced nuclear, geothermal, long-duration storage, and interregional transmission with hydroelectric modernization, in that order of priority; in Phase II pays wind and solar support, for power delivered or on verified construction and factory milestones, and takes back a share when a milestone is missed or a supported plant closes within a number of years the text leaves open.|Secs. 101, 102 and 103|
-|Department of Defense; Cybersecurity and Infrastructure Security Agency|Takes part|Work with the Energy Department so that grid funds address identified national security weaknesses.|Sec. 101|
-|Secretary of Labor|Takes part|Determines the prevailing wages supported projects must pay.|Sec. 102|
-|Federal Energy Regulatory Commission|Takes part|Regulates interstate transmission and the rules for connecting new plants to it; the Part IV target for this title is the time that connection takes. Title I gives the Commission no role, as the bill's note for counsel points out, and a provision on connection and permitting is still to be drafted. †|notes for counsel; Part IV, "Time to connect new power"; Sec. 101|
-|Nuclear Regulatory Commission|Takes part|Licenses commercial reactors, the first item on the title's priority list. Title I gives the Commission no role, as the bill's note for counsel points out. †|notes for counsel; Sec. 102|
-|Secretary of the Treasury|Takes part|Phase II: Would work with the Energy Department so that no wind or solar project is paid twice, if any tax credit for them is still in effect in Phase II. The bill requires the coordination and does not name this Secretary, who administers the tax credits. ‡|Sec. 103|
-|Senate Parliamentarian|Oversees|Advises whether the domestic-content and wage conditions may stay in a reconciliation bill.|notes for counsel|
+|Secretary of Energy|Leads|Sets up and runs the Grid Modernization Investment Fund; makes grants, loans and loan guarantees for advanced nuclear, geothermal, long-duration storage, and interregional transmission with hydroelectric modernization, in that order of priority; in Phase II pays wind and solar support, for power delivered or on verified construction and factory milestones, and takes back a share when a milestone is missed or a supported plant closes within a number of years the text leaves open.|IIC Act, Secs. 101 and 102; FSW Act, Sec. 401|
+|Department of Defense; Cybersecurity and Infrastructure Security Agency|Takes part|Work with the Energy Department so that grid funds address identified national security weaknesses.|IIC Act, Sec. 101|
+|Secretary of Labor|Takes part|Determines the prevailing wages supported projects must pay.|IIC Act, Sec. 102|
+|Federal Energy Regulatory Commission|Takes part|Regulates interstate transmission and the rules for connecting new plants to it; the Part IV target for this title is the time that connection takes. Title I gives the Commission no role, as the bill's note for counsel points out, and a provision on connection and permitting is still to be drafted. †|IIC Act, notes for counsel; Part IV, "Time to connect new power"; IIC Act, Sec. 101|
+|Nuclear Regulatory Commission|Takes part|Licenses commercial reactors, the first item on the title's priority list. Title I gives the Commission no role, as the bill's note for counsel points out. †|IIC Act, notes for counsel; IIC Act, Sec. 102|
+|Secretary of the Treasury|Takes part|Phase II: Would work with the Energy Department so that no wind or solar project is paid twice, if any tax credit for them is still in effect in Phase II. The bill requires the coordination and does not name this Secretary, who administers the tax credits. ‡|FSW Act, Sec. 401|
+|Senate Parliamentarian|Oversees|Advises whether the domestic-content and wage conditions may stay in a reconciliation bill.|IIC Act, notes for counsel; FSW Act, notes for counsel|
 
-- **States:** Federal only. The text is silent on the State side of the work: where a transmission line may be built is mostly decided State by State, with a Federal backstop for interstate lines (16 U.S.C. 824p). † *(Sec. 102)*
-- **Tribal governments:** The title names no tribal government. Sec. 102(a) directs grants, loans and loan guarantees and names no one to receive them. † *(Title I; Sec. 102)*
-  - Consult tribal governments before the bill is introduced, on who receives the grants, loans and loan guarantees of Sec. 102(a), which the section does not say. ‡
-- **Starts:** Phase I: Enacted in 2029 in the Phase I reconciliation bill. Money for the grid fund and the firm-power grants is appropriated for fiscal years 2030 through 2037. The fund is operating in 2030. *(Part IV, "The Three Phases"; Secs. 101 and 701)* Phase II: A fiscal year the text leaves open; Part VI counts it from fiscal year 2033. No project begun after December 31, 2045 is supported, and the Act pays nothing after September 30, 2039. *(Sec. 103; Part VI, "P62 · Wind and solar support")*
-- **Done when:** Phase I: The 2034 program review is done and, five years after the title takes effect, the median time to connect new power to the grid is at or below 36 months. Part IV counts for that on the title's money for lines and on an interconnection and permitting provision, which is still to be drafted and has to start from the permitting law of December 2026. Funding runs through fiscal year 2037. † *(Sec. 701; Part IV, "Time to connect new power"; Part V)* Phase II: Under this Act no support is paid after September 30, 2039; anything later needs a later Act. *(Sec. 103)*
+- **States:** Federal only. The text is silent on the State side of the work: where a transmission line may be built is mostly decided State by State, with a Federal backstop for interstate lines (16 U.S.C. 824p). † *(IIC Act, Sec. 102)*
+- **Tribal governments:** Neither title names a tribal government. Sec. 102(a) of the IIC Act directs grants, loans and loan guarantees and names no one to receive them. † *(IIC Act, Title I; IIC Act, Sec. 102; FSW Act, Title IV)*
+  - Consult tribal governments before the bill is introduced, on who receives the grants, loans and loan guarantees of Sec. 102(a) of the IIC Act, which the section does not say. ‡
+- **Starts:** Phase I: Enacted in 2029 in the Phase I reconciliation bill. Money for the grid fund and the firm-power grants is appropriated for fiscal years 2030 through 2037. The fund is operating in 2030. *(Part IV, "The Three Phases"; IIC Act, Secs. 101 and 701)* Phase II: Enacted by September 30, 2032, in the second reconciliation bill; support begins in fiscal year 2033. No project begun after December 31, 2045 is supported, and the Act pays nothing after September 30, 2039. *(Part IV, "The Three Phases"; FSW Act, Sec. 401; Part VI, "P62 · Wind and solar support")*
+- **Done when:** Phase I: The 2034 program review is done and, five years after the title takes effect, the median time to connect new power to the grid is at or below 36 months. Part IV counts for that on the title's money for lines and on an interconnection and permitting provision, which is still to be drafted and has to start from the permitting law of December 2026. Funding runs through fiscal year 2037. † *(IIC Act, Sec. 701; Part IV, "Time to connect new power"; Part V)* Phase II: Under the FSW Act no support is paid after September 30, 2039; anything later needs a later Act. *(FSW Act, Sec. 401)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|In 2030|Phase I: Grid Modernization Investment Fund operating|Department of Energy|Sec. 701|
-|In 2032|Phase I: Grid modernization milestone review|Not named in the text|Sec. 701|
-|In 2034|Phase I: Program review and reauthorization assessment of the Act|Not named in the text|Sec. 701|
-|On September 30, 2039|Phase II: Last payment of wind and solar support under this Act|Department of Energy|Sec. 103|
-|On December 31, 2045|Phase II: Last day a wind or solar project may begin construction and still qualify|Department of Energy|Sec. 103|
+|In 2030|Phase I: Grid Modernization Investment Fund operating|Department of Energy|IIC Act, Sec. 701|
+|In 2032|Phase I: Grid modernization milestone review|Not named in the text|IIC Act, Sec. 701|
+|In 2034|Phase I: Program review and reauthorization assessment of the Act|Not named in the text|IIC Act, Sec. 701|
+|In fiscal year 2033, which begins October 1, 2032|Phase II: Support for wind and solar power begins|Department of Energy|FSW Act, Sec. 401|
+|On September 30, 2039|Phase II: Last payment of wind and solar support under the Act|Department of Energy|FSW Act, Sec. 401|
+|On December 31, 2045|Phase II: Last day a wind or solar project may begin construction and still qualify|Department of Energy|FSW Act, Sec. 401|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
 |Time to connect new power to the grid|More than 60 months from request to operation (projects built in 2025); 2,061 gigawatts waiting (end of 2025)|No further rise in the median wait|Median at or below 36 months|Lawrence Berkeley National Laboratory, Queued Up|Part IV, "Time to connect new power"|
+|What wind and solar support costs each year ‡|None: the support does not exist|—|—|Treasury's yearly public account|BWDS Act, Sec. 604|
 
 **The law**
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|42 U.S.C. 16511|Title XVII of the Energy Policy Act of 2005 (42 U.S.C. 16511 and following): the Energy Department's loan guarantee authority, which the bill enlarges. †|relies on it|Sec. 102|
+|42 U.S.C. 16511|Title XVII of the Energy Policy Act of 2005 (42 U.S.C. 16511 and following): the Energy Department's loan guarantee authority, which the bill enlarges. †|relies on it|IIC Act, Sec. 102|
 |26 U.S.C. 45Y; 26 U.S.C. 48E|Phase II: The Internal Revenue Code: the clean electricity credits the Phase II support stands in for and must be coordinated with.|refers to it|Part VI, "P62 · Wind and solar support"|
-|2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
-|16 U.S.C. 824; 16 U.S.C. 824p|The Federal Power Act. Under it the Federal Energy Regulatory Commission regulates interstate transmission (824) and is to permit a major interstate line that a State has denied or left undecided for a year, if the line meets the law's tests (824p, as Public Law 119-155, signed December 3, 2026, rewrote it). Title I pays for lines and changes neither section.|refers to it|notes for counsel; Part V|
+|2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|IIC Act, Sec. 3; FSW Act, Sec. 3|
+|16 U.S.C. 824; 16 U.S.C. 824p|The Federal Power Act. Under it the Federal Energy Regulatory Commission regulates interstate transmission (824) and is to permit a major interstate line that a State has denied or left undecided for a year, if the line meets the law's tests (824p, as Public Law 119-155, signed December 3, 2026, rewrote it). Title I pays for lines and changes neither section.|refers to it|IIC Act, notes for counsel; Part V|
 
 #### <a id="federal-inspectors"></a>P63 · Restore & Expand Federal Inspectors
 
@@ -3485,23 +3592,23 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title IV · Months 1–18
 
 #### <a id="strategic-technology"></a>P64 · Strategic Domestic Technology Investment
 
-*New federal investment in domestic semiconductor fabrication and next-generation battery technology, paid by milestone.*
+*New federal investment in domestic semiconductor fabrication and next-generation battery technology, paid by milestone, with a tax credit for new chip plants.*
 
 Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Commerce|Leads|Runs the semiconductor program: grants for fabrication plants, workforce and research; sets production milestones in each award, pays on verified completion (Sec. 205 names no verifier), recaptures on failure; reports each year on capacity added.|Secs. 201 and 205; Part IV, "Semiconductor and battery awards"|
+|Secretary of Commerce|Leads|Runs the semiconductor program: grants for fabrication plants, workforce and research; sets production milestones in each award, pays on verified completion (Sec. 205 names no verifier), recaptures on failure, takes no shares, and may ask for part of profits far above a company's own forecast; reports each year on capacity added.|Secs. 201 and 205; Part IV, "Semiconductor and battery awards"|
 |Secretary of Energy|Leads|Runs the battery program: manufacturing plants, materials processing, recycling and workforce training, on the same milestone and recapture terms; pursues agreements with allied nations on battery materials.|Secs. 202 and 205|
 |Secretary of Defense|Takes part|Works with the Commerce Department so that priority goes to the chip categories identified as critical weaknesses in the defense supply chain.|Sec. 201|
-|Secretary of the Treasury (Internal Revenue Service)|Takes part|Administers the investment tax credits of Sec. 201(b) once they are written into the tax code, coordinated with the existing manufacturing credits. †|notes for counsel|
+|Secretary of the Treasury (Internal Revenue Service)|Takes part|Administers the tax credit for chip plants, which the bill reopens in the tax code at 12.5 percent. †|Sec. 201|
 |Secretary of State|Takes part|Would have to be consulted before the Energy Department signs a binding agreement on battery materials with an allied nation (1 U.S.C. 112b), and could negotiate those agreements with it, as the agenda's memorandum on critical minerals (E-5) has this Secretary do. The bill gives them to the Secretary of Energy alone. ‡|IIC Act, Sec. 202; E-5, Sec. 2|
 
 - **States:** Federal only. The title does not say who receives the semiconductor grants (Sec. 201(b)). † *(Sec. 201; notes for counsel)*
 - **Tribal governments:** The title names no tribal government. Sec. 201(b) directs grants for plants, training and research and names no one to receive them. † *(Title II; Sec. 201)*
   - Consult tribal governments before the bill is introduced, on who receives the semiconductor grants, which the section does not say. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Money is appropriated for fiscal years 2030 through 2037. The semiconductor program accepts applications in 2030. As a new program it would probably not pass in that bill; the fallback, money through the existing CHIPS program, is still to be drafted. *(Part IV, "The Three Phases"; Secs. 201 and 701; Part V)*
-- **Done when:** The first supported semiconductor plants are operating (2032) and the 2034 program review is done. Funding runs through fiscal year 2037. Part IV has no target for it. † *(Sec. 701)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Money is appropriated for fiscal years 2030 through 2037; the tax credit is for plants and machines begun after December 31, 2029. The semiconductor program accepts applications in 2030. As a new program it would probably not pass in that bill; the fallback, money through the existing CHIPS program, is still to be drafted. *(Part IV, "The Three Phases"; Secs. 201 and 701; Part V)*
+- **Done when:** The first supported semiconductor plants are operating (2032) and the 2034 program review is done. Funding runs through fiscal year 2037, and the tax credit ends with plants in service by September 30, 2037. Part IV has no target for it. † *(Secs. 201 and 701)*
 
 **Dates**
 
@@ -3523,7 +3630,8 @@ Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title II · Months 1–18
 |Law|What it is here|The text|Where|
 |---|---|---|---|
 |15 U.S.C. 4652|The CHIPS Act's semiconductor incentives program, to which the note for counsel advises that Sec. 201 be added instead of standing as a parallel program.|relies on it|notes for counsel|
-|26 U.S.C. 48D; 26 U.S.C. 45X|The Internal Revenue Code: the existing advanced manufacturing credits the new investment credit must not duplicate. The first of them (48D) is only for plants begun before 2027.|refers to it|notes for counsel|
+|26 U.S.C. 48D|The Internal Revenue Code: the tax credit for chip plants, closed to plants begun after 2026. The bill reopens it at 12.5 percent for plants and machines begun after 2029 and in service by September 30, 2037.|amends it|Sec. 201|
+|26 U.S.C. 45X|The Internal Revenue Code: the credit for making parts for clean energy, which the reopened credit must not duplicate.|refers to it|notes for counsel|
 |15 C.F.R. 791.4|The Commerce Department's list of foreign adversaries, whose entities are not eligible.|refers to it|Sec. 201|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
@@ -3694,7 +3802,8 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · D
 |National Security Advisor|Takes part|Establishes, within 90 days, a framework of graduated responses to state-sponsored cyberattacks below the use of force.|E-4, Sec. 2|
 |Secretary of Defense|Takes part|With the Director of the National Security Agency, expands defensive support to civilian infrastructure under existing authorities.|E-4, Sec. 2|
 |Director of the National Security Agency|Takes part|With the Secretary of Defense, expands defensive support to civilian infrastructure.|E-4, Sec. 2|
-|The President|Takes part|Signs the order.|E-4|
+|The President|Takes part|Signs the order; asks Congress each year, from fiscal year 2030, for the agency's fiscal 2025 funding, $2,873 million.|E-4; E-4, Sec. 2|
+|Director of the Office of Management and Budget|Takes part|Puts the request in the President's budget.|E-4, Sec. 2|
 |Congress|Oversees|Must authorize any use of military force, appropriates the staffing, and decides whether to reauthorize the Cybersecurity Information Sharing Act of 2015, which Congress has kept in force by short extensions.|E-4, Secs. 2, 3 and 4|
 
 - **States:** Federal only. No State acts. The infrastructure the order protects (grids, water systems, hospitals, elections) is largely run by States, localities and private operators, and the order gives them no duty. † *(E-4, Sec. 2)*
@@ -3706,7 +3815,7 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA) · D
 
 |When|What|Who|Where|
 |---|---|---|---|
-|On Day 1|E-4 issued: National Cyber Defense and Response ([what it does](#1--the-first-180-days))|The President; Secretary of Homeland Security; National Security Advisor; Secretary of Defense; Director of the National Security Agency|E-4|
+|On Day 1|E-4 issued: National Cyber Defense and Response ([what it does](#1--the-first-180-days))|The President; Secretary of Homeland Security; National Security Advisor; Secretary of Defense; Director of the National Security Agency|E-4; E-4, Sec. 2|
 |Within 60 days of Day 1|The Secretary of Homeland Security presents a plan to restore the operational staffing of the Cybersecurity and Infrastructure Security Agency and to give priority to protecting critical infrastructure operators with limited security resources.|Secretary of Homeland Security|E-4, Sec. 2|
 |Within 90 days of Day 1|The National Security Advisor establishes a response framework for state-sponsored cyberattacks, with graduated options below the use of force.|National Security Advisor|E-4, Sec. 2|
 
@@ -3921,34 +4030,34 @@ The section cites no existing law.
 
 #### <a id="peacekeeping"></a>P75 · Multilateral Peacekeeping
 
-*Consult allies on a standing peacekeeping arrangement, and plan to clear what the United States owes UN peacekeeping.*
+*Consult allies on a standing peacekeeping arrangement, and plan to clear what the United States owes UN peacekeeping, which takes money and an end to a 25% limit in the law.*
 
 Phase II · Build · **Vehicle:** Executive (State Department) · Held until conditions exist (Phase II)
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of State|Leads|Consults allies on a standing multinational peacekeeping arrangement with clear mandates, command structures and burden-sharing. †|E-22, Sec. 2; Part V|
-|Director of the Office of Management and Budget|Takes part|Puts in the President's budget a plan to clear arrears to United Nations peacekeeping assessments.|E-22, Sec. 2|
+|Director of the Office of Management and Budget|Takes part|Puts in the President's budget a plan to clear arrears to United Nations peacekeeping assessments, and a request that Congress end the 25 percent limit.|E-22, Sec. 2|
 |Secretary of Defense|Takes part|Supports allied peacekeeping training through existing programs.|E-22, Sec. 2|
 |The President|Takes part|Signs the memorandum.|E-22|
-|Congress|Oversees|Appropriates the money to clear arrears, which built up partly because existing law caps the United States share at 25 percent. New ones will build while the cap stands.|E-22, Sec. 3; Part V|
+|Congress|Oversees|Appropriates the money to clear arrears, which built up partly because existing law caps the United States share at 25 percent. Is asked to end the cap, which adds about $60 million a year to the arrears.|E-22, Secs. 2 and 3; Part V|
 
 - **States:** Federal only. No State acts. † *(E-22, Sec. 2)*
 - **Tribal governments:** The text names no tribal government. † *(E-22, Sec. 2)*
-- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part VI counts the arrears and assessments from fiscal year 2033. *(Part III; E-22; Part IV, "The Day-1 Cadence"; Part VI, "P75 · UN peacekeeping"; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
-- **Done when:** No date is set. The peacekeeping arrears are cleared, which takes money from Congress, and an arrangement with allies is concluded; Part V says that building a coalition would take an estimated five to ten years. Part IV has no target for it. The memorandum forms no standing force; that step is not yet drafted. † *(E-22, Sec. 2; Part V)*
+- **Starts:** Held until Phase II opens, with the second reconciliation bill, which Part IV has enacted by September 30, 2032. Part VI counts the arrears, paid once, in fiscal year 2033, and from then on the part of the yearly dues above 25 percent; the rest is money Congress gives already. *(Part III; E-22; Part IV, "The Day-1 Cadence"; Part VI, "P75 · UN peacekeeping"; Part VIII, "How to Read This Part"; Part IV, "The Three Phases")*
+- **Done when:** No date is set. The peacekeeping arrears are cleared, which takes money from Congress and an end to the 25 percent limit, and an arrangement with allies is concluded; Part V says that building a coalition would take an estimated five to ten years. Part IV has no target for it. The memorandum forms no standing force; that step is not yet drafted. † *(E-22, Sec. 2; Part V)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|When Phase II opens|Memorandum issued. The Secretary of State consults allies on a standing peacekeeping arrangement; the Office of Management and Budget plans to clear United Nations peacekeeping arrears; the Secretary of Defense supports allied training.|The President; Secretary of State; Director of the Office of Management and Budget; Secretary of Defense|E-22|
+|When Phase II opens|Memorandum issued. The Secretary of State consults allies on a standing peacekeeping arrangement; the Office of Management and Budget plans to clear United Nations peacekeeping arrears and asks Congress to end the 25 percent limit; the Secretary of Defense supports allied training.|The President; Secretary of State; Director of the Office of Management and Budget; Secretary of Defense|E-22; E-22, Sec. 2|
 
 **How we would know**
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|United States arrears to United Nations peacekeeping assessments; allies in the standing arrangement ‡|$2.95 billion in peacekeeping arrears at September 30, 2026|Arrears paid, or falling on the plan's schedule (Part VI counts them paid in the first year, fiscal year 2033)|No peacekeeping arrears but those that build while Congress's 25 percent cap stands; consultations with allies on a standing arrangement continuing (Part V estimates five to ten years)|United Nations figures on unpaid assessments, as the Congressional Research Service reports them|Part V; E-22, Sec. 2; Part VI, "P75 · UN peacekeeping"|
+|United States arrears to United Nations peacekeeping assessments; allies in the standing arrangement ‡|$2.95 billion in peacekeeping arrears at September 30, 2026|Arrears paid, or falling on the plan's schedule (Part VI counts them paid in the first year, fiscal year 2033)|No peacekeeping arrears, if Congress has ended the 25 percent cap; until then, none but those the cap causes; consultations with allies on a standing arrangement continuing (Part V estimates five to ten years)|United Nations figures on unpaid assessments, as the Congressional Research Service reports them|Part V; E-22, Sec. 2; Part VI, "P75 · UN peacekeeping"|
 
 **The law**
 
@@ -3956,6 +4065,7 @@ Phase II · Build · **Vehicle:** Executive (State Department) · Held until con
 |---|---|---|---|
 |United Nations Participation Act of 1945|The law on United States participation in the United Nations; the memorandum names the Act and no section. The Act is 22 U.S.C. 287 and following (its short title is in the note to 22 U.S.C. 287). The memorandum does not say which of its sections it rests on. †|relies on it|E-22, Authority|
 |Foreign Assistance Act of 1961|The foreign assistance law; the memorandum names the Act and no section.|relies on it|E-22, Authority|
+|Pub. L. 103-236, sec. 404(b)(2) (22 U.S.C. 287e note)|The limit of 25 percent on the United States share of United Nations peacekeeping assessments. Congress is asked to end it.|refers to it|E-22, Sec. 2|
 
 ### Agriculture & Environment
 
@@ -4243,7 +4353,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Months 1–18
   - Not stated: Sec. 601(c): grants from the Fund, whose recipients the section does not name. *(Sec. 601)*
 - **Tribal governments:** The section names no tribal government and does not say who receives the Fund's grants; it gives priority to "communities with high risk and limited capacity". † *(Sec. 601)*
   - Consult tribal governments before the bill is introduced, on who receives the mitigation grants, which the section does not say. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The National Pre-Disaster Mitigation Fund receives money in each of fiscal years 2030 through 2039: a percentage, left open in the text, of the previous year's disaster grants. *(Part IV, "The Three Phases"; Sec. 601)*
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. The National Pre-Disaster Mitigation Fund receives money in each of fiscal years 2030 through 2039: a percentage, left open in the text, of the previous year's disaster grants. That money comes on top of what FEMA may set aside for its present grants. *(Part IV, "The Three Phases"; Sec. 601)*
 - **Done when:** National preparedness standards are issued, and progress toward them is reported to Congress each year. The section dates neither, and Part IV has no target for it. A preparedness corps, and the consolidation of FEMA and EPA preparedness functions, are not yet drafted. † *(Sec. 601; Part V)*
 
 **Dates**
@@ -4263,7 +4373,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI · Months 1–18
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|Stafford Act|The disaster relief law. The note for counsel names it for Sec. 602, the Phase II section that follows this one; Sec. 601 itself cites no law.|refers to it|notes for counsel|
+|42 U.S.C. 5133(i)|The Stafford Act: 6 percent of each major disaster's grants, which the President may set aside for mitigation. The Fund comes on top of it. The note for counsel names the same Act for Sec. 602, the Phase II section that follows this one.|refers to it|Sec. 601; notes for counsel|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
 #### <a id="fda-and-food-safety"></a>P84 · FDA Reorganization & Food Safety Reform
@@ -4391,14 +4501,14 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V · Months 1–18
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Administrator of the Environmental Protection Agency|Leads|Makes the capitalization grants to the State revolving funds under the two water laws the section names. The title itself names no office. †|Sec. 501|
-|State governments (their revolving funds)|Takes part|Receive the capitalization grants and lend from their clean water and drinking water revolving funds. †|Sec. 501|
+|Administrator of the Environmental Protection Agency|Leads|Makes the capitalization grants to the State revolving funds and, for five years, the grants against PFAS and other new contaminants. Only Sec. 503 names the office. †|Secs. 501 and 503|
+|State governments (their revolving funds)|Takes part|Receive the capitalization grants and lend from their clean water and drinking water revolving funds. †|Secs. 501 and 503|
 
-- **States:** Conditional funding. The title adds no condition of its own. Its lead-line and contaminant money (Secs. 502 and 503) names no recipient. † *(Sec. 501)*
-  - Not stated: Secs. 502 and 503: money for lead service lines and emerging contaminants, with no recipient named. *(Secs. 502 and 503)*
-- **Tribal governments:** The title names no tribal government, and Secs. 502 and 503 name no recipient. Sec. 501 adds money to two existing revolving-fund programs, and each law has a share for tribes: the drinking-water law (42 U.S.C. 300j-12(i)), and the clean-water law, which reserves 0.5 to 2.0 percent of the funds for its revolving-fund title before the allotments to States (33 U.S.C. 1377(c)). On its face the money Sec. 501 adds carries both: the clean-water law orders its share set aside, and the drinking-water law allows up to 1½ percent. † *(Title V; Secs. 501 and 502)*
-  - Consult tribal governments before the bill is introduced, on the lead-line and contaminant money, for which the title names no recipient, and on how the tribal shares the two water laws set apply to the money Sec. 501 adds. ‡
-- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Revolving-fund money for fiscal years 2030 through 2039; contaminant grants for 2030 through 2034; the last year of the lead-line money is left open. *(Part IV, "The Three Phases"; Secs. 501, 502 and 503)*
+- **States:** Conditional funding. The title adds no condition of its own. Its contaminant money (Sec. 503) goes through three programs that exist, on the terms the infrastructure law set for fiscal year 2026; its lead-line money (Sec. 502) names no recipient. † *(Secs. 501, 502 and 503)*
+  - Not stated: Sec. 502: money for lead service lines, with no recipient named. *(Sec. 502)*
+- **Tribal governments:** The title names no tribal government, and Sec. 502 names no recipient. One of the three contaminant grants is open to water systems in areas a tribe governs (42 U.S.C. 300j-19a(c)(1)(B)). Sec. 501 adds money to two existing revolving-fund programs, and each law has a share for tribes: the drinking-water law (42 U.S.C. 300j-12(i)), and the clean-water law, which reserves 0.5 to 2.0 percent of the funds for its revolving-fund title before the allotments to States (33 U.S.C. 1377(c)). On its face the money Sec. 501 adds carries both: the clean-water law orders its share set aside, and the drinking-water law allows up to 1½ percent. † *(Title V; Secs. 501, 502 and 503)*
+  - Consult tribal governments before the bill is introduced, on the lead-line money, for which the title names no recipient, and on how the tribal shares the two water laws set apply to the money Sec. 501 adds. ‡
+- **Starts:** Enacted in 2029 in the Phase I reconciliation bill. Revolving-fund money for fiscal years 2030 through 2039; lead-line money for the same years; contaminant grants, $2.025 billion a year, for 2030 through 2034. *(Part IV, "The Three Phases"; Secs. 501, 502 and 503)*
 - **Done when:** At least half of the remaining lead service lines are replaced five years after the title takes effect; the section's own aim is to complete the replacement. † *(Part IV, "Lead service lines"; Sec. 502)*
 
 **Dates**
@@ -4417,8 +4527,10 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V · Months 1–18
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|33 U.S.C. 1381|The Federal Water Pollution Control Act: the clean water State revolving funds. †|relies on it|Sec. 501|
-|42 U.S.C. 300j-12|The Safe Drinking Water Act: the drinking water State revolving funds. †|relies on it|Sec. 501|
+|33 U.S.C. 1381|The Federal Water Pollution Control Act: the clean water State revolving funds. †|relies on it|Secs. 501 and 503|
+|42 U.S.C. 300j-12|The Safe Drinking Water Act: the drinking water State revolving funds. †|relies on it|Secs. 501 and 503|
+|42 U.S.C. 300j-19a|The Safe Drinking Water Act: grants for small and disadvantaged communities.|relies on it|Sec. 503|
+|Pub. L. 117-58|The infrastructure law of 2021: its terms for the contaminant grants of fiscal year 2026, no State match and no repayment, apply to this money.|refers to it|Sec. 503|
 |2 U.S.C. 644|The Byrd rule, which decides what may stay in a reconciliation bill.|refers to it|Sec. 3|
 
 #### <a id="state-disaster-accounts"></a>P88 · State Disaster Relief Trust Accounts
@@ -4470,9 +4582,10 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 |Who|Part|What it does|Where|
 |---|---|---|---|
 |Secretary of State|Leads|Reviews each withdrawal from an international organization, convention or treaty since January 2025, convenes treaty allies, sends Congress a proposed development charter, and reports to the President.|E-1, Secs. 3 and 4|
-|Chief Executive Officer, Millennium Challenge Corporation|Takes part|Presents an expanded pipeline of compacts.|E-1, Sec. 3|
+|Chief Executive Officer, Millennium Challenge Corporation|Takes part|Presents a plan to restore its pipeline of compacts.|E-1, Sec. 3|
 |Chief Executive Officer, U.S. International Development Finance Corporation|Takes part|Gives priority to investments that reduce partners' dependence on strategic competitors.|E-1, Sec. 3|
-|The President|Takes part|Signs the order and receives the Secretary's report.|E-1, Sec. 4|
+|The President|Takes part|Signs the order; asks Congress for the Corporation's old level, $930 million a year from fiscal 2030, and once for the $661 million a 2026 law took back; receives the Secretary's report.|E-1, Secs. 3 and 4|
+|Director of the Office of Management and Budget|Takes part|Puts both requests in the President's budget.|E-1, Sec. 3|
 |Congress|Oversees|Receives the proposed development charter; only Congress can enact it, and it appropriates the money that Part VI counts for this proposal.|E-1, Sec. 5; Part VI, "Budget category"|
 
 - **States:** Federal only. No State acts. † *(E-1, Sec. 3)*
@@ -4484,7 +4597,7 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 
 |When|What|Who|Where|
 |---|---|---|---|
-|On Day 1|E-1 issued: Restoring Alliances and Strategic Development Investment ([what it does](#1--the-first-180-days))|The President; Secretary of State; Chief Executive Officer of the Millennium Challenge Corporation; Chief Executive Officer of the U.S. International Development Finance Corporation|E-1|
+|On Day 1|E-1 issued: Restoring Alliances and Strategic Development Investment ([what it does](#1--the-first-180-days))|The President; Secretary of State; Chief Executive Officer of the Millennium Challenge Corporation; Chief Executive Officer of the U.S. International Development Finance Corporation|E-1; E-1, Sec. 3|
 |Within 60 days of Day 1|The Secretary of State reviews each withdrawal from an international organization, convention or treaty since January 2025 and recommends whether rejoining serves the national interest.|Secretary of State|E-1, Sec. 3|
 |Within 90 days of Day 1|The Secretary of State convenes consultations with treaty allies on shared security and economic priorities.|Secretary of State|E-1, Sec. 3|
 |Within 120 days of Day 1|The Secretary of State reports to the President (and each year after).|Secretary of State|E-1, Sec. 4|
@@ -4502,7 +4615,7 @@ Phase I · Build · **Vehicle:** Executive (State Department) · Day 1; then a s
 |The Constitution|The President's authority in foreign affairs. The text names no article or clause.|relies on it|E-1, Authority|
 |Foreign Assistance Act of 1961|Named as general authority for development assistance; no directive turns on one section. In the Code, from 22 U.S.C. 2151. †|relies on it|E-1, Authority|
 |22 U.S.C. 2651a|The State Department Basic Authorities Act of 1956: the Secretary of State's authority over the Department, under which the review of withdrawals and the consultations with allies would be run. ‡|relies on it|E-1, Authority|
-|22 U.S.C. 7703; 22 U.S.C. 7708|The Millennium Challenge Act of 2003: the Corporation and its compacts, for the expanded compact pipeline. ‡|relies on it|E-1, Authority|
+|22 U.S.C. 7703; 22 U.S.C. 7708|The Millennium Challenge Act of 2003: the Corporation and its compacts, for the plan to restore the compact pipeline. ‡|relies on it|E-1, Authority|
 |22 U.S.C. 9612; 22 U.S.C. 9621|The BUILD Act of 2018: the Development Finance Corporation and its authority to provide support, for the investment priority. ‡|relies on it|E-1, Authority|
 
 #### <a id="immigration"></a>P90 · Selective & Streamlined Immigration Policy
@@ -4595,7 +4708,7 @@ Phase II · Core · **Vehicle:** Phase II: Bill 13 WFA, Title I · Year 3–7; s
 |National Labor Relations Board|Takes part|Phase II: Certifies the workers' representative, where the employer has not recognized one, and enforces the duty to bargain that Sec. 101 amends. The 90 days run from the start of bargaining. †|notes for counsel; Sec. 101|
 |United States district courts|Oversees|Phase II: Review a panel's decision on the grounds available for arbitration awards.|Sec. 101|
 |Secretary of Labor|Oversees|Phase II: Reports to Congress each year on implementation, with the Commissioner of Social Security.|Sec. 503|
-|Employers|Takes part|Phase II: May not retaliate against an employee for exercising rights under the Act, which include the rights of Title I; the bill names no one to enforce this bar, and no remedy.|Sec. 501; notes for counsel|
+|Employers|Takes part|Phase II: May not retaliate against an employee for exercising rights under the Act, which include the rights of Title I; retaliation over organizing goes to the National Labor Relations Board, any other to the Secretary of Labor.|Sec. 501|
 |National Labor Relations Board|Takes part|Phase III: A representative chosen by a majority through signed authorizations is certified without an election; the section does not say who certifies. †|Sec. 102|
 |Employers|Takes part|Phase III: May not require employees to attend meetings whose main purpose is to give the employer's views on representation.|Sec. 102|
 
@@ -4629,34 +4742,37 @@ Phase II · Core · **Vehicle:** Phase II: Bill 13 WFA, Title I · Year 3–7; s
 
 #### <a id="paid-family-leave"></a>P93 · National Paid Family & Medical Leave Standard
 
-*Paid family and medical leave through a social insurance program whose benefits are paid by a small contribution, split equally between workers and employers.*
+*Paid family and medical leave for employees and the self-employed; a small contribution on all pay, split equally between workers and employers, pays the benefits.*
 
 Phase II · Build · **Vehicle:** Bill 13 WFA, Title II · Year 3–7
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Social Security Administration|Leads|Runs the program through a new Office of Paid Family and Medical Leave. The Commissioner pays States whose own programs give at least as much, recommends changes in benefits to Congress if the certified rate would pass the highest rate the bill allows, and reports each year with the Secretary of Labor.|Secs. 201, 203, 204 and 503|
-|Chief Actuary of the Social Security Administration|Takes part|Certifies by October 1 each year the contribution rate that will pay the next year's benefits and administration and keep the reserve.|Sec. 203|
-|Secretary of the Treasury (Internal Revenue Service)|Takes part|Collects the dedicated contribution, which the section adds to the payroll taxes, and holds the Paid Family and Medical Leave Trust Fund, which is not one of Social Security's. The section names no collector. †|Sec. 203|
-|Secretary of Labor|Takes part|Reports to Congress each year, with the Commissioner, on implementation, benefit usage and the Trust Fund's solvency.|Sec. 503|
-|State governments with paid leave programs|Takes part|A State whose own program gives at least as much keeps it: its workers draw the State benefit, and the Commissioner pays the State from the Trust Fund.|Sec. 204|
-|Employers|Takes part|Pay half the contribution. Restore a worker who takes leave to the same or an equal job, and do not retaliate; these two duties move apart from the benefit, through the Senate's ordinary process (Sec. 3). The bill names no one to enforce the bar on retaliation, and no remedy.|Secs. 3, 203 and 501; notes for counsel|
+|Social Security Administration|Leads|Runs the program through a new Office of Paid Family and Medical Leave and decides each claim in writing within 20 days, also that of a person whom a State's program refuses. Pays for leave with a new child, by birth, adoption or foster care, in serious illness, to care for a close relative, or when one in the armed forces is deployed. Takes off what other laws pay for the same week, and checks what the employer pays, because benefit and pay together stop at full pay. Pays the States whose own programs give at least as much. Tells Congress what would have to shrink if the rate would pass its ceiling. Reports each year with the Secretary of Labor.|Secs. 201, 202, 203, 204 and 503|
+|Chief Actuary of the Social Security Administration|Takes part|Certifies by October 1 each year the lowest contribution rate that will pay the next year's benefits and administration and the yearly parts for the reserve and the loans. Without a certificate the rate in force goes on. In a recession, by the tests that start recession help (P8), the next rate is not higher than the rate in force; afterwards the rate fills the reserve again and pays back the loan.|Sec. 203|
+|Secretary of the Treasury (Internal Revenue Service)|Takes part|Collects the dedicated contribution, which has a chapter of its own in the tax code, as it collects Medicare's payroll tax; publishes each year's rate by November 1 of the year before; and holds the Paid Family and Medical Leave Trust Fund, which is not one of Social Security's. If the fund cannot pay a month's benefits, lends it what is missing, up to six months of benefits in all. †|Sec. 203|
+|Secretary of Labor|Takes part|Enforces the right to the job and the bar on retaliation, as for the minimum wage. Reports to Congress each year, with the Commissioner, on implementation, benefit usage and the Trust Fund's solvency.|Secs. 501 and 503|
+|State governments with paid leave programs|Takes part|A State whose own program gives at least as much keeps it: its workers draw the State benefit, and the Commissioner pays the State from the Trust Fund. As employers, States pay half the contribution like any other.|Sec. 204; notes for counsel|
+|Employers|Takes part|Pay half the contribution. Restore a worker who takes leave to the same or an equal job, and do not retaliate; these two duties move apart from the benefit, through the Senate's ordinary process (Sec. 3). The Secretary of Labor enforces both, and a worker can sue (Sec. 501(b)).|Secs. 3, 203 and 501|
 |Congress|Oversees|Receives the Commissioner's recommendations on benefits if the certified rate would pass the highest rate the bill allows, and the yearly report.|Secs. 203 and 503|
 
-- **States:** Federal only. A State need do nothing. A State that runs its own program with benefits at least equal keeps it and is paid from the Trust Fund. † *(Secs. 201 and 204)*
-  - Voluntary: State program equivalence (Sec. 204). The Commissioner decides the amounts; the note for counsel asks for a formula. *(Sec. 204; notes for counsel)*
-- **Tribal governments:** The title names no tribal government. Its payments to existing programs go to States, and it does not say whether a tribal government is an employer for the contribution. † *(Sec. 204)*
-  - Consult tribal governments before the bill is introduced, on the payments to State programs, which name no tribal program, and on whether tribal governments are employers under the title. ‡
-- **Starts:** The bill's summary card dates its Phase II titles to Year 3–7 (2032 to 2036); this one rides the second reconciliation bill, under the budget resolution for fiscal year 2032. Benefits become payable a number of months after enactment that the text leaves open, and contributions begin a number of months before that, also open. Part VI counts the benefits from fiscal year 2033. The number of weeks, the size of the benefit, the reserve and the highest rate are all left open in the text. *(Part III; summary card; Secs. 3, 202, 203 and 502; Part VI, "P93 · Paid family and medical leave benefits")*
-- **Done when:** Benefits are payable, the rate is certified by October 1 each year for the year ahead, and the Paid Family and Medical Leave Trust Fund pays for the program with no general revenue beyond advances repaid with interest. The months to the first benefits are left open, and Part IV has no target for it. † *(Secs. 203 and 502)*
+- **States:** Federal only. A State need pass no law. As employers, States and local governments pay the contribution like any other, for workers outside Social Security too. A State that runs its own program with benefits at least equal keeps it and is paid from the Trust Fund. † *(Secs. 201, 203 and 204; Part V)*
+  - Voluntary: State program equivalence (Sec. 204). The Commissioner decides the amounts; the note for counsel asks for a formula. A person whom the State program refuses may claim from the Commissioner. *(Sec. 204; notes for counsel)*
+- **Tribal governments:** The title names no tribal government. Its payments to existing programs go to States. A tribal government pays the contribution on the wages on which it pays Medicare's tax. † *(Secs. 203 and 204; notes for counsel)*
+  - Consult tribal governments before the bill is introduced, on the payments to State programs, which name no tribal program, and on the contribution they would pay as employers. ‡
+- **Starts:** The bill's summary card dates its Phase II titles to Year 3–7 (2032 to 2036); this one rides the second reconciliation bill, under the budget resolution for fiscal year 2032. The contribution starts with pay from January 1, 2033, and for the self-employed with the first taxable year that begins on or after that day; the first benefits follow a number of months later that the text leaves open. Part VI counts the benefits from July 2033, six months after the first contribution. The number of weeks, the size of the benefit, the first year's rate, the reserve and the highest rate are all left open in the text. *(Part III; summary card; Secs. 3, 202 and 203; Part VI, "P93 · Paid family and medical leave benefits")*
+- **Done when:** Benefits are payable, the rate is certified by October 1 each year for the year ahead, and the Paid Family and Medical Leave Trust Fund pays for the program with no general revenue beyond advances repaid with interest. The months to the first benefits are left open, and Part IV has no target for it. † *(Sec. 203)*
 
 **Dates**
 
 |When|What|Who|Where|
 |---|---|---|---|
-|A number of months after enactment, left open in the text|Benefits become payable|Social Security Administration|Sec. 502|
-|A number of months before the first benefits, left open in the text|Contributions begin|Department of the Treasury †|Sec. 203|
+|On January 1, 2033|Contributions begin on wages; for the self-employed, with the first taxable year that begins on or after that day|Department of the Treasury †|Sec. 203|
+|A number of months after December 31, 2032, left open in the text|Benefits become payable|Social Security Administration|Secs. 203 and 502|
+|Within 20 days of a claim or a request for a review|The Commissioner decides a claim, or a request for a review|Social Security Administration|Sec. 202|
 |Every year, by October 1|The Chief Actuary certifies the next year's contribution rate|Office of the Chief Actuary, Social Security Administration|Sec. 203|
+|Every year, by November 1|The next year's contribution rate is published|Department of the Treasury|Sec. 203|
+|When the trust fund cannot pay a month's benefits|The Treasury lends the trust fund what is missing, up to six months of benefits in all; the contribution pays the loan back with interest|Department of the Treasury|Sec. 203|
 |Every year|Annual report to Congress on implementation, benefit usage and the Trust Fund's solvency|Department of Labor; Social Security Administration|Sec. 503|
 
 **How we would know**
@@ -4669,8 +4785,16 @@ Phase II · Build · **Vehicle:** Bill 13 WFA, Title II · Year 3–7
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|26 U.S.C. 3101; 26 U.S.C. 3111|The Internal Revenue Code: the payroll taxes on employees and on employers, to which the section adds the dedicated contribution.|amends it|Sec. 203|
-|2 U.S.C. 641(g); 2 U.S.C. 644|The Congressional Budget Act: the bar on carrying changes to Social Security in a reconciliation bill, which is why the note for counsel asks for a new section of the Code.|refers to it|notes for counsel|
+|26 U.S.C. 3141; 26 U.S.C. 3142|New chapter 21A of the Internal Revenue Code: the contribution, its rate and how it is collected.|adds it|Sec. 203|
+|26 U.S.C. 139N; 26 U.S.C. 9512|New sections of the Internal Revenue Code: the benefits are not income for the federal income tax; the Paid Family and Medical Leave Trust Fund.|adds it|Secs. 202 and 203|
+|26 U.S.C. 164(f); 26 U.S.C. 275(a); 26 U.S.C. 3502(a)|The Internal Revenue Code: which part of the contribution may be deducted.|amends it|Sec. 203|
+|26 U.S.C. 3101(b)(1); 26 U.S.C. 3111(b); 26 U.S.C. 1401(b)(1)|The Internal Revenue Code: Medicare's hospital tax on employees, employers and the self-employed. The contribution is counted on the same pay and collected in the same way.|relies on it|Sec. 203|
+|2 U.S.C. 905(g)(1)(A)|The Balanced Budget and Emergency Deficit Control Act of 1985: the list of payments that automatic budget cuts leave alone. The leave benefits and the loans join it.|amends it|Sec. 203|
+|42 U.S.C. 405; 42 U.S.C. 1105(d)|The Social Security Act: how a court reviews a refused claim, and the interest on the loans to the trust fund.|relies on it|Secs. 202 and 203|
+|29 U.S.C. 215(a)(3); 29 U.S.C. 216; 29 U.S.C. 217|The Fair Labor Standards Act: the remedies against an employer who does not give the job back or who retaliates.|relies on it|Sec. 501|
+|2 U.S.C. 641(g); 2 U.S.C. 642; 2 U.S.C. 644|The Congressional Budget Act: no changes to Social Security in a reconciliation bill, and what a title may add to deficits after the budget window.|refers to it|notes for counsel|
+|42 U.S.C. 401(a)|The Social Security Act: it hands Social Security the taxes of chapters 2 and 21, which is why the contribution has a chapter of its own.|refers to it|notes for counsel|
+|29 U.S.C. 2612(a)|The Family and Medical Leave Act of 1993, unpaid leave. It and its rules (29 CFR 825.122) leave out unmarried partners, parents-in-law, grandparents, brothers and sisters, whom Sec. 205 counts.|refers to it|notes for counsel; Sec. 205|
 |U.S. Const., Art. I, §8, cl. 1|The taxing and spending powers, on which the contribution and the benefits rest.|relies on it|notes for counsel|
 
 #### <a id="paid-sick-leave"></a>P94 · Federal Paid Sick Leave Standard
@@ -4681,10 +4805,10 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title III · Months 24–30
 
 |Who|Part|What it does|Where|
 |---|---|---|---|
-|Secretary of Labor|Leads|Reports to Congress each year on implementation, with the Commissioner of Social Security. The title names no one to enforce the standard. †|Sec. 503|
-|Employers|Takes part|Let each employee earn paid sick time, restore an employee who takes it to the same or an equal job, and do not retaliate; the bill names no one to enforce the standard or the bar on retaliation, and no remedy for either.|Secs. 301 and 501; notes for counsel|
+|Secretary of Labor|Leads|Enforces the standard and the bar on retaliation, as for the minimum wage, and can sue a State for its workers. Reports to Congress each year on implementation, with the Commissioner of Social Security.|Secs. 304, 501 and 503|
+|Employers|Takes part|Let each employee earn paid sick time, restore an employee who takes it to the same or an equal job, and do not retaliate; an employer who denies sick pay owes it, and the same amount again.|Secs. 301, 304 and 501|
 
-- **States:** Sets a national floor. A State or local law, or a collective bargaining agreement, that gives more paid sick time stands. States are also employers under the title; the note for counsel asks that private damages suits against them be limited. † *(Sec. 303; notes for counsel)*
+- **States:** Sets a national floor. A State or local law, or a collective bargaining agreement, that gives more paid sick time stands. States are also employers under the title; their workers cannot sue them for damages, but the Secretary of Labor can. † *(Secs. 303 and 304)*
 - **Tribal governments:** The title names no tribal government and directs no grant. It does not say whether a tribal government is an "employer". † *(Sec. 301)*
 - **Starts:** A Phase I title of its bill. The bill's summary card dates its Phase I titles to Months 24–30, the first half of 2031. It takes effect a number of days after enactment that the text leaves open. How fast sick time is earned and the most sick time a worker can earn in a year are left open in the text too. *(summary card; Secs. 301 and 502)*
 - **Done when:** At least 95% of private-industry workers, service occupations included, have paid sick leave five years after the title takes effect. The title's own phase-in for small employers is left open. † *(Part IV, "Access to paid sick leave")*
@@ -4706,7 +4830,8 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title III · Months 24–30
 
 |Law|What it is here|The text|Where|
 |---|---|---|---|
-|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce, on which the note for counsel rests this title. The title amends no existing law and cites none.|relies on it|notes for counsel|
+|U.S. Const., Art. I, §8, cl. 3 (the Commerce Clause)|Congress's power over interstate commerce, on which the note for counsel rests this title.|relies on it|notes for counsel|
+|29 U.S.C. 206; 29 U.S.C. 209; 29 U.S.C. 211; 29 U.S.C. 213; 29 U.S.C. 215; 29 U.S.C. 216; 29 U.S.C. 217|The Fair Labor Standards Act: the powers and remedies of the minimum wage, which the title borrows, also for workers whom that wage does not cover.|relies on it|Sec. 304|
 
 #### <a id="worker-mobility"></a>P95 · Worker Mobility & Fair Competition Act
 
@@ -4719,7 +4844,7 @@ Phase I · Build · **Vehicle:** Bill 13 WFA, Title IV · Months 24–30
 |Secretary of Labor|Leads|Enforces the title, with the Federal Trade Commission and State attorneys general, and reports to Congress each year on implementation, with the Commissioner of Social Security. The title names three enforcers and does not divide the work. †|Secs. 403 and 503; notes for counsel|
 |Federal Trade Commission|Takes part|Enforces the title as well.|Sec. 403|
 |State attorneys general|Takes part|Enforce the title as well.|Sec. 403|
-|Employers|Takes part|May not make, enforce or threaten to enforce a noncompete agreement with a worker paid less than a yearly amount the text leaves open, except in the sale of a business; must tell affected workers that existing ones cannot be enforced. A worker may sue for damages. An employer may not retaliate against a worker who exercises rights under the Act; the bill names no one to enforce that bar, and no remedy.|Secs. 401, 403 and 501; notes for counsel|
+|Employers|Takes part|May not make, enforce or threaten to enforce a noncompete agreement with a worker paid less than a yearly amount the text leaves open, except in the sale of a business; must tell affected workers that existing ones cannot be enforced. A worker may sue for damages. An employer may not retaliate against a worker who exercises rights under the Act; the Secretary of Labor enforces that bar, and a worker can sue (Sec. 501(b)).|Secs. 401, 403 and 501|
 
 - **States:** Federal only. A State attorney general may enforce it. The title does not say whether a State law that bans more noncompete agreements stays in force. † *(Secs. 401 and 403)*
 - **Tribal governments:** The title names no tribal government and directs no grant. † *(Sec. 401)*
@@ -5479,6 +5604,7 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation
 |Over a number of years left open in the text|The yearly amount rises toward full funding|Department of Health and Human Services|Sec. 101|
 |Within 90 days of a recommendation|Written response to each recommendation of the Tribal Advisory Council|Department of Health and Human Services; Department of Justice|Sec. 402|
 |Every year|Report on implementation to Indian tribes and to Congress|Department of Health and Human Services; Department of Justice|Sec. 403|
+|When the TSTR Act is enacted|The bill's own Sec. 404 keeps its cost off the pay-as-you-go scorecards, so that it sets off no automatic cut in other programs|Not named in the text|Sec. 404; Part VII, "The Senate's Rules: Reconciliation Exposure"|
 
 **How we would know**
 
@@ -5493,6 +5619,7 @@ Phase I · Build · **Vehicle:** Bill 15 TSTR Act, Title I · After consultation
 |Indian Self-Determination and Education Assistance Act|The law under which a tribe receives its share of funding and contract support costs; the section names the Act and no section of it.|refers to it|Sec. 101|
 |U.S. Const., Art. I, §8, cl. 3 (the Indian Commerce Clause)|The power the note for counsel rests the Act on, with the trust responsibility.|relies on it|notes for counsel|
 |Executive Order 13175|The order under which consultation on the draft is held.|relies on it|summary card|
+|2 U.S.C. 933(d)|The Statutory Pay-As-You-Go Act of 2010: the two scorecards from which the bill keeps its effects.|refers to it|Sec. 404|
 
 #### <a id="indian-boarding-schools"></a>P114 · Truth and Healing Commission on Indian Boarding School Policies
 

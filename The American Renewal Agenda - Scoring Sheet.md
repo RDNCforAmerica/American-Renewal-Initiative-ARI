@@ -2,11 +2,11 @@
 
 Every score in the agenda, with the reason for it and the sources behind it. The method is Part X of the agenda: five measures, each scored 1–5 against written anchors. **Case strength** = (2 × E + T + L) ÷ 2, from the evidence that a proposal works (E, counted twice), the path from here (T) and legal durability (L). **Agenda fit** = R + W, from reach (R) and who gains (W), the agenda's own value. The two scores are read side by side and never added together. Bands: **Strong**, 8 or more; **Solid**, 7 to under 8; **Mixed**, 5.5 to under 7; **Weak**, below 5.5. Proposals one band apart are read as tied.
 
-**Case strength: 21 Strong · 38 Solid · 46 Mixed · 9 Weak. Agenda fit: 38 Strong · 25 Solid · 27 Mixed · 24 Weak.** P45 is scored once its text is drafted.
+**Case strength: 19 Strong · 39 Solid · 47 Mixed · 9 Weak. Agenda fit: 36 Strong · 27 Solid · 27 Mixed · 24 Weak.** P45 is scored once its text is drafted.
 
 Source numbers refer to the register in Part XI of the agenda; the Source Reference Guide records the check of each one. A reference to a Part of the agenda or to a bill's notes for counsel points to the agenda's own analysis there. "Design" means the score rests on what the proposal does, as Part V describes it, and on general knowledge of who is affected, rather than on a source.
 
-Beside the scores, and not scored, each entry gives the proposal's vehicle (Part V) and its lines in the fiscal ledger of Part VI: ten-year central estimates for FY2030–2039, before interest. The childcare expansion (P17) and the children's accounts (P18) are shown before the limit that holds both to Phase II revenue (FSW Act Sec. 5), which takes about $180 billion off their cost in these years. A proposal without a line of its own is not costed separately there; its entry says where Part VI counts it, if it does.
+Beside the scores, and not scored, each entry gives the proposal's vehicle (Part V) and its lines in the fiscal ledger of Part VI: ten-year central estimates for FY2030–2039, before interest. The children's accounts (P18) are shown at full size. They get what the three family taxes (P4, P5) leave after the childcare expansion (P17), which is paid in full (FSW Act Sec. 5), so in the central case about $329 billion of their cost in these years goes unpaid. A proposal without a line of its own is not costed separately there; its entry says where Part VI counts it, if it does.
 
 The scores are the project's own judgments. AI did most of the research and drafting behind them, and one human author set the direction and made every policy choice (Part XII). To challenge a score, cite the evidence and the anchor it meets. A score moves only for one of the five reasons in Part X's re-verification rule.
 
@@ -25,7 +25,7 @@ Phase I · Core · **Vehicle:** Bill 1 COLT Act, Title I
 |Reach (R)|4|Moderate help for tens of millions: about 163 million individual returns are filed a year, and one without business income takes about 8 hours and $160.|1321, 1322|
 |Who gains (W)|4|Open to every filer; returns can most often be pre-filled accurately at lower incomes, and filing costs weigh slightly more on the poorest fifth.|1320, 1323|
 
-**Ten-year effect in Part VI:** IRS enforcement, net of its own cost; running Direct File is not counted (COLT Act Title I): raises $125 billion.
+**Ten-year effect in Part VI:** IRS enforcement, net of its own cost and of running Direct File (COLT Act Title I): raises $123 billion; the refunds that pre-filled returns would bring, and what they cost beyond the $200 million a year for free filing, are among the proposals not yet scored, so outside the totals.
 
 ### P2 · Antitrust Enforcement & Corporate Accountability
 
@@ -59,33 +59,33 @@ Phase I · Build · **Vehicle:** Executive (EPA rulemaking)
 
 ### P4 · Close Wealth Accumulation Loopholes
 
-**Case strength 7.5 · Solid** · **Agenda fit 8 · Strong**  
+**Case strength 7.0 · Solid** · **Agenda fit 8 · Strong**  
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title III
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
 |Evidence it works (E)|4|A peer-reviewed study with IRS data finds that offshore enforcement brought about $100 billion in accounts into view; Penn Wharton estimates that a higher rate on gains raises money once gains at death are taxed.|1331, 1332|
 |Path from here (T)|3|A tax change in the Phase II reconciliation window, but offshore enforcement depends on treaty partners and took years to scale under FATCA and the OECD standard.|1072, Part IV|
-|Legal durability (L)|4|Taxing gains at sale, gift or death avoids the question Moore reserved, but the 90-year rule for property in trusts and partnerships (Sec. 306(c)) taxes gain with no transfer and comes close to it. In reconciliation, Sec. 301(b)'s ownership reports need another committee.|203, BWDS Act notes for counsel|
-|Reach (R)|3|About $283 billion over ten years (central estimate), which the family bill may spend on childcare and children's accounts.|Part VI|
-|Who gains (W)|5|Paid by high-income and high-wealth households, on large gains and hidden accounts; FSW Sec. 5 ties childcare and children's accounts to this revenue.|Part VI|
+|Legal durability (L)|3|Taxing gains at sale, gift or death avoids the question Moore reserved, but the 90-year rule for property in trusts and partnerships (Sec. 306(c)) taxes gain with no transfer and comes close to it. No court has ruled on a general tax that counts a gift or a death as a sale; if one says no, the old cost passes on and the gain is taxed when the property is sold (Sec. 306(i)). In reconciliation, Sec. 301(b)'s ownership reports need another committee.|203, BWDS Act notes for counsel|
+|Reach (R)|3|About $269 billion over ten years (central estimate), which the family bill may spend on childcare and children's accounts.|Part VI|
+|Who gains (W)|5|Paid by high-income and high-wealth households, on large gains and hidden accounts; FSW Sec. 5 spends it on childcare first and then on children's accounts.|Part VI|
 
-**Ten-year effect in Part VI:** Close wealth-accumulation loopholes (BWDS Act Title III): raises $283 billion.
+**Ten-year effect in Part VI:** Close wealth-accumulation loopholes (BWDS Act Title III): raises $269 billion.
 
 ### P5 · Billionaire Income Tax & Digital Services Levy
 
-**Case strength 4.5 · Weak** · **Agenda fit 7 · Solid**  
+**Case strength 4.0 · Weak** · **Agenda fit 7 · Solid**  
 Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title II (billionaire income tax) and Title I (digital services levy)
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
 |Evidence it works (E)|2|A design analogy with no outcome data: net-worth taxes have mostly been repealed (12 OECD countries in 1990, four in 2017), and reported wealth responds strongly where studied (Denmark, Switzerland). Denmark taxes gains on some fund shares each year; the Netherlands dropped a wider plan in 2026.|1231, 1232, 1233, 1335, 1336|
-|Path from here (T)|3|A tax change in the Phase II reconciliation window, but valuing assets without a market price needs new IRS capacity, and opposition is intense.|Part IV|
-|Legal durability (L)|2|An annual tax on unrealized gains is the question Moore reserved, with four Justices skeptical; the fallback, the deferral charge and the tax at death with the yearly method elective, raises less.|203, Part VII|
-|Reach (R)|3|About $382 billion over ten years from both titles (central estimate), which the family bill may spend on childcare and children's accounts (FSW Act Sec. 5).|Part VI|
+|Path from here (T)|2|A tax change in the Phase II reconciliation window, so a simple Senate majority can pass it. But opposition is intense and the agenda cites no support from both parties for it, which is a 2 under Part X: the closest Senate bill (S. 2845) has no Republican sponsor, and in November 2026 California's voters rejected a one-time tax on billionaires' wealth, 52% to 48%. Working out who is worth more than $1 billion also takes new IRS capacity.|2182, 2177, Part IV|
+|Legal durability (L)|2|A yearly tax on unrealized gains is the question Moore reserved, with four Justices opposed; the fallback, tax at a sale, a gift or death with interest on the tax put off, raises far less. Money from the yearly tax waits until the courts have ruled.|203, Part VII|
+|Reach (R)|3|About $233 billion over ten years from both titles (central estimate), which the family bill spends on childcare and children's accounts, the yearly tax's part only once the courts have ruled (FSW Act Sec. 5).|Part VI|
 |Who gains (W)|4|The income tax falls only at the very top; who finally bears the digital levy is less certain.|Part VI|
 
-**Ten-year effect in Part VI:** Billionaire income tax (BWDS Act Title II): raises $335 billion; Digital services levy (BWDS Act Title I): raises $47 billion.
+**Ten-year effect in Part VI:** Billionaire income tax (BWDS Act Title II): raises $197 billion; Digital services levy, net of the income and payroll tax it costs (BWDS Act Title I): raises $36 billion.
 
 ### P6 · US Sovereign AI & Autonomous Systems Wealth Fund
 
@@ -112,25 +112,25 @@ Phase I · Core · **Vehicle:** Bill 16 ECFA, Title I
 |Evidence it works (E)|4|A rule whose direct aim is met by its operation, documented in several places: Belgium and France index their minimum wages automatically, and 17 States and D.C. have laws that tie theirs to inflation.|987, 1342, 1343, 1344|
 |Path from here (T)|3|Needs a standalone bill and 60 Senate votes. A Republican and a Democrat proposed $15, indexed to inflation, in 2025 (S. 2013), but the Senate voted down a budget amendment for $17 that year, 47 to 52.|1349, 1350, Part VII|
 |Legal durability (L)|5|Wage and threshold indexing rest on settled Commerce and Spending powers.|Part VII|
-|Reach (R)|4|House Democrats, citing CBO (2023), say that a $17 floor would raise pay for up to 19 million workers; indexing then keeps it, and benefit limits, from eroding.|1348|
+|Reach (R)|4|House Democrats, citing CBO (2023), say that a $17 floor, reached in yearly steps, would raise pay for up to 19 million workers. That bill also took the lower minimums for tipped and young workers up to the full one; this one keeps them at a share of it, so those workers gain less. Indexing to prices then keeps the floor, and benefit limits, from eroding.|1348, 2225|
 |Who gains (W)|5|Benefit limits help only people with low incomes; for a $15 floor, CBO (2019) found that families in poverty gain and those above six times the poverty line lose.|1346|
 
-**Ten-year effect in Part VI:** Wage floor indexing (ECFA Title I): costs $59 billion; benefit-threshold indexing (Sec. 103) is among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Minimum wage: yearly steps, then indexed (ECFA Title I): costs $59 billion; benefit-threshold indexing (Sec. 103) is among the proposals not yet scored, so outside the totals.
 
 ### P8 · Automatic Countercyclical Stabilization Act
 
-**Case strength 8.0 · Strong** · **Agenda fit 8 · Strong**  
-Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II
+**Case strength 8.0 · Strong** · **Agenda fit 7 · Solid**  
+Phase I · Core · **Vehicle:** Bill 16 ECFA, Title II and Sec. 303
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|4|On past data, the unemployment test alone flags the last six recessions before 2019 within three months on average, and the 2001 and 2008 payments quickly raised spending (Sahm, 2019). A false signal in 2024 is why the bill adds a second test, which can make the signal later.|471, 472|
-|Path from here (T)|4|Direct-spending triggers fit reconciliation with low Byrd exposure; Treasury and the IRS already deliver payments.|Part VII|
-|Legal durability (L)|4|Automatic payments fit reconciliation as direct spending, but the title does not yet appropriate the money. Nor does it pay for its permanent trigger after the budget window, or end it there, as the Byrd rule requires.|Part VII, ECFA notes for counsel|
-|Reach (R)|4|In a recession, payments would reach tens of millions of households: one round in 2020 made about 162 million payments (GAO, 2025). The bill leaves the total open.|472|
-|Who gains (W)|4|Payments phase out above an income threshold (ECFA Sec. 202), so most go to lower and middle incomes.|design|
+|Evidence it works (E)|4|Peer-reviewed U.S. studies: spending drops sharply when benefits run out; the extra weeks after 2008 did little to State economies either way, raising unemployment by at most 0.3 points; each $100,000 of added Medicaid money in 2009 brought 3.8 job-years. The two signals came together in all nine recessions since 1960, by our own count, and not in 2024. Rent help in the pandemic did little for housing stability.|471, 472, 1351, 2189, 2193, 2196, 2198, 2200, 2203|
+|Path from here (T)|4|The help that starts by itself can ride in a reconciliation bill, and State unemployment offices, Medicaid and HUD already run the three programs, though GAO lists unemployment insurance as high-risk. Many State laws need a change. The fast vote on a check needs 60 Senate votes, once.|472, Part VII|
+|Legal durability (L)|4|The title appropriates its own money and makes its last payment inside the budget window, as the Byrd rule asks (ECFA Sec. 205). Three minor questions stay with counsel: the exemption from automatic cuts amends a law of the Budget Committees, many State laws name only the old triggers, and it is open which committee reports the part for railroad workers.|Part VII, ECFA notes for counsel|
+|Reach (R)|3|Large for a laid-off worker: up to 13 more weeks, $6,032 on the average benefit, or up to 20 where a State's unemployment is 8 percent or more. But it comes only in a recession, about one year in four, and only once regular benefits end: over the years a moderate effect for millions. Nearly 24 million people drew extra weeks from 2008 to 2013, when Congress allowed many more of them. The check that would reach tens of millions waits for a vote, so it is not counted.|2034, 2190|
+|Who gains (W)|4|Of the people who drew extra weeks from 2008 to 2013 and gave their household income, half were under $30,000 and nine in ten under $75,000 (Council of Economic Advisers and Labor Department, 2013). Rent help stops at 80% of the area median income (ECFA Sec. 204).|2190|
 
-**Ten-year effect in Part VI:** among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Recession help: extra weeks of unemployment benefits, Medicaid money for States, rent help (ECFA Title II): costs $218 billion; an average, nothing without a recession; a check, if Congress votes one (Sec. 303), is among the proposals not yet scored, so outside the totals.
 
 ### P9 · SAFE Banking Act Adoption
 
@@ -201,7 +201,7 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V
 |---|---|---|---|
 |Evidence it works (E)|4|Tier B evidence in several settings: in ten US States, registered apprentices earned more than similar people who did not take part (Mathematica, 2012), and most Swiss firms, though only about 30% of German ones, recoup training costs by the end of training. Whether subsidies add many places is unclear (Muehlemann and Wolter, 2014).|1039, 1256, 1367|
 |Path from here (T)|3|The employer credit is low-risk in reconciliation; the grant pipeline must be rebuilt as supplements, and employer participation builds over years.|Part VII|
-|Legal durability (L)|3|Moderate-to-high Byrd exposure for the grant pipeline, and the employer credit has no end date; the fallback, still to be drafted, runs the grants through existing apprenticeship accounts.|Part VII|
+|Legal durability (L)|3|Moderate-to-high Byrd exposure for the grant pipeline; the fallback, still to be drafted, runs the grants through existing apprenticeship accounts. The employer credit is low-risk and closes to new apprentices inside the budget window.|Part VII|
 |Reach (R)|3|Large gains for each apprentice; reach grows with employer participation.|design|
 |Who gains (W)|4|Serves workers without college degrees, mostly lower and middle incomes.|design|
 
@@ -210,32 +210,32 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V
 ### P14 · General Revenue for the Series
 
 **Case strength 6.5 · Mixed** · **Agenda fit 7 · Solid**  
-Phase II · Build · **Vehicle:** Bill 5 BWDS Act, Title VI
+Phase I → II · Build · **Vehicle:** Bill 1 COLT Act, Sec. 305 — foreign income → Bill 5 BWDS Act, Title VI — business income and surtax
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|3|JCT has estimated all three taxes in CBO's December 2026 options (Tier A, in one setting), each separately against current law: $467.6 billion from foreign income, $342.2 billion from business income and $455.4 billion from a 2% surtax over 2027–2036. But the balancing rule takes the surtax to rates JCT did not estimate, where people respond more, and the agenda cites no record of results for a tax rate set each year by a rule written in the law.|1283, Part VI|
-|Path from here (T)|3|A tax change in the Phase II reconciliation window that existing agencies can run: the IRS administers the taxes Secs. 601 and 602 change, and OMB makes the yearly determination the surtax's rate follows. But it is a tax increase on a party-line path against organized opposition, as with P4 and P5 in the same bill. A 2011 bill with sponsors from both parties, for a 2% surtax above $1 million (S. 1960), never left committee.|1940, Part IV, Part VII|
-|Legal durability (L)|4|Income taxes are settled ground, and Moore upheld taxing U.S. shareholders on a foreign corporation's undistributed income. Whether the surtax rate may turn on OMB's yearly determination under a written rule is open, with a fixed schedule as the fallback.|203, Part VII, BWDS Act notes for counsel|
-|Reach (R)|3|About $1.2 trillion of general revenue over ten years (central estimate), the agenda's largest source of general revenue. Its effect on households is indirect: without it the agenda, its Social Security bill aside, would add $1.9 trillion rather than $0.5 trillion over ten years.|Part VI|
-|Who gains (W)|4|Paid on incomes above $300,000 ($600,000 for couples), by business owners above the investment income tax's thresholds, and by U.S. corporations with foreign income; the receipts go to the general fund toward the bills' net cost, not to programs targeted below the median.|Part VI, design|
+|Evidence it works (E)|3|JCT has estimated all three taxes in CBO's December 2026 options (Tier A, in one setting), each separately against current law: $467.6 billion from foreign income, $342.2 billion from business income and $455.4 billion from a 2% surtax over 2027–2036. But the bills differ from what JCT estimated: the surtax rises past 2%, where people respond more; the tax on business income starts at $300,000 ($600,000 for couples), not at $200,000 ($250,000); and JCT estimated the tax on foreign income at a corporate rate of 21%, where the bill sets 28%.|1283, Part VI|
+|Path from here (T)|3|Tax changes in the two reconciliation windows that an existing agency can run: the IRS administers the taxes on foreign income and investment income that the bills widen, and the surtax's rates stand in the law. But they are tax increases on a party-line path against organized opposition, as with P4. A 2011 bill with sponsors from both parties, for a 2% surtax above $1 million (S. 1960), never left committee.|1940, Part IV, Part VII|
+|Legal durability (L)|4|Income taxes are settled ground, Congress writes every rate into the tax code, and Moore upheld taxing U.S. shareholders on a foreign corporation's undistributed income. One minor question stays with counsel: the surtax's steps from 2037 on pass the Senate only if the budget resolution covers ten years. The yearly account and the five-year report may be struck from a budget bill, but the taxes stand without them.|203, Part VII, BWDS Act notes for counsel|
+|Reach (R)|3|About $1.3 trillion of general revenue over ten years (central estimate), the agenda's largest source of general revenue. Its effect on households is indirect: without it the agenda, its Social Security bill aside, would add $1.9 trillion rather than $0.5 trillion over ten years.|Part VI|
+|Who gains (W)|4|Paid on the part of an income above $300,000 ($600,000 for couples), business owners' income included, and by U.S. corporations with foreign income; the receipts go to the general fund toward the bills' net cost, not to programs targeted below the median.|Part VI|
 
-**Ten-year effect in Part VI:** Foreign income of domestic corporations at the full rate (BWDS Act Sec. 601): raises $360 billion; Net investment income tax on active business income (BWDS Act Sec. 602): raises $273 billion; Surtax on high incomes, at the balancing rate (BWDS Act Secs. 603–604): raises $563 billion.
+**Ten-year effect in Part VI:** Foreign income of domestic corporations at the full rate (COLT Act Sec. 305): raises $505 billion; Net investment income tax on high earners' active business income (BWDS Act Sec. 602): raises $204 billion; Surtax on high incomes, at the rates the law sets (BWDS Act Sec. 603): raises $545 billion.
 
-### P15 · Raise the Corporate Tax Rate to 23%
+### P15 · Raise the Corporate Tax Rate to 28%
 
-**Case strength 8.0 · Strong** · **Agenda fit 7 · Solid**  
-Phase I · Build · **Vehicle:** Bill 1 COLT Act, Sec. 304
+**Case strength 7.0 · Solid** · **Agenda fit 7 · Solid**  
+Phase I · Build · **Vehicle:** Bill 1 COLT Act, Secs. 304 and 407
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|4|JCT has estimated the same two-point rise in CBO's December 2026 options (Tier A, in one setting): $309.8 billion over 2027–2036. A top rate of 35% applied from 1993 to 2017.|1283, 1297|
-|Path from here (T)|3|A rate change that fits the Phase I reconciliation bill with low Byrd risk, and the IRS already collects the tax. But it is a tax increase on a party-line path against organized opposition. A top rate above 23% was law until 2017, but the last law to raise the rate dates from 1993, and the notes for counsel already plan a 22% fallback, so the lower score is used.|1297, Part IV, Part VII|
-|Legal durability (L)|5|The corporate income tax rests on settled ground (Flint v. Stone Tracy, 1911). Part VII calls a rate change in section 11(b) the clearest reconciliation provision there is, and the notes for counsel raise only coordination with other tax rules.|227, Part VII, COLT Act notes for counsel|
-|Reach (R)|3|About $319 billion over ten years (central estimate), scored against the cost of the COLT Act's childcare title and its workforce and teacher title. Its effect on households is indirect.|Part VI|
-|Who gains (W)|4|Paid by corporations from their profits. Capital income is a larger share of income at the top (73% for the top 1%, 11% for the lowest two-fifths, in CBO data to 2021), though economists differ on how much falls on workers; CBO and the Joint Committee count a quarter (CRS, 2026). The receipts are scored against programs for lower- and middle-income families, but the money goes to the general fund, and the scoring direction is severable.|1301, 1944, 1945, Part II, Part VII|
+|Evidence it works (E)|4|JCT has estimated a two-point rise in CBO's December 2026 options (Tier A, in one setting): $309.8 billion over 2027–2036. Treasury estimated the rise to 28% at $1.35 trillion over 2025–2034. A top rate of 35% applied from 1993 to 2017.|821, 1283, 1297|
+|Path from here (T)|2|A rate change that fits the Phase I reconciliation bill with low Byrd risk, and the IRS already collects the tax. But it is a tax increase on a party-line path against strong organized opposition, and the agenda cites no support from both parties for it, which is a 2 under Part X. In 2021 the bill a House committee reported set 26.5%, and the bill the House passed left the rate at 21%. The fallback is 23%.|1297, 2140, Part IV, Part VII|
+|Legal durability (L)|4|The corporate income tax rests on settled ground (Flint v. Stone Tracy, 1911), and Part VII calls a rate change in section 11(b) the clearest reconciliation provision there is. But five of the seven points take effect only together with the Medicaid change (COLT Act Sec. 407(e)): if the Senate strikes that change, the rate is 23%, and counsel is asked to seek a ruling on the tie. The tie is not the core: if it falls, both halves stand.|227, Part VII, COLT Act notes for counsel|
+|Reach (R)|3|About $1.1 trillion over ten years (central estimate): $319 billion scored against the COLT Act's childcare title and its workforce and teacher title, $797 billion for the end of two Medicaid rules. Its effect on households is indirect.|Part VI|
+|Who gains (W)|4|Paid by corporations from their profits. Capital income is a larger share of income at the top (73% for the top 1%, 11% for the lowest two-fifths, in CBO data to 2021), though economists differ on how much falls on workers; CBO and the Joint Committee count a quarter (CRS, 2026). The receipts pay for programs for lower- and middle-income families, Medicaid for low-income adults first among them, but the money goes to the general fund, and the scoring direction is severable.|1301, 1944, 1945, Part II, Part VII|
 
-**Ten-year effect in Part VI:** Corporate income tax rate from 21% to 23% (COLT Act Sec. 304): raises $319 billion.
+**Ten-year effect in Part VI:** Corporate income tax rate from 21% to 28% (COLT Act Secs. 304 and 407): raises $1,115 billion.
 
 ## Healthcare & Social Programs
 
@@ -252,22 +252,22 @@ Phase I · Build · **Vehicle:** Standalone S-3
 |Reach (R)|4|Population-wide protection from outbreaks; measles cases in 2026 were the most since 1991.|54|
 |Who gains (W)|3|Public health protection is broad, not income-targeted.|design|
 
-**Ten-year effect in Part VI:** Public health infrastructure (S-3): costs $15 billion; NIH funding restored to its FY2019 level after inflation (S-3 Sec. 4): costs $45 billion; the rest of S-3 is in the small-items allowance.
+**Ten-year effect in Part VI:** Public health workers and CDC (S-3 Secs. 4 and 6): costs $15 billion, about $12 billion of it for grants for health workers; NIH funding restored to its FY2019 level after inflation (S-3 Sec. 4): costs $45 billion; the rest of S-3 is in the small-items allowance.
 
 ### P17 · Affordable, Available Childcare
 
-**Case strength 8.0 · Strong** · **Agenda fit 9 · Strong**  
+**Case strength 7.5 · Solid** · **Agenda fit 9 · Strong**  
 Phase I → II · Core · **Vehicle:** Bill 1 COLT Act, Title II — Phase I stage → Bill 4 FSW Act, Title I — Phase II stage
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
 |Evidence it works (E)|4|Quebec's program is Tier A evidence that subsidized care raises mothers' employment. Children in two-parent families did worse on behavior and health; those of disadvantaged single parents gained.|45, 46, 1379, 1380|
-|Path from here (T)|4|The refundable credit fits reconciliation with low Byrd risk, and the 2025 law expanded childcare credits; supply grants take years to build capacity.|1018, Part VII|
-|Legal durability (L)|4|A refundable credit is the childcare aid that best fits the Byrd rule. This one has no end date, so the Finance Committee's title must pay for it after the budget window, and in Part VI's projection it falls short.|Part VI, Part VII, COLT Act notes for counsel|
-|Reach (R)|4|Holds licensed childcare to 7% of income, up to a limit per child, for families up to a planned three times the poverty line, later for nearly all; 7.3 million households paid for care in 2024.|1382, design|
-|Who gains (W)|5|The first stage is planned to stop at about three times the poverty line; in 2024 childcare took 13.3% of income from paying households in poverty, 4.9% from those above four times the line.|1382|
+|Path from here (T)|3|A refundable credit fits reconciliation with low Byrd risk, and a 2021 reconciliation law paid one monthly. But signing up families and paying licensed providers every month is new work for the health department and the Treasury, and supply grants take years to build capacity: full operation would take an estimated 3 to 5 years.|1018, 2158, Part VII|
+|Legal durability (L)|4|A refundable credit is the childcare aid that best fits the Byrd rule. This one has no end date, so the Finance Committee's title must pay for it after the budget window. In Part VI's projection it does; on the official count the room is gone by about 2059. In court the open question is the church center that its State exempts from a license.|Part VI, Part VII, COLT Act notes for counsel|
+|Reach (R)|4|Holds licensed childcare to 7% of income, up to a local price limit, while the parents work or study: for children not yet in school in families up to three times the poverty line, later for every family. Care without a license does not count. 7.3 million households paid for care in 2024.|1382, design|
+|Who gains (W)|5|Full help in the first stage stops at three times the poverty line; later every family pays the same 7% of income, so help shrinks as income grows. By this review's count of the families about 85 percent of the first stage's help goes to families below three times the poverty line, and about 65 percent once both stages run. In 2024 childcare took 13.3% of income from paying households in poverty, 4.9% from those above four times the line.|1382, 2152, Part VI|
 
-**Ten-year effect in Part VI:** Childcare credit, first stage (COLT Act Title II): costs $361 billion; Childcare expansion to near-universal (FSW Act Title I): costs $267 billion.
+**Ten-year effect in Part VI:** Childcare credit, first stage (COLT Act Title II): costs $350 billion; Childcare credit for every family, school-age children included (FSW Act Title I): costs $253 billion; what the monthly childcare payments cost to run (COLT Act Sec. 201(d)) is among the proposals not yet scored, so outside the totals.
 
 ### P18 · Children's Investment Accounts (Trump Account Progressive Top-Up)
 
@@ -278,11 +278,11 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title V
 |---|---|---|---|
 |Evidence it works (E)|4|A randomized statewide experiment in Oklahoma, which opened accounts with $1,000 at birth, found very large effects on savings by age 12, the deposit included, and some nonfinancial gains; Connecticut's program is too new for outcomes.|287, 1196, 1384|
 |Path from here (T)|4|Builds on Trump Accounts, already open to more than 60 million children, through a reconciliation-eligible title.|617, 624|
-|Legal durability (L)|5|Credits and account deposits are settled ground.|Part VII|
-|Reach (R)|4|Deposits for low- and middle-income children from 1 to 16 build assets available at 18; the amounts are still open in the bill.|Part VI|
-|Who gains (W)|5|Income-tested deposits, largest for the lowest-income families.|design|
+|Legal durability (L)|5|Account deposits are settled ground. How much goes in depends partly on a tax that a court may strike; that question is scored under P5.|Part VII|
+|Reach (R)|4|An estimated 8.5 million children below the poverty line are first in line for deposits that build assets available from the year they turn 18. Until the courts have ruled on the yearly billionaire tax they get about 39% of the planned amounts, and other children nothing. If the tax stands, as this score assumes, the poorest get the rest with interest and other children get deposits too; if it falls, the poorest go on with about 38% and other children get nothing. The amounts are still open in the bill.|2160, Part VI|
+|Who gains (W)|5|Income-tested deposits, largest for the lowest-income families.|Part VI|
 
-**Ten-year effect in Part VI:** Children's investment accounts, progressive top-up (FSW Act Title V): costs $578 billion.
+**Ten-year effect in Part VI:** Children's investment accounts, progressive top-up (FSW Act Title V): costs $578 billion; the $1,000 of current law for children whom nobody signs up (Sec. 504(d)) is among the proposals not yet scored, so outside the totals.
 
 ### P19 · Phasing Out Private Prisons
 
@@ -324,23 +324,23 @@ Phase I → III · Long horizon · **Vehicle:** Bill 1 COLT Act, Title IV — br
 |Evidence it works (E)|5|Other large, wealthy countries have universal or near-universal coverage and spend about half as much per person. Adult deaths fell 6.1% in three States that expanded Medicaid, compared with neighboring States (Sommers, Baicker and Epstein, 2012; Tier A), and later expansions cut deaths among low-income adults by 2.5% (Wyse and Meyer, 2025; Tier B).|41, 1193, 1409, 1411|
 |Path from here (T)|2|Broad new institutions, normally 60 Senate votes, hospital-industry opposition, and age bands that open over nine years; the bridge stage is far easier.|1413, 1414, design|
 |Legal durability (L)|3|Tax-funded coverage with no mandate is settled; provider rates, the Medicare participation condition and the State contribution raise real questions, each with drafted answers.|Part VII|
-|Reach (R)|5|28.0 million people had no insurance in 2025 (CDC); permanent premium credits would insure an estimated 3.8 million more by 2035 (CBO and JCT), and the Fund would cover every eligible resident without a plan.|632, 900, design|
-|Who gains (W)|4|Coverage gaps and cost-sharing burden lower-income households most; who pays the contribution by income is still to be estimated.|40, Part VII|
+|Reach (R)|5|28.0 million people had no insurance in 2025 (CDC); permanent premium credits would insure an estimated 3.8 million more by 2035 (CBO and JCT), the end of two Medicaid rules between 4 and 6 million more in 2034 (from CBO's and the Medicaid agency's counts), and the Fund would cover every eligible resident without a plan.|631, 632, 900, 2137, design|
+|Who gains (W)|4|Coverage gaps and cost-sharing burden lower-income households most; by this agenda's own estimate, at an example rate of 8% of pay, the lower four fifths would on average pay less than today, before the rest that Washington would still have to find.|40, Part VI|
 
-**Ten-year effect in Part VI:** Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV): costs $421 billion; Medicare Advantage coding accuracy: minimum adjustment raised from 5.9% to 7% in 2030 and 8% from 2031 (COLT Act Sec. 405): raises $192 billion; Public option savings (POHE Act): raises $73 billion; the higher Medicaid match for automatic renewals (COLT Act Sec. 402) is among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Coverage bridge: restore enhanced premium tax credits (COLT Act Title IV): costs $421 billion; Medicaid without proof of work hours, one renewal a year (COLT Act Sec. 407): costs $607 billion; Medicare Advantage coding accuracy: average adjustment raised from 5.9% to 7% in 2030 and 8% from 2031, set insurer by insurer (COLT Act Sec. 405): raises $192 billion; Public option savings (POHE Act): raises $87 billion; the higher Medicaid match for automatic renewals (COLT Act Sec. 402) is among the proposals not yet scored, so outside the totals; universal coverage (UCT Act) is planned for after these years, and Part VI has this agenda's own estimate of it, not an official one.
 
 ### P22 · Social Security Modernization
 
-**Case strength 7.5 · Solid** · **Agenda fit 10 · Strong**  
+**Case strength 6.5 · Mixed** · **Agenda fit 9 · Strong**  
 Phase I → III · Core · **Vehicle:** Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date → Phase III link with the children's investment accounts (text to be drafted)
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
-|Evidence it works (E)|4|The Chief Actuary estimates that the $250,000 change, started in 2027, would close 57% of the 75-year gap and keep full benefits payable until 2057; the bill's later start closes somewhat less.|636, 950|
+|Evidence it works (E)|3|Both official offices expect such a tax to close more than half of the 75-year gap: 57% by the Chief Actuary, if begun in 2027 (the bill starts later, and its minimum benefit uses about 3 of those points); about two-thirds by the budget office, for a larger tax on all pay above the cap. On how long full benefits last they are far apart: until 2057 by the Chief Actuary, for a start in 2027; by this review's own sum from the budget office's dates until about fiscal 2040, for the bill's start in 2030, and for the retirement fund alone until about 2035.|636, 800, 950, 1283, 2209, Part VI|
 |Path from here (T)|2|Reconciliation is barred by law, so it needs 60 Senate votes with no bipartisan record for this change, though the late-2032 deadline forces action.|808, Part VII|
 |Legal durability (L)|5|Payroll tax and benefit rules are settled ground, kept out of reconciliation by design.|Part VII|
-|Reach (R)|5|Protects every retirement and survivor beneficiary, for about two more decades, from the cut projected after late 2032, when income covers 78% of scheduled benefits.|636, 808, 950|
-|Who gains (W)|5|Paid by earnings above $250,000; benefits replace a larger share of past pay for low earners (83% against 37% in a CRS example), and the bill adds a minimum benefit for long careers at low pay.|1426, design|
+|Reach (R)|5|Protects every retirement and survivor beneficiary from the cut projected after late 2032, when income covers 78% of scheduled benefits: for about two more decades by the Chief Actuary's estimate for a start in 2027, for about seven more years by the budget office's numbers and the bill's start in 2030.|636, 800, 808, 950, 1283, Part VI|
+|Who gains (W)|4|Of the checks that the bill keeps, the lower half of incomes gets about 36 percent, because the lowest fifth holds few older people and their checks are small (5 percent; the other fifths get 19, 25, 26 and 25). From the second fifth up they are about equal for each person. The highest fifth pays almost all of the tax. The bill also raises the minimum benefit after 30 years of work to 125% of the poverty line.|Part VI, design|
 
 **Ten-year effect in Part VI:** Payroll tax on earnings above $250,000 (S-6): improves the whole budget by $1,802 billion, about $2.3 trillion for the Social Security trust funds less about $0.5 trillion of income tax; outside the ledger's total.
 
@@ -449,7 +449,7 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title VI
 |Reach (R)|3|Accountability for communities losing local news: 47 million Americans have little or no access to it (Medill, 2026), and nearly 3,500 papers have been lost since 2005.|183, 911|
 |Who gains (W)|3|Broad, without income targeting.|design|
 
-**Ten-year effect in Part VI:** Local news sustainability (COLT Act Title VI): costs $11 billion; the tax credit for news jobs is in the small-items allowance.
+**Ten-year effect in Part VI:** Local news sustainability (COLT Act Title VI): costs $5 billion; the tax credit for news jobs is in the small-items allowance.
 
 ### P30 · Foreign Interference Enforcement Act
 
@@ -823,7 +823,7 @@ Phase I · Build · **Vehicle:** Bill 3A ACFM Act Part A, Title VIII
 
 ### P55 · Free Job Training & Adult Education
 
-**Case strength 6.0 · Mixed** · **Agenda fit 8 · Strong**  
+**Case strength 6.0 · Mixed** · **Agenda fit 7 · Solid**  
 Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II
 
 |Measure|Score|Why|Sources|
@@ -831,10 +831,10 @@ Phase II · Build · **Vehicle:** Bill 4 FSW Act, Title II
 |Evidence it works (E)|3|Mixed results. In a large randomized study of the main federal training program, which the bill would use, training added nothing to earnings within 30 months (CEA, 2019). Retraining with extended benefits added $50,000 over ten years for workers displaced by trade, then wore off (Hyman, 2022), and Tennessee Promise raised associate's degrees.|1117, 1596, 1599|
 |Path from here (T)|3|Rides the Phase II family bill; a tuition cap, not yet drafted, would work through Title IV conditions, and new training structures face Byrd limits; by this agenda's estimate, 5–10 years to scale.|Part VII|
 |Legal durability (L)|3|Spending conditions are settled (Dole), but new training architecture carries high Byrd risk; the fallback supplements existing accounts.|Part VII|
-|Reach (R)|4|Free training for people drawing unemployment benefits; lower tuition for millions of students only if a tuition cap is drafted and enacted.|design|
+|Reach (R)|3|Free training for people drawing unemployment benefits, about 27% of the unemployed (Cleveland Fed, 2026), as long as the bill pays for it, through September 2037. Lower tuition for millions of students comes only if a tuition cap is drafted and enacted.|2230, design|
 |Who gains (W)|4|The drafted part serves people drawing unemployment benefits, and about 64% of Tennessee Promise students have family incomes of $80,000 or less, though the program pays least to the poorest.|290|
 
-**Ten-year effect in Part VI:** Adult education and training for the unemployed (FSW Act Title II): costs $68 billion; the extra weeks of benefits during training are in the small-items allowance.
+**Ten-year effect in Part VI:** Adult education and training for the unemployed (FSW Act Title II): costs $50 billion, for the six fiscal years the bill pays for, 2032 to 2037; the extra weeks of benefits during training are in the small-items allowance.
 
 ### P56 · Digital Minor Protection Standards (Three-Tier)
 
@@ -892,7 +892,7 @@ Phase I · Build · **Vehicle:** Bill 1 COLT Act, Title V
 |Path from here (T)|3|Incentive grants can ride reconciliation if written into existing programs; their three conditions (violence reporting, liability and due process) are likely to be struck. The House bill with this floor (H.R. 2021, 119th Congress) had one Republican among 102 cosponsors.|1621, Part VII|
 |Legal durability (L)|3|A Spending Clause incentive is settled; the regulatory protections face Byrd exposure, with a standalone bill as the fallback.|Part VII|
 |Reach (R)|4|Would raise pay, in States that join, for the many teachers below $60,000 (a quarter of elementary teachers made $57,710 or less in 2025, by Labor Department figures), and help high-need districts hire.|2123, design|
-|Who gains (W)|4|Teachers are middle-income, and matching funds go to high-need districts.|design|
+|Who gains (W)|4|Teachers are middle-income, and matching funds go to high-need districts.|Part VI|
 
 **Ten-year effect in Part VI:** Teacher minimum salary grants (COLT Act Title V): costs $135 billion.
 
@@ -931,17 +931,17 @@ Phase II · Build · **Vehicle:** Standalone S-5
 ### P62 · Clean Firm Power, Grid & Energy Investment
 
 **Case strength 8.0 · Strong** · **Agenda fit 7 · Solid**  
-Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title I
+Phase I → II · Core · **Vehicle:** Bill 2 IIC Act, Title I — clean firm power and the grid → Bill 4 FSW Act, Title IV — wind and solar support
 
 |Measure|Score|Why|Sources|
 |---|---|---|---|
 |Evidence it works (E)|4|Nuclear power makes 68% of France's electricity and wind 54% of Denmark's, and new lines cut generation costs 8% in Chile (Tier A); the lead technologies here, advanced nuclear and enhanced geothermal, have thinner records.|1624, 1625, 1626, 1628, 1629|
-|Path from here (T)|4|Reconciliation path, and the Energy Department already runs the loan program; the 2025 law kept the nuclear, geothermal and storage credits. Federal permits for a new power line average about four years.|824, 1630, 1631, 1632|
+|Path from here (T)|4|Reconciliation path, in two budget bills, and the Energy Department already runs the loan program; the 2025 law kept the nuclear, geothermal and storage credits. Wind and solar support waits for the second bill, planned for 2032. Federal permits for a new power line average about four years.|824, 1630, 1631, 1632|
 |Legal durability (L)|4|Grants, loans and credits are low Byrd risk; domestic-content and wage conditions risk a strike, with a bonus-credit fallback.|Part VII|
 |Reach (R)|4|Electricity customers could save $320 billion in present value through 2050 if more long-distance lines are built (Energy Department, 2024, assuming tax credits since cut): a moderate gain for tens of millions of households.|1633|
 |Who gains (W)|3|Gains spread across households and regions without income targeting.|design|
 
-**Ten-year effect in Part VI:** Wind and solar support (IIC Act Sec. 103, Phase II): costs $210 billion; Grid modernization fund and firm clean power and transmission grants (IIC Act Secs. 101, 102(e)): costs $25 billion; the loan authority (Sec. 102(b)) is among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Wind and solar support (FSW Act Title IV, Phase II): costs $210 billion; Grid modernization fund and firm clean power and transmission grants (IIC Act Secs. 101, 102(e)): costs $25 billion; the loan authority (Sec. 102(b)) is among the proposals not yet scored, so outside the totals.
 
 ### P63 · Restore & Expand Federal Inspectors
 
@@ -971,7 +971,7 @@ Phase I · Core · **Vehicle:** Bill 2 IIC Act, Title II
 |Reach (R)|3|Resilience against shortages like 2021's, which cut an estimated $240 billion from GDP; the gain is diffuse.|1033|
 |Who gains (W)|3|Gains spread across the economy.|design|
 
-**Ten-year effect in Part VI:** Strategic domestic technology investment (IIC Act Title II): costs $50 billion; the tax credit for chip plants (Sec. 201(b)) is among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Strategic domestic technology investment (IIC Act Title II): costs $40 billion, for the eight fiscal years the bill pays for, 2030 to 2037; Tax credit for new chip plants (IIC Act Sec. 201(b)(2)): costs $20 billion.
 
 ### P65 · Cooperative Mining with Allied Nations
 
@@ -1001,7 +1001,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title III
 |Reach (R)|3|Faster, more reliable air travel and cargo for millions.|272|
 |Who gains (W)|2|Frequent flyers gain most, and flying rises with income: 73% of adults in households at $50,000 or more flew in 2021–2025, against 37% below that (Ipsos for the airlines' trade group, 2026).|1670|
 
-**Ten-year effect in Part VI:** Finish air traffic control modernization (IIC Act Title III): costs $30 billion; Airport grants beyond air traffic control (IIC Act Sec. 301): costs $24 billion.
+**Ten-year effect in Part VI:** Finish air traffic control modernization (IIC Act Title III): costs $30 billion; Airport grants beyond air traffic control (IIC Act Sec. 301): costs $24 billion; hiring more controllers (Sec. 301(c)) is among the proposals not yet scored, so outside the totals.
 
 ### P67 · Electrify & Modernize USPS
 
@@ -1048,7 +1048,7 @@ Phase I · Build · **Vehicle:** Executive (executive order: DHS, DoD, NSA)
 |Reach (R)|4|Everyone depends on power, water, payment and health systems. Attacks have already cut fuel supplies (2021), disrupted prescriptions (2024) and raised deaths in hospitals.|1697, 1698, 1699|
 |Who gains (W)|3|Diffuse.|design|
 
-**Ten-year effect in Part VI:** Cyber defense: restore CISA staffing: costs $4 billion.
+**Ten-year effect in Part VI:** Cyber defense: restore CISA staffing: costs $3 billion.
 
 ### P70 · Long-Term Plan for NASA & Space Defense
 
@@ -1134,11 +1134,11 @@ Phase II · Build · **Vehicle:** Executive (State Department)
 |---|---|---|---|
 |Evidence it works (E)|3|NATO, UN and EU missions share the burden in practice, and a peer-reviewed review links peacekeepers to peace (Walter, Howard and Fortna, 2021). GAO (2006, 2018) put US operations like two of the UN's at about twice the cost. None of this tests a standing allied force.|1047, 1747, 1748, 1751, 1752, 1755|
 |Path from here (T)|3|Executive diplomacy over an estimated 5–10 years; clearing the arrears needs appropriations, partly above a statutory cap.|1047|
-|Legal durability (L)|5|The memorandum orders consultation, a budget request and support for training under existing law (the United Nations Participation Act and the Foreign Assistance Act). It forms no force.|Part VIII|
+|Legal durability (L)|5|The memorandum orders consultation, a budget request, a request to Congress on the 25 percent limit, and support for training under existing law (the United Nations Participation Act and the Foreign Assistance Act). It forms no force.|Part VIII|
 |Reach (R)|2|A lighter US burden than acting alone, by GAO's estimates for two UN missions (2006 and 2018); diffuse.|1748, 1755|
 |Who gains (W)|3|Diffuse.|design|
 
-**Ten-year effect in Part VI:** UN peacekeeping: clear arrears and pay assessments: costs $13 billion.
+**Ten-year effect in Part VI:** UN peacekeeping: clear arrears: costs $3 billion, nearly all of it once.
 
 ## Agriculture & Environment
 
@@ -1255,7 +1255,7 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title VI
 |Measure|Score|Why|Sources|
 |---|---|---|---|
 |Evidence it works (E)|3|Federal mitigation grants save an estimated $6 for each dollar (a 2019 study, in CRS, 2022). Germany, the Netherlands and the EU run parts of this mandate, with no results cited here, and the integrated design is new.|1163, 1806, 1807, 1810|
-|Path from here (T)|3|The fund is new, but FEMA already runs a grant program of the same kind, which reopened in 2026 under a court order. Joining FEMA's and EPA's preparedness work, a later step that is not drafted, would take years.|1804|
+|Path from here (T)|3|The fund is new and comes on top of a FEMA grant program of the same kind, which reopened in 2026 under a court order. Joining FEMA's and EPA's preparedness work, a later step that is not drafted, would take years.|1804|
 |Legal durability (L)|5|Sec. 601 is a direct appropriation for fiscal years 2030 through 2039, the budget window. If money would be spent after that, the notes for counsel call for a last-payment date, which is drafting.|IIC Act notes for counsel|
 |Reach (R)|4|Billion-dollar disasters averaged 9 a year over 1980–2023 and 23 a year in 2020–2024; preparation reaches tens of millions.|1808|
 |Who gains (W)|4|Climate change is projected to widen inequality between counties (Hsiang et al., 2017), and the fund favors communities with high risk and limited capacity.|1809|
@@ -1316,11 +1316,11 @@ Phase I · Build · **Vehicle:** Bill 2 IIC Act, Title V
 |---|---|---|---|
 |Evidence it works (E)|4|Tier A evidence that the direct aim, lower exposure, is met: clean water cut residents' serum PFAS 13–26% a year in Ronneby, Sweden (Li et al., 2018), and Rhode Island's lead line replacements cut children's blood lead about 13% (a working paper, Tier B).|1270, 1203, 983|
 |Path from here (T)|5|Builds on EPA's State revolving funds through reconciliation; Congress voted to reauthorize the funds in December 2026, 416–4 in the House and by unanimous consent in the Senate (H.R. 11424).|1832, Part VII|
-|Legal durability (L)|5|Direct appropriations carry a low Byrd rule risk. The notes for counsel raise points of drafting: name the programs that Secs. 502 and 503 fund, and end Sec. 502 inside the budget window.|IIC Act notes for counsel|
+|Legal durability (L)|5|Direct appropriations carry a low Byrd rule risk. The notes for counsel raise points of drafting: name the program that Sec. 502 funds, and ask how much of the money is paid out after the budget window.|IIC Act notes for counsel|
 |Reach (R)|4|Safer water for the 90% of Americans on public water systems, publicly or privately owned.|983|
 |Who gains (W)|4|Clean water is about equal per person.|design|
 
-**Ten-year effect in Part VI:** Water infrastructure (IIC Act Title V): costs $98 billion; the grants against new contaminants (Sec. 503) are among the proposals not yet scored, so outside the totals.
+**Ten-year effect in Part VI:** Water infrastructure (IIC Act Title V): costs $108 billion, $10 billion of it for grants against PFAS and other new contaminants (Sec. 503).
 
 ### P88 · State Disaster Relief Trust Accounts
 
@@ -1352,7 +1352,7 @@ Phase I · Build · **Vehicle:** Executive (State) + statute (development charte
 |Reach (R)|3|Trade and security conditions for everyone; retaliatory tariffs cut farm exports by more than $27 billion in 2018–19.|1169|
 |Who gains (W)|3|Diffuse.|design|
 
-**Ten-year effect in Part VI:** Diplomatic restoration and development finance: costs $10 billion.
+**Ten-year effect in Part VI:** Development aid: restore the Millennium Challenge Corporation (E-1): costs $2 billion; the new development agency is among the proposals not yet scored, so outside the totals.
 
 ### P90 · Selective & Streamlined Immigration Policy
 
@@ -1410,11 +1410,11 @@ Phase II · Build · **Vehicle:** Bill 13 WFA, Title II
 |---|---|---|---|
 |Evidence it works (E)|4|Tier A studies in several settings: California's program doubled mothers' leave and raised later hours, and Germany's brought more mothers back to work after the benefit; but California's reduced first-time mothers' employment and earnings a decade on.|1249, 1251, 1250, 402|
 |Path from here (T)|3|A new social-insurance program; its fit with reconciliation is uncertain (moderate-to-high Byrd risk), so it may need 60 Senate votes.|Part VII|
-|Legal durability (L)|3|New program architecture carries moderate-to-high Byrd exposure; job protection is already split into a standalone title.|Part VII|
+|Legal durability (L)|3|New program architecture carries moderate-to-high Byrd exposure; job protection is already split into a standalone title. If the Byrd rule strikes the program, its title can go as an ordinary bill, which takes 60 votes.|Part VII|
 |Reach (R)|4|Paid leave for tens of millions of workers at births, illnesses and caregiving.|815|
 |Who gains (W)|4|Lower-wage workers are least likely to have paid leave: in 2023, 13% in the lowest-paid quarter of jobs had paid family leave from their employer, against 44% in the highest-paid quarter (CRS, 2026).|1252|
 
-**Ten-year effect in Part VI:** Paid family and medical leave benefits (WFA Title II): costs $592 billion; Paid leave dedicated contribution, set to cover the program (WFA Title II Sec. 203): raises $592 billion.
+**Ten-year effect in Part VI:** Paid family and medical leave benefits (WFA Title II): costs $652 billion; Other taxes lost because employers pay half of the paid leave contribution (WFA Title II Sec. 203): costs $97 billion; Paid leave dedicated contribution, set to cover the program (WFA Title II Sec. 203): raises $652 billion; the income tax on the leave benefits that States pay (Sec. 202(d)) is among the proposals not yet scored, so outside the totals.
 
 ### P94 · Federal Paid Sick Leave Standard
 
