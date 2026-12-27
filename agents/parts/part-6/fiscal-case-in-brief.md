@@ -10,8 +10,6 @@ One piece of The American Renewal Agenda, a proposed plan and not law, cut by a 
 
 *Figure: the ten-year central case, FY2030–2039. Bars to the right add to the deficit; bars to the left reduce it. Costs are grouped by area; revenue lines are shown one by one.*
 
-<!-- FISCAL_CHART -->
-
 **What it costs**
 
 The agenda does not pay for itself. Its Social Security bill aside, it adds about $495 billion to federal deficits over the ten fiscal years 2030 to 2039, interest included, if every estimate comes true (▲ $495B), and about $660 billion in the middle of the 20,000 outcomes that our model works through; seven outcomes in ten cost more than $495 billion. Its scored proposals cost $4.51 trillion and raise or save $4.11 trillion. The gap between the two is $0.40 trillion, and interest on it adds $95 billion. The largest costs are paid leave ($652 billion), the end of two Medicaid rules ($607 billion), childcare in two stages ($603 billion), the Indian Health Service ($556 billion) and the health premium credits ($421 billion).
@@ -26,7 +24,7 @@ Of each dollar raised or saved, companies pay 39 cents, high earners 30, the lea
 - **Insurers and hospitals.** Medicare pays them $379 billion less: rural hospitals are exempt and no guaranteed benefit is cut, though members of private Medicare plans can expect on average to pay more out of pocket and get fewer extras.
 - **The rest.** Tax enforcement, the public option and a levy on large digital platforms.
 
-On average the lower three fifths of households come out ahead, the fourth about even, and the highest pays; in a single year about three of four lose (Who Gains and Who Pays).
+On average the lower three fifths of households come out ahead, the fourth about even, and the highest pays; a household in the lower four fifths pays about $540 a year and gets about $1,500 back. In a single year about three of four households still lose, because the help comes in a few years of a life (Who Gains and Who Pays).
 
 **What is not in the total**
 
@@ -45,8 +43,8 @@ On average the lower three fifths of households come out ahead, the fourth about
 
 **Four weak points**
 
-- **The official count is worse.** It leaves out what tax enforcement brings in and counts what it costs. On it, with this agenda's other numbers, the first budget bill (the COLT and IIC Acts and ECFA Title II) is about $199 billion short over ten years: $119 billion without what enforcement brings in, and $80 billion for the added IRS staff at $8 billion a year, an amount that the bill leaves open.
-- **Much of the cost is this review's own count.** More than 40 cents of each dollar of cost rest on this agenda's own estimates.
+- **By the official rules it comes out worse.** It leaves out what tax enforcement brings in and counts what it costs. On it, with this agenda's other numbers, the first budget bill (the COLT and IIC Acts and ECFA Title II) is about $199 billion short over ten years: $119 billion without what enforcement brings in, and $80 billion for the added IRS staff at $8 billion a year, an amount that the bill leaves open.
+- **Much of the cost is this agenda's own estimate.** More than 40 cents of each dollar of cost rest on this agenda's own estimates.
 - **The calm after 2039 rests partly on an end date.** Recession help ends by law. If a later Congress renewed it, the agenda would cost more than it raises in every year of the projection, and the added debt in 2059 would be about twice as large, 2.2 points of GDP instead of 1.1. And the projection leaves out universal coverage, which could start in these years.
 - **Some things stand in no number.** Among them are a check to households, about $140 billion each time if Congress votes one, and the items listed as not yet scored. The interest on refunds if a court ends the billionaire tax, about $40 to $50 billion, is counted in the case that the tax falls and not in the total.
 

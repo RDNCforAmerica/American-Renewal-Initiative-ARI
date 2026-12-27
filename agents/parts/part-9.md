@@ -21,7 +21,7 @@ One piece of The American Renewal Agenda, a proposed plan and not law, cut by a 
 |8|**HCI Act** — Housing & Community Investment Act of 2031|Federal-State Partnership|I / II|Homes for Americans. Not investment portfolios.|
 |5|**BWDS Act** — Billionaire Wealth Gains & Digital Services Tax Act of 2032|Second Reconciliation Window (one bill with FSW)|II|Fair contribution from those who benefited most.|
 |4|**FSW Act** — Family Stability & Workforce Investment Act of 2032|Second Reconciliation Window (one bill with BWDS)|II|We did what we said. It worked. Now we expand it.|
-|6|**POHE Act** — Public Option Healthcare Expansion Act of 2032|Sectoral Legislation|II|If you like your plan, keep it. If you want a better option, one exists.|
+|6|**POHE Act** — Public Option Healthcare Expansion Act of 2032|Sectoral Legislation|II|One more choice for health insurance. Nobody has to take it.|
 |7|**DRDO Act** — Digital Rights & Data Fiduciary Act of 2031|Sectoral Legislation|I / II|Your data, held in trust for you. And your kids' brains are not a product.|
 |12|**NFSA** — National Firearm Standards Act of 2032|Sectoral Legislation|II|The military will train you for free. The right is preserved. Accountability comes with it.|
 |10|**AIPE Act** — American Innovation & Public Equity Act|AI & Capital Framework|II|AI was built on American research and American data. Americans share in what it builds.|

@@ -20,15 +20,19 @@ Between 1947 and 1979 family incomes doubled, after inflation, on every rung of 
 
 From the late 1970s on, much of this was taken apart, by both parties. It was not a conspiracy, and some of it was overdue. But much of it was won by interests that stood to gain from deregulation, privatization, and the defunding of oversight. From 1979 to 2025 the income that marks the top of the lowest fifth grew by 32 percent, and the income that opens the top 5 percent by 105 percent [Source 2252]. An hour of work produces almost two and a half times as much as in 1979; the full-time worker in the middle earns 13 percent more, benefits not counted [Source 2254].
 
+*Picture: Family incomes since 1947. In the PDF and on the website.*
+
 ## The Three Pillars
 
 The diagnostic question that runs through every proposal in this agenda is the same: what does a functioning advanced society look like, and what specifically stands between us and that? That question — applied consistently — produces a coherent governing model.
 
-Healthcare, education, and infrastructure are not separate issues with separate constituencies. They are the three pillars on which broad prosperity rests, and in all three this country gets too little. We spend about twice as much per person on health care as other wealthy nations [Source 41], and 28 million people have no insurance [Source 900]. Childcare takes 29 percent of a couple's income in the OECD's comparison; the average is 9 [Source 42]. Our fifteen-year-olds are only average in mathematics [Source 1615]. Poor roads, pipes and power lines cost each household about $2,700 a year, by the civil engineers' count [Source 146]. When those pillars are strong, people can absorb economic disruption, take risks, and participate fully in civic life. When they are weak, everything is harder.
+Healthcare, education, and infrastructure are not separate issues with separate constituencies. They are the three pillars on which broad prosperity rests, and in all three this country gets too little. We spend about twice as much per person on health care as other wealthy nations [Source 41], and 28 million people have no insurance [Source 900]. Full-time care for two small children takes 29 percent of a couple's income in the OECD's comparison; the average is 9 [Source 42]. Our fifteen-year-olds are only average in mathematics [Source 1615]. Poor roads, pipes and power lines cost each household about $2,700 a year, by the civil engineers' count [Source 146]. When those pillars are strong, people can absorb disruption, take risks, and participate fully in civic life. When they are weak, everything is harder.
 
 Infrastructure here includes the homes people live in. Housing rests on the same land, permits, and public works as energy, transport, and water, and the agenda treats it as part of the same pillar.
 
 > **Many of the policies in this framework have been tried, in other democracies or in U.S. States. That does not make all of them proven, and this agenda says which are. By its own scores, 36 of 114 proposals rest on strong evidence, 53 on mixed evidence, and 25 on thin evidence. Where it is strong, the question is not whether they work. It is how to build the political path from here to there.**
+
+*Picture: How strong the evidence is. In the PDF and on the website.*
 
 ## What This Agenda Is — and Is Not
 

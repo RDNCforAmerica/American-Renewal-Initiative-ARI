@@ -57,6 +57,62 @@ This is a public document. It is meant to be picked up and carried — by candid
 
 -----
 
+## What It Would Mean for You
+
+The bills, seen from the kitchen table: whom they help, which bill does it, and in which phase. All of it depends on Congress.
+
+**Raising kids**
+
+- Licensed childcare at 7% of income, paid monthly from 2031 until school, within limits (COLT · I)
+- Then for every family with working parents, school-age children too, as licensed places grow (FSW · II)
+- Children's investment accounts, the poorest first, from what childcare leaves (FSW · II)
+
+**Working**
+
+- Earned paid sick time, phased in for small employers (WFA · I)
+- A minimum wage that rises in steps, then with prices (ECFA · I)
+- Paid family and medical leave, for the self-employed too (WFA · II)
+
+**Getting care**
+
+- ACA premium credits restored; no proof of work hours for Medicaid (COLT · I)
+- Medical debt kept off credit reports (ACFM A · I)
+- A public option, then universal coverage: a contribution from pay instead of premiums (POHE · II, UCT · III)
+
+**Renting or buying**
+
+- Grants for towns that legalize more homes and permit faster (HCI · I)
+- Rewards for States that restrict large corporations buying up existing homes (HCI · I)
+- Grants for affordable construction (HCI · I)
+
+**Retired, or close to it**
+
+- Full Social Security checks for longer: without a law they fall by more than a fifth in late 2032 (S-6 · I)
+- No current Social Security benefit is cut; whoever turns 62 from then on gets at least 125% of the poverty line at 67, after 30 years of work (S-6 · I)
+- Medicare Advantage's guaranteed benefits kept; extras may shrink and out-of-pocket costs may rise (COLT · I)
+
+**Paying taxes**
+
+- Simple returns pre-filled free; Direct File made permanent (COLT · I)
+- No individual income-tax rate rise below $300,000 ($600,000 for couples) (all bills)
+- A paid-leave contribution: about 25 cents for each $100 of your pay, as much from your employer (WFA · II)
+
+**Borrowing and shopping**
+
+- All-in prices, with fees shown up front (ACFM A · I)
+- Loan rates capped at 36%, the servicemember standard (ACFM A · I)
+- A federal right to repair (ACFM A · I)
+
+**Living in a rural area**
+
+- Rural health program made permanent; rural hospitals exempt from the outpatient pay change (COLT · I)
+- Water systems and lead-pipe replacement funded (IIC · I)
+- The public option opens first where doctors and insurers are scarce (POHE · II)
+
+**Who pays for it** stands in Part VI. On average the lower three fifths of households come out ahead, the fourth about even, and the highest pays. A household in the lower four fifths pays about $540 a year on average and gets about $1,500 back, about $1,060 of it in services such as childcare and health coverage. In a single year about three of four households still lose, half of them more than $500: the help comes in a few years of a life, while the contribution for leave and part of the taxes on companies come every year. Over ten years, with the Social Security checks that the plan keeps, about six of ten households come out ahead.
+
+-----
+
 ## Contents
 
 - Part I — The Argument

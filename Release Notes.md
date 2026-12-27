@@ -1,5 +1,35 @@
 # The American Renewal Agenda: Release Notes
 
+These notes cover three releases that lie close together. First comes what is new in this one, then the notes of December 27 and of December 26, 2026, word for word. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
+
+## New in this release
+
+This is a small release. No proposal, score, amount or bill has changed. It brings forward what was in the plan already but hard to find.
+
+- **An answer to Project 2025.** The table that sets this plan beside Project 2025 stood near the end of Part VI. It now stands in Part II, and "Why this plan" on the website has a [section on it](https://americanrenewalagenda.org/why/#an-answer-to-project-2025).
+- **24 goals, set in advance.** For each, Part IV says where the country stands today and where it should stand five years after the law or order takes effect. The website now has [a page for them](https://americanrenewalagenda.org/delivery/goals/).
+- **What it would mean for you.** A new page before the contents lists what the bills would do, for people who raise kids, work, rent, or are close to retirement. It also says who pays.
+- **Six pictures in the PDF:** family incomes since 1947, what has outrun pay, how strong the evidence is, who gains and who pays, childcare, and health care.
+- **What people pay, and what comes back.** The table of who gains and who pays now shows both sides. On average people in four of the five income groups get back more than they pay: a household in the lower four fifths pays about $540 a year and gets about $1,500 back, about $1,060 of it in services. In a single year about three of four households still lose, and a new picture shows why. Over ten years about three of ten households come out ahead and more than half behind; with the Social Security checks that the plan keeps, about six of ten come out ahead.
+- **What the Core costs on its own.** The twelve priorities alone would add more to deficits than the whole agenda, because most of the taxes that pay for it are not among them. The plan and the Candidate Brief now say so.
+- **The short files say why the plan exists,** not only what it is.
+- **For AI agents:** `AGENTS.md` says what the plan is for, links to every file, and names the day of its text. A list of all bills is new. People who work with an AI find [a page of their own](https://americanrenewalagenda.org/agents/) on the website.
+
+### What the last release got wrong
+
+- `AGENTS.md` named two folders that open only in this repository. On the website the same addresses led to an error page.
+- It said that a program cuts the small files from the full text. The files of the proposals also hold rows from the Scoring Sheet and the two guides.
+- The website's picture of who gains and who pays counted households, not dollars. A small loss looked as large as a big gain. Every number was right, and the picture still misled.
+- On the website, "When it starts" gave the months in which Congress works on a bill. For childcare it said "between January 2029 and mid-2030", but the first monthly payment comes in January 2031. The line now says what people would notice, and when.
+- The list of what the bills would do for you promised universal coverage with no premiums, and did not name the contribution from pay that replaces them. It gave no date for the childcare help, which starts in January 2031. And it put a higher minimum pension under "Retired", though only people who turn 62 later would get it.
+- The One-Page Summary listed the twelve first-term priorities, and gave only the cost of the whole agenda. It now gives both.
+- The bill for a public option carried the message "If you like your plan, keep it." Nobody can promise that. The message is gone.
+- The table beside Project 2025 named the cost of the 2025 tax law, as if it were Project 2025's. That law left out its tax rates.
+
+AI readers who did not know the plan tried this release before it came out. They found most of these.
+
+# The notes of December 27, 2026
+
 These notes cover two releases that lie close together. First comes what is new in this one, then the notes of December 26, 2026, word for word. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
 
 ## New in this release

@@ -17,7 +17,7 @@ The text stands in 16 pieces:
 - [Long-Run Commitments Outside the Ten-Year Window](part-6/long-run-commitments.md): The Thirty-Year Projection, FY2030–2059 · Universal Coverage: What It Would Cost and Who Would Pay
 - [Effects on the Economy and on Households](part-6/effects-on-the-economy.md)
 - [Who Gains and Who Pays](part-6/who-gains-and-who-pays.md)
-- [Five Conclusions](part-6/five-conclusions.md): The Durability Contrast
+- [Five Conclusions](part-6/five-conclusions.md)
 - [Working Values for Amounts the Bills Leave Open](part-6/working-values.md)
 - [Reproducing These Numbers](part-6/reproducing-these-numbers.md)
 
