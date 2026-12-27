@@ -9,7 +9,7 @@ Healthcare. Education. Infrastructure.
 |                    |                                      |
 |--------------------|--------------------------------------|
 |**115** Proposals   |**16** Draft bills |
-|**1,457** Sources cited|**14** Policy categories        |
+|**1,464** Sources cited|**14** Policy categories        |
 
 *Authored by the Reform Democrats of the New Commonwealth · Published for public adoption by the American Renewal Initiative*
 
@@ -23,7 +23,7 @@ The American Renewal Agenda (Project ARA) is the single consolidated public text
 
 It is built as a citable governing roadmap rather than a campaign pamphlet. Project 2025 showed that a detailed, sequenced plan prepared in advance is a powerful political instrument. This agenda takes the same approach in the public interest: scored and sourced so it can be audited, and published in full so it can be adopted, criticized, and improved by anyone.
 
-**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete. The bills in Part IX are draft legislation: their structure and main provisions are written, but some pieces are still to be drafted (Parts IV, V and IX name them), and the dollar amounts, rates, thresholds, and dates marked [TBD] must be set before any bill is introduced, the policy choices by its sponsors and Congress and the rest by legislative counsel, agency technical staff, and the Congressional Budget Office (Part VII). In the UCT Act a number in brackets, such as [12], is this review's suggestion, and [for Congress] marks a choice that voters should hold Congress to. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 26, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
+**What is finished, and what is not.** The policy framework — the proposals, their scores and sources, the implementation sequence, and the fiscal and constitutional analysis — is complete. The bills in Part IX are draft legislation: their structure and main provisions are written, but some pieces are still to be drafted (Parts IV, V and IX name them), and the dollar amounts, rates, thresholds, and dates marked [TBD] must be set before any bill is introduced, the policy choices by its sponsors and Congress and the rest by legislative counsel, agency technical staff, and the Congressional Budget Office (Part VII). In the UCT Act a number in brackets, such as [12], is this review's suggestion, and [for Congress] marks a choice that voters should hold Congress to. The executive-action texts in Part VIII are model instruments that have not been reviewed by government counsel. Facts, figures, and legal status are current as of October 2026 unless a later date is given. Every cited source was checked against the sentence that cites it, and every citation in the bills against the official U.S. Code, by December 27, 2026, the date the Source Reference Guide carries. Part VII lists the pending matters to re-check.
 
 **How to read this document:** The volume has five sections — The Case (Parts I–II), The Platform (Parts III–V), The Analysis (Parts VI–VII), The Texts (Parts VIII–IX), and Reference (Parts X–XII and the glossary). The section name appears in every page header. Parts I–II make the argument and state the principles. Part III is the scored framework at a glance — all 115 proposals. Part IV is the implementation sequence, with the Day-1 cabinet briefing. Part V explains every proposal in depth, with the evidence behind each score. Part VI makes the fiscal-feasibility case. Part VII tests all sixteen bills against the Constitution and the Senate's rules. Part VIII supplies model texts for the executive actions. Part IX is the legislative core: a summary card and the draft text of every bill. Part X documents the scoring methodology, Part XI is the source register, and Part XII is a note on method and authorship, followed by a glossary of terms and abbreviations.
 
@@ -40,7 +40,7 @@ This is a public document. It is meant to be picked up and carried — by candid
 - **For a first-term agenda** — the Core Agenda at the opening of Part III: twelve priorities, each critical and each with support across party lines or a bipartisan record.
 - **For policy positions and debate preparation** — Part III at a glance and Part V in depth.
 - **For legislative staff and drafting counsel** — Part VII (constitutional and procedural durability), Part VIII (executive action texts), and Part IX: the draft text of all sixteen bills and five of the six standalone vehicles.
-- **For journalists, scholars, and auditors** — Part VI (fiscal feasibility), Part VII (legal durability), Part X (methodology), and Part XI (source register). Every cited claim can be traced to its source; Parts I and II are argument and cite little. Part XII says how the text is checked, and the build kit lets you run the checks yourself.
+- **For journalists, scholars, and auditors** — Part VI (fiscal feasibility), Part VII (legal durability), Part X (methodology), and Part XI (source register). Every cited claim can be traced to its source; Parts I and II make the argument, and their facts carry a source, there or in the Part they come from. Part XII says how the text is checked, and the build kit lets you run the checks yourself.
 - **For everyone** — All of it. Read it, share it, adapt it. Disagree with it in public if you disagree — that is what a serious document is for.
 
 ### If You Are Running on This
@@ -51,7 +51,7 @@ This is a public document. It is meant to be picked up and carried — by candid
 
 **How to describe the relationship.** "I'm running on the American Renewal Agenda — a detailed governing platform authored by the Reform Democrats of the New Commonwealth. It's publicly available. I didn't invent it, but I believe in it, and I'm committed to delivering it."
 
-> **The window is open. The plan is written, the bills are drafted, and the evidence is published. What is needed now is people willing to carry it forward.**
+> **The plan is written, the bills are drafted, and the evidence is published. What is needed now is people willing to carry it forward.**
 
 -----
 
@@ -81,38 +81,38 @@ This is a public document. It is meant to be picked up and carried — by candid
 
 ## The Core Thesis
 
-The United States built something remarkable: a governing system, a broad middle class, and public institutions capable of keeping concentrated power in check. That system has been methodically weakened — by corporate interests that found it more profitable to capture government than compete within it, and by an ever-expanding defense economy that continues to consume public resources that could be building the country from within. The result is a country where the cost of living rises every year, the institutions meant to protect ordinary people have been hollowed out, and neither major party has offered a coherent plan to reverse it.
+The United States built something remarkable: a governing system, a broad middle class, and public institutions capable of keeping concentrated power in check. Much of it has been weakened over the past forty-five years, by interests that found it more profitable to shape the rules than to compete under them, and by both parties, which let it happen. Americans pay more for health care and for childcare than families in other rich countries [Sources 41, 42], and the agencies meant to protect them are losing their staff [Source 1640]. We know of no plan from either major party that puts its bills, its costs and its sources on the table, so that voters can hold it to its word.
 
 > **Project 2025 showed how much a detailed governing roadmap can accomplish. This is a roadmap for rebuilding — equally specific, equally serious, built around the public interest. Not a reaction. A plan.**
 
 ## What Was Built, and What Was Taken
 
-The post-war American system was not perfect. But it worked in ways worth understanding, because understanding what worked is the precondition for rebuilding it.
+The post-war American system was not perfect, and it had one advantage that will not come back: much of the industrial world lay in ruins [Source 2257]. But it worked in ways worth understanding, because understanding what worked is the precondition for rebuilding it.
 
-Between roughly 1945 and 1980, the United States maintained a set of institutional arrangements that produced broadly shared economic growth: regulated financial markets, progressive taxation, strong labor protections, public investment in infrastructure and education, and government agencies with genuine enforcement capacity. These were not accidental. They were the result of political choices made after the failures of unregulated markets had become undeniable.
+Between 1947 and 1979 family incomes doubled, after inflation, on every rung of the ladder, from the lowest fifth to the top 5 percent [Source 2252]. Those were years of regulated financial markets, progressive taxation, strong labor protections, public investment in infrastructure and education, and government agencies with genuine enforcement capacity. Economists argue about how much each of these did. But none of them was an accident. They were political choices, made after the failures of unregulated markets had become undeniable.
 
-The dismantling of those arrangements began in earnest in the 1980s and accelerated across both parties through the 1990s and 2000s. It was not a conspiracy — it was a sustained ideological and lobbying effort by interests who stood to gain from deregulation, privatization, and the defunding of oversight. The results are now visible everywhere: healthcare costs that consume an ever-larger share of household income, wages that have not kept pace with productivity for five decades, public agencies that lack the staff to enforce the laws they are supposed to administer, and an infrastructure deficit measured in the trillions.
+From the late 1970s on, much of this was taken apart, by both parties. It was not a conspiracy, and some of it was overdue. But much of it was won by interests that stood to gain from deregulation, privatization, and the defunding of oversight. From 1979 to 2025 the income that marks the top of the lowest fifth grew by 32 percent, and the income that opens the top 5 percent by 105 percent [Source 2252]. An hour of work produces almost two and a half times as much as in 1979; the full-time worker in the middle earns 13 percent more, benefits not counted [Source 2254].
 
 ## The Three Pillars
 
 The diagnostic question that runs through every proposal in this agenda is the same: what does a functioning advanced society look like, and what specifically stands between us and that? That question — applied consistently — produces a coherent governing model.
 
-Healthcare, education, and infrastructure are not separate issues with separate constituencies. They are the three pillars on which every advanced society’s broad prosperity rests — and they are precisely what has been most systematically attacked, corporatized, and neglected over the past several decades. When those pillars are strong, people can absorb economic disruption, take productive risks, and participate fully in civic life. When they are weak — as they currently are in the United States — everything else becomes harder.
+Healthcare, education, and infrastructure are not separate issues with separate constituencies. They are the three pillars on which broad prosperity rests, and in all three this country gets too little. We spend about twice as much per person on health care as other wealthy nations [Source 41], and 28 million people have no insurance [Source 900]. Childcare takes 29 percent of a couple's income in the OECD's comparison; the average is 9 [Source 42]. Our fifteen-year-olds are only average in mathematics [Source 1615]. Poor roads, pipes and power lines cost each household about $2,700 a year, by the civil engineers' count [Source 146]. When those pillars are strong, people can absorb economic disruption, take risks, and participate fully in civic life. When they are weak, everything is harder.
 
 Infrastructure here includes the homes people live in. Housing rests on the same land, permits, and public works as energy, transport, and water, and the agenda treats it as part of the same pillar.
 
-> **Most of the policies in this framework are not experiments. They have been tried in other democracies or in U.S. States, and their evidence scores say how strong the record is. Where it is strong, the question is not whether they work. It is how to build the political path from here to there.**
+> **Many of the policies in this framework have been tried, in other democracies or in U.S. States. That does not make all of them proven, and this agenda says which are. By its own scores, 36 of 114 proposals rest on strong evidence, 53 on mixed evidence, and 25 on thin evidence. Where it is strong, the question is not whether they work. It is how to build the political path from here to there.**
 
 ## What This Agenda Is — and Is Not
 
 - **It is not a party platform.** It is a governing vision for anyone — of any party or none — who believes government should work for the people it serves. It was authored by reform Democrats; it belongs to whoever will carry it.
 - **It is not a collection of wish-list items.** Every proposal is sequenced by feasibility and by what it depends on and organized into implementation phases, and every bill's card names the attack to expect and a fallback. It is designed to survive contact with political reality.
 - **It is not anti-business.** It is pro-competition. The antitrust provisions, the data-rights framework, the patent reform proposals — these are designed to make markets work better for more people, not to eliminate them.
-- **It is not anti-military.** It is pro-national-security-broadly-defined. A nation whose grid is vulnerable, whose most advanced chips are mostly made abroad, and whose infrastructure is crumbling is not a secure nation — regardless of how large its defense budget is.
+- **It is not anti-military.** It takes a broad view of national security. A nation whose grid is vulnerable, whose most advanced chips are mostly made abroad, and whose Defense Department has never passed an audit is less secure than its budget suggests [Source 1726].
 
 > **What it is: a governing synthesis. A coherent answer to the question of what government is for, translated into specific policy, sequenced into a realistic implementation roadmap, and defended against the opposition it will inevitably face.**
 
-> **One difference is decisive, and worth stating at the outset. Project 2025 was built to move fast, and much of it rests on executive action that a future administration can undo. This agenda is built to survive contact with power: sequenced for durability, anchored in constituencies that resist rollback, and, in every economic scenario modeled, adding less to deficits in the scored parts of its first two phases than the 2025 tax law does. Speed was their advantage. Endurance is ours.**
+> **One difference is decisive, and worth stating at the outset. Project 2025 was built to move fast, and much of it rests on executive action that a future administration can undo. This agenda is built to last. Its steps come in an order that makes them hard to undo, and they start with help that people would miss. And in every economic scenario modeled, the scored parts of its first two phases add less to deficits than the 2025 tax law does. Speed was their advantage. We are betting on endurance.**
 
 -----
 
@@ -127,10 +127,10 @@ Infrastructure here includes the homes people live in. Housing rests on the same
 These three principles are the spine of every position in this framework. Any specific proposal should trace back to at least one of them.
 
 **1 · The system was built to work — and can be again.**
-Healthcare, infrastructure, education, and democratic accountability all function in comparable countries right now. The question is not whether these things are possible. It is whether we are willing to fight for them. This is not a call for something radical, and most of it has been tried. It is a call to do what we already know how to do.
+Other large, wealthy democracies insure nearly all of their people [Source 1411], and most let families pay far less for childcare [Source 42]. None of them has solved everything: Finland's schools, long the model, have been slipping since 2006 [Sources 1121, 1614]. But they show what is possible. The question is whether we are willing to fight for it. This is not a call for something radical. Much of it has been tried, and where it has not, this agenda says so.
 
 **2 · Corporate capture is a root cause, not a side effect.**
-The cost of healthcare, the absence of childcare, the stagnation of wages, the decay of public institutions — these are not accidents. They are the predictable result of policy shaped to serve concentrated interests over citizens. This is not a left or right critique: free-market conservatives call it cronyism, progressives call it capture, and both are describing the same thing. Naming it clearly is the first step to changing it. It is not the only cause. Local land-use politics, constitutional veto points, an aging population, thin administrative capacity, and a harder world abroad all play a part, and the proposals address each on its own terms.
+High health care prices, missing childcare, pay that lags behind, weakened public institutions: much of this follows from policy shaped to serve concentrated interests over citizens. Three of four American industries have become more concentrated since the late 1990s [Source 64]. This is not a left or right critique: free-market conservatives call it cronyism, progressives call it capture, and both are describing the same thing. Naming it clearly is the first step to changing it. It is not the only cause. Local land-use politics, constitutional veto points, an aging population, thin administrative capacity, and a harder world abroad all play a part, and the proposals address each on its own terms.
 
 **3 · A roadmap beats a reaction.**
 Project 2025 succeeded in part because it existed — detailed, sequenced, ready to execute the moment power was available. The American Renewal Agenda is the counter-roadmap: equally specific, equally serious, built around the public interest. Outrage without architecture changes nothing.
@@ -156,19 +156,19 @@ The principles say why the agenda exists; the commitments say what it owes. Ever
 The diagnosis comes before the policy. Once the problem is named in these terms, the solutions follow from it.
 
 **1 · The Cost-of-Living Diagnosis**
-Americans are not struggling because of personal failure. They are struggling because healthcare, childcare, housing, and education have been transformed from shared infrastructure into profit centers. The cost of a functional life has been allowed to outpace wages for decades. That is a policy choice, made by people who benefited from it.
+Most Americans who struggle have not failed. Much of what weighs on a family has grown dearer faster than its pay. Since 2000 hourly pay has risen by 131 percent and prices overall by 93 percent. But hospital care costs 278 percent more, college 195 percent, childcare 155 percent, and rent 142 percent. Not everything outran pay: food rose by 92 percent, and medical care as a whole by 125 [Source 2253]. No single villain did this. But much of it follows from rules that Congress and the States made, and rules can be changed.
 
 **2 · The Institutional Decay Diagnosis**
-Federal inspectors, regulators, and oversight bodies were defunded not by accident but by design — because they were effective. Corporations do not fear an EPA stripped of enforcement staff. Politicians do not fear an FEC that has been defanged. Restoring those institutions is not bureaucracy expansion. It is accountability restoration.
+The agencies that are meant to watch over the powerful are being weakened, by decision and not by accident [Source 2256]. In 2025 the EPA lost 14 percent of its staff, the FDA 21 percent [Source 1640], and the IRS almost 28,000 people [Source 311]. The Federal Election Commission could not vote for more than a year and a half, because its seats stood empty [Source 2255]. Corporations do not fear an agency without inspectors. Politicians do not fear a commission that cannot vote. Restoring those institutions is not bureaucracy expansion. It is accountability restoration.
 
 **3 · The Governing-Vision Diagnosis**
-Both parties have produced good individual policies, and neither has produced a durable governing vision. Without a shared theory of what government is for, elections erase each other’s work and nothing compounds. This framework is not a rejection of either party’s voters — it is an attempt to give the country the spine its politics are missing: a plan built to outlast any single election.
+Both parties have produced good policies, and some have lasted: Social Security, Medicare. But without a shared idea of what government is for, elections more and more erase each other's work. A rule of 2024 held what families pay in the federal childcare program to 7 percent of their income. A rule of May 2026 ended it [Source 2151]. This framework is not a rejection of either party's voters. It is an attempt to give the country the spine its politics are missing: a plan built to outlast any single election.
 
 **4 · The Project 2025 Diagnosis**
 Project 2025 understood that a detailed plan, written before an election, beats improvising after it, and many of its recommendations have been carried out or begun, largely by executive action [Source 2105]. That lesson is about method, not party. This framework applies it to a different goal, and builds for durability, so that its gains outlast any single election. It does not copy Project 2025's database of people to staff a government [Source 1183]: who serves is for the President the voters elect, and for the Senate.
 
 **5 · The Opportunity Diagnosis**
-The conditions for structural reform rarely align. Public trust in the status quo is low. The failure of trickle-down economics is visible. Voters across the spectrum — many of whom feel neither party speaks for them — are looking for direction. A coherent governing vision — specific, sequenced, and serious — has a better chance of taking hold right now than at almost any point in recent memory. The window is open. The question is whether anyone walks through it.
+The conditions for structural reform rarely align, and nobody knows how long a window stays open. Only 17 percent of Americans trust the government in Washington, close to the lowest since the question was first asked in 1958 [Source 1963]. Large tax cuts for the rich, studied over fifty years in 18 wealthy countries, made incomes more unequal and brought no measurable gain in growth or jobs [Source 2258]. Voters across the spectrum, many of whom feel that neither party speaks for them, are looking for direction. This agenda is specific, sequenced, and open to checking. The question is whether anyone walks through the window.
 
 ## Questions This Agenda Must Answer
 
@@ -190,9 +190,9 @@ A governing plan should be able to answer its strongest objections in plain term
 
 **Will it raise taxes on working people?** Income-tax rates, no. A contribution for paid leave, yes, and part of what companies pay reaches workers too. Individual income-tax rates stay as they are, with four exceptions, all at the top. Three start at $300,000 of income for a single filer and $600,000 for a couple: a surtax, at the rate the law sets for each year (2% for 2033, rising to 5% from 2041); carried interest, the share of an investment fund's profits that goes to its managers, taxed at the same rates as wages; and the 3.8% investment income tax on the business income of owners who actively run a partnership or S corporation, as the self-employed at that level already pay. The fourth starts at $1 million of income, where capital gains and dividends are taxed at the same rates as wages. From 2041 the next dollar of the highest salaries would bear about 44.6 cents of federal tax, against 39.35 today (P14). Once in a lifetime, an owner who sells a family business keeps today's tax on up to $5 million of the gain (P4). A fifth exception is held in reserve: a surcharge on high earners' gains from AI companies, if the AI fund's fallback is used (AIPE Act, Sec. 8). New revenue comes from closing loopholes used by the very wealthy, from taxing billionaires' new investment gains as income, and from taxing large gains at gift or death, whatever the owner's income: beyond $5 million of gain at death, or once lifetime gifts pass $1 million. A surviving spouse pays nothing until selling, and if a parent gives the business to the child who runs it, the tax waits until it is sold or the family stops running it. New revenue also comes from levies on the largest digital platforms and on large AI companies, a stricter limit on larger businesses' interest deductions, a surcharge on corporate and corruption penalties, U.S. corporations' foreign profits taxed at the full rate, a corporate rate of 28% for companies of every size, below the 35% top rate in force before 2018, and enforcement aimed at incomes over $400,000, complex partnerships and offshore accounts. None of the enforcement money may be used to raise audit rates on incomes under $400,000 above what they were in the last year before the law, or in fiscal 2022 if that was lower. Three of the new taxes can reach buyers at any income: an excise on legal cannabis sales (SCPS Act, Sec. 604), and the digital and AI levies where a company passes them on (BWDS Act, Sec. 101(d); AIPE Act, Sec. 4(d)(3)). Payroll contributions, yes, in three places, and each pays for something named. From 2033 a contribution pays for paid leave: an estimated 50 cents for each $100 of all pay, half from the worker and half from the employer, so about $125 a year each at $50,000; the self-employed pay both halves (the bill leaves the ceiling open). It buys leave with a new child, by birth, adoption or foster care, in serious illness and to care for a close relative, free of federal income and payroll tax; States decide about their own tax. The rate is set each year to cover the benefits. In a recession it stands still, and a reserve and a loan from the Treasury carry the difference; afterwards it is higher for some years, until both are made good. Under S-6, the Social Security tax also applies to earnings above $250,000, so it reaches some people below the income-tax lines above; that money goes only to Social Security. And if Congress starts universal coverage in Phase III, a healthcare contribution on all wages, levied as Medicare's hospital tax is, helps pay for it beside general revenue, reaching its full rate in year nine at a rate Congress sets. That is the largest tax question in the agenda. For anyone who moves to the Fund, the contribution takes the place of premiums: the Fund charges none and caps cost-sharing by income. Households up to 150% of the poverty line get the worker's share back, or keep it in the paycheck if the worker signs for it, and those up to 300% get a part of it. Anyone eligible (a citizen, national or lawfully present resident who is not on Medicare) may join from the first day, and a worker covered by a job plan, their own or a family member's, or by the military's plan or veterans' care pays no share until their age band opens, by their age on the first day. A worker who adds the Fund to a job plan, or whose spouse or child on that plan joins it, pays from that day, and the job plan pays first. Once their band has opened, every worker not on Medicare pays, including those who keep a private plan, because a public plan that mostly sick people join cannot pay its way; a worker on Medicare, who may not join, pays no share. A worker without legal status pays it and cannot join, as with Medicare today. Employers pay their share from the first day, on top of the premiums for any plan they keep. If the Fund would still need general revenue for more than 45% of its costs, and by this agenda's own estimate it does at the start, a surtax on large corporations' profits above a routine return can rise a step on each of the five dates on which an age band opens; by law it may not take their top federal rate above 34.5%, so that rate stays below the 35% in force before 2018. Whether a household comes out ahead depends on the rate, on the coverage it has today and on what employers do with the premiums they save. Part VI shows who would pay less and who more at an example rate, and the official estimate made before Congress sets the start date must show it too (Part VII). Taxes on companies and on payrolls also reach workers. CBO and the Joint Committee on Taxation count a quarter of a corporate tax as borne by workers [Source 1944]: here about $0.4 trillion of the $1.6 trillion that the two taxes on companies raise over ten years. The Joint Committee also assumes that employers take their half of a payroll contribution out of pay [Source 2110]. Many of the workers who bear these costs are the ones whom the agenda's lower health, childcare and filing costs are meant to help. By this agenda's own estimate, the Social Security bill aside, the lower three fifths of households come out ahead on average in the first two phases, by about $700 to $1,800 a year; the fourth fifth comes out about even, and the highest pays. Most of the help is childcare and health coverage, not cash. In any one year the help goes to few and the cost to many: about 15 of 100 households gain more than $100, and about 73 lose more than $100, half of them more than $500 (Part VI).
 
-**Is this socialism?** Many of the proposals exist and work in countries such as Germany, Canada, Australia, Japan, Denmark, and the United Kingdom. A public health option alongside private insurance is not a takeover; antitrust enforcement is a tradition as old as Theodore Roosevelt; pre-filled tax returns are standard across most advanced tax systems. The agenda tests each proposal against the record of comparable democracies, and Part X says openly which values its scores weigh. Free-market conservatives and progressives alike have long opposed the capture of government by concentrated interests.
+**Is this socialism?** Many of the proposals are in use in countries such as Germany, Canada, Australia, Japan, Denmark, and the United Kingdom. A public health option alongside private insurance is not a takeover; antitrust enforcement is a tradition as old as Theodore Roosevelt; pre-filled tax returns are standard across most advanced tax systems. The agenda tests each proposal against the record of comparable democracies, and Part X says openly which values its scores weigh. Free-market conservatives and progressives alike have long opposed the capture of government by concentrated interests.
 
-**Have these ideas been tried?** Most have been tried in other democracies or in U.S. States, and Part V gives the evidence for every scored proposal. Where a proposal is genuinely new, its evidence score says so.
+**Have these ideas been tried?** Many have been tried in other democracies or in U.S. States, and Part V gives the evidence for every scored proposal. Where a proposal is genuinely new, its evidence score says so.
 
 **Does it weaken national defense?** It treats national security broadly: a Pentagon that can pass an audit, less dependence on contractors, stronger cyber defenses, and the domestic grid, supply chains, and semiconductor capacity that are themselves security assets. In Phase III part of the base defense budget may move to the healthcare reserve, but only in a year for which the Secretary of Defense certifies that readiness is not impaired (UCT Act, Sec. 302).
 
@@ -220,7 +220,7 @@ A grandmother who raises the child herself gets help with a licensed place, whet
 
 **Was this written by AI?** Most of the research and drafting was done with AI, and Part XII says how. One human author set the direction and made every policy choice; the sources are public and checked line by line in the companion Source Reference Guide, and legislation on AI safety is reserved for human drafting.
 
-**Politicians have promised this before. Why is this different?** Past promises usually failed for lack of a sequenced delivery plan or because everything depended on legislation that never came. This agenda begins delivering on Day 1 regardless of Congress, legislates in order of support, pays for its Phase II family programs with taxes raised for them, and sets measurable targets for its main Phase I promises (Part IV), to be reported in an annual public scorecard — so anyone can check what each phase promised against what it delivered.
+**Politicians have promised this before. Why is this different?** Past promises often failed for lack of a delivery plan, or because everything depended on a law that never came. This agenda begins delivering on Day 1 regardless of Congress, legislates in order of support, pays for its Phase II family programs with taxes raised for them, and sets measurable targets for its main Phase I promises (Part IV), to be reported in an annual public scorecard — so anyone can check what each phase promised against what it delivered.
 
 ## When Goals Conflict
 
@@ -296,7 +296,7 @@ A proposal enacted in stages (→) is counted once: Social Security (P22), term 
 
 ### ECONOMY & TAX REFORM — 15 proposals
 
-*The cost of living is a policy failure, not a market outcome.*
+*Much of what a family pays follows from rules, and rules can be changed.*
 
 |Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
@@ -320,7 +320,7 @@ A proposal enacted in stages (→) is counted once: Social Security (P22), term 
 
 ### HEALTHCARE & SOCIAL PROGRAMS — 10 proposals
 
-*The foundations of a functional life. Universal in comparable democracies. Non-negotiable in a serious governing agenda.*
+*The foundations of a functional life. Other wealthy democracies insure nearly all of their people.*
 
 |Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
@@ -402,7 +402,7 @@ A proposal enacted in stages (→) is counted once: Social Security (P22), term 
 
 ### INFRASTRUCTURE & ENERGY — 7 proposals
 
-*The country stopped building. The result is visible in every crumbling bridge, every supply chain crisis.*
+*What a country does not build and repair, its families pay for.*
 
 |Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
@@ -496,7 +496,7 @@ A proposal enacted in stages (→) is counted once: Social Security (P22), term 
 
 ### HOUSING & LAND USE — 6 proposals
 
-*The country stopped building homes too. Permission to build is a policy choice.*
+*The country builds too few homes. Permission to build is a policy choice.*
 
 |Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|
@@ -10142,7 +10142,7 @@ Where Part X sets out how proposals are scored, this register shows the evidence
 
 Every entry carries an evidence-tier rating: **A** official, court or peer-reviewed, or otherwise authoritative and non-partisan (an administration's own estimates are named as such where they are used), **B** think tank (but the surveys, reviews and trials of KFF, RAND and MDRC stand in A), working paper, news report, reference work, or civic or trade group of good standing, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **1,457 sources cited in this volume or in its Scoring Sheet**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. A few documents have two numbers, so two numbers beside a sentence are not always two sources. The Source Reference Guide covers the same 1,457 sources and gives each one a link, a summary, and its audit status. The 434 background sources that earlier releases listed are retired; their records are in the Build Kit.
+This register lists the **1,464 sources cited in this volume or in its Scoring Sheet**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. A few documents have two numbers, so two numbers beside a sentence are not always two sources. The Source Reference Guide covers the same 1,464 sources and gives each one a link, a summary, and its audit status. The 434 background sources that earlier releases listed are retired; their records are in the Build Kit.
 
 ### 1. Taxation & Fiscal Policy (5 entries)
 
@@ -10532,7 +10532,7 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |944|CBO, Options for Reducing the Deficit: 2025 to 2034 (Dec. 12, 2024)|Gov/Agency|A|
 |946|CRFB, "CBO's Revenue Savings Options" (Feb. 10, 2025)|Think Tank|B|
 
-### 22. Recent Additions (1,183 entries, 947–2251)
+### 22. Recent Additions (1,190 entries, 947–2258)
 
 |#|Source|Type|Tier|
 |---|---|---|---|
@@ -11719,6 +11719,13 @@ Some figures and rulings used in earlier research have since been replaced by ne
 |2249|Mark Duggan, Amanda Starc and Boris Vabson, "Who Benefits when the Government Pays More? Pass-Through in the Medicare Advantage Program," National Bureau of Economic Research Working Paper 19989 (March 2014)|Academic|B|
 |2250|S. 1105, No Unreasonable Payments, Coding, Or Diagnoses for the Elderly Act (No UPCODE Act), 119th Congress (introduced Mar. 25, 2025, by Sen. Cassidy with Sen. Merkley)|Congress|A|
 |2251|Centers for Medicare & Medicaid Services, "2026 Medicare Advantage and Part D Advance Notice Fact Sheet" (January 10, 2025)|Gov/Agency|A|
+|2252|U.S. Census Bureau, Historical Income Tables, "Table F-1. Limits for Family Income Quintiles and Top 5 Percent of All Families: 1947 to 2025"|Gov/Agency|A|
+|2253|Bureau of Labor Statistics, Consumer Price Index and Current Employment Statistics, November 2000 and November 2026|Gov/Agency|A|
+|2254|Bureau of Labor Statistics, Productivity and Costs and Weekly Earnings, third quarters of 1979 and 2026|Gov/Agency|A|
+|2255|Federal Election Commission, Office of Inspector General, management and performance challenges for fiscal year 2026|Gov/Agency|A|
+|2256|Executive Order 14210, "Implementing the President's 'Department of Government Efficiency' Workforce Optimization Initiative" (Feb. 11, 2025), 90 FR 9669|Gov/Agency|A|
+|2257|National Archives, "Marshall Plan (1948)," Milestone Documents|Gov/Agency|A|
+|2258|David Hope and Julian Limberg, "The economic consequences of major tax cuts for the rich," Socio-Economic Review 20(2) (2022) 539-559|Peer Review|A|
 
 *Tier legend: A official, court, peer-reviewed or otherwise non-partisan · B think tank, working paper, news report, reference work, civic or trade group · C use with caution · D partisan outlier. Consultation outputs are rated C and used only with explicit framing.*
 

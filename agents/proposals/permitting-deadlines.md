@@ -1,0 +1,48 @@
+One piece of The American Renewal Agenda, a proposed plan and not law, put together by a program from the full text and the files beside it without changing a word. All pieces: [index](../index.json). A source by its number: [list](../sources.md).
+
+# P103 · Permitting Shot Clock Through Grants
+
+The text of the law or order: [Bill 8 · HCI Act, Title II](../bills/hci-act/title-2.md). All proposals: [one line each](../proposals.md).
+
+## The proposal, from Part V
+
+### P103 · Permitting Shot Clock Through Grants
+*As a condition of federal zoning grants, not a mandate: a completeness check, then review deadlines by project category; deemed approval only for by-right, code-compliant projects, with exceptions for environmental review, sites with a documented hazard, and utility capacity.*
+
+**Vehicle:** Bill 8 HCI Act, Title II · **Phase I** · **Case strength 7.0 · Solid** (E 3 / T 4 / L 4) · **Agenda fit 7 · Solid** (R 3 / W 4) · ◆ **Core**
+
+**Assessment.** The shot clock targets the procedural veto points rather than zoning categories: a completeness check, then a review deadline by project category, with deemed approval only for by-right, code-compliant projects and exceptions for environmental review, sites with a documented hazard, and utility capacity. This is the "how" behind Japan's as-of-right system, complementing the "what" of zoning categories in P102. The evidence bears on speed more than supply: metro areas with more extensive regulation, measured partly by longer development delays, had up to 45% fewer housing starts (Mayer and Somerville, 2000), and California's ministerial approval with deadlines (SB 35) cut the median approval in Los Angeles to about 2.7 months from about 7, and sped approvals in San Francisco, but not clearly in Oakland; its evaluators could not test whether it changed the quantity or type of projects proposed (O'Neill and Wang, 2023). Sources: 411, 977, 1227, 1228.
+
+**Current status.** The ROAD to Housing Act of 2026 authorizes grants for places that add housing. The shot clock does not ride on it: it is a condition of this bill's own zoning grants (Sec. 203), which no place has to take. Sources: 831.
+
+## The reasons for its scores, from the Scoring Sheet
+
+|Measure|Score|Why|Sources|
+|---|---|---|---|
+|Evidence it works (E)|3|Japan approves projects that meet the code on a conformity check; delay-type regulation is linked to fewer housing starts (Mayer and Somerville, 2000), and California's SB 35 deadlines sped approvals in some cities (Tier B, one State), but no study shows more homes built.|411, 977, 1227, 1228|
+|Path from here (T)|4|Follows the model of the bipartisan ROAD to Housing Act's grants, as a condition of this bill's own.|831|
+|Legal durability (L)|4|Grant conditions are settled when they are clear, related and not coercive (Dole, NFIB). Deemed approval holds only as a condition on grantees, as Sec. 203 words it; as a Federal land-use rule it would command localities.|204, 251, HCI Act notes for counsel|
+|Reach (R)|3|Faster approvals and more homes.|design|
+|Who gains (W)|4|Where rents and prices ease, renters and first-time buyers gain most.|design|
+
+**Ten-year effect in Part VI:** a share of the housing line (HCI Act Titles I–IV), which costs $25 billion in all.
+
+## Who leads it, from the Implementation Guide
+
+|Who|Part|What it does|Where|
+|---|---|---|---|
+|Secretary of Transportation|Leads|Awards the competitive grants that the permitting shot clock is a condition of; publishes model ordinances and helps localities adopt them.|Secs. 201 and 602|
+
+The other offices, the part of the States, the dates and the law stand in the [Implementation Guide](https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Implementation%20Guide.md#permitting-deadlines).
+
+## Its sources, and what the check found
+
+Each number is the one in the text. After the address stands the result of the check; [what it means](../sources.md).
+
+- **204** · South Dakota v. Dole, 483 U.S. 203 (1987) — Spending Clause Conditions · Law/Court · A · https://www.govinfo.gov/app/details/USREPORTS-483/USREPORTS-483-203 · **Verified.** Opened Dec. 23, 2026 (U.S. Reports, 7–2). "Congress may attach conditions on the receipt of federal funds" if the spending is "in pursuit of 'the general welfare'", the condition is stated "unambiguously", it is related to the federal interest, no other provision of the Constitution bars it, and the inducement is not "so coercive as to pass the point at which 'pressure turns into compulsion'"; a loss of 5 percent of some highway funds passed the test. Supports the grant conditions of P99, P102 and P104.
+- **251** · NFIB v. Sebelius, 567 U.S. 519 (2012) — Spending Clause Coercion Doctrine · Law/Court · A · https://supreme.justia.com/us/567/519/ · **Verified.** National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012), read in U.S. Reports: “Congress may use its spending power to create incentives for States to act in accordance with federal policies. But when ‘pressure turns into compulsion,’ … the legislation runs contrary to our system of federalism” (577–578). The Medicaid expansion was held coercive 7–2. Official copy: https://tile.loc.gov/storage-services/service/ll/usrep/usrep567/usrep567519/usrep567519.pdf.
+- **411** · Tokyo Metropolitan Government, Bureau of Urban Development, English guide to city planning in Tokyo, ch. 3 "City Planning" (data as of Apr. 1, 2023) · Gov/Agency · A · https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/keikaku_en_03.pdf · **Verified.** Japan's use districts "became 13 from 12" when the rural residential district was added in 2017. Supports P102 and P103.
+- **831** · CRS R49354, The 21st Century ROAD to Housing Act (P.L. 119-101) · Congress · A · https://www.everycrsreport.com/reports/R49354.html · **Verified.** P.L. 119-101 became law July 11, 2026 without signature; Senate 85–5, House 358–32 (Clerk of the House, Roll Call 224; one passage of the report misprints 358–42). It "does not appropriate funding to implement any section". Section 208(e) authorizes "$200 million for each of FY2027 through FY2031", adjusted for inflation, for grants to local governments and tribes that have increased their housing supply, "the only funding authorization included in P.L. 119-101"; section 1202 of the law reads "No additional funds are authorized to be appropriated to carry out the requirements of this Act". Section 501 reauthorizes HOME, "which had not been reauthorized since 1992", with no amount. Section 204 lets communities use up to 20% of their Community Development Block Grants for new affordable homes. Includes zoning and planning incentives and, in Sec. 1001, a 15-year bar on large institutional investors buying more single-family homes from Jan. 7, 2027. NEPA provisions (CRS): Sec. 206 reclassifies "infill projects consisting of new construction, rehabilitation, or development of residential housing units" as categorically excluded subject to related laws (CEST), effective only after HUD rulemaking amends 24 CFR Parts 50 and 58 (no deadline given); Sec. 103 exempts USDA-assisted housing on infill sites from NEPA study; Sec. 501 exempts several HOME activities, with HUD rules due by July 11, 2027. On Sec. 205: “HUD’s environmental review process implicates a relatively small share of housing projects in the United States.” The law: https://www.govinfo.gov/content/pkg/BILLS-119hr6644enr/html/BILLS-119hr6644enr.htm. Supports P102, P105 and P107.
+- **977** · Tokyo Metropolitan Government, Urban Development in Tokyo 2025 (English edition), "Building Code Administration and Development Control" · Gov/Agency · A · https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_pamphlet_pdf_udt2025english_6 · **Verified.** Opened Dec. 23, 2026 (pp. 39–41). "If the plans conform to building codes, the owner receives a certificate to commence construction": approval is a check of conformity. For medium and high-rise buildings "notices of construction plans must be posted and consultation/mediation services provided" for neighbors. Developments on plots of 500 square meters or more need a separate permission. Supports P102 and P103.
+- **1227** · Christopher J. Mayer and C. Tsuriel Somerville, "Land use regulation and new construction," Regional Science and Urban Economics 30(6) (2000) 639–662 · Peer Review · A · https://ideas.repec.org/a/eee/regeco/v30y2000i6p639-662.html · **Verified.** Opened Dec. 8, 2026. Metro panel, 1985–96: metropolitan areas "with more extensive regulation can have up to 45 percent fewer starts" and lower supply elasticities; the working-paper version measures regulation by "longer delays in land development and the number of potential growth management policies." Supports P103.
+- **1228** · Moira O'Neill and Ivy Wang, "How Can Procedural Reform Support Fair Share Housing Production? Assessing the Effects of California's Senate Bill 35," Cityscape 25(2) (2023) 143–170 · Peer Review · A · https://huduser.gov/Portal/periodicals/cityscape/vol25num2/ch7.pdf · **Verified.** Opened Dec. 8, 2026. Five jurisdictions: in Los Angeles the median SB 35 approval took about 2.7 months (18 projects) against about 7 months for 11 comparable earlier projects; in San Francisco an SB 35 project took 157 days against 367 for a comparable earlier project nearby; in Oakland any speed-up is "unclear," and in Los Angeles County timeframes were not predictable. The authors "cannot rigorously evaluate whether SB 35 is changing the quantity or type of project proposed by developers." Supports P103.

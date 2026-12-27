@@ -1,0 +1,57 @@
+One piece of The American Renewal Agenda, a proposed plan and not law, put together by a program from the full text and the files beside it without changing a word. All pieces: [index](../index.json). A source by its number: [list](../sources.md).
+
+# P79 · Protect Marine Life & Expand Aquaculture
+
+The text of the law or order: [E-12](../parts/part-8/months-1-to-6.md). All proposals: [one line each](../proposals.md).
+
+## The proposal, from Part V
+
+### P79 · Protect Marine Life & Expand Aquaculture
+*Designate areas and set permit timelines for sustainable aquaculture; expand the management of marine protected areas; pause new seafloor-mining licenses and permits, as far as the law allows, until a programmatic environmental impact statement is published.*
+
+**Vehicle:** Executive (NOAA directive) · **Phase I** · **Case strength 6.5 · Mixed** (E 3 / T 3 / L 4) · **Agenda fit 6 · Mixed** (R 3 / W 3) · ● **Build**
+
+**Evidence.** Norway, the top salmon producer, has since 2017 tied fish-farm growth to the risk sea lice pose to wild salmon. On the Great Barrier Reef, a third closed to fishing, coral trout were larger and more plentiful on closed reefs, though coral cover was no different (Emslie et al., 2015); one disputed study found the region's catch down 35% (Fletcher et al., 2015). Sources: 1126, 1772, 1774, 1775.
+
+**Path from here.** NOAA rulemaking under Magnuson-Stevens is not a secure vehicle: the Fifth Circuit held in 2020 that the Act "neither says nor suggests" that the agency may regulate aquaculture, so a production mandate needs a statute. A bipartisan bill to let NOAA permit up to 30 demonstration farms cleared a Senate committee in November 2026 (S. 2586, 119th Congress). NOAA's 2023–2028 plan sets no production target; the one before aimed for at least 50% growth. A pause on seafloor mining can be reversed unless Congress enacts it. As of November 2026 NOAA had issued no new license or permit but had ruled seven applications compliant (CRS, 2026). Sources: 278, 1152, 1771, 1777.
+
+**Reach and who gains.** Aquaculture supplies over 59% of the world's food from aquatic animals (FAO, 2026); the US imports at least 70% of its seafood (NOAA, 2025). Coastal communities bear the loss when a stock collapses: Alaska's snow crab fishery, worth an average of $150 million a year in 2012–2021, closed for two years after a marine heatwave (NOAA, 2023, 2025). The US gain is not yet estimated. Sources: 278, 1151, 1773, 1778, 1780.
+
+**Design note.** This proposal covers marine protection, aquaculture and the seafloor-mining moratorium; P76 covers shorelines and fisheries management. The moratorium's directive, a pause on new licenses and permits, is written in E-11, P76's text; E-12 applies it.
+
+## The reasons for its scores, from the Scoring Sheet
+
+|Measure|Score|Why|Sources|
+|---|---|---|---|
+|Evidence it works (E)|3|Norway limits the growth of fish farms to protect wild salmon, and Great Barrier Reef zones closed to fishing hold more coral trout (Emslie et al., 2015); neither tests the US design.|1774, 1775|
+|Path from here (T)|3|A court held that the fisheries law gives NOAA no power over aquaculture, so a production program needs a statute; a bipartisan bill for demonstration farms cleared a Senate committee in 2026. The seafloor moratorium needs a statute to last.|1152, 1771|
+|Legal durability (L)|4|NOAA rules for fish farms under the fisheries law need a new statute after Gulf Fishermen's Association (5th Cir. 2020). The pause on seabed-mining licenses and permits meets a law that sets a timetable for acting on applications (30 U.S.C. §§1413(g), 1415(b)(1)).|1152, Part VIII|
+|Reach (R)|3|Seafood supply and marine ecosystems; aquaculture supplies over 59% of the world's food from aquatic animals.|1778|
+|Who gains (W)|3|Diffuse.|design|
+
+**Ten-year effect in Part VI:** no line of its own in the ledger.
+
+## Who leads it, from the Implementation Guide
+
+|Who|Part|What it does|Where|
+|---|---|---|---|
+|Administrator of the National Oceanic and Atmospheric Administration|Leads|Completes the designation of aquaculture opportunity areas; sets permitting timelines for aquaculture operations that meet environmental standards, with the agencies that issue the permits and as lead agency for environmental review where it holds that role; expands the management and monitoring of marine protected areas; and, as far as the Deep Seabed Hard Mineral Resources Act allows, issues no new license or permit for deep-seabed mining until the environmental impact statement is published (E-11).|E-12, Sec. 2|
+
+The other offices, the part of the States, the dates and the law stand in the [Implementation Guide](https://github.com/RDNCforAmerica/American-Renewal-Initiative-ARI/blob/main/The%20American%20Renewal%20Agenda%20-%20Implementation%20Guide.md#marine-life-and-aquaculture).
+
+## Its sources, and what the check found
+
+Each number is the one in the text. After the address stands the result of the check; [what it means](../sources.md).
+
+- **278** · NOAA, NOAA Aquaculture Strategic Plan (2023–2028) (Oct. 2022) · Gov/Agency · A · https://www.fisheries.noaa.gov/resource/document/noaa-aquaculture-strategic-plan-2023-2028 · **Verified.** Opened on Dec. 23, 2026 (file updated April 2025). The plan states goals in words only, with no percentage and no production target; it says the US imports "at least 70% of its seafood". Its predecessor for FY2016–2020 aimed "to expand sustainable U.S. marine aquaculture production by at least 50 percent by the year 2020" (fisheries.noaa.gov/feature-story/noaa-fisheries-marine-aquaculture-strategic-plan). Supports P79.
+- **1126** · Great Barrier Reef Marine Park Authority, "Tales of species survival" · Gov/Agency · A · https://www.gbrmpa.gov.au/news/tales-species-survival · **Verified.** "Through the Great Barrier Reef Zoning Plan 2003, one third of the entire Reef ... is protected from the impacts of fishing and other harvesting means."
+- **1151** · NOAA Fisheries, "U.S. Aquaculture" · Gov/Agency · A · https://www.fisheries.noaa.gov/national/aquaculture/us-aquaculture · **Verified.** Opened again on Dec. 23, 2026. "The United States now ranks 18th worldwide, after having once been among the top five worldwide producers. The United States imports 70–85 percent of its seafood"; NOAA's global page puts the rank at 17th. Supports P79.
+- **1152** · Gulf Fishermen's Association v. National Marine Fisheries Service, 968 F.3d 454 (5th Cir. 2020) · Law/Court · A · https://www.ca5.uscourts.gov/Opinions/pub/19/19-30006-CV0.pdf · **Verified.** Decided Aug. 3, 2020 (2-1): the Magnuson-Stevens Act "neither says nor suggests that the agency may regulate aquaculture"; the Gulf aquaculture permitting rule was set aside.
+- **1771** · S. 2586, Marine Aquaculture Research for America Act, 119th Congress, as reported by the Senate Committee on Commerce, Science, and Transportation (Nov. 20, 2026) · Congress · A · https://www.govinfo.gov/content/pkg/BILLS-119s2586rs/html/BILLS-119s2586rs.htm · **Verified.** Introduced by Sen. Wicker with Sens. Schatz, Moran and Blunt Rochester; reported with an amendment. Section 202: NOAA "shall issue permits for commercial-scale demonstration projects", for "not more than 30"; Section 203 makes it lead agency and asks for answers within 240 days. Supports P79: the missing law has sponsors in both parties.
+- **1772** · Fletcher, Kearney, Wise and Nash, "Large-scale expansion of no-take closures within the Great Barrier Reef has not enhanced fishery production," Ecological Applications (2015) · Peer Review · A · https://doi.org/10.1890/14-1427.1 · **Verified.** An additional 28.4 percent of the region closed in July 2004; "initial net reductions within the GBR of 35% for both total catch and value", with "no evidence of recovery in total catch levels" nine years on. Disputed by Hughes et al. in the same journal (2016, doi 10.1890/15-0457). Read in abstract at Europe PMC. Supports P79: closures protect fish and cost fishers.
+- **1773** · NOAA Fisheries, "Research Confirms Link Between Snow Crab Decline and Marine Heatwave" (Oct. 2023) · Gov/Agency · A · https://www.fisheries.noaa.gov/feature-story/research-confirms-link-between-snow-crab-decline-and-marine-heatwave · **Verified.** "Scientists now believe the most likely cause of the decline was starvation and other factors linked to the 2018–2019 marine heatwave." The fishery had generated “an average $150 million annually from 2012 to 2021.” Supports P79: what a collapse costs coastal communities, and that fishing rules alone do not prevent one.
+- **1774** · New Zealand Ministry of Foreign Affairs and Trade, "Aquaculture in Norway" (market report, July 2025) · Gov/Agency · A · https://www.mfat.govt.nz/assets/Trade-General/Trade-Market-reports/Aquaculture-in-Norway.pdf · **Verified.** "Norway continues to be the top global producer of salmon". Since 2017 a "traffic light" system permits or restricts growth in each stretch of coast by the risk that sea lice spread to wild salmon; farms in red zones must cut output by 6%. In June 2025 Norway's parliament backed a plan to replace it with tradable lice quotas in two to four years. Supports P79.
+- **1775** · Emslie et al., "Expectations and Outcomes of Reserve Network Performance following Re-zoning of the Great Barrier Reef Marine Park," Current Biology 25 (2015) · Peer Review · A · https://doi.org/10.1016/j.cub.2015.01.073 · **Verified.** Surveys over 5 to 30 years: "density, mean length, and biomass" of coral trout, the main fished species, "were consistently greater" in no-take reserves than on fished reefs, but "there were no clear or consistent differences in … fish species richness, or coral cover". Read in abstract at Europe PMC. Supports P79: zoning protects fished stocks, not the reef from every harm.
+- **1777** · CRS IF12608, "U.S. Interest in Seabed Mining in Areas Beyond National Jurisdiction: Brief Background and Recent Developments" (Nov. 18, 2026) · Congress · A · https://www.everycrsreport.com/reports/IF12608.html · **Verified.** "NOAA has not issued any commercial recovery permits." A final rule of January 21, 2026 (91 FR 2642) lets one application cover both the license and the permit; "six exploration applications and one consolidated application are fully compliant" with the 1980 law. Supports P79's path.
+- **1778** · Food and Agriculture Organization of the United Nations, "SOFIA 2026: Global fisheries and aquaculture production reaches new highs" (June 2026) · UN/Intl · A · https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/en · **Verified.** 2024 figures: "Aquaculture now provides 53 percent of total aquatic animal production and over 59 percent of aquatic animal food output". Supports P79.
+- **1780** · NOAA Fisheries, "Alaskan Communities Use Flexibility in Snow Crab Fishery Regulations for Economic Relief" (Mar. 31, 2025) · Gov/Agency · A · https://www.fisheries.noaa.gov/feature-story/alaskan-communities-use-flexibility-snow-crab-fishery-regulations-economic-relief · **Verified.** The Bering Sea snow crab fishery was "open for the first time in 2 years after a sharp decline in the crab population"; the 2020–2021 season brought "$219 million into fishing communities in Alaska". The 2024–2025 limit was 4.72 million pounds, against 45 million. Supports P79: what a collapse costs coastal communities.

@@ -1,5 +1,24 @@
 # The American Renewal Agenda: Release Notes
 
+These notes cover two releases that lie close together. First comes what is new in this one, then the notes of December 26, 2026, word for word. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
+
+## New in this release
+
+This is a small release. No proposal, score, amount or bill has changed.
+
+- **The opening of the plan carries its facts.** Fourteen passages of Parts I and II have new words, because some of the old ones claimed more than the plan can show. The facts now have their sources, seven of them new. A few short lines elsewhere that made the same claims have changed with them.
+- **"Why this plan" has a page of its own** on the website, with the argument in pictures: [americanrenewalagenda.org/why](https://americanrenewalagenda.org/why/). Three more pages now show their numbers in a picture: who gains and who pays, childcare, and universal healthcare.
+- **AI agents have a way in.** `AGENTS.md` tells an AI system where to begin and what to be careful with. The folder `agents/` holds the whole plan in small files, each short enough to be read whole. A program cuts them from the text without changing a word. Both stand in the repository, not in the zip.
+- **The white paper's text is back** beside its PDF, so the release has 20 files.
+
+### What the last release got wrong
+
+- Its opening spoke of an "ever-expanding defense economy". Defense was 9.1% of the economy in 1968 and 3.0% in 2025 (Office of Management and Budget, Historical Table 3.1).
+- It said that health care takes "an ever-larger share of household income". What households pay for it rose from 4.8% of personal income in 1987 to 5.8% in 2007, and was 5.8% again in 2025 (Centers for Medicare & Medicaid Services, National Health Expenditure Accounts; Bureau of Economic Analysis).
+- It called the plan "what we already know how to do". By the plan's own scores 36 of 114 proposals rest on strong evidence, 53 on mixed evidence and 25 on thin evidence. The opening now says so.
+
+# The notes of December 26, 2026
+
 These notes say what is new since the release of December 25, 2026. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
 
 **This release is about money.** The last one corrected the text and left every amount where it was. This one changes what several bills do, who pays for them, and how openly the plan says what it costs. It still has 115 proposals and 16 draft bills; none was added and none taken out. The text is almost a third longer, 431 pages instead of 356. About two thirds of the new words are in the bills and their notes for counsel, nearly all of them in seven bills.
