@@ -90,6 +90,7 @@ Everything is in this repository. Open any file below to read or download it, or
 | [`The American Renewal Agenda - At a Glance.pdf`](The%20American%20Renewal%20Agenda%20-%20At%20a%20Glance.pdf) | Nineteen cards: eight on the whole agenda, and eleven that explain the bills in plain English. |
 | [`The American Renewal Agenda - Social Cards.zip`](The%20American%20Renewal%20Agenda%20-%20Social%20Cards.zip) | The nineteen cards as pictures. Free to post. |
 | [`Project ARA White Paper.pdf`](Project%20ARA%20White%20Paper.pdf) | Why the project was built, how one citizen working with AI produced it, and how the work is checked. |
+| [`Project ARA White Paper.md`](Project%20ARA%20White%20Paper.md) | The same text, for searching, quoting and AI tools. |
 
 **Checking it and building on it**
 
