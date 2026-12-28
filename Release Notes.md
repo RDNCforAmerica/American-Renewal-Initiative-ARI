@@ -1,5 +1,29 @@
 # The American Renewal Agenda: Release Notes
 
+These notes cover four releases that lie close together. First comes what is new in this one, then the notes of the three before it, word for word. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
+
+## New in this release
+
+This is a small release. No proposal, score, amount or bill has changed. The website has a new start page and a new page on [why this plan exists](https://americanrenewalagenda.org/why/), and the plan now says what they say.
+
+- **What an hour of work produces, and what it pays.** Both are now measured in the same prices. An hour of work produces 80 percent more than in 1979, and typical full-time pay is up 21 percent, benefits aside. Had pay kept up, it would be about $1,800 a week and not $1,200. That is arithmetic, not a promise. With federal taxes and benefits the lowest fifth did better than the middle; Part I now says that, too.
+- **Childcare in one measure.** Of every $100 that a couple with two small children takes home, full-time care takes $23 here and $7 on average in the OECD (2025). With this plan it would take about $14 from 2031 and $9 later, State by State (P17).
+- **For one household, and for one person.** The plan borrows about $280 to $380 a year for each household, its Social Security bill and universal coverage aside. With universal coverage, if hospitals and doctors are paid as without the Act, about $4,300 a person a year goes away and about $3,800 comes instead, and Washington would still have to find about $420 to $700 a person (Part VI).
+- **The shortest case for Social Security.** By the budget office's numbers the bill keeps full checks going for one to seven more years, depending on how much the tax brings and how the money is divided. After that they could be up to 19 percent short; without the bill it is 28 (P22, Part VI).
+- **The white paper** now says what comes back to households, beside what they pay.
+- **Every number of the two pages can be looked up.** The Build Kit has a new folder, `website-numbers`, with the official data, a short program and its results.
+
+### What the last release got wrong
+
+- The plan said that it was "authored by the Reform Democrats of the New Commonwealth". It is the work of one private citizen, and it is published under that name (Part XII).
+- Part I said that an hour of work produces almost two and a half times as much as in 1979, and that full-time pay rose by 13 percent. The two numbers came from two price measures that do not fit together, so the gap looked larger than it is.
+- The childcare number, 29 percent of a couple's income, was that of 2023, the highest year since 2018. And the picture set two shares of take-home pay beside one of income before taxes.
+- Part II said that "much of" what makes life cost more follows from rules. The plan cannot show that much. It now says "part of it", and names new machines, trade and an older country.
+- The plan spoke of "about seven more years" of full Social Security checks by the budget office's numbers. That is the longest of four cases.
+- The count over ten years gave the retirement fund all of the Social Security bill's money. By law it usually gets 85.5 percent. So about 61 to 65 of 100 households are ahead after ten years with that bill, not 62 to 65, and the household in the middle by about $7,600 to $9,200, not $8,800 to $10,500.
+
+# The second notes of December 27, 2026
+
 These notes cover three releases that lie close together. First comes what is new in this one, then the notes of December 27 and of December 26, 2026, word for word. The notes of all earlier releases stand in the Build Kit, unchanged, beside a list of every changed sentence with its reason.
 
 ## New in this release

@@ -2,7 +2,7 @@
 
 This is The American Renewal Agenda, a proposed governing plan for the United States, not law. It is an answer to Project 2025: 115 proposals, 16 draft bills, an order of steps, and a fiscal model that anyone can rerun. Its bills, its costs and its sources are on the table, so that voters can hold a party to its word.
 
-It is the work of one private citizen, who made every policy decision, and it is published by the Reform Democrats of the New Commonwealth for anyone to use. AI systems did most of the research, drafting and checking. The text is in the public domain (CC0 1.0). You are reading the text of December 27, 2026.
+It is the work of one private citizen, who made every policy decision, and it is published under the name of the Reform Democrats of the New Commonwealth for anyone to use. AI systems did most of the research, drafting and checking. The text is in the public domain (CC0 1.0). You are reading the text of December 28, 2026.
 
 **Read the pieces, not the whole.** The full text has about 1.7 million characters, and many tools receive only the beginning of a file that long. Every piece has fewer than 38,000 characters, so most tools get all of it. If yours shows only the beginning, read the rest in parts. A program puts them together from the full text and the files beside it without changing a word.
 

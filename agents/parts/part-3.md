@@ -60,7 +60,7 @@ A proposal enacted in stages (→) is counted once: Social Security (P22), term 
 
 ### ECONOMY & TAX REFORM — 15 proposals
 
-*Much of what a family pays follows from rules, and rules can be changed.*
+*Part of what a family pays follows from rules, and rules can be changed.*
 
 |Proposal|Case strength|Agenda fit|E · T · L|R · W|Phase|
 |---|---|---|---|---|---|

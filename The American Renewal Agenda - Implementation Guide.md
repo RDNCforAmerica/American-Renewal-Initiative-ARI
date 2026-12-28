@@ -1,6 +1,6 @@
 # The American Renewal Agenda — Implementation Guide
 
-The American Renewal Agenda is a governing plan for the United States: 115 proposals, 16 draft bills and 6 standalone measures. The Reform Democrats of the New Commonwealth wrote it, and the American Renewal Initiative publishes it for anyone to adopt. The agenda says what should be done and in what order. This guide says who would do it.
+The American Renewal Agenda is a governing plan for the United States: 115 proposals, 16 draft bills and 6 standalone measures. It is published under the name of the Reform Democrats of the New Commonwealth, for public adoption by the American Renewal Initiative. The agenda says what should be done and in what order. This guide says who would do it.
 
 For each proposal it gives the offices that act, the law they act under where one is cited, what States and tribal governments do, when the work starts, the test of when it is done, the dates on the way, and how anyone could tell whether it worked.
 
@@ -1789,7 +1789,7 @@ Phase I → III · Long horizon · **Vehicle:** Phase I: Bill 1 COLT Act, Title 
 
 #### <a id="social-security"></a>P22 · Social Security Modernization
 
-*Apply the payroll tax to earnings above $250,000, which would close about 57% of the long-range gap if begun in 2027, somewhat less from the bill's later start. By the Chief Actuary's estimate, for a start in 2027, full benefits would be payable for about two more decades; by the budget office's numbers, with the bill's start in 2030, for about seven more years, while Congress completes the rest. Raise the minimum benefit after 30 years of work to 125% of the poverty line (at full retirement age); cut no current beneficiary's benefit. A later link with the children's investment accounts is still to be drafted.*
+*Apply the payroll tax to earnings above $250,000, which would close about 57% of the long-range gap if begun in 2027, somewhat less from the bill's later start. By the Chief Actuary's estimate, for a start in 2027, full benefits would be payable for about two more decades; by the budget office's numbers, with the bill's start in 2030, for one to seven more years, depending on how much the tax brings and how the money is divided, while Congress completes the rest. Raise the minimum benefit after 30 years of work to 125% of the poverty line (at full retirement age); cut no current beneficiary's benefit. A later link with the children's investment accounts is still to be drafted.*
 
 Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security Protection Act — first stage, before the late-2032 depletion date · Introduced in 2029; in force before late 2032; then Phase III: link with the children's investment accounts · No text is drafted
 
@@ -1821,7 +1821,7 @@ Phase I → III · Core · **Vehicle:** Phase I: Standalone S-6 Social Security 
 
 |Measure|Starting point|Two years after it takes effect|Five years after it takes effect|Figures from|Where|
 |---|---|---|---|---|---|
-|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid, as they would be for about two more decades by the Chief Actuary's estimate for a start in 2027, for about seven more years by the budget office's numbers and the bill's start in 2030; somewhat less than 57% of the 75-year gap closed, the share certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
+|Social Security's long-range gap|Retirement trust fund projected to run short in late 2032; 75-year gap of 4.42% of taxable payroll (2026 Trustees Report)|Tax on earnings above $250,000 in force; its effect certified by the Chief Actuary|Full scheduled benefits paid, as they would be for about two more decades by the Chief Actuary's estimate for a start in 2027, for one to seven more years by the budget office's numbers and the bill's start in 2030, depending on how much the tax brings and how the money is divided; somewhat less than 57% of the 75-year gap closed, the share certified under S-6 Sec. 6|Social Security Trustees Report; SSA Office of the Chief Actuary|Part IV, "Social Security's long-range gap"; Sec. 6|
 
 **The law**
 

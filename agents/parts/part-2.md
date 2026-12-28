@@ -40,7 +40,7 @@ The principles say why the agenda exists; the commitments say what it owes. Ever
 The diagnosis comes before the policy. Once the problem is named in these terms, the solutions follow from it.
 
 **1 · The Cost-of-Living Diagnosis**
-Most Americans who struggle have not failed. Much of what weighs on a family has grown dearer faster than its pay. Since 2000 hourly pay has risen by 131 percent and prices overall by 93 percent. But hospital care costs 278 percent more, college 195 percent, childcare 155 percent, and rent 142 percent. Not everything outran pay: food rose by 92 percent, and medical care as a whole by 125 [Source 2253]. No single villain did this. But much of it follows from rules that Congress and the States made, and rules can be changed.
+Most Americans who struggle have not failed. Many of the costs that weigh most on families have risen faster than their pay. Since 2000 hourly pay has risen by 131 percent and prices overall by 93 percent. But hospital care costs 278 percent more, college 195 percent, childcare 155 percent, and rent 142 percent. Not everything outran pay: food rose by 92 percent, and medical care as a whole by 125 [Source 2253]. No single villain did this. New machines and trade held pay down for many workers [Sources 1341, 2259], and an older country needs more care [Source 1194]. But part of it comes from rules that Congress, the States and towns made, and rules can be changed.
 
 *Picture: What has outrun pay. In the PDF and on the website.*
 

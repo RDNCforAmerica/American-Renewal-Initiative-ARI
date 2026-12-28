@@ -128,7 +128,7 @@ One piece of The American Renewal Agenda, a proposed plan and not law, cut by a 
 
 -----
 
-*Authored by the Reform Democrats of the New Commonwealth · Published for public adoption by the American Renewal Initiative · Project ARA*
+*Published under the name of the Reform Democrats of the New Commonwealth, for public adoption by the American Renewal Initiative · Project ARA*
 
 **Built to work.**
 

@@ -12,7 +12,7 @@ One piece of The American Renewal Agenda, a proposed plan and not law, cut by a 
 
 **What it costs**
 
-The agenda does not pay for itself. Its Social Security bill aside, it adds about $495 billion to federal deficits over the ten fiscal years 2030 to 2039, interest included, if every estimate comes true (▲ $495B), and about $660 billion in the middle of the 20,000 outcomes that our model works through; seven outcomes in ten cost more than $495 billion. Its scored proposals cost $4.51 trillion and raise or save $4.11 trillion. The gap between the two is $0.40 trillion, and interest on it adds $95 billion. The largest costs are paid leave ($652 billion), the end of two Medicaid rules ($607 billion), childcare in two stages ($603 billion), the Indian Health Service ($556 billion) and the health premium credits ($421 billion).
+The agenda does not pay for itself. Its Social Security bill aside, it adds about $495 billion to federal deficits over the ten fiscal years 2030 to 2039, interest included, if every estimate comes true (▲ $495B), and about $660 billion in the middle of the 20,000 outcomes that our model works through; seven outcomes in ten cost more than $495 billion. That is about $280 to $380 a year for each household, in dollars of 2026. Its scored proposals cost $4.51 trillion and raise or save $4.11 trillion. The gap between the two is $0.40 trillion, and interest on it adds $95 billion. The largest costs are paid leave ($652 billion), the end of two Medicaid rules ($607 billion), childcare in two stages ($603 billion), the Indian Health Service ($556 billion) and the health premium credits ($421 billion).
 
 **Who pays**
 

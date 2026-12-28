@@ -12,7 +12,7 @@ Where Part X sets out how proposals are scored, this register shows the evidence
 
 Every entry carries an evidence-tier rating: **A** official, court or peer-reviewed, or otherwise authoritative and non-partisan (an administration's own estimates are named as such where they are used), **B** think tank (but the surveys, reviews and trials of KFF, RAND and MDRC stand in A), working paper, news report, reference work, or civic or trade group of good standing, **C** use with caution, **D** partisan-aligned outlier cited only with explicit framing. These register tiers rate sources; they are distinct from the evidence-quality tiers used in scoring (Part X).
 
-This register lists the **1,464 sources cited in this volume or in its Scoring Sheet**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. A few documents have two numbers, so two numbers beside a sentence are not always two sources. The Source Reference Guide covers the same 1,464 sources and gives each one a link, a summary, and its audit status. The 434 background sources that earlier releases listed are retired; their records are in the Build Kit.
+This register lists the **1,467 sources cited in this volume or in its Scoring Sheet**, each by its permanent reference number, title, source type, and evidence tier, grouped by evidence domain. Numbers are never reused, so gaps in the sequence are intentional. A few documents have two numbers, so two numbers beside a sentence are not always two sources. The Source Reference Guide covers the same 1,467 sources and gives each one a link, a summary, and its audit status. The 434 background sources that earlier releases listed are retired; their records are in the Build Kit.
 
 ### 1. Taxation & Fiscal Policy (5 entries)
 
@@ -108,7 +108,7 @@ Its entries: [900 to 924](../sources/900-924.md).
 
 Its entries: [900 to 924](../sources/900-924.md), [925 to 949](../sources/925-949.md).
 
-### 22. Recent Additions (1,190 entries, 947–2258)
+### 22. Recent Additions (1,193 entries, 947–2261)
 
 Its entries: [925 to 949](../sources/925-949.md) to [2250 to 2274](../sources/2250-2274.md).
 

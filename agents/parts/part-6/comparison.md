@@ -8,7 +8,7 @@ One piece of The American Renewal Agenda, a proposed plan and not law, cut by a 
 
 |Agenda|Who estimated it|Window|Effect with interest|Range|
 |---|---|---|---|---|
-|This agenda, its Social Security bill aside|This review|FY2030–2039|▲ $495B|▲ $662B in the middle of all outcomes; ▲ $243B to ▲ $1.1T likely; ▼ $2.8T to ▲ $3.9T at the extremes|
+|This agenda, its Social Security bill aside|This review|FY2030–2039|▲ $495B|▲ $662B in the middle of all outcomes; ▲ $243B to ▲ $1.1T likely; $2.8 trillion less (▼) to $3.9 trillion more (▲) at the extremes|
 |The same, in CBO's current window|This review|FY2027–2036|▲ $357B|▲ $485B in the middle of all outcomes; ▲ $234B to ▲ $757B likely|
 |Public Law 119-21 (enacted 2025)|CBO|FY2025–2034|▲ $4.1T|▲ $3.4T before interest; ▲ $5.0T if certain temporary tax provisions are made permanent [Sources 804, 805]|
 |Public Law 119-21, moved into this agenda's window|This review, from CBO's estimate|FY2030–2039|▲ $5.0T|▲ $4.0T to ▲ $6.3T at the extremes|
